@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/pm-modi-arrives-for-gala-dinner-hosted-by-philippines-president-ferdinand-marcos-in-manila-2026-11-16-141174",
-      "title": "PM Modi Arrives for Gala Dinner Hosted by Philippines President Ferdinand Marcos in Manila",
-      "headline": "PM Modi Arrives for Gala Dinner Hosted by Philippines President",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18134599531746775",
-      "timestamp": "2026-11-16T13:44:18.553778+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/sri-ganganagar-railway-blast-case-two-more-bombs-found-near-ramsinghpur-track-defused-after-accused-s-leads-2026-11-16-141175",
       "title": "Pakistan Link Suspected: More Bombs Defused in Rajasthan Railway Blast Case.",
       "headline": "Pakistan Link Suspected: More Bombs Defused in Rajasthan Blast Case",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18102578663400727",
       "timestamp": "2026-11-28T22:46:56.889787+00:00"
+    },
+    {
+      "url": "https://www.news18.com/sports/football/ousmane-dembele-scores-to-script-psgs-9th-straight-win-in-ligue-1-france-ws-l-10445129.html?comscorekw=jionews",
+      "title": "Ousmane Dembele Scores To Script PSG's 9th Straight Win In Ligue 1",
+      "headline": "Dembele Scores As PSG Extend Winning Streak To Nine",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18129945661904095",
+      "timestamp": "2026-11-28T23:12:57.621473+00:00"
     }
   ],
   "processed": [
