@@ -4654,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/india/from-mantralaya-to-the-last-mile-ravindra-chavan-mobilises-maharashtra-bjp-for-seva-doot-abhiyan-ws-blrt-10445108.html?comscorekw=jionews",
+      "title": "From Mantralaya To The Last Mile: Ravindra Chavan Mobilises Maharashtra BJP For 'Seva Doot Abhiyan'",
+      "domain": "news18.com",
+      "timestamp": "2026-11-28T20:52:29.425068+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
