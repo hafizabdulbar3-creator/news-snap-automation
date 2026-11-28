@@ -4645,9 +4645,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/67-magnitude-earthquake-strikes-russia-s-kamchatka-tremors-recorded-at-205-km-depth-2026-11-28-142084",
+      "title": "6.7-Magnitude Earthquake Strikes Russia's Kamchatka, Tremors Recorded At 205 Km Depth",
+      "domain": "republicworld.com",
+      "timestamp": "2026-11-28T20:21:27.537283+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Lok Sabha Fast-Tracks Key Bills: Delimitation, Women's Quota on Monday's Agenda",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/lok-sabha-sets-fast-track-agenda-for-monday-withdrawal-of-april-bills-fresh-delimitation-132nd-amendment-listed-2026-11-28-142087",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Legitimate national legislative activity regarding policy changes like delimitation and quotas."
+      },
+      "classified_at": "2026-11-28T20:21:19.343543+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
