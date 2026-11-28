@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/gurnoor-brar-makes-test-debut-for-india-in-christchurch-ws-l-10442664.html?comscorekw=jionews",
-      "title": "Gurnoor Brar Makes Test Debut For India, Replaces Prasidh Krishna In Playing XI",
-      "domain": "news18.com",
-      "timestamp": "2026-11-26T21:46:24.686469+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
       "url": "https://www.republicworld.com/india/ysrcp-backs-centre-s-delimitation-bill-but-what-safeguards-does-it-want-for-southern-states-political-representation-2026-11-27-141952",
       "title": "Lok Sabha to expand? YSRCP wants Southern states protected in Delimitation Bill.",
       "domain": "republicworld.com",
@@ -4663,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/cricket/india-vs-new-zealand-live-cricket-score-2nd-test-day-3-ind-vs-nz-latest-scorecard-christchurch-match-updates-liveblog-ws-l-10445113.html?comscorekw=jionews",
+      "title": "India Vs New Zealand Live Score, 2nd Test Day 3: IND Aim To Avoid Follow-On",
+      "domain": "news18.com",
+      "timestamp": "2026-11-28T21:49:28.598073+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [],
