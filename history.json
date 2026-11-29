@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/stop-throwing-things-at-the-pope-rosary-thrown-from-crowd-hits-pope-leo-in-the-face-during-peru-visit-video-goes-viral-ws-l-10428393.html?comscorekw=jionews",
-      "title": "Pope Leo Struck by Rosary During Peru Visit; Viral Video Sparks Debate",
-      "headline": "Pope Leo Struck in Face by Rosary Thrown from Crowd in Peru",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17914033647574724",
-      "timestamp": "2026-11-17T04:19:55.734695+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/fssai-scrutinises-red-bulls-sugar-levels-as-energy-drink-dispute-escalates-seeks-explanation-within-7-days-2026-11-16-141166",
       "title": "Red Bull's Sugar Levels Under FSSAI Scrutiny; Faces Potential Ban",
       "headline": "Red Bull Faces Potential Ban After FSSAI Scrutiny",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18185582203429045",
       "timestamp": "2026-11-29T08:07:44.395769+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/employee-accidentally-sends-ai-prompt-along-with-sick-leave-email-internet-reacts-dont-think-theres-anything-wrong-ws-l-10445337.html?comscorekw=jionews",
+      "title": "Employee's AI-Generated Sick Leave Email Goes Viral, Reveals Unexpected Truth",
+      "headline": "Employee Accidentally Sends AI Prompt With Sick Leave Email",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18364315279216358",
+      "timestamp": "2026-11-29T08:39:09.579044+00:00"
     }
   ],
   "processed": [
@@ -4694,17 +4694,6 @@
         "reason": "Highlighting a museum's ranking in a speech is a regional achievement or political milestone rather than a global event."
       },
       "classified_at": "2026-11-29T07:41:25.393169+00:00"
-    },
-    {
-      "title": "Employee's AI-Generated Sick Leave Email Goes Viral, Reveals Unexpected Truth",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/employee-accidentally-sends-ai-prompt-along-with-sick-leave-email-internet-reacts-dont-think-theres-anything-wrong-ws-l-10445337.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A viral story about an employee using AI for a work-related excuse is a notable trend in workplace culture."
-      },
-      "classified_at": "2026-11-29T07:41:25.393171+00:00"
     }
   ],
   "quota_cooldown": {
