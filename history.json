@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/us-banks-go-dark-as-chase-bug-freezes-accounts-customers-panic-online-2026-11-17-141196",
-      "title": "US Banks Go Dark As Chase Bug Freezes Accounts, Customers Panic Online",
-      "headline": "US Banks Go Dark As Chase Bug Freezes Accounts",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18025966016928524",
-      "timestamp": "2026-11-17T01:44:06.302784+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/fourth-oil-tanker-catches-fire-in-hormuz-after-hitting-naval-mine-iranian-navy-2026-11-17-141199",
       "title": "Fourth Oil Tanker Catches Fire in Hormuz After Hitting Naval Mine: Iranian Navy",
       "headline": "Fourth Oil Tanker Catches Fire in Hormuz After Hitting Naval Mine",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18119150651591592",
       "timestamp": "2026-11-29T05:58:22.636486+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/eye-watering-stuff-iran-war-shuts-norwegian-airline-forces-half-a-dozen-others-to-cut-routes-slash-jobs-ws-lt-10445316.html?comscorekw=jionews",
+      "title": "Iran War's Fuel Shock: Airlines Grounded, Bankruptcies Mount Globally",
+      "headline": "Iran War's Fuel Shock: Airlines Grounded, Bankruptcies Mount Globally",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18180318973456896",
+      "timestamp": "2026-11-29T06:24:19.349452+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,30 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Drugs and Substance Abuse, A Major Challenge': PM Modi in 140th Mann Ki Baat",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/drugs-and-substance-abuse-a-major-challenge-pm-modi-in-140th-mann-ki-baat-2026-11-29-142114",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "A speech by a national leader discussing social issues is a standard political update."
+      },
+      "classified_at": "2026-11-29T06:23:52.768184+00:00"
+    },
+    {
+      "title": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone East of Strait of Hormuz: Iran Navy",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz-iran-navy-2026-11-29-142113",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A maritime incident involving a tanker and a naval mine in a strategic waterway (Strait of Hormuz) indicates heightened geopolitical tension and security risks."
+      },
+      "classified_at": "2026-11-29T06:23:52.768188+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
