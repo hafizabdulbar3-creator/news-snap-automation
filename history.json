@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/6-killed-around-20-injured-as-bus-falls-into-ravine-in-uttarakhand-s-gular-bazar-2026-11-17-141211",
-      "title": "8 Killed, Around 20 Injured as Bus Plunges 300 Feet into Ravine in Uttarakhand's Tehri Garhwal",
-      "headline": "8 Killed, 20 Injured as Bus Plunges 300 Feet into Ravine in Uttarakhand",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18133534075764615",
-      "timestamp": "2026-11-17T05:38:38.007291+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/ukraine-needs-clear-parity-to-respond-to-russian-threat-zelenskyy-seeks-supply-of-comparable-weapons-from-allies-2026-11-17-141212",
       "title": "Zelenskyy: Ukraine Needs Comparable Weapons to Match Russia's North Korean Arsenal",
       "headline": "Zelenskyy: Ukraine Needs Comparable Weapons to Match Russia's North Korean Arsenal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18507504283103157",
       "timestamp": "2026-11-29T09:36:32.101783+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/tata-sons-board-to-meet-amid-chandrasekaran-reappointment-row-bombay-hc-refuses-to-defer-meeting-2026-11-29-142128",
+      "title": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row, Bombay HC Refuses To Defer Meeting",
+      "headline": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18125504813314989",
+      "timestamp": "2026-11-29T10:20:27.700215+00:00"
     }
   ],
   "processed": [
@@ -4711,17 +4711,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row, Bombay HC Refuses To Defer Meeting",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/tata-sons-board-to-meet-amid-chandrasekaran-reappointment-row-bombay-hc-refuses-to-defer-meeting-2026-11-29-142128",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-11-29T10:16:14.367533+00:00"
-    },
     {
       "title": "Kharge, Rahul, Sonia and Other INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
       "domain": "republicworld.com",
