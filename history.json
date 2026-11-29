@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/india-calls-for-country-driven-just-transition-as-talks-enter-crucial-week-at-cop31-ws-l-10429264.html?comscorekw=jionews",
-      "title": "India Calls For 'Country-Driven' Just Transition As Talks Enter Crucial Week At COP31",
-      "headline": "India Calls For 'Country-Driven' Just Transition At COP31",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18085849715725323",
-      "timestamp": "2026-11-17T11:53:31.374415+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/bilkis-bano-questions-sc-over-bail-to-two-convicts-says-she-was-not-informed-or-heard-before-order-2026-11-17-141247",
       "title": "Bilkis Bano Questions SC Over Bail to Two Convicts, Says She Was Not Informed or Heard Before Order",
       "headline": "Bilkis Bano Questions SC Over Bail to Two Convicts",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18423421618152819",
       "timestamp": "2026-11-29T16:16:49.593498+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/tamil-nadu-comes-first-rahul-sonia-fail-to-change-stalins-stand-on-delimitation-dmk-backs-modi-govts-bill-2026-11-29-142150",
+      "title": "DMK Backs Modi Government on Delimitation, Defying Congress's Persuasion Efforts",
+      "headline": "DMK Stands Firm, Backs Modi Government on Delimitation Bill",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18020419454953473",
+      "timestamp": "2026-11-29T16:47:31.991236+00:00"
     }
   ],
   "processed": [
@@ -4711,17 +4711,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "DMK Backs Modi Government on Delimitation, Defying Congress's Persuasion Efforts",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/tamil-nadu-comes-first-rahul-sonia-fail-to-change-stalins-stand-on-delimitation-dmk-backs-modi-govts-bill-2026-11-29-142150",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "A significant political development within India involving the DMK and Congress, relevant to regional politics but not a major geopolitical event."
-      },
-      "classified_at": "2026-11-29T15:23:48.662943+00:00"
-    },
     {
       "title": "RBI Likely to Hike Repo Rate by 50 Bps in December, Followed by Extended Pause: SBI Research",
       "domain": "republicworld.com",
