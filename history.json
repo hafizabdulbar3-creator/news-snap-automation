@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/bulletproof-jackets-protective-bunkers-crpf-issues-fresh-advisory-after-kulgam-terror-attack-exclusive-ws-l-10428462.html?comscorekw=jionews",
-      "title": "CRPF Orders Enhanced Security for J&K Troops After Kulgam Terror Attack",
-      "headline": "CRPF Orders Enhanced Security for J&K Troops After Kulgam Attack",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18011719193786017",
-      "timestamp": "2026-11-17T09:37:29.632185+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-air-quality-stays-in-poor-category-with-aqi-at-246-2026-11-17-141213",
       "title": "Delhi Air Quality Stays in 'Poor' Category With AQI at 246",
       "headline": "Delhi Air Quality Remains in 'Poor' Category at AQI 246",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18114099365183323",
       "timestamp": "2026-11-29T14:02:16.347142+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/parliament-special-session-aap-issues-three-line-whip-for-rajya-sabha-mps-from-december-2-to-4-2026-11-29-142139",
+      "title": "Parliament Special Session: AAP Issues Three-Line Whip For Rajya Sabha MPs From December 2 To 4",
+      "headline": "AAP Issues Three-Line Whip For Rajya Sabha MPs",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17919840123484133",
+      "timestamp": "2026-11-29T14:32:23.221796+00:00"
     }
   ],
   "processed": [
@@ -4711,17 +4711,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Parliament Special Session: AAP Issues Three-Line Whip For Rajya Sabha MPs From December 2 To 4",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/parliament-special-session-aap-issues-three-line-whip-for-rajya-sabha-mps-from-december-2-to-4-2026-11-29-142139",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Issuing a three-line whip is a standard political procedure for party discipline in legislative sessions."
-      },
-      "classified_at": "2026-11-29T12:58:36.634976+00:00"
-    },
     {
       "title": "RSS Chief's Call for Unity: Nation Above Family, Caste, Party",
       "domain": "republicworld.com",
