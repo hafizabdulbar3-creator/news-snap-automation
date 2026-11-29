@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/5-brokers-for-advanced-charting-and-beginner-friendly-trading-in-india-2026-11-16-141181",
-      "title": "5 Brokers For Advanced Charting And Beginner-Friendly Trading In India",
-      "headline": "Top 5 Brokers For Advanced Charting And Beginner-Friendly Trading In India",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17905102896376703",
-      "timestamp": "2026-11-16T19:04:38.891379+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-backs-jensen-huangs-return-despite-alleged-affair-with-chinese-spy-nvidia-board-says-no-2026-11-16-141187",
       "title": "Trump Backs Jensen Huang's Return Despite Alleged Affair With Chinese Spy, Nvidia Board Says No",
       "headline": "Trump Backs Jensen Huang Despite Alleged Affair With Chinese Spy",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18478995688184021",
       "timestamp": "2026-11-29T03:38:26.377731+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/viral/who-is-raul-john-aju-india-s-17-year-old-ai-kid-clicks-selfie-with-putin-his-incredible-journey-will-surprise-you-2026-11-29-142105",
+      "title": "India's 17-Year-Old AI Kid's Incredible Journey, Selfie With Putin",
+      "headline": "Kerala Teen's AI Journey Leads to Selfie With Putin",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18138337045670549",
+      "timestamp": "2026-11-29T04:08:53.345975+00:00"
     }
   ],
   "processed": [
@@ -4683,19 +4683,7 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "India's 17-Year-Old AI Kid's Incredible Journey, Selfie With Putin",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/viral/who-is-raul-john-aju-india-s-17-year-old-ai-kid-clicks-selfie-with-putin-his-incredible-journey-will-surprise-you-2026-11-29-142105",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A human interest story about a young AI developer and a notable public interaction, which falls under public interest rather than geopolitical consequence."
-      },
-      "classified_at": "2026-11-29T03:37:50.004675+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
