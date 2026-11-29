@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/they-deserved-loss-cristiano-s-mother-lashes-out-at-portugal-team-for-deceiving-her-son-2026-11-17-141202",
-      "title": "'They Deserved Loss': Cristiano's Mother Lashes Out at Portugal Team for 'Deceiving' Her Son",
-      "headline": "Cristiano's Mother Says Portugal Team 'Deserved Loss' After 'Deceiving' Him",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18041695262847126",
-      "timestamp": "2026-11-17T03:02:52.219707+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/15-hour-long-system-outage-forces-united-airlines-to-delay-departing-flights-2026-11-17-141203",
       "title": "1.5-Hour-Long System Outage Forces United Airlines to Delay Departing Flights",
       "headline": "1.5-Hour System Outage Forces United Airlines to Delay Flights",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136527418684979",
       "timestamp": "2026-11-29T07:15:56.925579+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/10-killed-110-injured-in-afghanistan-s-kunar-blast-local-authorities-launch-investigation-2026-11-29-142120",
+      "title": "10 Killed, 110 Injured in Afghanistan's Kunar Blast; Local Authorities Launch Investigation",
+      "headline": "10 Killed, 110 Injured in Afghanistan's Kunar Blast",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18022640876958952",
+      "timestamp": "2026-11-29T07:41:54.946988+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,52 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Brokering for US, Britain Part of Gandhi-Nehru Family's Ideology': BJP Targets Congress",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/brokering-for-us-britain-part-of-gandhi-nehru-family-s-ideology-bjp-targets-congress-2026-11-29-142117",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political attack by the BJP on the Congress party regarding the Gandhi-Nehru family's ideology is a standard political development."
+      },
+      "classified_at": "2026-11-29T07:41:25.393145+00:00"
+    },
+    {
+      "title": "'Working Hard On Sunday': BJP Mocks Rahul As He Jets To Chennai To Get DMK To Change Delimitation Stance",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/working-hard-on-sunday-bjp-mocks-rahul-as-he-jets-to-chennai-to-get-dmk-to-change-delimitation-stance-ws-lrt-10445394.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary and criticism of a leader's travel schedule is a standard political narrative."
+      },
+      "classified_at": "2026-11-29T07:41:25.393166+00:00"
+    },
+    {
+      "title": "Bihar Museum Ranks Ahead of Louvre, the Met: PM Modi Highlights Achievement in Mann Ki Baat",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bihar-museum-ranks-ahead-of-louvre-the-met-pm-modi-highlights-achievement-in-mann-ki-baat-2026-11-29-142119",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Highlighting a museum's ranking in a speech is a regional achievement or political milestone rather than a global event."
+      },
+      "classified_at": "2026-11-29T07:41:25.393169+00:00"
+    },
+    {
+      "title": "Employee's AI-Generated Sick Leave Email Goes Viral, Reveals Unexpected Truth",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/employee-accidentally-sends-ai-prompt-along-with-sick-leave-email-internet-reacts-dont-think-theres-anything-wrong-ws-l-10445337.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A viral story about an employee using AI for a work-related excuse is a notable trend in workplace culture."
+      },
+      "classified_at": "2026-11-29T07:41:25.393171+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
