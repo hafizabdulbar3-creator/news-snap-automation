@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/pm-modi-lays-foundation-stone-to-redevelop-manilas-century-old-khalsa-diwan-gurudwara-2026-11-17-141215",
-      "title": "PM Modi Lays Foundation Stone to Redevelop Manila's Century-Old Khalsa Diwan Gurudwara",
-      "headline": "PM Modi Lays Foundation Stone for Manila's Khalsa Diwan Gurudwara",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18118217438127536",
-      "timestamp": "2026-11-17T08:14:18.861993+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/threatened-with-death-if-she-spoke-bjp-demands-arrest-of-jharkhand-congress-mla-in-pocso-case-ws-l-10428385.html?comscorekw=jionews",
       "title": "'Threatened With Death If She Spoke': BJP Demands Arrest Of Jharkhand Congress MLA In POCSO Case",
       "headline": "BJP Demands Arrest Of Jharkhand Congress MLA In POCSO Case",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18224178844348985",
       "timestamp": "2026-11-29T12:32:54.703436+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/pm-modi-holds-bjp-parliamentary-party-meet-at-7-lkm-ahead-of-special-parliament-session-party-issues-three-line-whip-to-mps-2026-11-29-142143",
+      "title": "PM Modi Meets BJP MPs, Issues Whip for Crucial Parliament Session",
+      "headline": "PM Modi Holds Parliamentary Meet, Issues Three-Line Whip",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18138833650666604",
+      "timestamp": "2026-11-29T12:59:01.792349+00:00"
     }
   ],
   "processed": [
@@ -4710,7 +4710,52 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Parliament Special Session: AAP Issues Three-Line Whip For Rajya Sabha MPs From December 2 To 4",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/parliament-special-session-aap-issues-three-line-whip-for-rajya-sabha-mps-from-december-2-to-4-2026-11-29-142139",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Issuing a three-line whip is a standard political procedure for party discipline in legislative sessions."
+      },
+      "classified_at": "2026-11-29T12:58:36.634976+00:00"
+    },
+    {
+      "title": "RSS Chief's Call for Unity: Nation Above Family, Caste, Party",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/nation-comes-first-family-caste-state-language-beliefs-sect-community-political-party-come-later-rss-chief-mohan-bhagwat-2026-11-29-142141",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A speech by a political leader calling for unity is a standard public interest story regarding national discourse."
+      },
+      "classified_at": "2026-11-29T12:58:36.634981+00:00"
+    },
+    {
+      "title": "Air India Extends Flight Suspension to Jeddah, Riyadh and Dammam Till December 31 Amid West Asia Tensions",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/air-india-extends-flight-suspension-to-jeddah-riyadh-and-dammam-till-december-31-amid-west-asia-tensions-2026-11-29-142142",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Extending flight suspensions due to West Asia tensions indicates a significant disruption to international travel and safety concerns."
+      },
+      "classified_at": "2026-11-29T12:58:36.634983+00:00"
+    },
+    {
+      "title": "Netflix Subscribers In UK To Pay £180 Licence Fee To 'Save' BBC? Here's What It Means",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/netflix-subscribers-in-uk-to-pay-180-licence-fee-to-save-bbc-heres-what-it-means-ws-l-10445580.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Discussions regarding media licensing fees and subscription models are standard economic and public interest topics."
+      },
+      "classified_at": "2026-11-29T12:58:36.634986+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
