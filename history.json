@@ -4503,51 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/cisf-finds-hidden-knife-in-passengers-belt-at-delhi-airport-what-flyers-can-and-cannot-carry-ws-l-10443340.html?comscorekw=jionews",
-      "title": "CISF Finds Hidden Knife In Passenger's Belt At Delhi Airport: What Flyers Can And Cannot Carry",
-      "domain": "news18.com",
-      "timestamp": "2026-11-27T11:10:50.220756+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/every-penny-must-be-accounted-for-parvesh-verma-opens-kejriwal-s-sheesh-mahal-to-media-public-entry-soon-2026-11-27-142005",
-      "title": "Kejriwal's 'Sheesh Mahal' Opens: Every Penny Must Be Accounted For",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-27T16:38:27.886706+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Headline appears clipped/incomplete (ends with trailing connector 'For')."
-    },
-    {
-      "url": "https://www.republicworld.com/india/50-more-lok-sabha-seats-chandrababu-naidu-says-delimitation-will-benefit-southern-states-2026-11-27-142006",
-      "title": "'50% More Lok Sabha Seats': CM Chandrababu Naidu Says Delimitation Will Benefit Southern States",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-27T16:43:36.421695+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/explainers/bangladesh-threatens-to-take-india-to-icj-over-sheikh-hasina-how-far-could-the-diplomatic-battle-go-ws-lrt-10444144.html?comscorekw=jionews",
-      "title": "Bangladesh Threatens To Take India To ICJ Over Sheikh Hasina: How Far Could The Diplomatic Battle Go?",
-      "domain": "news18.com",
-      "timestamp": "2026-11-27T20:06:28.318656+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Bangladesh Threatens To Take India To ICJ Over Sheikh Hasina: How Far Could The Diplomatic Battle Go?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/cricket/india-vs-new-zealand-live-cricket-score-2nd-test-day-2-ind-vs-nz-latest-scorecard-christchurch-match-updates-liveblog-ws-l-10444158.html?comscorekw=jionews",
-      "title": "Early Breakthrough! Phillips Departs for 36 as India Pushes on Day 2",
-      "domain": "news18.com",
-      "timestamp": "2026-11-27T22:16:07.171199+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
       "url": "https://www.republicworld.com/world-news/zara-hm-shift-254-million-worth-of-orders-from-bangladesh-to-india-amid-unrest-here-s-what-happened-2026-11-28-142039",
       "title": "Zara, H&M Shift $254 Million Orders From Bangladesh To India Amid Unrest; Here's What Happened",
       "domain": "republicworld.com",
@@ -4708,9 +4663,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.news18.com/cricket/india-vs-new-zealand-live-cricket-score-2nd-test-day-4-ind-vs-nz-latest-scorecard-christchurch-match-updates-liveblog-ws-l-10445946.html?comscorekw=jionews",
+      "title": "India Vs New Zealand Live Score, 2nd Test Day 4: 50 For Rachin Ravindra, NZ 138/3 In 46.5 Overs",
+      "domain": "news18.com",
+      "timestamp": "2026-11-29T22:19:49.714757+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Yamal Stars Again As Barcelona Crush Deportivo 5-1, Arsenal Survive VAR Storm Against Man City",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/yamal-stars-again-as-barcelona-crush-deportivo-5-1-arsenal-survive-var-storm-against-man-city-2026-11-29-142163",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A high-profile football match featuring major clubs, but falls under the category of sports news rather than geopolitical events or major disasters."
+      },
+      "classified_at": "2026-11-29T22:19:44.422313+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
