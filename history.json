@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/rbi-tells-tata-sons-to-comply-with-upper-layer-nbfc-rules-including-listing-2026-11-17-141193",
-      "title": "RBI Tells Tata Sons To Comply With Upper Layer NBFC Rules Including Listing",
-      "headline": "RBI Orders Tata Sons To Comply With Upper Layer NBFC Rules",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17950395477069303",
-      "timestamp": "2026-11-17T00:52:09.930990+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/prince-william-and-kate-middleton-kick-off-mumbai-visit-with-metro-ride-and-gully-cricket-with-sachin-tendulkar-before-earthshot-prize-2026-2026-11-17-141194",
       "title": "William & Kate Kick Off India Visit with Cricket, Metro, Earthshot Prize",
       "headline": "William & Kate Begin India Visit with Cricket, Metro Ride",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18037471787903426",
       "timestamp": "2026-11-29T05:06:24.030028+00:00"
+    },
+    {
+      "url": "https://www.news18.com/politics/centre-rejects-rahul-gandhis-delimitation-charge-says-independent-commission-to-decide-boundaries-ws-l-10445287.html?comscorekw=jionews",
+      "title": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
+      "headline": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17918294223472469",
+      "timestamp": "2026-11-29T05:32:22.197979+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/politics/centre-rejects-rahul-gandhis-delimitation-charge-says-independent-commission-to-decide-boundaries-ws-l-10445287.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A domestic political dispute regarding electoral boundaries and government policy."
-      },
-      "classified_at": "2026-11-29T05:05:51.073331+00:00"
-    },
     {
       "title": "Trump to Break Ground on TSMC's Arizona Expansion, Expected to Generate 21,000 Jobs",
       "domain": "republicworld.com",
