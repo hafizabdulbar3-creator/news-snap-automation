@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/deals-in-manila-nuclear-talks-in-shenzhen-trump-asia-trip-packs-trade-xi-putin-and-maybe-kim-2026-11-16-141188",
-      "title": "Deals In Manila, Nuclear Talks In Shenzhen: Trump Asia Trip Packs Trade, Xi, Putin And Maybe Kim",
-      "headline": "Trump's Asia Trip: Nuclear Talks, Xi, Putin, And A Possible Kim Meeting",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17980388364164293",
-      "timestamp": "2026-11-16T23:49:35.236260+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/rbi-tells-tata-sons-to-comply-with-upper-layer-nbfc-rules-including-listing-2026-11-17-141193",
       "title": "RBI Tells Tata Sons To Comply With Upper Layer NBFC Rules Including Listing",
       "headline": "RBI Orders Tata Sons To Comply With Upper Layer NBFC Rules",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17929161981203340",
       "timestamp": "2026-11-29T04:40:22.314718+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/ukraine-restricts-media-coverage-of-russian-attack-damage-repair-timelines-at-energy-sites-ahead-of-winter-2026-11-29-142110",
+      "title": "Ukraine Restricts Media on Energy Damage, Repairs Ahead of Winter Attacks",
+      "headline": "Ukraine Restricts Media Coverage of Energy Damage Ahead of Winter",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18037471787903426",
+      "timestamp": "2026-11-29T05:06:24.030028+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,30 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/politics/centre-rejects-rahul-gandhis-delimitation-charge-says-independent-commission-to-decide-boundaries-ws-l-10445287.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A domestic political dispute regarding electoral boundaries and government policy."
+      },
+      "classified_at": "2026-11-29T05:05:51.073331+00:00"
+    },
+    {
+      "title": "Trump to Break Ground on TSMC's Arizona Expansion, Expected to Generate 21,000 Jobs",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-to-break-ground-on-tsmcs-arizona-expansion-expected-to-generate-21000-jobs-2026-11-29-142111",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A significant corporate development and economic milestone with regional impact."
+      },
+      "classified_at": "2026-11-29T05:05:51.073350+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
