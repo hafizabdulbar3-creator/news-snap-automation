@@ -4681,6 +4681,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/bar-them-from-voting-abhishek-banerjee-writes-to-om-birla-over-20-mps-ncpi-merger-ahead-of-special-session-2026-11-29-142127",
+      "title": "Banerjee Urges Speaker: Bar 20 MPs from Voting Amid Merger Controversy",
+      "domain": "republicworld.com",
+      "timestamp": "2026-11-29T10:05:50.109693+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API failed after 4 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
@@ -4694,17 +4703,6 @@
         "reason": "Domestic political alignment and campaign messaging ahead of elections."
       },
       "classified_at": "2026-11-29T09:36:05.569578+00:00"
-    },
-    {
-      "title": "Banerjee Urges Speaker: Bar 20 MPs from Voting Amid Merger Controversy",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/bar-them-from-voting-abhishek-banerjee-writes-to-om-birla-over-20-mps-ncpi-merger-ahead-of-special-session-2026-11-29-142127",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic legislative dispute regarding party mergers and voting rights."
-      },
-      "classified_at": "2026-11-29T09:36:05.569582+00:00"
     }
   ],
   "quota_cooldown": {
