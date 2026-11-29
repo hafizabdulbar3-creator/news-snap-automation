@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/fourth-oil-tanker-catches-fire-in-hormuz-after-hitting-naval-mine-iranian-navy-2026-11-17-141199",
-      "title": "Fourth Oil Tanker Catches Fire in Hormuz After Hitting Naval Mine: Iranian Navy",
-      "headline": "Fourth Oil Tanker Catches Fire in Hormuz After Hitting Naval Mine",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17873623416676843",
-      "timestamp": "2026-11-17T02:10:21.479046+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/florian-wirtzs-brace-seals-5-0-win-for-jurgen-klopps-germany-over-xavis-netherlands-ws-l-10428294.html?comscorekw=jionews",
       "title": "Florian Wirtz's Brace Seals 5-0 Win For Jurgen Klopp's Germany Over Xavi's Netherlands",
       "headline": "Wirtz's Brace Seals 5-0 Win For Germany Over Netherlands",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18180318973456896",
       "timestamp": "2026-11-29T06:24:19.349452+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz-iran-navy-2026-11-29-142113",
+      "title": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone East of Strait of Hormuz: Iran Navy",
+      "headline": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18086574071380822",
+      "timestamp": "2026-11-29T06:50:00.331527+00:00"
     }
   ],
   "processed": [
@@ -4694,17 +4694,6 @@
         "reason": "A speech by a national leader discussing social issues is a standard political update."
       },
       "classified_at": "2026-11-29T06:23:52.768184+00:00"
-    },
-    {
-      "title": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone East of Strait of Hormuz: Iran Navy",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz-iran-navy-2026-11-29-142113",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A maritime incident involving a tanker and a naval mine in a strategic waterway (Strait of Hormuz) indicates heightened geopolitical tension and security risks."
-      },
-      "classified_at": "2026-11-29T06:23:52.768188+00:00"
     }
   ],
   "quota_cooldown": {
