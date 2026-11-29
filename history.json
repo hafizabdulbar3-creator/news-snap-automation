@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/ysrcp-backs-centre-s-delimitation-bill-but-what-safeguards-does-it-want-for-southern-states-political-representation-2026-11-27-141952",
-      "title": "Lok Sabha to expand? YSRCP wants Southern states protected in Delimitation Bill.",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-27T07:58:24.718600+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Lok Sabha to expand? YSRCP wants Southern states protected in Delimitation Bill.'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/cisf-finds-hidden-knife-in-passengers-belt-at-delhi-airport-what-flyers-can-and-cannot-carry-ws-l-10443340.html?comscorekw=jionews",
       "title": "CISF Finds Hidden Knife In Passenger's Belt At Delhi Airport: What Flyers Can And Cannot Carry",
       "domain": "news18.com",
@@ -4681,20 +4672,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.republicworld.com/india/brokering-for-us-britain-part-of-gandhi-nehru-family-s-ideology-bjp-targets-congress-2026-11-29-142117",
+      "title": "'Brokering for US, Britain Part of Gandhi-Nehru Family's Ideology': BJP Targets Congress",
+      "domain": "republicworld.com",
+      "timestamp": "2026-11-29T08:33:32.557119+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Brokering for US, Britain Part of Gandhi-Nehru Family's Ideology': BJP Targets Congress",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/brokering-for-us-britain-part-of-gandhi-nehru-family-s-ideology-bjp-targets-congress-2026-11-29-142117",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political attack by the BJP on the Congress party regarding the Gandhi-Nehru family's ideology is a standard political development."
-      },
-      "classified_at": "2026-11-29T07:41:25.393145+00:00"
-    },
     {
       "title": "Bihar Museum Ranks Ahead of Louvre, the Met: PM Modi Highlights Achievement in Mann Ki Baat",
       "domain": "republicworld.com",
