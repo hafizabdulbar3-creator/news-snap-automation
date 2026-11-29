@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/as-a-true-hindu-rahul-gandhi-congress-respond-to-sonia-book-launch-row-remarks-with-love-ws-klrt-10429266.html?comscorekw=jionews",
-      "title": "'As A True Hindu...': Rahul Gandhi, Congress Respond To 'Mumma In Papa's Lap' Remark Row With 'Love'",
-      "headline": "Rahul Gandhi Responds To 'Mumma In Papa's Lap' Remark With 'Love",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18160555639569015",
-      "timestamp": "2026-11-17T12:46:08.800329+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/us-president-trump-calls-pm-modi-a-tough-man-during-quad-leaders-meeting-in-philippines-2026-11-17-141248",
       "title": "'Modi Is a Tough Man': US President Trump Praises PM Modi During Quad Leaders' Meeting in Philippines",
       "headline": "Trump Calls Modi 'Tough Man' at Quad Meeting in Philippines",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18045458678832770",
       "timestamp": "2026-11-29T17:18:33.531208+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/iran-sets-condition-for-iaea-nuclear-inspections-says-un-watchdog-must-condemn-us-israeli-strikes-first-2026-11-29-142159",
+      "title": "Iran Sets Condition For IAEA Nuclear Inspections, Says UN Watchdog Must Condemn US-Israeli Strikes First",
+      "headline": "Iran Sets Condition For IAEA Nuclear Inspections",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18143704045714335",
+      "timestamp": "2026-11-29T17:44:49.696110+00:00"
     }
   ],
   "processed": [
@@ -4710,7 +4710,19 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "NLU Notification: PDP Says 'Two Versions' Of Omar Abdullah's Decision, BJP Demands 2 Law Universities",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/politics/nlu-notification-pdp-says-two-versions-of-omar-abdullahs-decision-bjp-demands-2-law-universities-ws-l-10445844.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This covers a political notification and a dispute between political parties regarding a law university, which is a standard regional/national political development."
+      },
+      "classified_at": "2026-11-29T17:44:16.035946+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
