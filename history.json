@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-air-quality-stays-in-poor-category-with-aqi-at-246-2026-11-17-141213",
-      "title": "Delhi Air Quality Stays in 'Poor' Category With AQI at 246",
-      "headline": "Delhi Air Quality Remains in 'Poor' Category at AQI 246",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18083180864384345",
-      "timestamp": "2026-11-17T10:04:05.395926+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/indian-origin-sisters-win-nearly-20-crore-inheritance-battle-against-brother-over-fathers-fortune-in-uk-court-ws-l-10428427.html?comscorekw=jionews",
       "title": "Sisters Win £1.6M UK Inheritance Battle, Brother's Claims Rejected by Court",
       "headline": "Sisters Win £1.6M UK Inheritance Battle, Brother's Claims Rejected",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17919840123484133",
       "timestamp": "2026-11-29T14:32:23.221796+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/nation-comes-first-family-caste-state-language-beliefs-sect-community-political-party-come-later-rss-chief-mohan-bhagwat-2026-11-29-142141",
+      "title": "RSS Chief's Call for Unity: Nation Above Family, Caste, Party",
+      "headline": "RSS Chief Calls for Unity: Nation Above Family, Caste, Party",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17961657162288980",
+      "timestamp": "2026-11-29T14:58:03.394194+00:00"
     }
   ],
   "processed": [
@@ -4710,19 +4710,7 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "RSS Chief's Call for Unity: Nation Above Family, Caste, Party",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/nation-comes-first-family-caste-state-language-beliefs-sect-community-political-party-come-later-rss-chief-mohan-bhagwat-2026-11-29-142141",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A speech by a political leader calling for unity is a standard public interest story regarding national discourse."
-      },
-      "classified_at": "2026-11-29T12:58:36.634981+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
