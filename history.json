@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/west-bengal-police-seeks-confidential-performance-reports-on-ics-ocs-of-border-police-stations-major-reshuffle-likely-ws-klrt-10427854.html?comscorekw=jionews",
-      "title": "Bengal Police Seeks Performance Reports On ICs, OCs Of Border Police Stations, Major Reshuffle Likely",
-      "headline": "Bengal Police Seeks Performance Reports On ICs, OCs Of Border Police Stations",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18132638087480233",
-      "timestamp": "2026-11-16T16:24:39.401372+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/javed-akhtar-recalls-shaking-hands-with-jawaharlal-nehru-on-his-last-birthday-i-was-18-years-old-ws-kl-10428133.html?comscorekw=jionews",
       "title": "Javed Akhtar Recalls Shaking Hands With Jawaharlal Nehru On His Last Birthday: 'I Was 18 Years Old'",
       "headline": "Javed Akhtar Recalls Shaking Hands With Jawaharlal Nehru On His Last Birthday",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18205415881384542",
       "timestamp": "2026-11-29T01:38:40.840833+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/lifestyle/measles-crisis-46-million-cases-16800-deaths-in-south-east-asia-in-2025-who-calls-for-urgent-action-2026-11-29-142102",
+      "title": "Measles Crisis: 4.6 Million Cases, 16,800 Deaths In South-East Asia In 2025, WHO Calls For Urgent Action",
+      "headline": "WHO Calls For Urgent Action On Measles Crisis In South-East Asia",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122075717064580",
+      "timestamp": "2026-11-29T02:15:44.624933+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,19 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "World Chess Championship: Gukesh Held To Draw By Sindarov In Game 4, Score Level At 2-2",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/world-chess-championship-gukesh-held-to-draw-by-sindarov-in-game-4-score-level-at-2-2-2026-11-29-142101",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A standard update regarding a competitive sporting event (chess match) with no broader geopolitical or economic impact."
+      },
+      "classified_at": "2026-11-29T02:14:39.354586+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
