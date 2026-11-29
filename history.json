@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/15-hour-long-system-outage-forces-united-airlines-to-delay-departing-flights-2026-11-17-141203",
-      "title": "1.5-Hour-Long System Outage Forces United Airlines to Delay Departing Flights",
-      "headline": "1.5-Hour System Outage Forces United Airlines to Delay Flights",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18115695464147622",
-      "timestamp": "2026-11-17T03:43:36.056539+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/stop-throwing-things-at-the-pope-rosary-thrown-from-crowd-hits-pope-leo-in-the-face-during-peru-visit-video-goes-viral-ws-l-10428393.html?comscorekw=jionews",
       "title": "Pope Leo Struck by Rosary During Peru Visit; Viral Video Sparks Debate",
       "headline": "Pope Leo Struck in Face by Rosary Thrown from Crowd in Peru",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18022640876958952",
       "timestamp": "2026-11-29T07:41:54.946988+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/working-hard-on-sunday-bjp-mocks-rahul-as-he-jets-to-chennai-to-get-dmk-to-change-delimitation-stance-ws-lrt-10445394.html?comscorekw=jionews",
+      "title": "'Working Hard On Sunday': BJP Mocks Rahul As He Jets To Chennai To Get DMK To Change Delimitation Stance",
+      "headline": "BJP Mocks Rahul Gandhi's Sunday Trip To Chennai",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18185582203429045",
+      "timestamp": "2026-11-29T08:07:44.395769+00:00"
     }
   ],
   "processed": [
@@ -4694,17 +4694,6 @@
         "reason": "A political attack by the BJP on the Congress party regarding the Gandhi-Nehru family's ideology is a standard political development."
       },
       "classified_at": "2026-11-29T07:41:25.393145+00:00"
-    },
-    {
-      "title": "'Working Hard On Sunday': BJP Mocks Rahul As He Jets To Chennai To Get DMK To Change Delimitation Stance",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/working-hard-on-sunday-bjp-mocks-rahul-as-he-jets-to-chennai-to-get-dmk-to-change-delimitation-stance-ws-lrt-10445394.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary and criticism of a leader's travel schedule is a standard political narrative."
-      },
-      "classified_at": "2026-11-29T07:41:25.393166+00:00"
     },
     {
       "title": "Bihar Museum Ranks Ahead of Louvre, the Met: PM Modi Highlights Achievement in Mann Ki Baat",
