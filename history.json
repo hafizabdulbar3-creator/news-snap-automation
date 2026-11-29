@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/trump-appeals-to-state-and-federal-courts-to-erase-hush-money-conviction-2026-11-16-141190",
-      "title": "Trump Appeals To State And Federal Courts To Erase Hush Money Conviction",
-      "headline": "Trump Appeals To Courts To Erase Hush Money Conviction",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18603314242070683",
-      "timestamp": "2026-11-17T05:12:28.120866+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/6-killed-around-20-injured-as-bus-falls-into-ravine-in-uttarakhand-s-gular-bazar-2026-11-17-141211",
       "title": "8 Killed, Around 20 Injured as Bus Plunges 300 Feet into Ravine in Uttarakhand's Tehri Garhwal",
       "headline": "8 Killed, 20 Injured as Bus Plunges 300 Feet into Ravine in Uttarakhand",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18138351142673710",
       "timestamp": "2026-11-29T09:10:24.843884+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/still-intact-but-congress-chidambaram-admits-differences-emerged-within-india-bloc-ws-l-10445464.html?comscorekw=jionews",
+      "title": "'Still Intact But...': Congress' Chidambaram Admits Differences Emerged Within INDIA Bloc",
+      "headline": "Congress' Chidambaram Admits Differences Within INDIA Bloc",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18507504283103157",
+      "timestamp": "2026-11-29T09:36:32.101783+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,30 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "RSS-BJP Unity on Display: Top Leaders Send Clear Message for Elections",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/rss-bjp-convergence-on-full-display-amit-shah-nitin-nabins-presence-sends-clear-message-ahead-of-elections-ws-klrt-10445445.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic political alignment and campaign messaging ahead of elections."
+      },
+      "classified_at": "2026-11-29T09:36:05.569578+00:00"
+    },
+    {
+      "title": "Banerjee Urges Speaker: Bar 20 MPs from Voting Amid Merger Controversy",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bar-them-from-voting-abhishek-banerjee-writes-to-om-birla-over-20-mps-ncpi-merger-ahead-of-special-session-2026-11-29-142127",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic legislative dispute regarding party mergers and voting rights."
+      },
+      "classified_at": "2026-11-29T09:36:05.569582+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
