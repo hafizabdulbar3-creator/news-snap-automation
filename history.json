@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/indian-origin-sisters-win-nearly-20-crore-inheritance-battle-against-brother-over-fathers-fortune-in-uk-court-ws-l-10428427.html?comscorekw=jionews",
-      "title": "Sisters Win £1.6M UK Inheritance Battle, Brother's Claims Rejected by Court",
-      "headline": "Sisters Win £1.6M UK Inheritance Battle, Brother's Claims Rejected",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18139985068660111",
-      "timestamp": "2026-11-17T10:30:23.234920+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/will-pakistan-raise-indus-water-row-on-indian-soil-minister-keeps-agenda-open-ahead-of-sco-forum-ws-l-10428291.html?comscorekw=jionews",
       "title": "Will Pakistan Raise Indus Water Row On Indian Soil? Minister Keeps Agenda Open Ahead Of SCO Forum",
       "headline": "Pakistan Keeps Indus Water Treaty Options Open Ahead Of SCO Forum",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17961657162288980",
       "timestamp": "2026-11-29T14:58:03.394194+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/israel-unity-government-talks-collapse-netanyahu-s-likud-attacks-eisenkot-as-coalition-negotiations-hit-roadblock-2026-11-29-142157",
+      "title": "Israel Unity Government Talks Collapse Amid Netanyahu-Eisenkot Rift",
+      "headline": "Israel Unity Government Talks Collapse Amid Netanyahu-Eisenkot Rift",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17890602486491903",
+      "timestamp": "2026-11-29T15:24:13.348313+00:00"
     }
   ],
   "processed": [
@@ -4710,7 +4710,52 @@
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "DMK Backs Modi Government on Delimitation, Defying Congress's Persuasion Efforts",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/tamil-nadu-comes-first-rahul-sonia-fail-to-change-stalins-stand-on-delimitation-dmk-backs-modi-govts-bill-2026-11-29-142150",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "A significant political development within India involving the DMK and Congress, relevant to regional politics but not a major geopolitical event."
+      },
+      "classified_at": "2026-11-29T15:23:48.662943+00:00"
+    },
+    {
+      "title": "'Team Sonia Made To Wait For Hours, Stalin Refused To Budge': What Does It Say About Congress's Stature?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/team-sonia-made-to-wait-for-hours-stalin-remained-firm-on-supporting-bjp-what-does-it-say-about-congresss-stature-ws-klrt-10445773.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "An analysis of political maneuvering and stature within the Indian political landscape, relevant to national politics but not a major global event."
+      },
+      "classified_at": "2026-11-29T15:23:48.662965+00:00"
+    },
+    {
+      "title": "Two Awami League Activists Killed in Bangladesh Clashes as Hasina's 48-Hour Lockdown Begins",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/two-awami-league-activists-killed-in-bangladesh-clashes-as-hasina-s-48-hour-lockdown-begins-2026-11-29-142156",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Reports of violence and political unrest in Bangladesh involving the Awami League and a government lockdown constitute a major geopolitical event."
+      },
+      "classified_at": "2026-11-29T15:23:48.662969+00:00"
+    },
+    {
+      "title": "RBI Likely to Hike Repo Rate by 50 Bps in December, Followed by Extended Pause: SBI Research",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research-2026-11-29-142149",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "A financial prediction regarding central bank policy (RBI repo rate) is a notable economic trend, though not a major geopolitical crisis."
+      },
+      "classified_at": "2026-11-29T15:23:48.662973+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
