@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/huge-spending-no-improvement-supreme-court-warns-states-uts-of-penalties-as-yamuna-pollution-worsens-2026-11-16-141172",
-      "title": "'Huge Spending, No Improvement': Supreme Court Warns States, UTs Of Penalties As Yamuna Pollution Worsens",
-      "headline": "Supreme Court Warns States, UTs Of Penalties Over Yamuna Pollution",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17995116999066884",
-      "timestamp": "2026-11-16T15:34:01.285705+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/west-bengal-police-seeks-confidential-performance-reports-on-ics-ocs-of-border-police-stations-major-reshuffle-likely-ws-klrt-10427854.html?comscorekw=jionews",
       "title": "Bengal Police Seeks Performance Reports On ICs, OCs Of Border Police Stations, Major Reshuffle Likely",
       "headline": "Bengal Police Seeks Performance Reports On ICs, OCs Of Border Police Stations",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17948585844365357",
       "timestamp": "2026-11-29T01:07:50.218120+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/iran-allegedly-used-elon-musk-s-starlink-for-drone-attacks-on-us-forces-musk-furious-report-2026-11-29-142098",
+      "title": "Iran Allegedly Used Elon Musk's Starlink For Drone Attacks On US Forces, Musk Furious: Report",
+      "headline": "Iran Allegedly Used Starlink For Drone Attacks, Report Claims",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18205415881384542",
+      "timestamp": "2026-11-29T01:38:40.840833+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Iran Allegedly Used Elon Musk's Starlink For Drone Attacks On US Forces, Musk Furious: Report",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/iran-allegedly-used-elon-musk-s-starlink-for-drone-attacks-on-us-forces-musk-furious-report-2026-11-29-142098",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Allegations of state-sponsored use of critical military technology (Starlink) against US forces constitute a significant geopolitical incident."
-      },
-      "classified_at": "2026-11-29T01:33:02.432775+00:00"
-    },
     {
       "title": "Brutal Murder Shocks Akola: Man's Skull Split, Fingers Chopped And Face Mutilated Near Substation",
       "domain": "republicworld.com",
