@@ -4672,6 +4672,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/sports/kapil-dev-feels-sorry-for-siraj-after-his-omission-from-nz-tests-hails-sooryavanshi-s-record-double-ton-2026-11-29-142099",
+      "title": "Kapil Dev Feels Sorry For Siraj After His Omission From NZ Tests, Hails Sooryavanshi's Record Double Ton",
+      "domain": "republicworld.com",
+      "timestamp": "2026-11-29T02:14:16.558180+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
   "classified_pool": [],
