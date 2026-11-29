@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/it-is-a-constructed-and-trusted-partnership-pm-modi-speaks-at-quad-summit-in-manila-10429261.html?comscorekw=jionews",
-      "title": "'It Is A Constructive And Trusted Partnership': PM Modi Speaks At Quad Summit In Manila",
-      "headline": "PM Modi Calls Quad Partnership 'Constructive And Trusted",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18350251024270846",
-      "timestamp": "2026-11-17T11:27:44.619302+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/india-calls-for-country-driven-just-transition-as-talks-enter-crucial-week-at-cop31-ws-l-10429264.html?comscorekw=jionews",
       "title": "India Calls For 'Country-Driven' Just Transition As Talks Enter Crucial Week At COP31",
       "headline": "India Calls For 'Country-Driven' Just Transition At COP31",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17977734147154541",
       "timestamp": "2026-11-29T15:49:58.473629+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/team-sonia-made-to-wait-for-hours-stalin-remained-firm-on-supporting-bjp-what-does-it-say-about-congresss-stature-ws-klrt-10445773.html?comscorekw=jionews",
+      "title": "'Team Sonia Made To Wait For Hours, Stalin Refused To Budge': What Does It Say About Congress's Stature?",
+      "headline": "Team Sonia Made To Wait For Hours, Stalin Refused To Budge",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18423421618152819",
+      "timestamp": "2026-11-29T16:16:49.593498+00:00"
     }
   ],
   "processed": [
@@ -4721,17 +4721,6 @@
         "reason": "A significant political development within India involving the DMK and Congress, relevant to regional politics but not a major geopolitical event."
       },
       "classified_at": "2026-11-29T15:23:48.662943+00:00"
-    },
-    {
-      "title": "'Team Sonia Made To Wait For Hours, Stalin Refused To Budge': What Does It Say About Congress's Stature?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/team-sonia-made-to-wait-for-hours-stalin-remained-firm-on-supporting-bjp-what-does-it-say-about-congresss-stature-ws-klrt-10445773.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "An analysis of political maneuvering and stature within the Indian political landscape, relevant to national politics but not a major global event."
-      },
-      "classified_at": "2026-11-29T15:23:48.662965+00:00"
     },
     {
       "title": "RBI Likely to Hike Repo Rate by 50 Bps in December, Followed by Extended Pause: SBI Research",
