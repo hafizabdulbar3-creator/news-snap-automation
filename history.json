@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/will-pakistan-raise-indus-water-row-on-indian-soil-minister-keeps-agenda-open-ahead-of-sco-forum-ws-l-10428291.html?comscorekw=jionews",
-      "title": "Will Pakistan Raise Indus Water Row On Indian Soil? Minister Keeps Agenda Open Ahead Of SCO Forum",
-      "headline": "Pakistan Keeps Indus Water Treaty Options Open Ahead Of SCO Forum",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17905333059369672",
-      "timestamp": "2026-11-17T11:01:33.025493+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/it-is-a-constructed-and-trusted-partnership-pm-modi-speaks-at-quad-summit-in-manila-10429261.html?comscorekw=jionews",
       "title": "'It Is A Constructive And Trusted Partnership': PM Modi Speaks At Quad Summit In Manila",
       "headline": "PM Modi Calls Quad Partnership 'Constructive And Trusted",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17890602486491903",
       "timestamp": "2026-11-29T15:24:13.348313+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/two-awami-league-activists-killed-in-bangladesh-clashes-as-hasina-s-48-hour-lockdown-begins-2026-11-29-142156",
+      "title": "Two Awami League Activists Killed in Bangladesh Clashes as Hasina's 48-Hour Lockdown Begins",
+      "headline": "Two Awami League Activists Killed in Bangladesh Clashes",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17977734147154541",
+      "timestamp": "2026-11-29T15:49:58.473629+00:00"
     }
   ],
   "processed": [
@@ -4732,17 +4732,6 @@
         "reason": "An analysis of political maneuvering and stature within the Indian political landscape, relevant to national politics but not a major global event."
       },
       "classified_at": "2026-11-29T15:23:48.662965+00:00"
-    },
-    {
-      "title": "Two Awami League Activists Killed in Bangladesh Clashes as Hasina's 48-Hour Lockdown Begins",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/two-awami-league-activists-killed-in-bangladesh-clashes-as-hasina-s-48-hour-lockdown-begins-2026-11-29-142156",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Reports of violence and political unrest in Bangladesh involving the Awami League and a government lockdown constitute a major geopolitical event."
-      },
-      "classified_at": "2026-11-29T15:23:48.662969+00:00"
     },
     {
       "title": "RBI Likely to Hike Repo Rate by 50 Bps in December, Followed by Extended Pause: SBI Research",
