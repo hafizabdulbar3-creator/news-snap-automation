@@ -4699,9 +4699,52 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks-2026-11-29-142132",
+      "title": "Pakistan to Deploy Troops in Saudi Arabia to Bolster Defences Amid Houthi Missile and Drone Attacks",
+      "domain": "republicworld.com",
+      "timestamp": "2026-11-29T10:19:03.884916+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row, Bombay HC Refuses To Defer Meeting",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/tata-sons-board-to-meet-amid-chandrasekaran-reappointment-row-bombay-hc-refuses-to-defer-meeting-2026-11-29-142128",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-11-29T10:16:14.367533+00:00"
+    },
+    {
+      "title": "Kharge, Rahul, Sonia and Other INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/kharge-rahul-sonia-and-other-indi-bloc-leaders-arrive-in-chennai-to-woo-stalin-on-delimitation-2026-11-29-142129",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-11-29T10:16:14.367537+00:00"
+    },
+    {
+      "title": "Netanyahu, Eisenkot Hold Coalition Talks at IDF HQ as Yashar and Bennett's B'Yachad Meet Separately",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/netanyahu-eisenkot-hold-coalition-talks-at-idf-hq-as-yashar-and-bennett-s-b-yachad-meet-separately-2026-11-29-142130",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-11-29T10:16:14.367539+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
