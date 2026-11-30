@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/top-let-commander-lateef-bhat-killed-in-kulgam-encounter-after-refusing-surrender-appeals-2026-11-18-141280",
-      "title": "Top LeT Commander Lateef Bhat Killed in Kulgam Encounter After Refusing Surrender Appeals",
-      "headline": "Top LeT Commander Lateef Bhat Killed in Kulgam Encounter",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17972831049197795",
-      "timestamp": "2026-11-18T05:11:53.304814+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/records-will-be-shattered-cm-yogi-adityanath-says-bjp-hat-trick-certain-in-uttar-pradesh-10430241.html?comscorekw=jionews",
       "title": "'Records Will Be Shattered': CM Yogi Adityanath Says BJP Hat-Trick Certain In Uttar Pradesh",
       "headline": "CM Yogi Adityanath Predicts BJP Hat-Trick in Uttar Pradesh",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113377520225315",
       "timestamp": "2026-11-30T09:04:32.293510+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/15-killed-several-critically-injured-as-bus-collides-with-dumper-truck-on-nh-39-in-mp-s-satna-2026-11-30-142203",
+      "title": "15 Killed, Several Critically Injured as Bus Collides with Dumper Truck on NH-39 in MP's Satna",
+      "headline": "15 Killed, Several Critically Injured as Bus Collides with Dumper Truck on NH-39",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18151123291571915",
+      "timestamp": "2026-11-30T09:30:54.929661+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,63 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Usha Mangeshkar Receives Inaugural Bhupen Hazarika National Award From PM Modi",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/celebrities/usha-mangeshkar-receives-inaugural-bhupen-hazarika-national-award-from-pm-modi-2026-11-30-142207",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Arts & Culture",
+        "reason": "Awarding a national award to a renowned artist is a notable cultural event, though it lacks broad geopolitical significance."
+      },
+      "classified_at": "2026-11-30T09:30:23.473866+00:00"
+    },
+    {
+      "title": "'Rahul Gandhi, You Are Also An Opportunist': Why Dayanidhi Maran Rebuked Congress Leader At Stalin Meet",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/you-too-are-an-opportunist-dayanidhi-maran-rebukes-rahul-gandhi-at-mk-stalin-meet-ws-klrt-10446313.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political rebuke involving party leaders is a standard regional political development."
+      },
+      "classified_at": "2026-11-30T09:30:23.473886+00:00"
+    },
+    {
+      "title": "Heading To Hornbill Festival 2026? Nagaland Rolls Out Mandatory Registration App; All You Need To Know",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/lifestyle/travel/heading-to-hornbill-festival-2026-nagaland-rolls-out-mandatory-registration-app-all-you-need-to-know-ws-l-10446444.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "Information regarding a festival registration app is a regional administrative update of public interest."
+      },
+      "classified_at": "2026-11-30T09:30:23.473890+00:00"
+    },
+    {
+      "title": "Japanese Man Praises Clean Trains, App-Based Booking In India, Says 'No One's Riding On Roof'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/japanese-man-praises-clean-trains-app-based-booking-in-india-says-no-ones-riding-on-roof-ws-l-10446478.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Travel & Tourism",
+        "reason": "A foreigner's positive review of public infrastructure is a notable anecdote but not a major news event."
+      },
+      "classified_at": "2026-11-30T09:30:23.473892+00:00"
+    },
+    {
+      "title": "J-K: Pakistani National Apprehended Along LoC in Poonch, Taken to District Hospital for Medical Check",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/j-k-pakistani-national-apprehended-along-loc-in-poonch-taken-to-district-hospital-for-medical-check-2026-11-30-142204",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Security",
+        "reason": "The apprehension of a Pakistani national along the border is a standard security update."
+      },
+      "classified_at": "2026-11-30T09:30:23.473894+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
