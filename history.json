@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/nsa-internal-network-goes-offline-amid-week-of-us-system-outages-agency-says-mission-systems-safe-2026-11-18-141265",
-      "title": "NSA Internal Network Goes Offline Amid Week Of US System Outages, Agency Says Mission Systems Safe",
-      "headline": "NSA Internal Network Goes Offline Amid US System Outages",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18025954796718202",
-      "timestamp": "2026-11-18T00:35:59.317392+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/nvidia-rules-out-ceo-comeback-jensen-huang-offered-to-return-board-shut-door-in-hours-2026-11-17-141264",
       "title": "Nvidia Rules Out CEO Comeback: Jensen Huang Offered To Return, Board Shut Door In Hours",
       "headline": "Nvidia Board Rejects Jensen Huang's CEO Return Offer",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17878171260596964",
       "timestamp": "2026-11-30T04:39:32.314215+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/55-magnitude-earthquake-jolts-leh-in-ladakh-tremors-felt-across-region-no-casualties-reported-2026-11-30-142187",
+      "title": "5.5-Magnitude Earthquake Jolts Leh in Ladakh; Tremors Felt Across Region, No Casualties Reported",
+      "headline": "5.5-Magnitude Earthquake Jolts Leh in Ladakh",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18121493239795210",
+      "timestamp": "2026-11-30T05:05:32.366413+00:00"
     }
   ],
   "processed": [
@@ -4675,17 +4675,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "5.5-Magnitude Earthquake Jolts Leh in Ladakh; Tremors Felt Across Region, No Casualties Reported",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/55-magnitude-earthquake-jolts-leh-in-ladakh-tremors-felt-across-region-no-casualties-reported-2026-11-30-142187",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disasters",
-        "reason": "A natural disaster report (earthquake) with no casualties, falling under general public interest and disaster reporting."
-      },
-      "classified_at": "2026-11-30T04:39:03.603130+00:00"
-    },
     {
       "title": "Shocking Raid: ATS Detains Gaya Graduate in Terror Probe, Pakistani Links Suspected.",
       "domain": "republicworld.com",
