@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/saudi-led-coalition-launches-major-strikes-on-houthis-in-yemen-17-reported-killed-2026-11-18-141304",
-      "title": "Saudi-Led Coalition Launches Major Strikes On Houthis In Yemen; 17 Reported Killed",
-      "headline": "Saudi-Led Coalition Launches Major Strikes On Houthis In Yemen",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18023302367730119",
-      "timestamp": "2026-11-18T08:50:33.224396+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/congresss-jammu-troubles-karras-army-remarks-trigger-rift-in-party-hand-fresh-ammunition-to-bjp-ws-l-10430607.html?comscorekw=jionews",
       "title": "Congress's Jammu Troubles: Karra's Army Remarks Trigger Rift In Party, Hand Fresh Ammunition To BJP",
       "headline": "Karra's Army Remarks Spark Rift In Congress Over Jammu SPO Deaths",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17973741491965168",
       "timestamp": "2026-11-30T13:04:20.375209+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/russian-strikes-hit-energy-facilities-in-6-ukrainian-regions-9-injured-in-zaporizhzhia-pm-sergii-koretskyi-2026-11-30-142226",
+      "title": "Russian Strikes Hit Ukraine Energy, Nine Injured in Zaporizhzhia",
+      "headline": "Russian Strikes Hit Energy Facilities Across Six Ukrainian Regions",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18004104963033030",
+      "timestamp": "2026-11-30T13:35:26.622149+00:00"
     }
   ],
   "processed": [
@@ -4705,17 +4705,6 @@
         "reason": "Statement regarding defense policy strategy falls under national/regional policy and defense discourse."
       },
       "classified_at": "2026-11-30T13:03:51.637926+00:00"
-    },
-    {
-      "title": "Russian Strikes Hit Ukraine Energy, Nine Injured in Zaporizhzhia",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/russian-strikes-hit-energy-facilities-in-6-ukrainian-regions-9-injured-in-zaporizhzhia-pm-sergii-koretskyi-2026-11-30-142226",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Report on ongoing military strikes in Ukraine constitutes a major geopolitical conflict event."
-      },
-      "classified_at": "2026-11-30T13:03:51.637928+00:00"
     }
   ],
   "quota_cooldown": {
