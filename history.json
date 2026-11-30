@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/kerala-congress-mps-aide-extorts-rs-10-lakh-from-doctor-expelled-after-act-caught-on-cam-ws-lr-10431383.html?comscorekw=jionews",
-      "title": "Kerala Congress MP's Aide Extorts Rs 10 Lakh From Doctor, Expelled After Act Caught On Cam",
-      "headline": "Kerala Congress MP's Aide Extorts Rs 10 Lakh From Doctor",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18134806750871736",
-      "timestamp": "2026-11-18T14:45:24.971179+00:00"
-    },
-    {
       "url": "https://www.news18.com/science/namaste-kerkars-bhairavi-to-taj-mahal-traffic-what-india-told-aliens-through-nasas-voyager-golden-record-ws-lrt-10431223.html?comscorekw=jionews",
       "title": "Namaste To Aliens: NASA's Voyager Golden Record Has India's Music, Taj Mahal And Traffic",
       "headline": "Namaste To Aliens: India's Music And Taj Mahal On Voyager Golden Record",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17945094387384175",
       "timestamp": "2026-11-30T19:00:13.454015+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-to-hold-talks-with-board-of-peace-as-israel-approves-initial-isf-deployment-in-gaza-2026-11-30-142251",
+      "title": "Trump to Hold Talks with Board of Peace as Israel Approves Initial ISF Deployment in Gaza",
+      "headline": "Trump to Meet Board of Peace as Israel Approves ISF Deployment",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18086907686338370",
+      "timestamp": "2026-11-30T19:26:07.548622+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,30 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BL Verma Resigns as Minister of State; President Droupadi Murmu Accepts Resignation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bl-verma-resigns-as-minister-of-state-president-droupadi-murmu-accepts-resignation-2026-11-30-142250",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Reports on a ministerial resignation, which is a standard political development but not of broad international consequence."
+      },
+      "classified_at": "2026-11-30T19:25:39.613153+00:00"
+    },
+    {
+      "title": "Rahul Gandhi's Midnight Banter With Rijiju: 'You're One Of Our Guys, Vote Against Delimitation'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/rahul-gandhis-midnight-banter-with-rijiju-youre-one-of-our-guys-vote-against-delimitation-ws-l-10447306.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Involves a politician's interaction with a colleague regarding a specific policy issue, which is a regional political matter."
+      },
+      "classified_at": "2026-11-30T19:25:39.613169+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
