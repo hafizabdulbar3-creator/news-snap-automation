@@ -4672,20 +4672,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/trump-denies-netanyahu-green-light-for-iran-strikes-says-israel-must-form-stable-government-first-2026-11-30-142224",
+      "title": "Trump Denies Netanyahu Green Light For Iran Strikes, Says Israel Must Form Stable Government First",
+      "domain": "republicworld.com",
+      "timestamp": "2026-11-30T13:29:46.183347+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Trump Denies Netanyahu Green Light For Iran Strikes, Says Israel Must Form Stable Government First",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/trump-denies-netanyahu-green-light-for-iran-strikes-says-israel-must-form-stable-government-first-2026-11-30-142224",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Involves high-level diplomatic interactions between the US and Israel regarding potential military strikes on Iran."
-      },
-      "classified_at": "2026-11-30T13:03:51.637919+00:00"
-    },
     {
       "title": "AAP Releases List of 39 Candidates for Punjab Assembly Elections 2027",
       "domain": "republicworld.com",
