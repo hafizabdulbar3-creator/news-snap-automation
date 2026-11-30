@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/xi-putin-pledge-stable-ties-ahead-of-trilateral-meeting-with-us-in-shenzhen-2026-11-18-141285",
-      "title": "Xi, Putin Pledge Stable Ties Ahead of Trilateral Meeting With US in Shenzhen",
-      "headline": "Xi, Putin Pledge Stable Ties Ahead of US Trilateral Meeting",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18120202477792396",
-      "timestamp": "2026-11-18T06:09:17.415551+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/pakistani-national-gets-27-years-in-us-prison-over-iranian-backed-trump-assassination-plot-2026-11-18-141270",
       "title": "Pakistani National Gets 27 Years in US Prison Over Iranian-Backed Trump Assassination Plot",
       "headline": "Pakistani National Sentenced to 27 Years in US Prison",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18155837905550554",
       "timestamp": "2026-11-30T10:07:07.103305+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/j-k-pakistani-national-apprehended-along-loc-in-poonch-taken-to-district-hospital-for-medical-check-2026-11-30-142204",
+      "title": "J-K: Pakistani National Apprehended Along LoC in Poonch, Taken to District Hospital for Medical Check",
+      "headline": "Pakistani National Apprehended Along LoC in Poonch",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18109676108565775",
+      "timestamp": "2026-11-30T10:38:26.974014+00:00"
     }
   ],
   "processed": [
@@ -4692,19 +4692,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "J-K: Pakistani National Apprehended Along LoC in Poonch, Taken to District Hospital for Medical Check",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/j-k-pakistani-national-apprehended-along-loc-in-poonch-taken-to-district-hospital-for-medical-check-2026-11-30-142204",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Security",
-        "reason": "The apprehension of a Pakistani national along the border is a standard security update."
-      },
-      "classified_at": "2026-11-30T09:30:23.473894+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
