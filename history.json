@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/tech/nvidia-board-shuts-door-on-jensen-huangs-return-even-as-quarterly-revenue-doubles-to-115-8-billion-ws-lrt-10429993.html?comscorekw=jionews",
-      "title": "Nvidia Board Shuts Door On Jensen Huang's Return Even As Quarterly Revenue Doubles To $115.8 Billion",
-      "headline": "Nvidia Board Shuts Door On Jensen Huang's Return",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18130552597920977",
-      "timestamp": "2026-11-18T00:09:41.424666+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/nsa-internal-network-goes-offline-amid-week-of-us-system-outages-agency-says-mission-systems-safe-2026-11-18-141265",
       "title": "NSA Internal Network Goes Offline Amid Week Of US System Outages, Agency Says Mission Systems Safe",
       "headline": "NSA Internal Network Goes Offline Amid US System Outages",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17981721885152659",
       "timestamp": "2026-11-30T04:13:24.499719+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/what-is-delimitation-50-more-lok-sabha-seats-womens-reservation-and-25-year-freeze-explained-ws-l-10446125.html?comscorekw=jionews",
+      "title": "Delimitation Decoded: FAQs On 50% More Lok Sabha Seats, Women's Quota And 25-Year Freeze Answered",
+      "headline": "Delimitation Decoded: FAQs On Seats, Women's Quota And 25-Year Freeze Answered",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17878171260596964",
+      "timestamp": "2026-11-30T04:39:32.314215+00:00"
     }
   ],
   "processed": [
@@ -4674,7 +4674,74 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "5.5-Magnitude Earthquake Jolts Leh in Ladakh; Tremors Felt Across Region, No Casualties Reported",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/55-magnitude-earthquake-jolts-leh-in-ladakh-tremors-felt-across-region-no-casualties-reported-2026-11-30-142187",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disasters",
+        "reason": "A natural disaster report (earthquake) with no casualties, falling under general public interest and disaster reporting."
+      },
+      "classified_at": "2026-11-30T04:39:03.603130+00:00"
+    },
+    {
+      "title": "Shocking Raid: ATS Detains Gaya Graduate in Terror Probe, Pakistani Links Suspected.",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/ats-takes-gaya-bca-graduate-to-delhi-in-late-night-raid-over-suspected-terror-links-with-pakistani-terrorist-2026-11-30-142179",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Security",
+        "reason": "A report on a terror probe and arrest, which is a standard national security update."
+      },
+      "classified_at": "2026-11-30T04:39:03.603133+00:00"
+    },
+    {
+      "title": "'It's Possible...': Trump Responds to Reports of Iran Using Starlink in Strikes",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/it-s-possible-trump-responds-to-reports-of-iran-using-starlink-in-strikes-2026-11-30-142186",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Geopolitics",
+        "reason": "A response from a former US President regarding a potential military escalation involving Iran and Starlink technology, indicating a major geopolitical development."
+      },
+      "classified_at": "2026-11-30T04:39:03.603136+00:00"
+    },
+    {
+      "title": "Markets Today: Sensex Rallies 700 Points, Nifty Above 25,800; Realty, Banking Stocks Lead",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/sensex-today-sensex-rallies-700-points-nifty-above-25800-realty-banking-stocks-lead-10446105.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "A standard financial market report detailing stock performance and sector trends."
+      },
+      "classified_at": "2026-11-30T04:39:03.603138+00:00"
+    },
+    {
+      "title": "Race Against Time: Can India Redraw Its Electoral Map and Unlock Women's Reservation by 2029?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/race-against-time-can-india-redraw-its-electoral-map-and-unlock-the-women-s-quota-by-2029-2026-11-30-142175",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Policy",
+        "reason": "An analysis of the timeline and political feasibility of a specific national legislative reform (women's reservation)."
+      },
+      "classified_at": "2026-11-30T04:39:03.603140+00:00"
+    },
+    {
+      "title": "'Historic Step': Amit Shah Welcomes DMK Support for Delimitation, Women's Reservation Bill",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/historic-step-amit-shah-welcomes-dmk-support-for-delimitation-women-s-reservation-bill-2026-11-30-142184",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Policy",
+        "reason": "A report on a political alliance and the passage of a specific national bill (delimitation/women's reservation)."
+      },
+      "classified_at": "2026-11-30T04:39:03.603142+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
