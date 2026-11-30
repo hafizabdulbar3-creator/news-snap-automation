@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/just-24-seats-to-start-with-sps-opening-offer-to-congress-could-set-stage-for-tough-up-poll-talks-ws-l-10430046.html?comscorekw=jionews",
-      "title": "Just 24 Seats To Start With? SP's Opening Offer To Congress Could Set Stage For Tough UP Poll Talks",
-      "headline": "SP Offers Congress Just 24 Seats For UP Polls",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18091743044269454",
-      "timestamp": "2026-11-18T03:44:03.676060+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/security-tightened-in-jks-kulgam-following-fresh-encounter-with-terrorists-2026-11-18-141275",
       "title": "Security Tightened in J&K's Kulgam Following Fresh Encounter with Terrorists",
       "headline": "Security Tightened in Kulgam After Terrorist Encounter",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18108126917196738",
       "timestamp": "2026-11-30T07:46:32.879924+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/marco-jansen-announces-shock-retirement-from-ipl-with-immediate-effect-ws-klr-10446436.html?comscorekw=jionews",
+      "title": "Marco Jansen Announces Shock Retirement From IPL With Immediate Effect",
+      "headline": "Marco Jansen Announces Immediate Retirement From IPL",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18137748109742507",
+      "timestamp": "2026-11-30T08:12:40.958095+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,30 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'You Are Tearing The Constitution,' Kiren Rijiju Hits Back At Opposition For Disrupting Parliament",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/you-are-tearing-the-constitution-kiren-rijiju-hits-back-at-opposition-for-disrupting-parliament-2026-11-30-142202",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A domestic political dispute involving a minister and opposition members in Parliament. While it involves constitutional arguments, it is a routine legislative event rather than a major geopolitical crisis."
+      },
+      "classified_at": "2026-11-30T08:12:13.751119+00:00"
+    },
+    {
+      "title": "'Certain Things Team Management Won't...': India Coach Gives Cryptic Reply Amid Mohammed Siraj Criticism",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/certain-things-team-management-wont-india-coach-gives-cryptic-reply-amid-mohammed-siraj-criticism-ws-lrt-10446386.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A news update regarding a sports coach's response to criticism of a player. This is a standard sports news item."
+      },
+      "classified_at": "2026-11-30T08:12:13.751145+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
