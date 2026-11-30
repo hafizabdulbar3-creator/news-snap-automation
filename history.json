@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/security-tightened-in-jks-kulgam-following-fresh-encounter-with-terrorists-2026-11-18-141275",
-      "title": "Security Tightened in J&K's Kulgam Following Fresh Encounter with Terrorists",
-      "headline": "Security Tightened in Kulgam After Terrorist Encounter",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18181915846429290",
-      "timestamp": "2026-11-18T04:14:32.247535+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/hollywood/varuvaaiy-becomes-the-first-tamil-song-to-get-a-grammy-nomination-ws-l-10430144.html?comscorekw=jionews",
       "title": "Varuvaaiy Becomes The First Tamil Song To Get A Grammy Nomination",
       "headline": "Varuvaaiy Becomes First Tamil Song To Get A Grammy Nomination",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137748109742507",
       "timestamp": "2026-11-30T08:12:40.958095+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/you-are-tearing-the-constitution-kiren-rijiju-hits-back-at-opposition-for-disrupting-parliament-2026-11-30-142202",
+      "title": "'You Are Tearing The Constitution,' Kiren Rijiju Hits Back At Opposition For Disrupting Parliament",
+      "headline": "Rijiju Hits Back At Opposition For Disrupting Parliament",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18221785144356813",
+      "timestamp": "2026-11-30T08:38:37.829073+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'You Are Tearing The Constitution,' Kiren Rijiju Hits Back At Opposition For Disrupting Parliament",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/you-are-tearing-the-constitution-kiren-rijiju-hits-back-at-opposition-for-disrupting-parliament-2026-11-30-142202",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A domestic political dispute involving a minister and opposition members in Parliament. While it involves constitutional arguments, it is a routine legislative event rather than a major geopolitical crisis."
-      },
-      "classified_at": "2026-11-30T08:12:13.751119+00:00"
-    },
     {
       "title": "'Certain Things Team Management Won't...': India Coach Gives Cryptic Reply Amid Mohammed Siraj Criticism",
       "domain": "news18.com",
