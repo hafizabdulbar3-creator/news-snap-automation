@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/madhya-pradesh-cabinet-ends-two-child-norm-for-government-employees-approves-six-special-ndps-courts-across-state-2026-11-18-141317",
-      "title": "Big relief for MP government employees: Two-child norm scrapped!",
-      "headline": "MP government employees get relief as two-child norm scrapped",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18655427110035139",
-      "timestamp": "2026-11-18T13:16:14.167525+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/defence-ministry-seeks-20-more-funding-for-fy28-targets-early-achievement-of-rs-50000-crore-export-goal-2026-11-18-141325",
       "title": "India's Defence Budget Soars: 20% Hike & ₹50,000 Cr Export Goal Early",
       "headline": "India's Defence Budget Soars: 20% Hike & ₹50,000 Cr Export Goal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18079302776476612",
       "timestamp": "2026-11-30T17:36:09.832042+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/who-keeps-an-ai-built-website-running-inside-saksham-sardas-work-at-runable-2026-11-30-142243",
+      "title": "Who Keeps An AI-Built Website Running? Inside Saksham Sarda's Work At Runable",
+      "headline": "Who Keeps An AI-Built Website Running? Inside Saksham Sarda's Work At Runable",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18198863983402557",
+      "timestamp": "2026-11-30T18:07:27.674929+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Who Keeps An AI-Built Website Running? Inside Saksham Sarda's Work At Runable",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/who-keeps-an-ai-built-website-running-inside-saksham-sardas-work-at-runable-2026-11-30-142243",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A profile piece on a startup employee and their work with AI."
-      },
-      "classified_at": "2026-11-30T16:17:06.029952+00:00"
-    },
     {
       "title": "Adani Group Brings Young Artistic Talent To The Forefront At Banaras Biennale",
       "domain": "republicworld.com",
