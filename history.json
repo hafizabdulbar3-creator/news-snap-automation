@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/xi-putin-blast-western-protectionism-sanctions-before-meeting-trump-at-apec-2026-11-18-141293",
-      "title": "Xi, Putin Blast Western 'Protectionism', Sanctions Before Meeting Trump at APEC",
-      "headline": "Xi, Putin Blast Western Protectionism Before Meeting Trump at APEC",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18159454843519651",
-      "timestamp": "2026-11-18T11:00:43.555164+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/jharkhand-three-workers-killed-two-injured-in-accident-at-ntpc-tandwa-plant-2026-11-18-141316",
       "title": "Jharkhand: Three Workers Killed, Two Injured in Accident at NTPC Tandwa Plant",
       "headline": "Three Workers Killed, Two Injured in Accident at NTPC Tandwa Plant",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136519798754571",
       "timestamp": "2026-11-30T15:19:46.394118+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/ruhullah-claims-nc-dissidents-begged-him-to-topple-omar-govt-they-say-he-is-frustrated-ws-klrt-10447041.html?comscorekw=jionews",
+      "title": "Ruhullah Claims NC Dissidents Begged Him To Topple Omar Govt, They Say 'He Is Frustrated'",
+      "headline": "NC Dissidents Allegedly Begged Ruhullah To Topple Omar Govt",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120750938018194",
+      "timestamp": "2026-11-30T15:51:03.607079+00:00"
     }
   ],
   "processed": [
@@ -4683,19 +4683,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Ruhullah Claims NC Dissidents Begged Him To Topple Omar Govt, They Say 'He Is Frustrated'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/ruhullah-claims-nc-dissidents-begged-him-to-topple-omar-govt-they-say-he-is-frustrated-ws-klrt-10447041.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political dispute involving a specific political party and faction within a state."
-      },
-      "classified_at": "2026-11-30T14:53:29.601077+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
