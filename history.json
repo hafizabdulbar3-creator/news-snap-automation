@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/kulgam-encounter-jk-police-army-and-crpf-corner-most-wanted-let-commander-lateef-bhat-in-joint-operation-2026-11-18-141268",
-      "title": "J&K Forces Corner Most Wanted LeT Terrorist Lateef Bhat in Kulgam",
-      "headline": "J&K Forces Corner Most Wanted LeT Terrorist Lateef Bhat in Kulgam",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17972831049197795",
-      "timestamp": "2026-11-18T01:54:00.220108+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/advocate-moves-delhi-hc-seeking-criminal-contempt-against-ratna-singh-over-saket-judge-remarks-2026-11-17-141261",
       "title": "Advocate Moves Delhi HC Seeking Criminal Contempt Against Ratna Singh Over Saket Judge Remarks",
       "headline": "Advocate Seeks Criminal Contempt Against Ratna Singh Over Saket Judge Remarks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17913797772595320",
       "timestamp": "2026-11-30T06:02:25.638061+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/race-against-time-can-india-redraw-its-electoral-map-and-unlock-the-women-s-quota-by-2029-2026-11-30-142175",
+      "title": "Race Against Time: Can India Redraw Its Electoral Map and Unlock Women's Reservation by 2029?",
+      "headline": "India's Census 2027: Can It Unlock Women's Reservation by 2029?",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17970117639218792",
+      "timestamp": "2026-11-30T06:28:24.590724+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Race Against Time: Can India Redraw Its Electoral Map and Unlock Women's Reservation by 2029?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/race-against-time-can-india-redraw-its-electoral-map-and-unlock-the-women-s-quota-by-2029-2026-11-30-142175",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Policy",
-        "reason": "An analysis of the timeline and political feasibility of a specific national legislative reform (women's reservation)."
-      },
-      "classified_at": "2026-11-30T04:39:03.603140+00:00"
-    },
     {
       "title": "'Historic Step': Amit Shah Welcomes DMK Support for Delimitation, Women's Reservation Bill",
       "domain": "republicworld.com",
