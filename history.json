@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/zara-hm-shift-254-million-worth-of-orders-from-bangladesh-to-india-amid-unrest-here-s-what-happened-2026-11-28-142039",
-      "title": "Zara, H&M Shift $254 Million Orders From Bangladesh To India Amid Unrest; Here's What Happened",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-28T06:05:19.102425+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-beats-delhi-solo-trips-take-off-inside-indias-2026-year-end-travel-boom-cx-amz-ws-l-10444305.html?comscorekw=jionews",
-      "title": "Bengaluru Beats Delhi, Solo Trips Take Off: Inside India's 2026 Year-End Travel Boom",
-      "domain": "news18.com",
-      "timestamp": "2026-11-28T06:35:55.866040+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/lahore-faces-possible-roti-shortage-from-december-4-as-vendors-threaten-strike-over-rising-flour-lpg-prices-2026-11-28-142062",
       "title": "Lahore Faces Roti Shortage Threat as Vendors Strike Over Soaring Prices",
       "domain": "republicworld.com",
@@ -4681,6 +4663,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/india/you-too-are-an-opportunist-dayanidhi-maran-rebukes-rahul-gandhi-at-mk-stalin-meet-ws-klrt-10446313.html?comscorekw=jionews",
+      "title": "'Rahul Gandhi, You Are Also An Opportunist': Why Dayanidhi Maran Rebuked Congress Leader At Stalin Meet",
+      "domain": "news18.com",
+      "timestamp": "2026-11-30T09:56:25.089785+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4694,17 +4685,6 @@
         "reason": "Awarding a national award to a renowned artist is a notable cultural event, though it lacks broad geopolitical significance."
       },
       "classified_at": "2026-11-30T09:30:23.473866+00:00"
-    },
-    {
-      "title": "'Rahul Gandhi, You Are Also An Opportunist': Why Dayanidhi Maran Rebuked Congress Leader At Stalin Meet",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/you-too-are-an-opportunist-dayanidhi-maran-rebukes-rahul-gandhi-at-mk-stalin-meet-ws-klrt-10446313.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political rebuke involving party leaders is a standard regional political development."
-      },
-      "classified_at": "2026-11-30T09:30:23.473886+00:00"
     },
     {
       "title": "Heading To Hornbill Festival 2026? Nagaland Rolls Out Mandatory Registration App; All You Need To Know",
