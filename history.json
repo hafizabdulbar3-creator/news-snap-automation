@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/nia-arrests-khalistan-zindabad-force-supporter-in-new-delhi-after-deportation-from-usa-2026-11-18-141312",
-      "title": "NIA Arrests Khalistan Zindabad Force Supporter in New Delhi After Deportation from USA",
-      "headline": "NIA Arrests Khalistan Zindabad Force Supporter in New Delhi",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17893661499492280",
-      "timestamp": "2026-11-18T10:34:45.592607+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/xi-putin-blast-western-protectionism-sanctions-before-meeting-trump-at-apec-2026-11-18-141293",
       "title": "Xi, Putin Blast Western 'Protectionism', Sanctions Before Meeting Trump at APEC",
       "headline": "Xi, Putin Blast Western Protectionism Before Meeting Trump at APEC",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17931971304183991",
       "timestamp": "2026-11-30T14:54:04.847836+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/strong-el-nino-begins-to-ease-says-imd-chief-after-india-records-warmest-november-in-47-years-ws-lrt-10447029.html?comscorekw=jionews",
+      "title": "Strong El Niño Begins To Ease, Says IMD Chief After India Records Warmest November In 47 Years",
+      "headline": "Strong El Niño Begins To Ease, IMD Chief Says",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18136519798754571",
+      "timestamp": "2026-11-30T15:19:46.394118+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Strong El Niño Begins To Ease, Says IMD Chief After India Records Warmest November In 47 Years",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/strong-el-nino-begins-to-ease-says-imd-chief-after-india-records-warmest-november-in-47-years-ws-lrt-10447029.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "A significant weather event affecting a major population center (India) with long-term climate implications."
-      },
-      "classified_at": "2026-11-30T14:53:29.601053+00:00"
-    },
     {
       "title": "Ruhullah Claims NC Dissidents Begged Him To Topple Omar Govt, They Say 'He Is Frustrated'",
       "domain": "news18.com",
