@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/sorry-boss-vice-city-is-calling-how-millions-of-workers-are-pulling-a-four-day-heist-on-office-attendance-for-gta-6-ws-lrt-10429895.html?comscorekw=jionews",
-      "title": "Boss, Vice City Calls! Millions Worldwide Take Leave for Epic GTA 6 Launch",
-      "headline": "Boss, Vice City Calls! Millions Take Leave for GTA 6",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17899253025416574",
-      "timestamp": "2026-11-17T17:38:57.379038+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/web-series/ali-fazal-bags-his-next-international-project-to-headline-richie-mehtas-a-passage-to-india-ws-l-10429897.html?comscorekw=jionews",
       "title": "Ali Fazal Bags His Next International Project, To Headline Richie Mehta's 'A Passage To India'",
       "headline": "Ali Fazal Bags Next International Project Headlined by Richie Mehta",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17966114010247589",
       "timestamp": "2026-11-29T23:43:30.060101+00:00"
+    },
+    {
+      "url": "https://www.news18.com/sports/football/raphinha-scores-hat-trick-in-barcelonas-5-1-win-over-deportivo-la-coruna-ws-l-10445957.html?comscorekw=jionews",
+      "title": "Raphinha Scores Hat-Trick In Barcelona's 5-1 Win Over Deportivo La Coruna",
+      "headline": "Raphinha Scores Hat-Trick As Barcelona Defeats Deportivo La Coruna 5-1",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17988815691120628",
+      "timestamp": "2026-11-30T00:09:10.694666+00:00"
     }
   ],
   "processed": [
@@ -4674,19 +4674,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Raphinha Scores Hat-Trick In Barcelona's 5-1 Win Over Deportivo La Coruna",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/sports/football/raphinha-scores-hat-trick-in-barcelonas-5-1-win-over-deportivo-la-coruna-ws-l-10445957.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A notable performance in a domestic football league match, falling under general sports coverage rather than major geopolitical events."
-      },
-      "classified_at": "2026-11-29T23:43:02.084486+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
