@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/snap-2026-registration-closing-25th-november-your-final-chance-to-apply-for-symbiosis-mba-programmes-2026-11-17-141258",
-      "title": "SNAP 2026 Registration Closing 25th November: Your Final Chance to Apply for Symbiosis MBA Programmes",
-      "headline": "SNAP 2026 Registration Closing Soon: Final Chance to Apply",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17880458025565787",
-      "timestamp": "2026-11-17T20:10:03.703519+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-high-court-suspends-sentence-of-person-convicted-under-pocso-act-and-ipc-provisions-during-pendency-of-appeal-2026-11-17-141260",
       "title": "High Court Suspends POCSO Convict's Sentence Amidst Appeal Delay",
       "headline": "Delhi HC Suspends Convict's Sentence During Appeal Pendency",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123426289955366",
       "timestamp": "2026-11-30T01:37:50.521569+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/centre-to-introduce-constitution-132nd-amendment-bill-on-delimitation-and-womens-quota-in-lok-sabha-2026-11-30-142171",
+      "title": "Centre to Introduce Constitution (132nd Amendment) Bill on Delimitation and Women's Quota in Lok Sabha",
+      "headline": "Centre to Introduce Constitution (132nd Amendment) Bill on Delimitation and Women's Quota",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17968213869230151",
+      "timestamp": "2026-11-30T02:03:55.254155+00:00"
     }
   ],
   "processed": [
@@ -4674,7 +4674,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Praises Nvidia CEO, Blocks China's Blackwell Chip Access",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/without-jensen-it-wouldn-t-be-the-same-trump-praises-nvidia-ceo-rules-out-china-getting-blackwell-chips-2026-11-30-142169",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology & Economy",
+        "reason": "This involves a major geopolitical conflict (US-China relations), a significant technology policy decision (blocking advanced chip access), and a high-profile corporate figure (Nvidia CEO), all of which have broad international economic and strategic consequences."
+      },
+      "classified_at": "2026-11-30T02:03:23.488727+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
