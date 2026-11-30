@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/web-series/ali-fazal-bags-his-next-international-project-to-headline-richie-mehtas-a-passage-to-india-ws-l-10429897.html?comscorekw=jionews",
-      "title": "Ali Fazal Bags His Next International Project, To Headline Richie Mehta's 'A Passage To India'",
-      "headline": "Ali Fazal Bags Next International Project Headlined by Richie Mehta",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18111959867235670",
-      "timestamp": "2026-11-17T18:04:57.503837+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/top-ent-news-ram-gopal-varma-reacts-to-ramayanas-grand-scale-sunny-deol-to-have-fabulous-sequences-in-part-2-ws-l-10429937.html?comscorekw=jionews",
       "title": "Ramayana's 'Taj Mahal' praise, Sunny Deol's Hanuman scenes filmed, plus actor's shocking claims.",
       "headline": "Ram Gopal Varma calls Ramayana the 'Taj Mahal of Indian cinema",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17988815691120628",
       "timestamp": "2026-11-30T00:09:10.694666+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/im-a-big-modi-fan-trump-calls-pm-a-great-man-says-indias-economy-is-doing-well-2026-11-30-142167",
+      "title": "'I'm A Big Modi Fan': Trump Calls PM A 'Great Man', Says India's Economy Is Doing Well",
+      "headline": "Trump Calls PM Modi 'Great Man' Ahead of Likely US Visit",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17904221508608131",
+      "timestamp": "2026-11-30T00:45:36.994086+00:00"
     }
   ],
   "processed": [
@@ -4674,7 +4674,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Clock Trouble Costs Gukesh: Sindarov Wins Game 5 To Stun World Champion",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/clock-trouble-costs-gukesh-sindarov-wins-game-5-to-stun-world-champion-2026-11-29-142166",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A specific event in a competitive sport involving a notable player."
+      },
+      "classified_at": "2026-11-30T00:45:13.208485+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
