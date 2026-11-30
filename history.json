@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/tech/apple-goes-down-icloud-app-store-apple-pay-stop-working-suddenly-after-microsoft-us-banks-tech-chaos-2026-11-17-141257",
-      "title": "Apple Goes Down: iCloud, App Store, Apple Pay Stop Working Suddenly After Microsoft, US Banks Tech Chaos",
-      "headline": "Apple Services Face Widespread Disruption",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18396341842162732",
-      "timestamp": "2026-11-17T21:54:40.576023+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/grand-theft-auto-vi-arrives-nov-19-miami-becomes-vice-city-after-13-year-wait-2026-11-17-141262",
       "title": "Grand Theft Auto VI Arrives Nov 19: Miami Becomes Vice City After 13-Year Wait",
       "headline": "Grand Theft Auto VI Launches Nov 19 After 13-Year Wait",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116668424332946",
       "timestamp": "2026-11-30T03:21:43.241588+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/indi-bloc-rushes-to-breach-candy-hospital-urges-ailing-sharad-pawar-to-rethink-support-for-delimitation-bill-2026-11-30-142176",
+      "title": "INDIA Bloc Urges Ailing Sharad Pawar to Rethink Delimitation Bill Support",
+      "headline": "INDIA Bloc Urges Pawar to Rethink Delimitation Bill Support",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18110720707969556",
+      "timestamp": "2026-11-30T03:47:27.222730+00:00"
     }
   ],
   "processed": [
@@ -4675,17 +4675,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "INDIA Bloc Urges Ailing Sharad Pawar to Rethink Delimitation Bill Support",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/indi-bloc-rushes-to-breach-candy-hospital-urges-ailing-sharad-pawar-to-rethink-support-for-delimitation-bill-2026-11-30-142176",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A domestic political development involving a specific party's internal strategy regarding a legislative bill."
-      },
-      "classified_at": "2026-11-30T03:21:11.766715+00:00"
-    },
     {
       "title": "PM Modi: \"No Difference in Women and Goddesses\" as Quota Bill Tabled",
       "domain": "republicworld.com",
