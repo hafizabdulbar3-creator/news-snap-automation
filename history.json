@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/congresss-jammu-troubles-karras-army-remarks-trigger-rift-in-party-hand-fresh-ammunition-to-bjp-ws-l-10430607.html?comscorekw=jionews",
-      "title": "Congress's Jammu Troubles: Karra's Army Remarks Trigger Rift In Party, Hand Fresh Ammunition To BJP",
-      "headline": "Karra's Army Remarks Spark Rift In Congress Over Jammu SPO Deaths",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18090310121299701",
-      "timestamp": "2026-11-18T09:16:27.130822+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/nvidia-stops-shipping-us-approved-ai-chips-to-china-raising-questions-over-washington-beijing-deal-2026-11-18-141307",
       "title": "Nvidia Stops Shipping US-Approved H200 AI Chips To China, Raising Questions Over Washington-Beijing Deal",
       "headline": "Nvidia Halts Shipments of H200 AI Chips to China",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18004104963033030",
       "timestamp": "2026-11-30T13:35:26.622149+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/aap-releases-list-of-39-candidates-for-punjab-assembly-elections-2027-2026-11-30-142225",
+      "title": "AAP Releases List of 39 Candidates for Punjab Assembly Elections 2027",
+      "headline": "AAP Releases List of 39 Candidates for Punjab Assembly Elections 2027",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18113456488898233",
+      "timestamp": "2026-11-30T14:01:48.278442+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "AAP Releases List of 39 Candidates for Punjab Assembly Elections 2027",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/aap-releases-list-of-39-candidates-for-punjab-assembly-elections-2027-2026-11-30-142225",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Standard political news regarding candidate announcements for a future state assembly election."
-      },
-      "classified_at": "2026-11-30T13:03:51.637923+00:00"
-    },
     {
       "title": "DRDO Must Move from Quantitative to Qualitative Security Paradigm: Defence Minister Rajnath Singh",
       "domain": "republicworld.com",
