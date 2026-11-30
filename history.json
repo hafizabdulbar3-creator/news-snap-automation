@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/tech/gta-6-launch-begins-worldwide-as-millions-enter-vice-city-after-13-years-of-anticipation-2026-11-18-141327",
-      "title": "GTA 6 Launch Begins Worldwide as Millions Enter Vice City After 13 Years of Anticipation",
-      "headline": "GTA 6 Launch Begins Worldwide as Millions Enter Vice City",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18648466450020036",
-      "timestamp": "2026-11-18T14:13:50.302352+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/kerala-congress-mps-aide-extorts-rs-10-lakh-from-doctor-expelled-after-act-caught-on-cam-ws-lr-10431383.html?comscorekw=jionews",
       "title": "Kerala Congress MP's Aide Extorts Rs 10 Lakh From Doctor, Expelled After Act Caught On Cam",
       "headline": "Kerala Congress MP's Aide Extorts Rs 10 Lakh From Doctor",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18131435464852287",
       "timestamp": "2026-11-30T18:34:07.196725+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/pms-are-not-made-by-structures-rahul-gandhi-accuses-bjp-of-using-850-seat-expansion-to-divide-opposition-retain-power-2026-11-30-142240",
+      "title": "Rahul Gandhi Slams BJP's Lok Sabha Expansion: \"PMs Not Made By Structures\"",
+      "headline": "Rahul Gandhi Accuses BJP of Using 850-Seat Expansion to Divide Opposition",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17945094387384175",
+      "timestamp": "2026-11-30T19:00:13.454015+00:00"
     }
   ],
   "processed": [
@@ -4683,19 +4683,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Rahul Gandhi Slams BJP's Lok Sabha Expansion: \"PMs Not Made By Structures\"",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/pms-are-not-made-by-structures-rahul-gandhi-accuses-bjp-of-using-850-seat-expansion-to-divide-opposition-retain-power-2026-11-30-142240",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political statement regarding electoral structures and leadership."
-      },
-      "classified_at": "2026-11-30T16:17:06.029958+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
