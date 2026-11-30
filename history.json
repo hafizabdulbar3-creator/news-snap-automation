@@ -4503,51 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/global-news/lahore-faces-possible-roti-shortage-from-december-4-as-vendors-threaten-strike-over-rising-flour-lpg-prices-2026-11-28-142062",
-      "title": "Lahore Faces Roti Shortage Threat as Vendors Strike Over Soaring Prices",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-28T10:45:26.306025+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/business/bisleri-seeks-fssai-review-over-conflicting-test-results-for-west-bengal-batch-pb201-2026-11-28-142065",
-      "title": "Bisleri Seeks FSSAI Review Over Conflicting Test Results for West Bengal Batch PB201",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-28T11:16:27.873144+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.news18.com/india/bisleri-faces-second-food-safety-prosecution-what-does-bacteria-coliform-in-water-mean-doctors-explain-ws-l-10444758.html?comscorekw=jionews",
-      "title": "Bisleri Faces Second Food Safety Prosecution: What Does Bacteria Coliform In Water Mean? Doctors Explain",
-      "domain": "news18.com",
-      "timestamp": "2026-11-28T11:22:14.927375+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Bisleri Faces Second Food Safety Prosecution: What Does Bacteria Coliform In Water Mean? Doctors Explain'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/viral/bolt-dal-vada-passenger-finds-rusty-metal-bolt-in-vande-bharat-meal-irctc-takes-action-2026-11-28-142067",
-      "title": "'Bolt Dal Vada'? Passenger Finds Rusty Metal Bolt In Vande Bharat Meal, IRCTC Takes Action",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-28T11:27:01.217551+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry (''Bolt Dal Vada'? Passenger Finds Rusty Metal Bolt In Vande Bharat Meal, IRCTC Takes Action'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/over-100-muslim-devotees-visit-thirupparankundram-dargah-amid-sc-order-on-karthigai-deepam-lighting-2026-11-28-142069",
-      "title": "Over 100 Muslim Devotees Visit Thirupparankundram Dargah Amid SC Order on Karthigai Deepam Lighting",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-28T11:32:05.136174+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/ex-cbi-officer-says-he-refused-fishing-and-roving-inquiry-against-gujarat-politicians-in-2010-mci-scam-case-ws-l-10444865.html?comscorekw=jionews",
       "title": "Retired CBI Officer Reveals Pressure to Probe Gujarat Politicians Without Evidence",
       "domain": "news18.com",
@@ -4690,6 +4645,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/viral/indian-man-in-ireland-shares-5-reasons-why-he-wants-to-move-back-salaries-arent-lucrative-40-taxes-ws-l-10446512.html?comscorekw=jionews",
+      "title": "Indian Man In Ireland Shares 5 Reasons Why He Wants To Move Back: 'Salaries Aren't Lucrative, 40% Taxes'",
+      "domain": "news18.com",
+      "timestamp": "2026-11-30T11:56:14.145448+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
@@ -4714,17 +4678,6 @@
         "reason": "Political rhetoric and mocking between leaders is a standard domestic political story."
       },
       "classified_at": "2026-11-30T11:04:11.591425+00:00"
-    },
-    {
-      "title": "Indian Man In Ireland Shares 5 Reasons Why He Wants To Move Back: 'Salaries Aren't Lucrative, 40% Taxes'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/indian-man-in-ireland-shares-5-reasons-why-he-wants-to-move-back-salaries-arent-lucrative-40-taxes-ws-l-10446512.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Lifestyle",
-        "reason": "A personal anecdote about migration and taxation is a lifestyle story of public interest."
-      },
-      "classified_at": "2026-11-30T11:04:11.591427+00:00"
     },
     {
       "title": "D-Street Roars: Sensex Surges Nearly 1,700 Points, Nifty Closes Above 26,000 For First Time In 11 Months",
