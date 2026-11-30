@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/rrp-defense-partners-with-israels-mctech-to-introduce-advanced-anti-drone-technologies-in-india-2026-11-18-141320",
-      "title": "RRP Defense Partners with Israel's McTech to Introduce Advanced Anti-Drone Technologies in India",
-      "headline": "RRP Defense Partners With Israel's McTech for Advanced Anti-Drone Tech in India",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18104421845379739",
-      "timestamp": "2026-11-18T12:19:15.372390+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/a-mistake-that-cost-7-years-of-prime-youth-why-sc-ordered-chhattisgarh-govt-to-pay-rs-30-lakh-to-devilal-gond-ws-klrt-10430614.html?comscorekw=jionews",
       "title": "A Mistake That Cost 7 Years Of Youth: Why SC Ordered Chhattisgarh Govt To Pay Rs 30 Lakh To Devilal Gond",
       "headline": "SC Orders Chhattisgarh Govt To Pay Rs 30 Lakh To Devilal Gond",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17929667388437193",
       "timestamp": "2026-11-30T16:43:43.363839+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/jo-dar-gaya-wo-mar-gaya-rahul-gandhi-calls-indi-bloc-leaders-cowards-over-delimitation-bill-2026-11-30-142238",
+      "title": "'Jo Dar Gaya Wo Mar Gaya': Rahul Gandhi Calls INDI Bloc Leaders 'Cowards' Over Delimitation Bill",
+      "headline": "Rahul Gandhi Calls INDI Bloc Leaders 'Cowards' Over Delimitation Bill",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18202448032394086",
+      "timestamp": "2026-11-30T17:09:55.344064+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Jo Dar Gaya Wo Mar Gaya': Rahul Gandhi Calls INDI Bloc Leaders 'Cowards' Over Delimitation Bill",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/jo-dar-gaya-wo-mar-gaya-rahul-gandhi-calls-indi-bloc-leaders-cowards-over-delimitation-bill-2026-11-30-142238",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political statement involving opposition leaders and legislative debates."
-      },
-      "classified_at": "2026-11-30T16:17:06.029947+00:00"
-    },
     {
       "title": "Lexatron India 2027: A One-of-a-Kind AI Hackathon for India's Law Students",
       "domain": "republicworld.com",
