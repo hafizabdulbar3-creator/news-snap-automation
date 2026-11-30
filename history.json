@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/cyclone-akvan-intensifies-over-bay-of-bengal-imd-issues-orange-alert-for-andhra-coast-ahead-of-november-20-landfall-2026-11-18-141276",
-      "title": "Cyclone Akvan Intensifies: Orange Alert for Andhra Coast, Landfall Expected Nov 20.",
-      "headline": "Cyclone Akvan Intensifies: Orange Alert for Andhra Coast",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18102972785384457",
-      "timestamp": "2026-11-18T02:46:21.885188+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-heads-to-china-betting-on-unscripted-diplomacy-with-xi-and-putin-2026-11-18-141277",
       "title": "Trump Heads to China, Betting on Unscripted Diplomacy with Xi and Putin",
       "headline": "Trump Heads to China, Betting on Unscripted Diplomacy",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18644124082050519",
       "timestamp": "2026-11-30T06:54:24.541490+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/modi-shahs-delimitation-coup-india-bloc-cracks-rahul-gandhi-caught-off-guard-ws-l-10446368.html?comscorekw=jionews",
+      "title": "Modi-Shah's Delimitation Coup? INDIA Bloc Cracks, Rahul Gandhi Caught Off Guard",
+      "headline": "INDIA Bloc Cracks Amid Delimitation Bill Push",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18009426704794119",
+      "timestamp": "2026-11-30T07:20:32.600137+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Kiren Rijiju's Big Message To Rahul Gandhi Ahead Of Delimitation Showdown!",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/kiren-rijiju-s-big-message-to-rahul-gandhi-ahead-of-delimitation-showdown-2026-11-30-142200",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding upcoming delimitation in India, falling under regional/regional policy and public interest."
+      },
+      "classified_at": "2026-11-30T07:20:02.962543+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
