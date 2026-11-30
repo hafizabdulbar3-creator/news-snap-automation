@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/records-will-be-shattered-cm-yogi-adityanath-says-bjp-hat-trick-certain-in-uttar-pradesh-10430241.html?comscorekw=jionews",
-      "title": "'Records Will Be Shattered': CM Yogi Adityanath Says BJP Hat-Trick Certain In Uttar Pradesh",
-      "headline": "CM Yogi Adityanath Predicts BJP Hat-Trick in Uttar Pradesh",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18092331710275708",
-      "timestamp": "2026-11-18T05:38:07.287106+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/xi-putin-pledge-stable-ties-ahead-of-trilateral-meeting-with-us-in-shenzhen-2026-11-18-141285",
       "title": "Xi, Putin Pledge Stable Ties Ahead of Trilateral Meeting With US in Shenzhen",
       "headline": "Xi, Putin Pledge Stable Ties Ahead of US Trilateral Meeting",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18151123291571915",
       "timestamp": "2026-11-30T09:30:54.929661+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/japanese-man-praises-clean-trains-app-based-booking-in-india-says-no-ones-riding-on-roof-ws-l-10446478.html?comscorekw=jionews",
+      "title": "Japanese Man Praises Clean Trains, App-Based Booking In India, Says 'No One's Riding On Roof'",
+      "headline": "Japanese Man Praises Clean Trains, App-Based Booking In India",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18155837905550554",
+      "timestamp": "2026-11-30T10:07:07.103305+00:00"
     }
   ],
   "processed": [
@@ -4694,17 +4694,6 @@
         "reason": "Awarding a national award to a renowned artist is a notable cultural event, though it lacks broad geopolitical significance."
       },
       "classified_at": "2026-11-30T09:30:23.473866+00:00"
-    },
-    {
-      "title": "Japanese Man Praises Clean Trains, App-Based Booking In India, Says 'No One's Riding On Roof'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/japanese-man-praises-clean-trains-app-based-booking-in-india-says-no-ones-riding-on-roof-ws-l-10446478.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Travel & Tourism",
-        "reason": "A foreigner's positive review of public infrastructure is a notable anecdote but not a major news event."
-      },
-      "classified_at": "2026-11-30T09:30:23.473892+00:00"
     },
     {
       "title": "J-K: Pakistani National Apprehended Along LoC in Poonch, Taken to District Hospital for Medical Check",
