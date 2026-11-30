@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/a-mistake-that-cost-7-years-of-prime-youth-why-sc-ordered-chhattisgarh-govt-to-pay-rs-30-lakh-to-devilal-gond-ws-klrt-10430614.html?comscorekw=jionews",
-      "title": "A Mistake That Cost 7 Years Of Youth: Why SC Ordered Chhattisgarh Govt To Pay Rs 30 Lakh To Devilal Gond",
-      "headline": "SC Orders Chhattisgarh Govt To Pay Rs 30 Lakh To Devilal Gond",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18185009056425156",
-      "timestamp": "2026-11-18T12:45:03.982039+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/madhya-pradesh-cabinet-ends-two-child-norm-for-government-employees-approves-six-special-ndps-courts-across-state-2026-11-18-141317",
       "title": "Big relief for MP government employees: Two-child norm scrapped!",
       "headline": "MP government employees get relief as two-child norm scrapped",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18202448032394086",
       "timestamp": "2026-11-30T17:09:55.344064+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/lexatron-india-2027-a-one-of-a-kind-ai-hackathon-for-india-s-law-students-2026-11-30-142246",
+      "title": "Lexatron India 2027: A One-of-a-Kind AI Hackathon for India's Law Students",
+      "headline": "Lexatron India 2027: A One-of-a-Kind AI Hackathon for India's Law Students",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18079302776476612",
+      "timestamp": "2026-11-30T17:36:09.832042+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Lexatron India 2027: A One-of-a-Kind AI Hackathon for India's Law Students",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/lexatron-india-2027-a-one-of-a-kind-ai-hackathon-for-india-s-law-students-2026-11-30-142246",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A report on a tech event (hackathon) focused on law students and AI."
-      },
-      "classified_at": "2026-11-30T16:17:06.029950+00:00"
-    },
     {
       "title": "Who Keeps An AI-Built Website Running? Inside Saksham Sarda's Work At Runable",
       "domain": "republicworld.com",
