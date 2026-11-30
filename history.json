@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/tech/nvidia-rules-out-ceo-comeback-jensen-huang-offered-to-return-board-shut-door-in-hours-2026-11-17-141264",
-      "title": "Nvidia Rules Out CEO Comeback: Jensen Huang Offered To Return, Board Shut Door In Hours",
-      "headline": "Nvidia Board Rejects Jensen Huang's CEO Return Offer",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18130552597920977",
-      "timestamp": "2026-11-18T01:01:38.832889+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/trump-team-pushes-50-billion-air-safety-plan-after-ground-stop-cost-airlines-345-million-congress-pushes-back-2026-11-18-141267",
       "title": "Trump's $50 Billion Air Safety Plan Faces Congressional Pushback After Costly FAA Ground Stop",
       "headline": "Trump's Air Safety Plan Faces Congressional Pushback",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18121493239795210",
       "timestamp": "2026-11-30T05:05:32.366413+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/it-s-possible-trump-responds-to-reports-of-iran-using-starlink-in-strikes-2026-11-30-142186",
+      "title": "'It's Possible...': Trump Responds to Reports of Iran Using Starlink in Strikes",
+      "headline": "Trump Responds to Reports of Iran Using Starlink in Strikes",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18024483311731034",
+      "timestamp": "2026-11-30T05:31:13.468614+00:00"
     }
   ],
   "processed": [
@@ -4685,17 +4685,6 @@
         "reason": "A report on a terror probe and arrest, which is a standard national security update."
       },
       "classified_at": "2026-11-30T04:39:03.603133+00:00"
-    },
-    {
-      "title": "'It's Possible...': Trump Responds to Reports of Iran Using Starlink in Strikes",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/it-s-possible-trump-responds-to-reports-of-iran-using-starlink-in-strikes-2026-11-30-142186",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Geopolitics",
-        "reason": "A response from a former US President regarding a potential military escalation involving Iran and Starlink technology, indicating a major geopolitical development."
-      },
-      "classified_at": "2026-11-30T04:39:03.603136+00:00"
     },
     {
       "title": "Markets Today: Sensex Rallies 700 Points, Nifty Above 25,800; Realty, Banking Stocks Lead",
