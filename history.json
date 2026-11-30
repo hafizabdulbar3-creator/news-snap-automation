@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/jharkhand-three-workers-killed-two-injured-in-accident-at-ntpc-tandwa-plant-2026-11-18-141316",
-      "title": "Jharkhand: Three Workers Killed, Two Injured in Accident at NTPC Tandwa Plant",
-      "headline": "Three Workers Killed, Two Injured in Accident at NTPC Tandwa Plant",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18135884149666780",
-      "timestamp": "2026-11-18T11:27:07.228029+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/us-tariff-shock-prompts-indian-textile-exporters-to-diversify-markets-reduce-us-reliance-2026-11-18-141319",
       "title": "US Tariff Shock Prompts Indian Textile Exporters to Diversify Markets, Reduce US Reliance",
       "headline": "US Tariff Shock Forces Indian Textile Exporters to Diversify Markets",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120750938018194",
       "timestamp": "2026-11-30T15:51:03.607079+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/rectify-historical-blunder-kiren-rijiju-urges-congress-to-back-womens-quota-delimitation-bills-2026-11-30-142241",
+      "title": "'Rectify Historical Blunder': Kiren Rijiju Urges Congress To Back Women's Quota, Delimitation Bills",
+      "headline": "Rijiju Urges Congress to Back Women's Quota, Delimitation Bills",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122432327063341",
+      "timestamp": "2026-11-30T16:17:32.771764+00:00"
     }
   ],
   "processed": [
@@ -4683,7 +4683,74 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Jo Dar Gaya Wo Mar Gaya': Rahul Gandhi Calls INDI Bloc Leaders 'Cowards' Over Delimitation Bill",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jo-dar-gaya-wo-mar-gaya-rahul-gandhi-calls-indi-bloc-leaders-cowards-over-delimitation-bill-2026-11-30-142238",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political statement involving opposition leaders and legislative debates."
+      },
+      "classified_at": "2026-11-30T16:17:06.029947+00:00"
+    },
+    {
+      "title": "Lexatron India 2027: A One-of-a-Kind AI Hackathon for India's Law Students",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/lexatron-india-2027-a-one-of-a-kind-ai-hackathon-for-india-s-law-students-2026-11-30-142246",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A report on a tech event (hackathon) focused on law students and AI."
+      },
+      "classified_at": "2026-11-30T16:17:06.029950+00:00"
+    },
+    {
+      "title": "Who Keeps An AI-Built Website Running? Inside Saksham Sarda's Work At Runable",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/who-keeps-an-ai-built-website-running-inside-saksham-sardas-work-at-runable-2026-11-30-142243",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A profile piece on a startup employee and their work with AI."
+      },
+      "classified_at": "2026-11-30T16:17:06.029952+00:00"
+    },
+    {
+      "title": "Adani Group Brings Young Artistic Talent To The Forefront At Banaras Biennale",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/adani-group-brings-young-artistic-talent-to-the-forefront-at-banaras-biennale-2026-11-30-142239",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Arts & Culture",
+        "reason": "A report on an arts event and corporate sponsorship."
+      },
+      "classified_at": "2026-11-30T16:17:06.029954+00:00"
+    },
+    {
+      "title": "'I Am Sorry': NCP-SP's Fahad Ahmad Apologies To Voters After Party Backs Delimitation",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/i-am-sorry-ncp-sps-fahad-ahmad-apologies-to-voters-after-party-backs-delimitation-ws-l-10447157.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political development involving an apology and party strategy."
+      },
+      "classified_at": "2026-11-30T16:17:06.029956+00:00"
+    },
+    {
+      "title": "Rahul Gandhi Slams BJP's Lok Sabha Expansion: \"PMs Not Made By Structures\"",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pms-are-not-made-by-structures-rahul-gandhi-accuses-bjp-of-using-850-seat-expansion-to-divide-opposition-retain-power-2026-11-30-142240",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political statement regarding electoral structures and leadership."
+      },
+      "classified_at": "2026-11-30T16:17:06.029958+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
