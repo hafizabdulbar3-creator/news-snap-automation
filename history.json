@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/defence-ministry-seeks-20-more-funding-for-fy28-targets-early-achievement-of-rs-50000-crore-export-goal-2026-11-18-141325",
-      "title": "India's Defence Budget Soars: 20% Hike & ₹50,000 Cr Export Goal Early",
-      "headline": "India's Defence Budget Soars: 20% Hike & ₹50,000 Cr Export Goal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18196274935404807",
-      "timestamp": "2026-11-18T13:42:39.309238+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/gta-6-launch-begins-worldwide-as-millions-enter-vice-city-after-13-years-of-anticipation-2026-11-18-141327",
       "title": "GTA 6 Launch Begins Worldwide as Millions Enter Vice City After 13 Years of Anticipation",
       "headline": "GTA 6 Launch Begins Worldwide as Millions Enter Vice City",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18198863983402557",
       "timestamp": "2026-11-30T18:07:27.674929+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/adani-group-brings-young-artistic-talent-to-the-forefront-at-banaras-biennale-2026-11-30-142239",
+      "title": "Adani Group Brings Young Artistic Talent To The Forefront At Banaras Biennale",
+      "headline": "Adani Group Puts Young Talent At Forefront At Banaras Biennale",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18131435464852287",
+      "timestamp": "2026-11-30T18:34:07.196725+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Adani Group Brings Young Artistic Talent To The Forefront At Banaras Biennale",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/adani-group-brings-young-artistic-talent-to-the-forefront-at-banaras-biennale-2026-11-30-142239",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Arts & Culture",
-        "reason": "A report on an arts event and corporate sponsorship."
-      },
-      "classified_at": "2026-11-30T16:17:06.029954+00:00"
-    },
     {
       "title": "Rahul Gandhi Slams BJP's Lok Sabha Expansion: \"PMs Not Made By Structures\"",
       "domain": "republicworld.com",
