@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/pakistani-national-gets-27-years-in-us-prison-over-iranian-backed-trump-assassination-plot-2026-11-18-141270",
-      "title": "Pakistani National Gets 27 Years in US Prison Over Iranian-Backed Trump Assassination Plot",
-      "headline": "Pakistani National Sentenced to 27 Years in US Prison",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18119262749623028",
-      "timestamp": "2026-11-18T06:35:35.438669+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/did-anyone-think-of-an-airport-in-jewar-yogi-says-how-he-boosted-ups-infrastructure-economy-ws-lrt-10430373.html?comscorekw=jionews",
       "title": "'Did Anyone Think Of An Airport In Jewar?' Yogi Says How He Boosted UP's 'Infrastructure Economy'",
       "headline": "Did Anyone Think Of An Airport In Jewar? Yogi Says How He Boosted UP's",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18109676108565775",
       "timestamp": "2026-11-30T10:38:26.974014+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/prashant-kishor-marks-day-1-in-bihar-assembly-says-delimitation-will-reduce-states-seats-value-of-voters-ws-klrt-10446682.html?comscorekw=jionews",
+      "title": "Kishor's Fiery Debut: Delimitation Bill Threatens Bihar's Voter Power, Seat Share",
+      "headline": "Kishor's Fiery Debut: Delimitation Bill Threatens Bihar's Voter Power",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18260284561308350",
+      "timestamp": "2026-11-30T11:04:48.221944+00:00"
     }
   ],
   "processed": [
@@ -4692,7 +4692,74 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Congress Doesn't Know How To Maintain Friendships': Akhilesh Yadav's Cryptic Dig At Ally Amid DMK Rift",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/congress-doesnt-know-how-to-maintain-friendships-akhilesh-yadavs-sharp-jibe-at-rahul-gandhi-as-dmk-ties-sour-2026-11-30-142216",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding a rift between allies is a standard domestic political story."
+      },
+      "classified_at": "2026-11-30T11:04:11.591397+00:00"
+    },
+    {
+      "title": "Gayatri Mantra to Be Recited in All Uttarakhand Schools: CM Pushkar Singh Dhami",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gayatri-mantra-to-be-recited-in-all-uttarakhand-schools-cm-pushkar-singh-dhami-2026-11-30-142217",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Education",
+        "reason": "A policy announcement regarding religious recitation in schools is a regional administrative matter."
+      },
+      "classified_at": "2026-11-30T11:04:11.591417+00:00"
+    },
+    {
+      "title": "'O Stree, Kal Aana': Anurag Thakur Mocks Rahul Gandhi Failed Attempt From Tamil Nadu to Maharashtra",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/o-stree-kal-aana-anurag-thakur-mocks-rahul-gandhi-failed-attempt-from-tamil-nadu-to-maharashtra-2026-11-30-142214",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political rhetoric and mocking between leaders is a standard domestic political story."
+      },
+      "classified_at": "2026-11-30T11:04:11.591425+00:00"
+    },
+    {
+      "title": "Indian Man In Ireland Shares 5 Reasons Why He Wants To Move Back: 'Salaries Aren't Lucrative, 40% Taxes'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/indian-man-in-ireland-shares-5-reasons-why-he-wants-to-move-back-salaries-arent-lucrative-40-taxes-ws-l-10446512.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "A personal anecdote about migration and taxation is a lifestyle story of public interest."
+      },
+      "classified_at": "2026-11-30T11:04:11.591427+00:00"
+    },
+    {
+      "title": "D-Street Roars: Sensex Surges Nearly 1,700 Points, Nifty Closes Above 26,000 For First Time In 11 Months",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/d-street-roars-sensex-surges-nearly-1700-points-nifty-closes-above-26000-for-first-time-in-11-months-ws-l-10446633.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A significant stock market rally is a notable economic trend."
+      },
+      "classified_at": "2026-11-30T11:04:11.591430+00:00"
+    },
+    {
+      "title": "Christchurch Weather Forecast Day 5: Will Rain Spoil India's WTC Final Dream?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/christchurch-weather-forecast-day-5-will-rain-spoil-indias-wtc-final-dream-ws-l-10446614.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Weather forecasts for a specific sporting event are standard sports coverage."
+      },
+      "classified_at": "2026-11-30T11:04:11.591433+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
