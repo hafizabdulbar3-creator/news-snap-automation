@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/pm-modi-to-inaugurate-first-sco-civilisational-dialogue-forum-tomorrow-ws-l-10432733.html?comscorekw=jionews",
-      "title": "PM Modi To Inaugurate First SCO Civilisational Dialogue Forum Tomorrow",
-      "headline": "PM Modi To Inaugurate First SCO Civilisational Dialogue Forum",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18078813092741618",
-      "timestamp": "2026-11-19T12:13:02.640364+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/celebrities/shiv-sena-s-neelam-gorhe-reacts-to-saif-ali-khan-receiving-death-threat-says-government-will-take-action-2026-11-19-141401",
       "title": "Saif Ali Khan Receives Death Threat; Shiv Sena Vows Action",
       "headline": "Shiv Sena Vows Action After Saif Ali Khan Receives Death Threat",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18114621869221368",
       "timestamp": "2026-12-01T16:45:18.128559+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/mumbai-court-declares-zakir-naik-fugitive-economic-offender-in-rs-193-crore-money-laundering-case-2026-12-01-142312",
+      "title": "Mumbai Court Declares Zakir Naik Fugitive Economic Offender In Rs 193-Crore Money Laundering Case",
+      "headline": "Mumbai Court Declares Zakir Naik Fugitive Economic Offender",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18204112429391108",
+      "timestamp": "2026-12-01T17:11:41.864980+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Mumbai Court Declares Zakir Naik Fugitive Economic Offender In Rs 193-Crore Money Laundering Case",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/mumbai-court-declares-zakir-naik-fugitive-economic-offender-in-rs-193-crore-money-laundering-case-2026-12-01-142312",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A court declaring a fugitive in a money laundering case is a significant legal development."
-      },
-      "classified_at": "2026-12-01T14:59:58.907748+00:00"
-    },
     {
       "title": "Petpooja POS Powers 80 Lakh+ Daily Restaurant Transactions Across 1,350+ Indian Cities",
       "domain": "republicworld.com",
