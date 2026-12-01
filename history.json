@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-airport-security-breach-man-forces-his-way-past-cisf-into-terminal-3-arrested-ws-l-10432008.html?comscorekw=jionews",
-      "title": "Delhi Airport Security Breach: Man Forces His Way Past CISF Into Terminal 3, Arrested",
-      "headline": "Man Forces Way Past CISF Into Delhi Airport Terminal 3",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120499387804386",
-      "timestamp": "2026-11-19T07:31:26.852089+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/mumbai-airport-shuts-both-runways-for-6-hours-today-check-timings-and-travel-advisory-2026-11-19-141376",
       "title": "Mumbai Airport Shuts Both Runways for 6 Hours Today: Check Timings and Travel Advisory",
       "headline": "Mumbai Airport Shuts Both Runways for 6 Hours Today",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18025667990945233",
       "timestamp": "2026-12-01T12:49:33.985729+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/israel-opposition-parties-reach-coalition-deal-step-up-bid-to-replace-netanyahu-government-2026-12-01-142305",
+      "title": "Israel's Eisenkot Reaches Coalition Deal With Centre-Right Party In Bid To Replace Netanyahu",
+      "headline": "Israel Opposition Leaders Reach Coalition Deal To Replace Netanyahu",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18154439722570117",
+      "timestamp": "2026-12-01T13:15:25.204144+00:00"
     }
   ],
   "processed": [
@@ -4692,7 +4692,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BJP Holds Meeting with UP Rajya Sabha MPs in Delhi to Discuss Preparations for 2027 Assembly Polls",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bjp-holds-meeting-with-up-rajya-sabha-mps-in-delhi-to-discuss-preparations-for-2027-assembly-polls-2026-12-01-142304",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Concerns regional political strategy and party preparations for upcoming state-level elections."
+      },
+      "classified_at": "2026-12-01T13:15:01.253252+00:00"
+    },
+    {
+      "title": "Global MD: India's Customer Service Unmatched, a True Privilege",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/indian-man-calls-indias-customer-service-a-privilege-says-earn-money-go-abroad-then-you-will-understand-ws-l-10448391.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Discusses economic trends and corporate reputation regarding customer service standards."
+      },
+      "classified_at": "2026-12-01T13:15:01.253258+00:00"
+    },
+    {
+      "title": "Lok Sabha Votes On Delimitation Bill: What Is The Magic Number That BJP Needs?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/delimitation-bill-voting-in-lok-sabha-begins-what-is-the-magic-number-that-bjp-needs-ws-klrt-10448559.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Details legislative procedure and political strategy regarding a specific bill in the Lok Sabha."
+      },
+      "classified_at": "2026-12-01T13:15:01.253262+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
