@@ -4672,20 +4672,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 19."
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/arnab-on-delimitation-rahul-gandhi-s-arrogance-has-led-to-stalin-supriya-sule-allies-dumping-him-2026-12-01-142275",
+      "title": "Arnab On Delimitation: Rahul Gandhi's Arrogance Has Led To Stalin, Supriya Sule & Allies Dumping Him",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-01T07:25:31.478376+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Arnab On Delimitation: Rahul Gandhi's Arrogance Has Led To Stalin, Supriya Sule & Allies Dumping Him",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/arnab-on-delimitation-rahul-gandhi-s-arrogance-has-led-to-stalin-supriya-sule-allies-dumping-him-2026-12-01-142275",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This is a commentary/opinion piece regarding political alliances and a specific policy (delimitation). It falls under political analysis rather than a major breaking news event."
-      },
-      "classified_at": "2026-12-01T06:07:24.744697+00:00"
-    },
     {
       "title": "NCP-SP Rebellion Deepens: Amar Kale To Oppose Delimitation Bill, More MPs Threaten To Defy Party Line",
       "domain": "news18.com",
