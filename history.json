@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/russia-china-us-adopt-declaration-towards-peace-commit-to-nuclear-risk-reduction-stable-energy-flows-2026-11-19-141406",
-      "title": "Historic Summit: US, Russia, China Unite for Peace, Nuclear Safety.",
-      "headline": "US, Russia, China Adopt Declaration on Nuclear Safety",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18139360981639662",
-      "timestamp": "2026-11-19T14:28:43.230226+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/nuclear-arms-and-ending-wars-in-iran-and-ukraine-will-top-the-agenda-at-trump-xi-putin-meeting-2026-11-19-141366",
       "title": "Nuclear Arms and Ending Wars in Iran and Ukraine Will Top the Agenda at Trump-Xi-Putin Meeting",
       "headline": "Trump, Xi, Putin to Discuss Nuclear Arms, Iran, Ukraine in Shenzhen",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18198674410353710",
       "timestamp": "2026-12-01T19:06:42.365967+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/unforgettable-day-for-nari-shakti-pm-modi-s-first-reaction-after-lok-sabha-passes-delimitation-and-women-s-reservation-bill-2026-12-01-142326",
+      "title": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
+      "headline": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123867125049646",
+      "timestamp": "2026-12-01T19:32:29.222557+00:00"
     }
   ],
   "processed": [
@@ -4692,19 +4692,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/unforgettable-day-for-nari-shakti-pm-modi-s-first-reaction-after-lok-sabha-passes-delimitation-and-women-s-reservation-bill-2026-12-01-142326",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A legislative update regarding a significant domestic policy bill. While politically relevant, it is classified as a standard national policy milestone rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-01T18:29:12.007246+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
