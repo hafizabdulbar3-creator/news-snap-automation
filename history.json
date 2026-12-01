@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/jammu/jammu-kathgodam-trains-cancelled-for-fog-season-check-train-numbers-dates-and-routes-ws-l-10430537.html?comscorekw=jionews",
-      "title": "Jammu-Kathgodam Trains Cancelled For Fog Season: Check Train Numbers, Dates And Routes",
-      "headline": "Jammu-Kathgodam Trains Cancelled For Fog Season",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17990491571882427",
-      "timestamp": "2026-11-18T18:24:32.606746+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-hc-asks-centre-to-examine-videos-allegedly-showing-acp-manasvi-vashistha-making-objectionable-remarks-against-lawyers-2026-11-18-141301",
       "title": "'Remove Objectionable Videos': Delhi HC Asks Centre To Examine Clips Of ACP Manasvi Vashistha",
       "headline": "Delhi HC Orders Centre To Examine ACP Manasvi Vashistha's Videos",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17956445919290551",
       "timestamp": "2026-12-01T03:41:32.056494+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/mha-rejects-delhi-police-demand-to-retain-220-capf-companies-sends-more-troops-to-west-bengal-ws-l-10447444.html?comscorekw=jionews",
+      "title": "MHA Rejects Delhi Police Demand To Retain 220 CAPF Companies, Sends More Troops To West Bengal",
+      "headline": "MHA Rejects Delhi Police Demand To Retain 220 CAPF Companies",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18388933957234961",
+      "timestamp": "2026-12-01T04:12:48.259897+00:00"
     }
   ],
   "processed": [
@@ -4675,17 +4675,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "MHA Rejects Delhi Police Demand To Retain 220 CAPF Companies, Sends More Troops To West Bengal",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/mha-rejects-delhi-police-demand-to-retain-220-capf-companies-sends-more-troops-to-west-bengal-ws-l-10447444.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "A significant administrative dispute regarding central forces deployment in a specific state."
-      },
-      "classified_at": "2026-12-01T03:15:10.415023+00:00"
-    },
     {
       "title": "UP's 120-Seat Lok Sabha Map: The Muslim Voter Question At The Heart Of Delimitation",
       "domain": "news18.com",
