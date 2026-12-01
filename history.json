@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/future-wars-will-be-won-by-ai-speed-and-cost-effective-weapons-cds-general-subramani-ws-blrt-10431635.html?comscorekw=jionews",
-      "title": "Future Wars Will Be Won By AI, Speed And Cost-Effective Weapons: CDS General Subramani",
-      "headline": "Future Wars Will Be Won By AI, Speed And Cost-Effective Weapons: CDS General Subramani",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18130245560310924",
-      "timestamp": "2026-11-18T20:14:49.225778+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/how-azam-khans-release-can-help-sp-counter-owaisi-in-western-up-ws-blrt-10431656.html?comscorekw=jionews",
       "title": "How Azam Khan's Release Can Help SP Counter Owaisi In Western UP",
       "headline": "How Azam Khan's Release Can Help SP Counter Owaisi In Western UP",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18110586686290186",
       "timestamp": "2026-12-01T05:41:29.932799+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/parliament-special-session-live-will-women-s-reservation-get-a-green-signal-lok-sabha-to-vote-on-3-bills-today-live-news-2026-12-01-142280",
+      "title": "Women's Reservation Bill: Lok Sabha to Vote on Key Legislation Today",
+      "headline": "Lok Sabha to Vote on Women's Reservation Bill Today",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18113720825572201",
+      "timestamp": "2026-12-01T06:07:51.286096+00:00"
     }
   ],
   "processed": [
@@ -4674,7 +4674,52 @@
       "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Gujarat Drug Crackdown: 378 Cannabis Plants Worth Rs 2.30 Crore Seized In Dahod, 2nd Case In Mahisagar",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/ahmedabad/gujarat-drug-crackdown-378-cannabis-plants-worth-rs-2-30-crore-seized-in-dahod-2nd-case-in-mahisagar-ws-l-10447590.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A specific local law enforcement operation involving the seizure of cannabis plants. While significant to the local area, it does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-01T06:07:24.744674+00:00"
+    },
+    {
+      "title": "Arnab On Delimitation: Rahul Gandhi's Arrogance Has Led To Stalin, Supriya Sule & Allies Dumping Him",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/arnab-on-delimitation-rahul-gandhi-s-arrogance-has-led-to-stalin-supriya-sule-allies-dumping-him-2026-12-01-142275",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This is a commentary/opinion piece regarding political alliances and a specific policy (delimitation). It falls under political analysis rather than a major breaking news event."
+      },
+      "classified_at": "2026-12-01T06:07:24.744697+00:00"
+    },
+    {
+      "title": "'I Love Technology but I Love People More': OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/tech/i-love-technology-but-i-love-people-more-openai-ceo-sam-altman-calls-for-limits-on-superintelligence-2026-12-01-142279",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "A statement from a leading AI CEO regarding the safety and regulation of superintelligence is a major development in the tech sector with global implications."
+      },
+      "classified_at": "2026-12-01T06:07:24.744699+00:00"
+    },
+    {
+      "title": "NCP-SP Rebellion Deepens: Amar Kale To Oppose Delimitation Bill, More MPs Threaten To Defy Party Line",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/ncp-sharad-pawar-rebellion-deepens-amar-kale-to-vote-against-delimitation-bill-more-mps-threaten-to-defy-party-ws-l-10447607.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Internal party rebellion and threats to defy the party line regarding a specific bill are significant for domestic politics but are classified as internal party dynamics rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-01T06:07:24.744701+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
