@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/iran-says-3-oil-tankers-catch-fire-after-hitting-mines-east-of-strait-of-hormuz-2026-11-19-141346",
-      "title": "Iran Says 3 Oil Tankers Catch Fire After Hitting Mines East of Strait of Hormuz",
-      "headline": "Iran Says 3 Oil Tankers Catch Fire After Hitting Mines East of Hormuz",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18389211865226139",
-      "timestamp": "2026-11-19T04:49:59.389651+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-286-aiims-and-chandni-chowk-slip-into-very-poor-zone-2026-11-19-141347",
       "title": "Delhi Air Quality Remains 'Poor' at 286; AIIMS and Chandni Chowk Slip Into 'Very Poor' Zone",
       "headline": "Delhi Air Quality Remains 'Poor' at 286",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18422205322086542",
       "timestamp": "2026-12-01T10:13:00.780819+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/don-t-obstruct-him-supreme-court-clears-congress-mp-prashant-padole-s-flight-to-delhi-2026-12-01-142296",
+      "title": "Supreme Court Clears Injured MP's Flight for Crucial Delimitation Vote",
+      "headline": "Supreme Court Clears Congress MP's Flight for Delimitation Vote",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17884267251546745",
+      "timestamp": "2026-12-01T10:38:52.390283+00:00"
     }
   ],
   "processed": [
@@ -4714,17 +4714,6 @@
         "reason": "A law enforcement operation uncovering a drug manufacturing lab, which is a notable crime story but not a major geopolitical event."
       },
       "classified_at": "2026-12-01T10:12:31.602202+00:00"
-    },
-    {
-      "title": "Supreme Court Clears Injured MP's Flight for Crucial Delimitation Vote",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/don-t-obstruct-him-supreme-court-clears-congress-mp-prashant-padole-s-flight-to-delhi-2026-12-01-142296",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A logistical update regarding a politician's ability to vote, relevant to the ongoing political debate but not a major event."
-      },
-      "classified_at": "2026-12-01T10:12:31.602204+00:00"
     },
     {
       "title": "Highway Cash Frenzy: Rs 500 Notes Scatter, Motorists Grab, Councillor Returns Lakhs",
