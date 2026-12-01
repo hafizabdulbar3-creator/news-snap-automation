@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/television/shraddha-arya-takes-sly-dig-at-gaurav-khannas-wife-akanksha-chamola-dil-ki-bewafaiyaan-ka-time-ws-l-10431506.html?comscorekw=jionews",
-      "title": "Shraddha Arya's \"Time Up\" Remark on Gaurav Khanna's Wife's Divorce Sparks Talk",
-      "headline": "Shraddha Arya's 'Time Up' Remark on Gaurav Khanna's Wife Sparks Talk",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18133269631865824",
-      "timestamp": "2026-11-18T16:40:06.065699+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/television/nandish-sandhu-and-kavita-banerjee-beam-with-joy-in-photos-from-their-haldi-ceremony-ws-kl-10431527.html?comscorekw=jionews",
       "title": "Nandish Sandhu And Kavita Banerjee Beam With Joy In Photos From Their Haldi Ceremony",
       "headline": "Nandish Sandhu And Kavita Banerjee Share Joyful Haldi Ceremony Photos",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18141288457645495",
       "timestamp": "2026-12-01T01:41:36.528923+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/nvidia-tightens-ai-chip-export-controls-a-day-before-huang-s-congress-testimony-2026-12-01-142259",
+      "title": "Nvidia Tightens AI Chip Export Controls a Day Before Huang's Congress Testimony",
+      "headline": "Nvidia Tightens AI Chip Export Controls",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123516328971654",
+      "timestamp": "2026-12-01T02:23:19.123126+00:00"
     }
   ],
   "processed": [
@@ -4674,7 +4674,19 @@
       "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Meets Board of Peace Envoys, White House Hails 'Great Strides' on Gaza Plan: Israeli Media",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-meets-board-of-peace-envoys-white-house-hails-great-strides-on-gaza-plan-israeli-media-2026-12-01-142258",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The meeting between Trump and peace envoys regarding the Gaza plan is a major geopolitical development with significant implications for the Middle East conflict."
+      },
+      "classified_at": "2026-12-01T02:22:56.916483+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
