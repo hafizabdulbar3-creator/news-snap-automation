@@ -4654,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.republicworld.com/india/dmk-prevented-major-danger-to-tamil-nadu-former-cm-mk-stalin-on-backing-delimitation-second-bill-2026-12-01-142252",
+      "title": "'DMK Prevented Major Danger to Tamil Nadu': Former CM MK Stalin on Backing Delimitation (Second) Bill",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-01T01:30:51.137734+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
