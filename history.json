@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/relationship-with-china-a-great-one-trump-praises-xi-ahead-of-trilateral-summit-with-putin-2026-11-19-141368",
-      "title": "'Relationship with China a Great One': Trump Praises Xi Ahead of Trilateral Summit with Putin",
-      "headline": "Trump Praises China Relationship Ahead of Trilateral Summit with Putin",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18200288584396842",
-      "timestamp": "2026-11-19T11:47:04.546889+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/pm-modi-to-inaugurate-first-sco-civilisational-dialogue-forum-tomorrow-ws-l-10432733.html?comscorekw=jionews",
       "title": "PM Modi To Inaugurate First SCO Civilisational Dialogue Forum Tomorrow",
       "headline": "PM Modi To Inaugurate First SCO Civilisational Dialogue Forum",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116982530136758",
       "timestamp": "2026-12-01T16:18:52.818856+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/traitors-mahua-moitra-accuses-tmc-mps-sajda-ahmed-kirti-azad-of-defying-party-stand-2026-12-01-142317",
+      "title": "'Traitors': Mahua Moitra Accuses TMC MPs Sajda Ahmed, Kirti Azad Of Defying Party Stand",
+      "headline": "Mahua Moitra Labels TMC MPs 'Traitors' Over Delimitation Bill",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18114621869221368",
+      "timestamp": "2026-12-01T16:45:18.128559+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Traitors': Mahua Moitra Accuses TMC MPs Sajda Ahmed, Kirti Azad Of Defying Party Stand",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/traitors-mahua-moitra-accuses-tmc-mps-sajda-ahmed-kirti-azad-of-defying-party-stand-2026-12-01-142317",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Internal party disputes and accusations are standard political news."
-      },
-      "classified_at": "2026-12-01T14:59:58.907739+00:00"
-    },
     {
       "title": "Mumbai Court Declares Zakir Naik Fugitive Economic Offender In Rs 193-Crore Money Laundering Case",
       "domain": "republicworld.com",
