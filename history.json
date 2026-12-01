@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-meets-xi-jinping-and-vladimir-putin-at-33rd-apec-economic-leaders-meeting-trilateral-later-today-2026-11-19-141348",
-      "title": "Trump Meets Xi Jinping and Vladimir Putin at 33rd APEC Economic Leaders' Meeting, Trilateral Later Today",
-      "headline": "Trump Meets Xi Jinping and Putin at APEC Summit for Historic Trilateral",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18105130355561578",
-      "timestamp": "2026-11-19T04:23:53.746262+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/iran-says-3-oil-tankers-catch-fire-after-hitting-mines-east-of-strait-of-hormuz-2026-11-19-141346",
       "title": "Iran Says 3 Oil Tankers Catch Fire After Hitting Mines East of Strait of Hormuz",
       "headline": "Iran Says 3 Oil Tankers Catch Fire After Hitting Mines East of Hormuz",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17978260035174194",
       "timestamp": "2026-12-01T09:46:54.530585+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/congress-expelled-my-father-supriya-sules-sharp-dig-at-congress-amid-delimitation-debate-ws-l-10448163.html?comscorekw=jionews",
+      "title": "'Congress Expelled My Father': Supriya Sule Counters 'Traitor' Barb Amid Delimitation Debate",
+      "headline": "Congress Expelled My Father': Supriya Sule Counters 'Traitor' Barb Amid Delimitation Debate",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18422205322086542",
+      "timestamp": "2026-12-01T10:13:00.780819+00:00"
     }
   ],
   "processed": [
@@ -4692,7 +4692,52 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Sule: \"I Don't Bite The Hand That Feeds Me,\" Backs Delimitation, Recalls Pawar's Loyalty",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/i-dont-bite-the-hand-that-feeds-me-sule-backs-delimitation-reminds-congress-of-fathers-loyalty-ws-l-10448135.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political statement supporting delimitation, continuing the narrative of the previous article without reaching major event status."
+      },
+      "classified_at": "2026-12-01T10:12:31.602199+00:00"
+    },
+    {
+      "title": "From Failed Perfume Business To Synthetic Drugs? NCB Uncovers Secret Manufacturing Lab In Srinagar",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/srinagar/from-failed-perfume-business-to-synthetic-drugs-ncb-uncovers-secret-manufacturing-lab-in-srinagar-ws-l-10448199.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A law enforcement operation uncovering a drug manufacturing lab, which is a notable crime story but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-01T10:12:31.602202+00:00"
+    },
+    {
+      "title": "Supreme Court Clears Injured MP's Flight for Crucial Delimitation Vote",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/don-t-obstruct-him-supreme-court-clears-congress-mp-prashant-padole-s-flight-to-delhi-2026-12-01-142296",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A logistical update regarding a politician's ability to vote, relevant to the ongoing political debate but not a major event."
+      },
+      "classified_at": "2026-12-01T10:12:31.602204+00:00"
+    },
+    {
+      "title": "Highway Cash Frenzy: Rs 500 Notes Scatter, Motorists Grab, Councillor Returns Lakhs",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/viral/rs-500-notes-everywhere-mangaluru-highway-turns-into-cash-hunt-as-motorists-rush-to-grab-scattered-bundles-2026-12-01-142295",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A localized incident involving cash distribution and public disorder, falling under local crime rather than major news."
+      },
+      "classified_at": "2026-12-01T10:12:31.602205+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
