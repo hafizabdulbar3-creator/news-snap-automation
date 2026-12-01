@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/gamer-spends-lakhs-preparing-for-gta-6-pc-breaks-down-a-day-before-launch-sara-paisa-barbaad-ho-gaya-ws-l-10432663.html?comscorekw=jionews",
-      "title": "Gamer Spends Lakhs Preparing For GTA 6, PC Breaks Down A Day Before Launch: 'Sara Paisa Barbaad Ho Gaya'",
-      "headline": "Gamer Spends Lakhs Preparing For GTA 6, PC Breaks Down A Day Before Launch",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18091164479296440",
-      "timestamp": "2026-11-19T14:02:34.069855+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/russia-china-us-adopt-declaration-towards-peace-commit-to-nuclear-risk-reduction-stable-energy-flows-2026-11-19-141406",
       "title": "Historic Summit: US, Russia, China Unite for Peace, Nuclear Safety.",
       "headline": "US, Russia, China Adopt Declaration on Nuclear Safety",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18103377701557562",
       "timestamp": "2026-12-01T18:34:38.295837+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/oscar-winning-actor-michael-caine-passes-away-at-93-2026-12-01-142327",
+      "title": "Oscar-winning Actor Michael Caine Passes Away at 93",
+      "headline": "Oscar-Winning Actor Michael Caine Passes Away at 93",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18198674410353710",
+      "timestamp": "2026-12-01T19:06:42.365967+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Oscar-winning Actor Michael Caine Passes Away at 93",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/oscar-winning-actor-michael-caine-passes-away-at-93-2026-12-01-142327",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "An obituary of a well-known actor. While notable, this falls under the category of entertainment trivia and public interest rather than major geopolitical or economic news."
-      },
-      "classified_at": "2026-12-01T18:29:12.007243+00:00"
-    },
     {
       "title": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
       "domain": "republicworld.com",
