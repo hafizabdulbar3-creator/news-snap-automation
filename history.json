@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/tech/after-a-13-year-wait-grand-theft-auto-vi-arrives-with-enormous-hype-and-expectations-2026-11-19-141341",
-      "title": "After a 13-Year Wait, 'Grand Theft Auto VI' Arrives with Enormous Hype and Expectations",
-      "headline": "Grand Theft Auto VI Launches After 13-Year Wait",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18080358575442819",
-      "timestamp": "2026-11-19T02:13:24.317888+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/indigo-suspends-flights-to-four-saudi-cities-until-november-30-amid-security-concerns-2026-11-19-141340",
       "title": "IndiGo Suspends Flights to Four Saudi Cities Until November 30 Amid Security Concerns",
       "headline": "Indigo Suspends Flights to Four Saudi Cities Until Nov 30",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17875104873646632",
       "timestamp": "2026-12-01T07:36:09.603742+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/not-ashamed-kanimozhi-says-dmk-backs-delimitation-bill-takes-friendship-jibe-at-congress-in-lok-sabha-ws-l-10447782.html?comscorekw=jionews",
+      "title": "'Not Ashamed': Kanimozhi Says DMK Backs Delimitation Bill, Takes 'Friendship' Jibe At Congress",
+      "headline": "DMK Backs Delimitation Bill, Kanimozhi Hits Out At Congress",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18143467150715142",
+      "timestamp": "2026-12-01T08:02:08.463119+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Not Ashamed': Kanimozhi Says DMK Backs Delimitation Bill, Takes 'Friendship' Jibe At Congress",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/not-ashamed-kanimozhi-says-dmk-backs-delimitation-bill-takes-friendship-jibe-at-congress-in-lok-sabha-ws-l-10447782.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "A political statement regarding a specific bill (delimitation) and inter-party relations, representing standard political discourse."
-      },
-      "classified_at": "2026-12-01T07:35:43.129016+00:00"
-    },
     {
       "title": "BSF Raising Day 2026: From 1965 Origins To Operation Sindoor, Why India's Border Force Matters",
       "domain": "news18.com",
