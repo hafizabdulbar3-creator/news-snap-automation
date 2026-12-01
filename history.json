@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/lifestyle/travel/gta-vi-is-bringing-florida-into-focus-7-real-places-that-resemble-the-games-world-ws-l-10432309.html?comscorekw=jionews",
-      "title": "GTA VI Is Bringing Florida Into Focus: 7 Real Places That Resemble The Game's World",
-      "headline": "GTA VI Brings Florida Into Focus With 7 Real-Life Inspirations",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18139177063780751",
-      "timestamp": "2026-11-19T09:57:24.283782+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-hc-clarifies-no-interim-relief-to-restaurants-against-ban-on-mandatory-service-charges-2026-11-19-141391",
       "title": "Delhi HC Clarifies No Interim Relief To Restaurants Against Ban On Mandatory Service Charges",
       "headline": "Delhi HC Refuses Interim Relief To Restaurants On Service Charge Ban",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18018493166971522",
       "timestamp": "2026-12-01T15:00:27.773604+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-withholds-green-light-to-netanyahu-s-plan-to-attack-iran-report-2026-12-01-142314",
+      "title": "Trump Withholds Green Light to Netanyahu's Plan to Attack Iran: Report",
+      "headline": "Trump Withholds Green Light to Netanyahu's Plan to Attack Iran",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18098022896169573",
+      "timestamp": "2026-12-01T15:27:07.235744+00:00"
     }
   ],
   "processed": [
@@ -4725,17 +4725,6 @@
         "reason": "Internal party disputes and accusations are standard political news."
       },
       "classified_at": "2026-12-01T14:59:58.907739+00:00"
-    },
-    {
-      "title": "Trump Withholds Green Light to Netanyahu's Plan to Attack Iran: Report",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-withholds-green-light-to-netanyahu-s-plan-to-attack-iran-report-2026-12-01-142314",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A report involving a potential military conflict between the US and Iran is a major geopolitical event."
-      },
-      "classified_at": "2026-12-01T14:59:58.907743+00:00"
     },
     {
       "title": "Mumbai Court Declares Zakir Naik Fugitive Economic Offender In Rs 193-Crore Money Laundering Case",
