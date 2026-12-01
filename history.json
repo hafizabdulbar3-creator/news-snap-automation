@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/mumbai-airport-shuts-both-runways-for-6-hours-today-check-timings-and-travel-advisory-2026-11-19-141376",
-      "title": "Mumbai Airport Shuts Both Runways for 6 Hours Today: Check Timings and Travel Advisory",
-      "headline": "Mumbai Airport Shuts Both Runways for 6 Hours Today",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18081623120414001",
-      "timestamp": "2026-11-19T08:02:53.155024+00:00"
-    },
-    {
       "url": "https://news.abplive.com/entertainment/celebrities/saif-ali-khan-gets-threat-mumbai-police-probe-baba-siddique-murder-case-accused-zeeshan-akhtar-s-role-1876664/amp",
       "title": "Saif Ali Khan gets death threat from Zeeshan Akhtar, accused in Baba Siddique murder: Report",
       "headline": "Saif Ali Khan receives death threat linked to Baba Siddique murder accused",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18154439722570117",
       "timestamp": "2026-12-01T13:15:25.204144+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/indian-man-calls-indias-customer-service-a-privilege-says-earn-money-go-abroad-then-you-will-understand-ws-l-10448391.html?comscorekw=jionews",
+      "title": "Global MD: India's Customer Service Unmatched, a True Privilege",
+      "headline": "Global MD Calls India's Customer Service Unmatched",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18122690374953987",
+      "timestamp": "2026-12-01T13:41:34.290645+00:00"
     }
   ],
   "processed": [
@@ -4703,17 +4703,6 @@
         "reason": "Concerns regional political strategy and party preparations for upcoming state-level elections."
       },
       "classified_at": "2026-12-01T13:15:01.253252+00:00"
-    },
-    {
-      "title": "Global MD: India's Customer Service Unmatched, a True Privilege",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/indian-man-calls-indias-customer-service-a-privilege-says-earn-money-go-abroad-then-you-will-understand-ws-l-10448391.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Discusses economic trends and corporate reputation regarding customer service standards."
-      },
-      "classified_at": "2026-12-01T13:15:01.253258+00:00"
     },
     {
       "title": "Lok Sabha Votes On Delimitation Bill: What Is The Magic Number That BJP Needs?",
