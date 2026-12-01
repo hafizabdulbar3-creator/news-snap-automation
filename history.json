@@ -4663,6 +4663,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/eating-out-just-got-costlier-lpg-cylinder-prices-hiked-from-december-1-2026-12-01-142255",
+      "title": "Eating Out Just Got Costlier? LPG Cylinder Prices Hiked From December 1; See How Much You'll Pay Now",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-01T02:18:06.892187+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
   "classified_pool": [],
