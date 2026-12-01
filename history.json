@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/chandigarh/bridge-was-shaking-eyewitnesses-recall-moments-before-punjabs-bhakra-canal-bridge-collapse-ws-l-10431911.html?comscorekw=jionews",
-      "title": "'Bridge Was Shaking': Eyewitnesses Recall Moments Before Punjab's Bhakra Canal Bridge Collapse",
-      "headline": "Bridge Was Shaking': Eyewitnesses Recall Moments Before Punjab's Bhakra Canal Bridge Collapse",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17914226190482517",
-      "timestamp": "2026-11-19T05:47:25.956056+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/have-to-take-care-of-our-geniuses-trump-bats-for-jensen-huang-amidst-chinese-spy-scandal-2026-11-19-141350",
       "title": "'Have to Take Care of Our Geniuses': Trump Bats for Jensen Huang Amidst 'Chinese Spy Scandal'",
       "headline": "Trump Bats for Nvidia CEO Amid 'Chinese Spy Scandal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17952467931066901",
       "timestamp": "2026-12-01T11:05:17.108955+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/viral/rs-500-notes-everywhere-mangaluru-highway-turns-into-cash-hunt-as-motorists-rush-to-grab-scattered-bundles-2026-12-01-142295",
+      "title": "Highway Cash Frenzy: Rs 500 Notes Scatter, Motorists Grab, Councillor Returns Lakhs",
+      "headline": "Rs 500 Notes Scatter on Mangaluru Highway, Motorists Rush to Grab",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18004787061033967",
+      "timestamp": "2026-12-01T11:31:06.613683+00:00"
     }
   ],
   "processed": [
@@ -4703,17 +4703,6 @@
         "reason": "A law enforcement operation uncovering a drug manufacturing lab, which is a notable crime story but not a major geopolitical event."
       },
       "classified_at": "2026-12-01T10:12:31.602202+00:00"
-    },
-    {
-      "title": "Highway Cash Frenzy: Rs 500 Notes Scatter, Motorists Grab, Councillor Returns Lakhs",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/viral/rs-500-notes-everywhere-mangaluru-highway-turns-into-cash-hunt-as-motorists-rush-to-grab-scattered-bundles-2026-12-01-142295",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A localized incident involving cash distribution and public disorder, falling under local crime rather than major news."
-      },
-      "classified_at": "2026-12-01T10:12:31.602205+00:00"
     }
   ],
   "quota_cooldown": {
