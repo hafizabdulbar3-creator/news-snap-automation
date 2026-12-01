@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-286-aiims-and-chandni-chowk-slip-into-very-poor-zone-2026-11-19-141347",
-      "title": "Delhi Air Quality Remains 'Poor' at 286; AIIMS and Chandni Chowk Slip Into 'Very Poor' Zone",
-      "headline": "Delhi Air Quality Remains 'Poor' at 286",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17874540036644334",
-      "timestamp": "2026-11-19T05:21:17.991068+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/chandigarh/bridge-was-shaking-eyewitnesses-recall-moments-before-punjabs-bhakra-canal-bridge-collapse-ws-l-10431911.html?comscorekw=jionews",
       "title": "'Bridge Was Shaking': Eyewitnesses Recall Moments Before Punjab's Bhakra Canal Bridge Collapse",
       "headline": "Bridge Was Shaking': Eyewitnesses Recall Moments Before Punjab's Bhakra Canal Bridge Collapse",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17884267251546745",
       "timestamp": "2026-12-01T10:38:52.390283+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/i-dont-bite-the-hand-that-feeds-me-sule-backs-delimitation-reminds-congress-of-fathers-loyalty-ws-l-10448135.html?comscorekw=jionews",
+      "title": "Sule: \"I Don't Bite The Hand That Feeds Me,\" Backs Delimitation, Recalls Pawar's Loyalty",
+      "headline": "Sule Backs Delimitation, Recalls Pawar's Loyalty",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17952467931066901",
+      "timestamp": "2026-12-01T11:05:17.108955+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sule: \"I Don't Bite The Hand That Feeds Me,\" Backs Delimitation, Recalls Pawar's Loyalty",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/i-dont-bite-the-hand-that-feeds-me-sule-backs-delimitation-reminds-congress-of-fathers-loyalty-ws-l-10448135.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political statement supporting delimitation, continuing the narrative of the previous article without reaching major event status."
-      },
-      "classified_at": "2026-12-01T10:12:31.602199+00:00"
-    },
     {
       "title": "From Failed Perfume Business To Synthetic Drugs? NCB Uncovers Secret Manufacturing Lab In Srinagar",
       "domain": "news18.com",
