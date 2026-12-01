@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/cockroaches-flies-and-unhygienic-kitchens-tukaram-mundhes-fda-cracks-down-on-9-south-mumbai-restaurants-ws-klrt-10431387.html?comscorekw=jionews",
-      "title": "Cockroaches, Flies, Unhygienic Kitchens: FDA Cracks Down on 9 Mumbai Restaurants",
-      "headline": "FDA Cracks Down on 9 South Mumbai Restaurants Over Hygiene",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17988383859107727",
-      "timestamp": "2026-11-18T16:08:52.080220+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/television/shraddha-arya-takes-sly-dig-at-gaurav-khannas-wife-akanksha-chamola-dil-ki-bewafaiyaan-ka-time-ws-l-10431506.html?comscorekw=jionews",
       "title": "Shraddha Arya's \"Time Up\" Remark on Gaurav Khanna's Wife's Divorce Sparks Talk",
       "headline": "Shraddha Arya's 'Time Up' Remark on Gaurav Khanna's Wife Sparks Talk",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136893061753113",
       "timestamp": "2026-11-30T20:18:24.730025+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/6-killed-as-us-military-strikes-suspected-narco-trafficking-vessel-in-caribbean-2026-12-01-142253",
+      "title": "6 Killed as US Military Strikes Suspected 'Narco-Trafficking' Vessel in Caribbean",
+      "headline": "US Military Strikes Suspected 'Narco-Trafficking' Vessel in Caribbean",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18141288457645495",
+      "timestamp": "2026-12-01T01:41:36.528923+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "KL Rahul And Devdutt Padikkal Create New 2nd Wicket Partnership Record For India In 2nd Test",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/kl-rahul-and-devdutt-padikkal-become-1st-indian-pair-to-add-100-plus-runs-for-2nd-wicket-in-4th-innings-of-away-test-against-new-zealand-ws-l-10447356.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A record-breaking partnership in a cricket test match is a notable event within the sports domain but lacks broad international consequence."
+      },
+      "classified_at": "2026-12-01T01:41:09.269872+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
