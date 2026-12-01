@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/sports/kapil-dev-feels-sorry-for-siraj-after-his-omission-from-nz-tests-hails-sooryavanshi-s-record-double-ton-2026-11-29-142099",
-      "title": "Kapil Dev Feels Sorry For Siraj After His Omission From NZ Tests, Hails Sooryavanshi's Record Double Ton",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-29T02:14:16.558180+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
-    },
-    {
       "url": "https://www.republicworld.com/india/brokering-for-us-britain-part-of-gandhi-nehru-family-s-ideology-bjp-targets-congress-2026-11-29-142117",
       "title": "'Brokering for US, Britain Part of Gandhi-Nehru Family's Ideology': BJP Targets Congress",
       "domain": "republicworld.com",
@@ -4663,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.republicworld.com/india/women-s-quota-delimitation-bill-trigger-sharp-lok-sabha-exchanges-as-shah-defends-bills-congress-opposes-centre-s-move-2026-12-01-142254",
+      "title": "Women's Quota, Delimitation Bill Spark Heated Lok Sabha Debate",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-01T02:15:00.777560+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [],
