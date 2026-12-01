@@ -4692,7 +4692,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Vajpayee Then, Modi Now: What Brought DMK Back To BJP-Led Camp After 22 Years?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/explainers/vajpayee-then-modi-now-what-brought-dmk-back-to-bjp-led-camp-after-22-years-ws-lr-10448948.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This article discusses a political realignment between the DMK and BJP in India. While significant for regional politics, it is classified as NORMAL rather than MAJOR as it does not involve a national election, a war, or a central bank action."
+      },
+      "classified_at": "2026-12-01T22:39:54.227299+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
