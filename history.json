@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/is-the-iran-war-at-a-dangerous-dead-end-why-trump-and-tehran-are-trapped-in-a-frozen-conflict-shil-ws-l-10432004.html?comscorekw=jionews",
-      "title": "Is The Iran War At A Dangerous Dead End? Why Trump And Tehran Are Trapped In A 'Frozen Conflict'",
-      "headline": "Is The Iran War At A Dangerous Dead End?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18353424745271648",
-      "timestamp": "2026-11-19T09:26:08.167433+00:00"
-    },
-    {
       "url": "https://www.news18.com/lifestyle/travel/gta-vi-is-bringing-florida-into-focus-7-real-places-that-resemble-the-games-world-ws-l-10432309.html?comscorekw=jionews",
       "title": "GTA VI Is Bringing Florida Into Focus: 7 Real Places That Resemble The Game's World",
       "headline": "GTA VI Brings Florida Into Focus With 7 Real-Life Inspirations",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17932404735429591",
       "timestamp": "2026-12-01T14:34:09.148428+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/taiwan-accuses-china-of-violating-international-law-over-coast-guard-patrols-east-of-island-2026-12-01-142318",
+      "title": "Taiwan Accuses China of Violating International Law over Coast Guard Patrols East of Island",
+      "headline": "Taiwan Accuses China of Violating International Law over Coast Guard Patrols",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18018493166971522",
+      "timestamp": "2026-12-01T15:00:27.773604+00:00"
     }
   ],
   "processed": [
@@ -4692,7 +4692,85 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Tamil Nadu Won': MK Stalin Celebrates DMK's Support For Delimitation Bill After Lok Sabha Passage",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/tamil-nadu-won-mk-stalin-celebrates-dmk-s-support-for-delimitation-bill-after-lok-sabha-passage-2026-12-01-142320",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional political celebration regarding a specific bill passage in a state legislature."
+      },
+      "classified_at": "2026-12-01T14:59:58.907726+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang to Face US Lawmakers with Personal Legal Team",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/nvidia-ceo-jensen-huang-to-face-us-lawmakers-with-personal-legal-team-2026-12-01-142319",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A corporate executive facing lawmakers is a standard business/political interaction."
+      },
+      "classified_at": "2026-12-01T14:59:58.907732+00:00"
+    },
+    {
+      "title": "'Traitors': Mahua Moitra Accuses TMC MPs Sajda Ahmed, Kirti Azad Of Defying Party Stand",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/traitors-mahua-moitra-accuses-tmc-mps-sajda-ahmed-kirti-azad-of-defying-party-stand-2026-12-01-142317",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Internal party disputes and accusations are standard political news."
+      },
+      "classified_at": "2026-12-01T14:59:58.907739+00:00"
+    },
+    {
+      "title": "Trump Withholds Green Light to Netanyahu's Plan to Attack Iran: Report",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-withholds-green-light-to-netanyahu-s-plan-to-attack-iran-report-2026-12-01-142314",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A report involving a potential military conflict between the US and Iran is a major geopolitical event."
+      },
+      "classified_at": "2026-12-01T14:59:58.907743+00:00"
+    },
+    {
+      "title": "Mumbai Court Declares Zakir Naik Fugitive Economic Offender In Rs 193-Crore Money Laundering Case",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/mumbai-court-declares-zakir-naik-fugitive-economic-offender-in-rs-193-crore-money-laundering-case-2026-12-01-142312",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A court declaring a fugitive in a money laundering case is a significant legal development."
+      },
+      "classified_at": "2026-12-01T14:59:58.907748+00:00"
+    },
+    {
+      "title": "Petpooja POS Powers 80 Lakh+ Daily Restaurant Transactions Across 1,350+ Indian Cities",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/petpooja-pos-powers-80-lakh-daily-restaurant-transactions-across-1350-indian-cities-2026-12-01-142313",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate milestone regarding POS transactions is a standard business update."
+      },
+      "classified_at": "2026-12-01T14:59:58.907753+00:00"
+    },
+    {
+      "title": "Sarma Calls Rahul '100% Mad' After Sule Denies Lok Sabha Threat Claim",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/rahul-gandhi-is-100-mad-himanta-sarma-takes-dig-at-lop-after-supriya-sule-denies-threat-claim-in-lok-sabha-2026-12-01-142310",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political figure making a verbal attack on another is standard political news."
+      },
+      "classified_at": "2026-12-01T14:59:58.907757+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
