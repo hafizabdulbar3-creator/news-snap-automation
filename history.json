@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/no-one-can-replace-him-elon-musk-says-nvidia-s-decision-to-sack-jensen-huang-was-not-smart-2026-11-19-141343",
-      "title": "'No One Can Replace Him': Elon Musk Says Nvidia's Decision to Sack Jensen Huang Was Not Smart",
-      "headline": "Elon Musk Calls Nvidia's Decision to Sack Jensen Huang 'Not Smart",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18160908196515292",
-      "timestamp": "2026-11-19T03:31:43.518287+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/bhubaneswar/cyclone-akvan-odisha-evacuates-50000-as-13-districts-face-red-warning-3-trains-rescheduled-ws-l-10431781.html?comscorekw=jionews",
       "title": "Cyclone Akvan: Odisha Evacuates 50,000 As 13 Districts Face Red Warning, 3 Trains Rescheduled",
       "headline": "Cyclone Akvan: Odisha Evacuates 50,000, 13 Districts Under Red Warning",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18419989333082428",
       "timestamp": "2026-12-01T08:54:45.878491+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/amit-shah-says-centre-ready-for-sir-debate-in-parliament-submit-a-request-ws-l-10448030.html?comscorekw=jionews",
+      "title": "Amit Shah Says Centre Ready For SIR Debate In Parliament: 'Submit A Request'",
+      "headline": "Amit Shah Accuses Rahul Gandhi of Avoiding Parliamentary Discussions",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18197875801397271",
+      "timestamp": "2026-12-01T09:20:45.685054+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Amit Shah Says Centre Ready For SIR Debate In Parliament: 'Submit A Request'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/amit-shah-says-centre-ready-for-sir-debate-in-parliament-submit-a-request-ws-l-10448030.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A statement regarding parliamentary debate on a specific policy (SIR) falls under standard national legislative activity."
-      },
-      "classified_at": "2026-12-01T08:54:11.150931+00:00"
-    },
     {
       "title": "Liquor Gets Costlier In Delhi? Govt Weighs Big Excise Duty Hike, 100 Outlets Likely to Shut Down",
       "domain": "republicworld.com",
