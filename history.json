@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/2-killed-six-injured-after-fortuner-rams-into-three-wheeler-in-delhi-s-kashmere-gate-2026-11-19-141370",
-      "title": "2 Killed, Six Injured After Fortuner Rams into Three-Wheeler in Delhi's Kashmere Gate",
-      "headline": "2 Killed, Six Injured After Fortuner Rams into Three-Wheeler in Delhi",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18390007558224459",
-      "timestamp": "2026-11-19T07:05:38.239496+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/delhi-airport-security-breach-man-forces-his-way-past-cisf-into-terminal-3-arrested-ws-l-10432008.html?comscorekw=jionews",
       "title": "Delhi Airport Security Breach: Man Forces His Way Past CISF Into Terminal 3, Arrested",
       "headline": "Man Forces Way Past CISF Into Delhi Airport Terminal 3",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17982157967928000",
       "timestamp": "2026-12-01T12:23:13.392396+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/congress-mp-prashant-padole-stuck-on-delimitation-day-no-provision-to-delay-defer-voting-says-ex-secy-general-ws-cklt-10448442.html?comscorekw=jionews",
+      "title": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
+      "headline": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18025667990945233",
+      "timestamp": "2026-12-01T12:49:33.985729+00:00"
     }
   ],
   "processed": [
@@ -4692,19 +4692,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/congress-mp-prashant-padole-stuck-on-delimitation-day-no-provision-to-delay-defer-voting-says-ex-secy-general-ws-cklt-10448442.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A clarification regarding parliamentary rules and procedures concerning a specific legislative process."
-      },
-      "classified_at": "2026-12-01T12:22:46.426283+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
