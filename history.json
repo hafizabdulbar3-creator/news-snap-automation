@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://news.abplive.com/entertainment/celebrities/saif-ali-khan-gets-threat-mumbai-police-probe-baba-siddique-murder-case-accused-zeeshan-akhtar-s-role-1876664/amp",
-      "title": "Saif Ali Khan gets death threat from Zeeshan Akhtar, accused in Baba Siddique murder: Report",
-      "headline": "Saif Ali Khan receives death threat linked to Baba Siddique murder accused",
-      "domain": "abplive.com",
-      "published": true,
-      "media_id": "18012923571005364",
-      "timestamp": "2026-11-19T08:28:43.241801+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/defence/india-and-japan-push-to-fast-track-unicorn-defence-pacts-expand-maritime-and-tech-ties-after-22-talks-in-tokyo-2026-11-19-141385",
       "title": "India, Japan Fast-Track Defense Pacts, Boost Maritime & Tech Ties After Talks",
       "headline": "India, Japan Fast-Track Defense Pacts in Tokyo",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122690374953987",
       "timestamp": "2026-12-01T13:41:34.290645+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bjp-holds-meeting-with-up-rajya-sabha-mps-in-delhi-to-discuss-preparations-for-2027-assembly-polls-2026-12-01-142304",
+      "title": "BJP Holds Meeting with UP Rajya Sabha MPs in Delhi to Discuss Preparations for 2027 Assembly Polls",
+      "headline": "BJP Holds Meeting with UP Rajya Sabha MPs to Plan 2027 Assembly Polls",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18143743018657006",
+      "timestamp": "2026-12-01T14:07:56.284296+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BJP Holds Meeting with UP Rajya Sabha MPs in Delhi to Discuss Preparations for 2027 Assembly Polls",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/bjp-holds-meeting-with-up-rajya-sabha-mps-in-delhi-to-discuss-preparations-for-2027-assembly-polls-2026-12-01-142304",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Concerns regional political strategy and party preparations for upcoming state-level elections."
-      },
-      "classified_at": "2026-12-01T13:15:01.253252+00:00"
-    },
     {
       "title": "Lok Sabha Votes On Delimitation Bill: What Is The Magic Number That BJP Needs?",
       "domain": "news18.com",
