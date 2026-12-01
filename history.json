@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/skyroots-chandana-eyes-human-spaceflight-after-historic-orbital-leap-cnn-news18-indian-of-the-year-ws-l-10432987.html?comscorekw=jionews",
-      "title": "Skyroot's Chandana Eyes Human Spaceflight After Historic Orbital Leap",
-      "headline": "Skyroot's Chandana Eyes Human Spaceflight After Historic Orbital Leap",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17986716125906205",
-      "timestamp": "2026-11-19T15:26:18.955822+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/influencers-father-neighbour-arrested-for-beating-man-to-death-2026-11-19-141407",
       "title": "Influencer's Father, Neighbour Arrested for Beating Man to Death",
       "headline": "Influencer's Father, Neighbor Arrested for Beating Man to Death",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18084503753711283",
       "timestamp": "2026-12-01T19:59:06.747918+00:00"
+    },
+    {
+      "url": "https://www.news18.com/explainers/vajpayee-then-modi-now-what-brought-dmk-back-to-bjp-led-camp-after-22-years-ws-lr-10448948.html?comscorekw=jionews",
+      "title": "Vajpayee Then, Modi Now: What Brought DMK Back To BJP-Led Camp After 22 Years?",
+      "headline": "DMK's Kanimozhi Insists Issue-Based Support Does Not Mean Rejoining NDA",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18196511842366838",
+      "timestamp": "2026-12-01T22:45:45.386119+00:00"
     }
   ],
   "processed": [
@@ -4692,19 +4692,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Vajpayee Then, Modi Now: What Brought DMK Back To BJP-Led Camp After 22 Years?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/explainers/vajpayee-then-modi-now-what-brought-dmk-back-to-bjp-led-camp-after-22-years-ws-lr-10448948.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This article discusses a political realignment between the DMK and BJP in India. While significant for regional politics, it is classified as NORMAL rather than MAJOR as it does not involve a national election, a war, or a central bank action."
-      },
-      "classified_at": "2026-12-01T22:39:54.227299+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
