@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/nhai-says-vehicle-insurance-renewal-alerts-will-not-lead-to-fines-at-toll-plazas-2026-11-19-141394",
-      "title": "NHAI Says Vehicle Insurance Renewal Alerts Will Not Lead To Fines At Toll Plazas",
-      "headline": "NHAI Clarifies Insurance Renewal Alerts Won't Lead To Fines",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18115795130152478",
-      "timestamp": "2026-11-19T11:21:18.263485+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/relationship-with-china-a-great-one-trump-praises-xi-ahead-of-trilateral-summit-with-putin-2026-11-19-141368",
       "title": "'Relationship with China a Great One': Trump Praises Xi Ahead of Trilateral Summit with Putin",
       "headline": "Trump Praises China Relationship Ahead of Trilateral Summit with Putin",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17960381982081978",
       "timestamp": "2026-12-01T15:52:56.973787+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nvidia-ceo-jensen-huang-to-face-us-lawmakers-with-personal-legal-team-2026-12-01-142319",
+      "title": "Nvidia CEO Jensen Huang to Face US Lawmakers with Personal Legal Team",
+      "headline": "Nvidia CEO Jensen Huang to Face US Lawmakers with Personal Legal Team",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18116982530136758",
+      "timestamp": "2026-12-01T16:18:52.818856+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Nvidia CEO Jensen Huang to Face US Lawmakers with Personal Legal Team",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/nvidia-ceo-jensen-huang-to-face-us-lawmakers-with-personal-legal-team-2026-12-01-142319",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A corporate executive facing lawmakers is a standard business/political interaction."
-      },
-      "classified_at": "2026-12-01T14:59:58.907732+00:00"
-    },
     {
       "title": "'Traitors': Mahua Moitra Accuses TMC MPs Sajda Ahmed, Kirti Azad Of Defying Party Stand",
       "domain": "republicworld.com",
