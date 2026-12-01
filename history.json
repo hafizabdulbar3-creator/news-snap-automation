@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/how-azam-khans-release-can-help-sp-counter-owaisi-in-western-up-ws-blrt-10431656.html?comscorekw=jionews",
-      "title": "How Azam Khan's Release Can Help SP Counter Owaisi In Western UP",
-      "headline": "How Azam Khan's Release Can Help SP Counter Owaisi In Western UP",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18127116415705743",
-      "timestamp": "2026-11-18T21:01:15.290958+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/xi-jinping-rolls-out-grand-welcome-for-donald-trump-during-china-visit-watch-ws-kl-10430760.html?comscorekw=jionews",
       "title": "Xi Jinping Rolls Out Grand Welcome For Donald Trump During China Visit | Watch",
       "headline": "Xi Jinping Rolls Out Grand Welcome For Donald Trump",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113720825572201",
       "timestamp": "2026-12-01T06:07:51.286096+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/tech/i-love-technology-but-i-love-people-more-openai-ceo-sam-altman-calls-for-limits-on-superintelligence-2026-12-01-142279",
+      "title": "'I Love Technology but I Love People More': OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
+      "headline": "OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18140011099642562",
+      "timestamp": "2026-12-01T06:33:15.153086+00:00"
     }
   ],
   "processed": [
@@ -4696,17 +4696,6 @@
         "reason": "This is a commentary/opinion piece regarding political alliances and a specific policy (delimitation). It falls under political analysis rather than a major breaking news event."
       },
       "classified_at": "2026-12-01T06:07:24.744697+00:00"
-    },
-    {
-      "title": "'I Love Technology but I Love People More': OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/tech/i-love-technology-but-i-love-people-more-openai-ceo-sam-altman-calls-for-limits-on-superintelligence-2026-12-01-142279",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "A statement from a leading AI CEO regarding the safety and regulation of superintelligence is a major development in the tech sector with global implications."
-      },
-      "classified_at": "2026-12-01T06:07:24.744699+00:00"
     },
     {
       "title": "NCP-SP Rebellion Deepens: Amar Kale To Oppose Delimitation Bill, More MPs Threaten To Defy Party Line",
