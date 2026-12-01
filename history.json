@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/us-teen-who-planned-mass-shooting-at-hindu-temple-on-day-1-of-navratri-charged-with-terrorism-ws-lrt-10432042.html?comscorekw=jionews",
-      "title": "US Teen Who Planned Mass Shooting At Hindu Temple On Day 1 Of Navratri Charged With Terrorism",
-      "headline": "US Teen Charged With Terrorism Over Planned Hindu Temple Shooting",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18113126804349029",
-      "timestamp": "2026-11-19T06:39:45.455706+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/2-killed-six-injured-after-fortuner-rams-into-three-wheeler-in-delhi-s-kashmere-gate-2026-11-19-141370",
       "title": "2 Killed, Six Injured After Fortuner Rams into Three-Wheeler in Delhi's Kashmere Gate",
       "headline": "2 Killed, Six Injured After Fortuner Rams into Three-Wheeler in Delhi",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18140504974654036",
       "timestamp": "2026-12-01T11:57:07.623368+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/tata-sons-approves-rs-23000-cr-funding-lifeline-for-air-india-amid-mounting-losses-2026-12-01-142303",
+      "title": "Tata Sons Approves Rs 23,000-Crore Funding Lifeline For Air India Amid Mounting Losses",
+      "headline": "Tata Sons Approves Rs 23,000-Crore Lifeline For Air India",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17982157967928000",
+      "timestamp": "2026-12-01T12:23:13.392396+00:00"
     }
   ],
   "processed": [
@@ -4692,7 +4692,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/congress-mp-prashant-padole-stuck-on-delimitation-day-no-provision-to-delay-defer-voting-says-ex-secy-general-ws-cklt-10448442.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A clarification regarding parliamentary rules and procedures concerning a specific legislative process."
+      },
+      "classified_at": "2026-12-01T12:22:46.426283+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
