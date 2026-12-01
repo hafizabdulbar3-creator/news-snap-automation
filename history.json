@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/celebrities/shiv-sena-s-neelam-gorhe-reacts-to-saif-ali-khan-receiving-death-threat-says-government-will-take-action-2026-11-19-141401",
-      "title": "Saif Ali Khan Receives Death Threat; Shiv Sena Vows Action",
-      "headline": "Shiv Sena Vows Action After Saif Ali Khan Receives Death Threat",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18655346251027889",
-      "timestamp": "2026-11-19T12:39:12.412762+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/hollywood/the-hunger-games-sunrise-on-the-reaping-india-release-date-plot-cast-and-where-to-watch-ws-kl-10432704.html?comscorekw=jionews",
       "title": "The Hunger Games: Sunrise On The Reaping India Release Date, Plot, Cast And Where To Watch",
       "headline": "The Hunger Games: Sunrise On The Reaping India Release Date, Plot, Cast And Where",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18204112429391108",
       "timestamp": "2026-12-01T17:11:41.864980+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/petpooja-pos-powers-80-lakh-daily-restaurant-transactions-across-1350-indian-cities-2026-12-01-142313",
+      "title": "Petpooja POS Powers 80 Lakh+ Daily Restaurant Transactions Across 1,350+ Indian Cities",
+      "headline": "Petpooja POS Powers 80 Lakh+ Daily Restaurant Transactions Across 1,350+ Indian Cities",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18115447040130188",
+      "timestamp": "2026-12-01T17:37:30.576949+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Petpooja POS Powers 80 Lakh+ Daily Restaurant Transactions Across 1,350+ Indian Cities",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/petpooja-pos-powers-80-lakh-daily-restaurant-transactions-across-1350-indian-cities-2026-12-01-142313",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A corporate milestone regarding POS transactions is a standard business update."
-      },
-      "classified_at": "2026-12-01T14:59:58.907753+00:00"
-    },
     {
       "title": "Sarma Calls Rahul '100% Mad' After Sule Denies Lok Sabha Threat Claim",
       "domain": "republicworld.com",
