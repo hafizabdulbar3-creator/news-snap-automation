@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/in-a-landmark-judgment-top-un-court-says-myanmar-committed-genocide-against-the-rohingya-2026-11-19-141405",
-      "title": "In a Landmark Judgment, Top UN Court Says Myanmar Committed Genocide Against the Rohingya",
-      "headline": "Top UN Court Rules Myanmar Committed Genocide Against Rohingya",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17909470215606185",
-      "timestamp": "2026-11-19T13:36:44.814157+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/gamer-spends-lakhs-preparing-for-gta-6-pc-breaks-down-a-day-before-launch-sara-paisa-barbaad-ho-gaya-ws-l-10432663.html?comscorekw=jionews",
       "title": "Gamer Spends Lakhs Preparing For GTA 6, PC Breaks Down A Day Before Launch: 'Sara Paisa Barbaad Ho Gaya'",
       "headline": "Gamer Spends Lakhs Preparing For GTA 6, PC Breaks Down A Day Before Launch",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17958687228291881",
       "timestamp": "2026-12-01T18:03:30.664847+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/donald-trump-signals-readiness-to-work-with-potential-israeli-pm-eisenkot-says-both-on-same-wavelength-regarding-iran-2026-12-01-142328",
+      "title": "Trump Ready to Work with Israel's Eisenkot, 'Same Wavelength' on Iran",
+      "headline": "Trump Signals Readiness to Work with Potential Israeli PM Eisenkot",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18103377701557562",
+      "timestamp": "2026-12-01T18:34:38.295837+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Trump Ready to Work with Israel's Eisenkot, 'Same Wavelength' on Iran",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/donald-trump-signals-readiness-to-work-with-potential-israeli-pm-eisenkot-says-both-on-same-wavelength-regarding-iran-2026-12-01-142328",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A diplomatic statement regarding a potential future relationship with a foreign leader, which is a standard political update but lacks the scale of a major geopolitical crisis or summit."
-      },
-      "classified_at": "2026-12-01T18:29:12.007228+00:00"
-    },
     {
       "title": "Oscar-winning Actor Michael Caine Passes Away at 93",
       "domain": "republicworld.com",
