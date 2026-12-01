@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/xi-jinping-rolls-out-grand-welcome-for-donald-trump-during-china-visit-watch-ws-kl-10430760.html?comscorekw=jionews",
-      "title": "Xi Jinping Rolls Out Grand Welcome For Donald Trump During China Visit | Watch",
-      "headline": "Xi Jinping Rolls Out Grand Welcome For Donald Trump",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18400745920163339",
-      "timestamp": "2026-11-19T01:16:08.148868+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/gorkha-hats-black-and-maroon-berets-return-what-changed-in-the-indian-armys-uniform-rules-ws-l-10430672.html?comscorekw=jionews",
       "title": "Gorkha Hats, Black And Maroon Berets Return: What Changed In The Indian Army's Uniform Rules?",
       "headline": "Gorkha Hats, Maroon Berets Return: What Prompted Army's U-Turn?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18140011099642562",
       "timestamp": "2026-12-01T06:33:15.153086+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/ahmedabad/gujarat-drug-crackdown-378-cannabis-plants-worth-rs-2-30-crore-seized-in-dahod-2nd-case-in-mahisagar-ws-l-10447590.html?comscorekw=jionews",
+      "title": "Gujarat Drug Crackdown: 378 Cannabis Plants Worth Rs 2.30 Crore Seized In Dahod, 2nd Case In Mahisagar",
+      "headline": "Gujarat Drug Crackdown: 378 Cannabis Plants Seized in Dahod",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18124340131992653",
+      "timestamp": "2026-12-01T06:59:36.256072+00:00"
     }
   ],
   "processed": [
@@ -4675,17 +4675,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Gujarat Drug Crackdown: 378 Cannabis Plants Worth Rs 2.30 Crore Seized In Dahod, 2nd Case In Mahisagar",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/ahmedabad/gujarat-drug-crackdown-378-cannabis-plants-worth-rs-2-30-crore-seized-in-dahod-2nd-case-in-mahisagar-ws-l-10447590.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A specific local law enforcement operation involving the seizure of cannabis plants. While significant to the local area, it does not rise to the level of a major geopolitical event."
-      },
-      "classified_at": "2026-12-01T06:07:24.744674+00:00"
-    },
     {
       "title": "Arnab On Delimitation: Rahul Gandhi's Arrogance Has Led To Stalin, Supriya Sule & Allies Dumping Him",
       "domain": "republicworld.com",
