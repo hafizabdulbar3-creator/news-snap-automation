@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-hc-clarifies-no-interim-relief-to-restaurants-against-ban-on-mandatory-service-charges-2026-11-19-141391",
-      "title": "Delhi HC Clarifies No Interim Relief To Restaurants Against Ban On Mandatory Service Charges",
-      "headline": "Delhi HC Refuses Interim Relief To Restaurants On Service Charge Ban",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18113160272217045",
-      "timestamp": "2026-11-19T10:44:22.884975+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/nhai-says-vehicle-insurance-renewal-alerts-will-not-lead-to-fines-at-toll-plazas-2026-11-19-141394",
       "title": "NHAI Says Vehicle Insurance Renewal Alerts Will Not Lead To Fines At Toll Plazas",
       "headline": "NHAI Clarifies Insurance Renewal Alerts Won't Lead To Fines",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18098022896169573",
       "timestamp": "2026-12-01T15:27:07.235744+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/tamil-nadu-won-mk-stalin-celebrates-dmk-s-support-for-delimitation-bill-after-lok-sabha-passage-2026-12-01-142320",
+      "title": "'Tamil Nadu Won': MK Stalin Celebrates DMK's Support For Delimitation Bill After Lok Sabha Passage",
+      "headline": "MK Stalin Declares 'Tamil Nadu Has Won' After Delimitation Bill Passage",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17960381982081978",
+      "timestamp": "2026-12-01T15:52:56.973787+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Tamil Nadu Won': MK Stalin Celebrates DMK's Support For Delimitation Bill After Lok Sabha Passage",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/tamil-nadu-won-mk-stalin-celebrates-dmk-s-support-for-delimitation-bill-after-lok-sabha-passage-2026-12-01-142320",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political celebration regarding a specific bill passage in a state legislature."
-      },
-      "classified_at": "2026-12-01T14:59:58.907726+00:00"
-    },
     {
       "title": "Nvidia CEO Jensen Huang to Face US Lawmakers with Personal Legal Team",
       "domain": "republicworld.com",
