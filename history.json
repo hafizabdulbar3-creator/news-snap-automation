@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/congress-eyes-up-seat-sharing-deal-by-december-15-rahul-gandhi-to-kick-off-campaign-from-saharanpur-ws-l-10433576.html?comscorekw=jionews",
-      "title": "Congress Eyes UP Seat-Sharing Deal By December 15; Rahul Gandhi To Kick Off Campaign From Saharanpur",
-      "headline": "Congress Eyes UP Seat-Sharing Deal By Dec 15",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18094191878227488",
-      "timestamp": "2026-11-20T07:09:35.480143+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/cbi-coordinates-return-of-wanted-fugitive-mohd-mazin-from-uae-to-india-2026-11-20-141445",
       "title": "CBI Coordinates Return of Wanted Fugitive Mohd Mazin From UAE to India",
       "headline": "CBI Coordinates Return of Fugitive Mohd Mazin From UAE to India",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17897477079437509",
       "timestamp": "2026-12-02T10:23:56.015517+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/celebrities/raza-murad-condemns-cintaa-office-ruckus-over-deepak-qazir-row-calls-it-very-shameful-2026-12-02-142365",
+      "title": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row, Calls It 'Very Shameful'",
+      "headline": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17952138366067811",
+      "timestamp": "2026-12-02T11:36:52.009715+00:00"
     }
   ],
   "processed": [
@@ -4738,17 +4738,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row, Calls It 'Very Shameful'",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/celebrities/raza-murad-condemns-cintaa-office-ruckus-over-deepak-qazir-row-calls-it-very-shameful-2026-12-02-142365",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T11:27:33.359220+00:00"
-    },
     {
       "title": "The Dirty Picture 2: The Movie Celebrates Zeenat Aman, Who Redefined The Leading Lady",
       "domain": "republicworld.com",
