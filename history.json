@@ -4726,20 +4726,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/india/10-killed-as-tanker-overturns-onto-auto-rickshaw-in-jharkhand-s-gumla-2026-12-02-142373",
+      "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T14:35:35.882307+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/10-killed-as-tanker-overturns-onto-auto-rickshaw-in-jharkhand-s-gumla-2026-12-02-142373",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A major traffic accident resulting in fatalities, which is a significant local news event."
-      },
-      "classified_at": "2026-12-02T13:04:55.526142+00:00"
-    },
     {
       "title": "West Bengal LoP Row: State Assembly Speaker Calls Both TMC Factions for Meeting on December 3",
       "domain": "republicworld.com",
