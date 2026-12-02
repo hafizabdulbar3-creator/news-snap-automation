@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/christchurch-weather-forecast-day-5-will-rain-spoil-indias-wtc-final-dream-ws-l-10446614.html?comscorekw=jionews",
-      "title": "Christchurch Weather Forecast Day 5: Will Rain Spoil India's WTC Final Dream?",
-      "domain": "news18.com",
-      "timestamp": "2026-11-30T12:53:25.327094+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Christchurch Weather Forecast Day 5: Will Rain Spoil India's WTC Final Dream?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/o-stree-kal-aana-anurag-thakur-mocks-rahul-gandhi-failed-attempt-from-tamil-nadu-to-maharashtra-2026-11-30-142214",
-      "title": "'O Stree, Kal Aana': Anurag Thakur Mocks Rahul Gandhi Failed Attempt From Tamil Nadu to Maharashtra",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-30T12:58:47.392405+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/trump-denies-netanyahu-green-light-for-iran-strikes-says-israel-must-form-stable-government-first-2026-11-30-142224",
       "title": "Trump Denies Netanyahu Green Light For Iran Strikes, Says Israel Must Form Stable Government First",
       "domain": "republicworld.com",
@@ -4735,9 +4717,85 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.news18.com/world/cant-abandon-afghan-taliban-regime-russia-tells-pakistan-exclusive-ws-klrt-10449896.html?comscorekw=jionews",
+      "title": "Can't Abandon Afghan Taliban Regime, Russia Tells Pakistan | Exclusive",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T13:05:05.263254+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Tamil Nadu Knows Who the Real Traitors are': DMK MP Kanimozhi Hits Back at Congress",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/tamil-nadu-knows-who-the-real-traitors-are-dmk-mp-kanimozhi-hits-back-at-congress-2026-12-02-142372",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political rhetoric and a response from an MP regarding a domestic political dispute."
+      },
+      "classified_at": "2026-12-02T13:04:55.526114+00:00"
+    },
+    {
+      "title": "Tripura Civic Body Polls: BJP Sweeps All 16 Urban Local Bodies, Batters CPI(M), Congress",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/tripura-civic-body-polls-bjp-sweeps-all-16-urban-local-bodies-batters-cpim-congress-ws-lr-10450022.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional election result in India, which is significant locally but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-02T13:04:55.526134+00:00"
+    },
+    {
+      "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/lifestyle/health-and-fitness/kuwait-announces-new-hajj-2027-health-rules-who-may-not-be-allowed-to-travel-ws-l-10450027.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A policy announcement regarding travel regulations for a major religious event."
+      },
+      "classified_at": "2026-12-02T13:04:55.526138+00:00"
+    },
+    {
+      "title": "Samajwadi Party to Seek Speaker Report and Expel MPs Who Skipped Voting",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/samajwadi-party-says-it-will-seek-lok-sabha-speaker-s-report-expel-two-mps-who-skipped-voting-on-delimitation-bill-2026-12-02-142374",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Internal political maneuvering within a political party regarding parliamentary procedure."
+      },
+      "classified_at": "2026-12-02T13:04:55.526140+00:00"
+    },
+    {
+      "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/10-killed-as-tanker-overturns-onto-auto-rickshaw-in-jharkhand-s-gumla-2026-12-02-142373",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A major traffic accident resulting in fatalities, which is a significant local news event."
+      },
+      "classified_at": "2026-12-02T13:04:55.526142+00:00"
+    },
+    {
+      "title": "West Bengal LoP Row: State Assembly Speaker Calls Both TMC Factions for Meeting on December 3",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/west-bengal-lop-row-state-assembly-speaker-calls-both-tmc-factions-for-meeting-on-december-3-2026-12-02-142371",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political dispute within a state assembly involving leadership factions."
+      },
+      "classified_at": "2026-12-02T13:04:55.526144+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": true,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
