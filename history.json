@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/we-ll-see-what-happens-after-january-1-trump-delays-decision-on-fresh-iran-strikes-until-2027-2026-11-20-141417",
-      "title": "Trump Defers Decision on Fresh Iran Strikes Until 2027, Says 'We'll See What Happens After January 1'",
-      "headline": "Trump Defers Decision on Fresh Iran Strikes Until 2027",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18099922946561278",
-      "timestamp": "2026-11-20T06:17:07.517736+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/we-will-settle-the-war-once-and-for-all-iran-tells-us-to-accept-its-terms-or-face-battlefield-decision-2026-11-20-141443",
       "title": "'We Will Settle the War Once and for All': Iran Tells US to Accept Its Terms or Face Battlefield Decision",
       "headline": "Iran Warns US to Accept Terms or Face Battlefield Decision",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17962962048338048",
       "timestamp": "2026-12-02T09:26:21.210705+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/pune/maharashtra-water-crisis-nanded-to-get-supply-once-in-3-days-state-imposes-new-restrictions-ws-l-10449518.html?comscorekw=jionews",
+      "title": "Maharashtra Water Crisis: Nanded To Get Supply Once In 3 Days, State Imposes New Restrictions",
+      "headline": "Maharashtra Water Crisis: Nanded Gets Water Once In 3 Days",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18029420045867037",
+      "timestamp": "2026-12-02T09:53:26.463913+00:00"
     }
   ],
   "processed": [
@@ -4694,17 +4694,6 @@
         "reason": "A legislative development regarding a women's reservation bill, which is a significant domestic policy issue."
       },
       "classified_at": "2026-12-02T08:18:05.335923+00:00"
-    },
-    {
-      "title": "Maharashtra Water Crisis: Nanded To Get Supply Once In 3 Days, State Imposes New Restrictions",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/pune/maharashtra-water-crisis-nanded-to-get-supply-once-in-3-days-state-imposes-new-restrictions-ws-l-10449518.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A regional water crisis in India, which is a significant local issue but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-02T08:18:05.335927+00:00"
     },
     {
       "title": "Farm Fires 26.3% Higher Than Last Year Despite Steep Decline Since 2021",
