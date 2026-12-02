@@ -4807,6 +4807,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/india/nia-arrests-two-accused-from-kerala-in-bangladeshi-nationals-human-trafficking-case-2026-12-02-142393",
+      "title": "NIA Arrests Two Accused from Kerala in Bangladeshi Nationals' Human Trafficking Case",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T17:13:07.564639+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [],
