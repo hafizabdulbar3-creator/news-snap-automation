@@ -4663,6 +4663,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-house-approves-bill-to-force-disclosure-of-more-epstein-files-2026-12-02-142348",
+      "title": "US House Approves Bill to Force Disclosure of More Epstein Files",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T08:46:30.829298+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
   "classified_pool": [
@@ -4731,17 +4740,6 @@
         "reason": "Domestic political commentary regarding opposition bloc tensions and delimitation."
       },
       "classified_at": "2026-12-02T08:18:05.335931+00:00"
-    },
-    {
-      "title": "US House Approves Bill to Force Disclosure of More Epstein Files",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/us-house-approves-bill-to-force-disclosure-of-more-epstein-files-2026-12-02-142348",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A legislative action by the US House regarding the disclosure of files related to Jeffrey Epstein, a significant geopolitical and legal matter."
-      },
-      "classified_at": "2026-12-02T08:18:05.335933+00:00"
     },
     {
       "title": "Shehbaz Sharif In Moscow: Three Reasons India Would Be Watching Pakistan's Russia Outreach",
