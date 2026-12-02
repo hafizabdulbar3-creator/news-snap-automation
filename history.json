@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/business/markets/sensex-today-sensex-rallies-700-points-nifty-above-25800-realty-banking-stocks-lead-10446105.html?comscorekw=jionews",
-      "title": "Markets Today: Sensex Rallies 700 Points, Nifty Above 25,800; Realty, Banking Stocks Lead",
-      "domain": "news18.com",
-      "timestamp": "2026-11-30T05:56:46.867202+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.news18.com/india/you-too-are-an-opportunist-dayanidhi-maran-rebukes-rahul-gandhi-at-mk-stalin-meet-ws-klrt-10446313.html?comscorekw=jionews",
       "title": "'Rahul Gandhi, You Are Also An Opportunist': Why Dayanidhi Maran Rebuked Congress Leader At Stalin Meet",
       "domain": "news18.com",
@@ -4654,6 +4645,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/jensen-huang-revealed-trump-admin-solicited-donation-from-nvidia-later-okayed-chip-sale-to-china-2026-12-02-142334",
+      "title": "Jensen Huang Revealed 'Trump Admin Solicited Donation from Nvidia, Later Okayed Chip Sale to China'",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T06:23:55.625706+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
@@ -4667,17 +4667,6 @@
         "reason": "Obituary of a prominent business figure; significant but falls under public interest rather than geopolitical crisis."
       },
       "classified_at": "2026-12-02T05:31:21.607804+00:00"
-    },
-    {
-      "title": "Jensen Huang Revealed 'Trump Admin Solicited Donation from Nvidia, Later Okayed Chip Sale to China'",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/jensen-huang-revealed-trump-admin-solicited-donation-from-nvidia-later-okayed-chip-sale-to-china-2026-12-02-142334",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "Involves a major tech CEO, allegations of political solicitation of donations, and national security implications regarding chip sales."
-      },
-      "classified_at": "2026-12-02T05:31:21.607828+00:00"
     },
     {
       "title": "Nvidia's Jensen Huang Wraps Marathon 12-Hour Interview, but Leaves Lawmakers Frustrated",
