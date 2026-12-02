@@ -4672,20 +4672,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.news18.com/india/angry-rahul-gandhi-supriya-sule-on-phone-reporters-account-of-what-happened-behind-the-scenes-before-delimitation-vote-ws-lrt-10449496.html?comscorekw=jionews",
+      "title": "Inside Parliament Drama: Rahul Gandhi's Anger And Supriya Sule On Phone Before Vote",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T08:52:35.030833+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Inside Parliament Drama: Rahul Gandhi's Anger And Supriya Sule On Phone Before Vote",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/angry-rahul-gandhi-supriya-sule-on-phone-reporters-account-of-what-happened-behind-the-scenes-before-delimitation-vote-ws-lrt-10449496.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political drama involving opposition leaders, which is of national interest but falls under standard political coverage."
-      },
-      "classified_at": "2026-12-02T08:18:05.335900+00:00"
-    },
     {
       "title": "Rajya Sabha MP Sudha Murty Hails Women's Reservation Bill as Historic Decision, Congratulates PM Modi",
       "domain": "republicworld.com",
