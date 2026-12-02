@@ -4771,20 +4771,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/who-s-prof-k-vijayraghavan-the-scientist-appointed-first-indian-foreign-secretary-of-the-royal-society-2026-12-02-142380",
+      "title": "Who's Prof K VijayRaghavan, the scientist appointed first Indian Foreign Secretary of the Royal Society?",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T15:01:47.517895+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Who's Prof K VijayRaghavan, the scientist appointed first Indian Foreign Secretary of the Royal Society?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/who-s-prof-k-vijayraghavan-the-scientist-appointed-first-indian-foreign-secretary-of-the-royal-society-2026-12-02-142380",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T14:46:03.590343+00:00"
-    },
     {
       "title": "PM Modi: Delimitation Bill's April Failure Was My First Loss In 12 Years | Top Quotes",
       "domain": "news18.com",
