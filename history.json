@@ -4744,9 +4744,63 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/india/dmk-s-mk-stalin-warns-congress-of-repercussions-after-delhi-protest-at-kanimozhis-residence-over-delimitation-bill-vote-2026-12-02-142379",
+      "title": "MK Stalin Warns Congress of Severe Repercussions Following Protest",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T14:47:55.648749+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "CJP Activist Abhijeet Dipke Ordered To Furnish Fresh Surety By Court",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/cjp-activist-abhijeet-dipke-appears-before-sem-court-directed-to-furnish-fresh-surety-after-previous-surety-fails-to-turn-up-2026-12-02-142384",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T14:46:03.590335+00:00"
+    },
+    {
+      "title": "Zakir Naik Foundation Received Over Rs 100 Crore In Donations",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/zakir-naik-s-islamic-research-foundation-received-over-rs-100-crore-from-2003-2016-in-response-to-appeal-in-his-speeches-2026-12-02-142382",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T14:46:03.590340+00:00"
+    },
+    {
+      "title": "Who's Prof K VijayRaghavan, the scientist appointed first Indian Foreign Secretary of the Royal Society?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/who-s-prof-k-vijayraghavan-the-scientist-appointed-first-indian-foreign-secretary-of-the-royal-society-2026-12-02-142380",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T14:46:03.590343+00:00"
+    },
+    {
+      "title": "PM Modi: Delimitation Bill's April Failure Was My First Loss In 12 Years | Top Quotes",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/pm-modi-delimitation-bills-april-failure-was-my-first-loss-in-12-years-top-quotes-ws-kl-10450146.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T14:46:03.590346+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": true,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
