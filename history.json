@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/52-lakh-marriages-in-25-days-indias-wedding-economy-set-for-rs-7-5-lakh-crore-windfall-ws-l-10433517.html?comscorekw=jionews",
-      "title": "52 Lakh Marriages In 25 Days: India's Wedding Economy Set For Rs 7.5 Lakh Crore Windfall",
-      "headline": "India's Wedding Economy Set For Rs 7.5 Lakh Crore Windfall",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18150967039569835",
-      "timestamp": "2026-11-20T05:25:06.807205+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/countries-increasingly-seek-free-trade-agreements-with-india-as-piyush-goyal-highlights-expanding-global-ties-2026-11-20-141442",
       "title": "India's Global Trade Boom: Nations Seek FTAs, Expanding Market Access",
       "headline": "Nations Seek FTAs With India Amid Global Trade Boom",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18205530109377544",
       "timestamp": "2026-12-02T08:18:29.390812+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/amazon-layoffs-company-cuts-white-collar-jobs-across-multiple-divisions-after-16000-layoffs-earlier-this-year-ws-l-10449526.html?comscorekw=jionews",
+      "title": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Workforce Reductions",
+      "headline": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Layoffs",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18033713096857891",
+      "timestamp": "2026-12-02T09:00:19.488932+00:00"
     }
   ],
   "processed": [
@@ -4694,17 +4694,6 @@
         "reason": "A legislative development regarding a women's reservation bill, which is a significant domestic policy issue."
       },
       "classified_at": "2026-12-02T08:18:05.335923+00:00"
-    },
-    {
-      "title": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Workforce Reductions",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/amazon-layoffs-company-cuts-white-collar-jobs-across-multiple-divisions-after-16000-layoffs-earlier-this-year-ws-l-10449526.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Corporate news regarding workforce reductions at a major company, which is relevant to economic trends."
-      },
-      "classified_at": "2026-12-02T08:18:05.335925+00:00"
     },
     {
       "title": "Maharashtra Water Crisis: Nanded To Get Supply Once In 3 Days, State Imposes New Restrictions",
