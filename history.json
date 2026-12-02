@@ -4690,20 +4690,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.news18.com/india/sharad-pawars-power-politics-a-legacy-of-ideology-or-a-search-for-relevance-ws-l-10449815.html?comscorekw=jionews",
+      "title": "Sharad Pawar's Power Politics: A Legacy Of Ideology Or A Search For Relevance?",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T11:11:54.299952+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sharad Pawar's Power Politics: A Legacy Of Ideology Or A Search For Relevance?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/sharad-pawars-power-politics-a-legacy-of-ideology-or-a-search-for-relevance-ws-l-10449815.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T11:02:17.921300+00:00"
-    },
     {
       "title": "Ekta Kapoor Announces The Dirty Picture 2, Inspired By Zeenat Aman's Life: 'The Original Baddie Is Back'",
       "domain": "news18.com",
