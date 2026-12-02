@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/countries-increasingly-seek-free-trade-agreements-with-india-as-piyush-goyal-highlights-expanding-global-ties-2026-11-20-141442",
-      "title": "India's Global Trade Boom: Nations Seek FTAs, Expanding Market Access",
-      "headline": "Nations Seek FTAs With India Amid Global Trade Boom",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18642269326033261",
-      "timestamp": "2026-11-20T05:51:05.094867+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/we-ll-see-what-happens-after-january-1-trump-delays-decision-on-fresh-iran-strikes-until-2027-2026-11-20-141417",
       "title": "Trump Defers Decision on Fresh Iran Strikes Until 2027, Says 'We'll See What Happens After January 1'",
       "headline": "Trump Defers Decision on Fresh Iran Strikes Until 2027",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18033713096857891",
       "timestamp": "2026-12-02T09:00:19.488932+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/part-of-india-bloc-from-my-side-let-s-see-what-happens-in-future-supriya-sule-defends-delimitation-support-2026-12-02-142350",
+      "title": "Supriya Sule Defends Delimitation Support Amid INDIA Bloc Tension",
+      "headline": "Supriya Sule Defends Delimitation Support Amid INDIA Bloc Tension",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17962962048338048",
+      "timestamp": "2026-12-02T09:26:21.210705+00:00"
     }
   ],
   "processed": [
@@ -4716,17 +4716,6 @@
         "reason": "A report on agricultural pollution levels, which is a matter of public interest and environmental policy."
       },
       "classified_at": "2026-12-02T08:18:05.335929+00:00"
-    },
-    {
-      "title": "Supriya Sule Defends Delimitation Support Amid INDIA Bloc Tension",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/part-of-india-bloc-from-my-side-let-s-see-what-happens-in-future-supriya-sule-defends-delimitation-support-2026-12-02-142350",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political commentary regarding opposition bloc tensions and delimitation."
-      },
-      "classified_at": "2026-12-02T08:18:05.335931+00:00"
     },
     {
       "title": "Shehbaz Sharif In Moscow: Three Reasons India Would Be Watching Pakistan's Russia Outreach",
