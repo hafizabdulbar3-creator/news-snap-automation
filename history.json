@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/bullet-train-to-link-delhi-lucknow-and-guwahati-check-proposed-route-and-travel-times-ws-l-10433719.html?comscorekw=jionews",
-      "title": "Bullet Train To Link Delhi, Lucknow And Guwahati: Check Proposed Route And Travel Times",
-      "headline": "Bullet Train To Link Delhi, Lucknow And Guwahati",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18118433147528516",
-      "timestamp": "2026-11-20T08:53:51.238683+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/one-representation-one-order-how-dr-arvinder-singh-s-advocacy-led-to-rajasthan-s-accessible-police-station-directive-and-what-other-states-can-learn-2026-11-20-141462",
       "title": "Advocacy Drives Accessible Police Stations in Rajasthan: A National Model",
       "headline": "Rajasthan's Accessible Police Stations: A National Model",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18158670796530749",
       "timestamp": "2026-12-02T13:10:30.258968+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/tamil-nadu-knows-who-the-real-traitors-are-dmk-mp-kanimozhi-hits-back-at-congress-2026-12-02-142372",
+      "title": "'Tamil Nadu Knows Who the Real Traitors are': DMK MP Kanimozhi Hits Back at Congress",
+      "headline": "DMK MP Kanimozhi Hits Back at Congress Over 'Traitors' Label",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17968779171217878",
+      "timestamp": "2026-12-02T13:36:44.848569+00:00"
     }
   ],
   "processed": [
@@ -4729,17 +4729,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Tamil Nadu Knows Who the Real Traitors are': DMK MP Kanimozhi Hits Back at Congress",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/tamil-nadu-knows-who-the-real-traitors-are-dmk-mp-kanimozhi-hits-back-at-congress-2026-12-02-142372",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political rhetoric and a response from an MP regarding a domestic political dispute."
-      },
-      "classified_at": "2026-12-02T13:04:55.526114+00:00"
-    },
     {
       "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
       "domain": "news18.com",
