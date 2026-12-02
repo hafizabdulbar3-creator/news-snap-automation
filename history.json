@@ -4672,23 +4672,77 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.republicworld.com/india/supreme-court-panel-rejects-100-metre-rule-to-define-aravalli-hills-calls-for-stricter-mining-curbs-across-6-states-2026-12-02-142361",
+      "title": "Supreme Court Panel Rejects Aravalli Rule and Seeks Stricter Mining Curbs",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T11:04:10.730615+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Anupam Kher Pays Tribute To Sir Michael Caine, Warren Buffett: 'The World Feels A Little Poorer Today'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/anupam-kher-pays-tribute-to-sir-michael-caine-warren-buffett-the-world-feels-a-little-poorer-today-ws-l-10449752.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:02:17.921292+00:00"
+    },
+    {
+      "title": "Sharad Pawar's Power Politics: A Legacy Of Ideology Or A Search For Relevance?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/sharad-pawars-power-politics-a-legacy-of-ideology-or-a-search-for-relevance-ws-l-10449815.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:02:17.921300+00:00"
+    },
+    {
+      "title": "Ekta Kapoor Announces The Dirty Picture 2, Inspired By Zeenat Aman's Life: 'The Original Baddie Is Back'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/ekta-kapoor-announces-the-dirty-picture-2-inspired-by-zeenat-amans-life-the-original-baddie-is-back-ws-kl-10449843.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:02:17.921304+00:00"
+    },
+    {
+      "title": "Kangana Ranaut To Bring Back Tanu Weds Manu-Era Magic In Next Film? Rahul Shetty Gives Update | Exclusive",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/kangana-ranaut-to-bring-back-tanu-weds-manu-era-magic-in-queen-sequel-rahul-shetty-gives-update-exclusive-ws-l-10449355.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:02:17.921306+00:00"
+    }
+  ],
   "quota_cooldown": {
-    "active": false,
-    "resets_at": "2026-11-22T08:00:00.038622+00:00",
-    "reason": "Gemini API quota exhausted. Retry required in 13134s (3h 38m 54s).",
+    "active": true,
+    "resets_at": "2026-12-03T08:00:00.010971+00:00",
+    "reason": "Gemini API quota exhausted. Retry required in 75462s (20h 57m 42s).",
     "provider": "gemini",
-    "updated_at": "2026-11-22T04:21:05.670202+00:00"
+    "updated_at": "2026-12-02T11:02:17.917884+00:00"
   },
   "quota_cooldowns": {
     "gemini": {
-      "active": false,
-      "resets_at": "2026-11-22T08:00:00.038622+00:00",
-      "reason": "Gemini API quota exhausted. Retry required in 13134s (3h 38m 54s).",
+      "active": true,
+      "resets_at": "2026-12-03T08:00:00.010971+00:00",
+      "reason": "Gemini API quota exhausted. Retry required in 75462s (20h 57m 42s).",
       "provider": "gemini",
-      "updated_at": "2026-11-22T04:21:05.670202+00:00"
+      "updated_at": "2026-12-02T11:02:17.917884+00:00"
     }
   },
   "token_metadata": {
