@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/we-will-settle-the-war-once-and-for-all-iran-tells-us-to-accept-its-terms-or-face-battlefield-decision-2026-11-20-141443",
-      "title": "'We Will Settle the War Once and for All': Iran Tells US to Accept Its Terms or Face Battlefield Decision",
-      "headline": "Iran Warns US to Accept Terms or Face Battlefield Decision",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18386677594232964",
-      "timestamp": "2026-11-20T06:43:54.000454+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/congress-eyes-up-seat-sharing-deal-by-december-15-rahul-gandhi-to-kick-off-campaign-from-saharanpur-ws-l-10433576.html?comscorekw=jionews",
       "title": "Congress Eyes UP Seat-Sharing Deal By December 15; Rahul Gandhi To Kick Off Campaign From Saharanpur",
       "headline": "Congress Eyes UP Seat-Sharing Deal By Dec 15",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18029420045867037",
       "timestamp": "2026-12-02T09:53:26.463913+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/rajya-sabha-mp-sudha-murty-hails-womens-reservation-bill-as-historic-decision-congratulates-pm-modi-2026-12-02-142351",
+      "title": "Rajya Sabha MP Sudha Murty Hails Women's Reservation Bill as Historic Decision, Congratulates PM Modi",
+      "headline": "Sudha Murty Hails Women's Reservation Bill as Historic Decision",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17897477079437509",
+      "timestamp": "2026-12-02T10:23:56.015517+00:00"
     }
   ],
   "processed": [
@@ -4684,17 +4684,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Rajya Sabha MP Sudha Murty Hails Women's Reservation Bill as Historic Decision, Congratulates PM Modi",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/rajya-sabha-mp-sudha-murty-hails-womens-reservation-bill-as-historic-decision-congratulates-pm-modi-2026-12-02-142351",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A legislative development regarding a women's reservation bill, which is a significant domestic policy issue."
-      },
-      "classified_at": "2026-12-02T08:18:05.335923+00:00"
-    },
     {
       "title": "Farm Fires 26.3% Higher Than Last Year Despite Steep Decline Since 2021",
       "domain": "news18.com",
