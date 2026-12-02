@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/one-representation-one-order-how-dr-arvinder-singh-s-advocacy-led-to-rajasthan-s-accessible-police-station-directive-and-what-other-states-can-learn-2026-11-20-141462",
-      "title": "Advocacy Drives Accessible Police Stations in Rajasthan: A National Model",
-      "headline": "Rajasthan's Accessible Police Stations: A National Model",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18117033053025381",
-      "timestamp": "2026-11-20T09:20:26.343031+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/meta-blocking-promotional-videos-of-world-hindu-congress-say-organisers-seek-fadnavis-help-ws-l-10433981.html?comscorekw=jionews",
       "title": "Meta Blocking Promotional Videos Of World Hindu Congress, Say Organisers; Seek Fadnavis' Help",
       "headline": "Meta Blocks World Hindu Congress Promo Videos, Organisers Claim",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17968779171217878",
       "timestamp": "2026-12-02T13:36:44.848569+00:00"
+    },
+    {
+      "url": "https://www.news18.com/lifestyle/health-and-fitness/kuwait-announces-new-hajj-2027-health-rules-who-may-not-be-allowed-to-travel-ws-l-10450027.html?comscorekw=jionews",
+      "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
+      "headline": "Kuwait Announces New Hajj 2027 Health Rules",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17959339977336664",
+      "timestamp": "2026-12-02T14:03:05.349986+00:00"
     }
   ],
   "processed": [
@@ -4729,17 +4729,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/lifestyle/health-and-fitness/kuwait-announces-new-hajj-2027-health-rules-who-may-not-be-allowed-to-travel-ws-l-10450027.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A policy announcement regarding travel regulations for a major religious event."
-      },
-      "classified_at": "2026-12-02T13:04:55.526138+00:00"
-    },
     {
       "title": "Samajwadi Party to Seek Speaker Report and Expel MPs Who Skipped Voting",
       "domain": "republicworld.com",
