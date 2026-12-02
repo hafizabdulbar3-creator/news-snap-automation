@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/business/tata-sons-board-clears-ipo-roadmap-despite-noel-tata-s-opposition-chandrasekaran-uses-casting-vote-2026-11-30-142234",
-      "title": "Tata Sons Board Clears IPO Roadmap Despite Noel Tata's Opposition, Chandrasekaran Uses Casting Vote",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-30T15:45:41.296659+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cricket/india-vs-new-zealand-live-cricket-score-2nd-test-day-5-ind-vs-nz-latest-scorecard-christchurch-match-updates-liveblog-ws-l-10447326.html?comscorekw=jionews",
       "title": "India Vs New Zealand Live Score, 2nd Test Day 5: IND Need 303 To Win Match & Series",
       "domain": "news18.com",
@@ -4780,6 +4771,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/bhuvan-bam-issues-apology-over-parul-university-show-controversy-i-assure-you-this-will-not-happen-again-ws-l-10450293.html?comscorekw=jionews",
+      "title": "Bhuvan Bam Apologizes Over University Performance Controversy",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T15:57:35.989801+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected verified quotation: not confidently English"
     }
   ],
   "classified_pool": [],
