@@ -4762,20 +4762,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/india/zakir-naik-s-islamic-research-foundation-received-over-rs-100-crore-from-2003-2016-in-response-to-appeal-in-his-speeches-2026-12-02-142382",
+      "title": "Zakir Naik Foundation Received Over Rs 100 Crore In Donations",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T14:56:34.166589+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Zakir Naik Foundation Received Over Rs 100 Crore In Donations",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/zakir-naik-s-islamic-research-foundation-received-over-rs-100-crore-from-2003-2016-in-response-to-appeal-in-his-speeches-2026-12-02-142382",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T14:46:03.590340+00:00"
-    },
     {
       "title": "Who's Prof K VijayRaghavan, the scientist appointed first Indian Foreign Secretary of the Royal Society?",
       "domain": "republicworld.com",
