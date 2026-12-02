@@ -4717,9 +4717,74 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.timesnownews.com/india/full-list-of-lok-sabha-mps-who-cross-voted-in-favour-of-the-delimitation-bill-misa-bharti-rjd-pappu-yadav-article-156600227",
+      "title": "Misa Bharti voted for Delimitation bill, Parliament records show, a day after her denial: Reports",
+      "domain": "timesnownews.com",
+      "timestamp": "2026-12-02T11:29:25.218049+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row, Calls It 'Very Shameful'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/celebrities/raza-murad-condemns-cintaa-office-ruckus-over-deepak-qazir-row-calls-it-very-shameful-2026-12-02-142365",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:27:33.359220+00:00"
+    },
+    {
+      "title": "The Dirty Picture 2: The Movie Celebrates Zeenat Aman, Who Redefined The Leading Lady",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/bollywood/the-dirty-picture-2-the-movie-celebrates-zeenat-aman-who-redefined-the-leading-lady-2026-12-02-142364",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:27:33.359224+00:00"
+    },
+    {
+      "title": "Rajya Sabha Takes Up Delimitation Bill As Intense Political Debates Heat Up",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/special-parliament-session-live-rajya-sabha-takes-up-delimitation-bill-today-will-centre-secure-another-big-win-live-news-2026-12-02-142339",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:27:33.359227+00:00"
+    },
+    {
+      "title": "Kanimozhi Targeted With Traitor Graffiti Following Controversial Lok Sabha Vote",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gaddar-posters-traitor-graffiti-kanimozhi-targeted-after-dmk-s-lok-sabha-vote-amid-delimitation-bill-row-2026-12-02-142363",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:27:33.359230+00:00"
+    },
+    {
+      "title": "India's Life Expectancy Rises To 72.5 Years, Up 3.2 Years In A Decade: What UNDP Report Reveals",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/lifestyle/health-and-fitness/indias-life-expectancy-rises-to-72-5-years-up-3-2-years-in-a-decade-what-undp-report-reveals-ws-l-10449821.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Classified by local heuristic: standard national or international news report."
+      },
+      "classified_at": "2026-12-02T11:27:33.359233+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": true,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
