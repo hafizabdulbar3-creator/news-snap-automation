@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/anti-india-pak-minister-in-delhi-for-sco-opposition-questions-centre-over-his-threat-to-cut-off-hands-over-iwt-ws-klr-10433783.html?comscorekw=jionews",
-      "title": "Pak Minister's Delhi SCO Visit Sparks Row Over 'Cut Off Hands' Threat",
-      "headline": "Pak Minister's Delhi Visit Sparks Row Over 'Cut Off Hands' Threat",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17970709785199508",
-      "timestamp": "2026-11-20T08:27:54.313364+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/bullet-train-to-link-delhi-lucknow-and-guwahati-check-proposed-route-and-travel-times-ws-l-10433719.html?comscorekw=jionews",
       "title": "Bullet Train To Link Delhi, Lucknow And Guwahati: Check Proposed Route And Travel Times",
       "headline": "Bullet Train To Link Delhi, Lucknow And Guwahati",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123838949098461",
       "timestamp": "2026-12-02T12:35:44.715073+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/tripura-civic-body-polls-bjp-sweeps-all-16-urban-local-bodies-batters-cpim-congress-ws-lr-10450022.html?comscorekw=jionews",
+      "title": "Tripura Civic Body Polls: BJP Sweeps All 16 Urban Local Bodies, Batters CPI(M), Congress",
+      "headline": "BJP Sweeps All 16 Urban Local Bodies in Tripura",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18158670796530749",
+      "timestamp": "2026-12-02T13:10:30.258968+00:00"
     }
   ],
   "processed": [
@@ -4739,17 +4739,6 @@
         "reason": "Political rhetoric and a response from an MP regarding a domestic political dispute."
       },
       "classified_at": "2026-12-02T13:04:55.526114+00:00"
-    },
-    {
-      "title": "Tripura Civic Body Polls: BJP Sweeps All 16 Urban Local Bodies, Batters CPI(M), Congress",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/tripura-civic-body-polls-bjp-sweeps-all-16-urban-local-bodies-batters-cpim-congress-ws-lr-10450022.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional election result in India, which is significant locally but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-02T13:04:55.526134+00:00"
     },
     {
       "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
