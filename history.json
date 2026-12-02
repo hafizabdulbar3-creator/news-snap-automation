@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/viral/indian-man-in-ireland-shares-5-reasons-why-he-wants-to-move-back-salaries-arent-lucrative-40-taxes-ws-l-10446512.html?comscorekw=jionews",
-      "title": "Indian Man In Ireland Shares 5 Reasons Why He Wants To Move Back: 'Salaries Aren't Lucrative, 40% Taxes'",
-      "domain": "news18.com",
-      "timestamp": "2026-11-30T11:56:14.145448+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cricket/christchurch-weather-forecast-day-5-will-rain-spoil-indias-wtc-final-dream-ws-l-10446614.html?comscorekw=jionews",
       "title": "Christchurch Weather Forecast Day 5: Will Rain Spoil India's WTC Final Dream?",
       "domain": "news18.com",
@@ -4735,20 +4726,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/india/special-parliament-session-live-rajya-sabha-takes-up-delimitation-bill-today-will-centre-secure-another-big-win-live-news-2026-12-02-142339",
+      "title": "Rajya Sabha Takes Up Delimitation Bill As Intense Political Debates Heat Up",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T12:29:58.999105+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Rajya Sabha Takes Up Delimitation Bill As Intense Political Debates Heat Up",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/special-parliament-session-live-rajya-sabha-takes-up-delimitation-bill-today-will-centre-secure-another-big-win-live-news-2026-12-02-142339",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T11:27:33.359227+00:00"
-    },
     {
       "title": "Kanimozhi Targeted With Traitor Graffiti Following Controversial Lok Sabha Vote",
       "domain": "republicworld.com",
