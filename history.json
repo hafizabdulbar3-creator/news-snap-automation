@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/was-jensen-huang-disloyal-to-america-the-question-that-got-a-reporter-barred-from-trump-xi-putin-summit-ws-lrt-10433206.html?comscorekw=jionews",
-      "title": "Nvidia CEO Loyalty Question Sparks Summit Ban for Reporter",
-      "headline": "Reporter Banned from Putin Summit Over Nvidia CEO Loyalty Question",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18118623887024495",
-      "timestamp": "2026-11-19T21:31:35.082934+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/only-if-pakistan-stops-supporting-terrorism-rahul-gandhi-draws-red-line-on-dialogue-with-islamabad-ws-lrt-10433232.html?comscorekw=jionews",
       "title": "'Only If Pakistan Stops Supporting Terrorism': Rahul Gandhi Draws Red Line On Dialogue With Islamabad",
       "headline": "Rahul Gandhi Sets Condition For Dialogue With Pakistan",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18598812313070036",
       "timestamp": "2026-12-02T03:21:25.835885+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/the-last-man-standing-rahul-gandhis-aggressive-politics-and-the-cost-of-losing-allies-ws-l-10449063.html?comscorekw=jionews",
+      "title": "The Last Man Standing? Rahul Gandhi's Aggressive Politics And The Cost Of Losing Allies",
+      "headline": "Rahul Gandhi's Aggressive Politics Costs Congress Allies",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17995731273072924",
+      "timestamp": "2026-12-02T03:47:34.892561+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "The Last Man Standing? Rahul Gandhi's Aggressive Politics And The Cost Of Losing Allies",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/the-last-man-standing-rahul-gandhis-aggressive-politics-and-the-cost-of-losing-allies-ws-l-10449063.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political analysis regarding opposition leadership and coalition dynamics is a standard national political story, falling under public interest rather than major international consequence."
-      },
-      "classified_at": "2026-12-02T03:21:02.774852+00:00"
-    },
     {
       "title": "Mohali-Sirhind Highway Traffic Rules: 7 Categories Of Vehicles Now Banned On NH-205AG",
       "domain": "news18.com",
