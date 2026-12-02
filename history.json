@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/global-news/trump-denies-netanyahu-green-light-for-iran-strikes-says-israel-must-form-stable-government-first-2026-11-30-142224",
-      "title": "Trump Denies Netanyahu Green Light For Iran Strikes, Says Israel Must Form Stable Government First",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-30T13:29:46.183347+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/business/tata-sons-board-clears-ipo-roadmap-despite-noel-tata-s-opposition-chandrasekaran-uses-casting-vote-2026-11-30-142234",
       "title": "Tata Sons Board Clears IPO Roadmap Despite Noel Tata's Opposition, Chandrasekaran Uses Casting Vote",
       "domain": "republicworld.com",
@@ -4726,20 +4717,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/samajwadi-party-says-it-will-seek-lok-sabha-speaker-s-report-expel-two-mps-who-skipped-voting-on-delimitation-bill-2026-12-02-142374",
+      "title": "Samajwadi Party to Seek Speaker Report and Expel MPs Who Skipped Voting",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T14:30:22.068259+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Samajwadi Party to Seek Speaker Report and Expel MPs Who Skipped Voting",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/samajwadi-party-says-it-will-seek-lok-sabha-speaker-s-report-expel-two-mps-who-skipped-voting-on-delimitation-bill-2026-12-02-142374",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Internal political maneuvering within a political party regarding parliamentary procedure."
-      },
-      "classified_at": "2026-12-02T13:04:55.526140+00:00"
-    },
     {
       "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
       "domain": "republicworld.com",
