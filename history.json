@@ -4753,20 +4753,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/india/cjp-activist-abhijeet-dipke-appears-before-sem-court-directed-to-furnish-fresh-surety-after-previous-surety-fails-to-turn-up-2026-12-02-142384",
+      "title": "CJP Activist Abhijeet Dipke Ordered To Furnish Fresh Surety By Court",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-02T14:51:20.385921+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "CJP Activist Abhijeet Dipke Ordered To Furnish Fresh Surety By Court",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/cjp-activist-abhijeet-dipke-appears-before-sem-court-directed-to-furnish-fresh-surety-after-previous-surety-fails-to-turn-up-2026-12-02-142384",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T14:46:03.590335+00:00"
-    },
     {
       "title": "Zakir Naik Foundation Received Over Rs 100 Crore In Donations",
       "domain": "republicworld.com",
