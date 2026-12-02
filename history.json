@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/us-senate-republicans-block-iran-war-powers-resolution-backing-trump-s-authority-to-continue-military-operations-2026-11-20-141416",
-      "title": "Republicans Block Iran War Powers Resolution, Backing Trump's Authority",
-      "headline": "Senate Republicans Block Iran War Powers Resolution",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18137722492579043",
-      "timestamp": "2026-11-20T02:43:38.443970+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/kushner-says-russia-is-comfortable-with-nato-like-security-guarantees-for-ukraine-as-us-pushes-for-peace-deal-2026-11-20-141427",
       "title": "Kushner: Russia Open to NATO-Like Security Guarantees for Ukraine",
       "headline": "Kushner: Russia Open to NATO-Like Security Guarantees for Ukraine",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18128153186293597",
       "timestamp": "2026-12-02T05:31:57.308464+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/huang-admitted-chip-diversion-to-china-under-oath-flags-white-house-intervention-us-ranking-member-2026-12-02-142332",
+      "title": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention: US Ranking Member",
+      "headline": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18116925884272342",
+      "timestamp": "2026-12-02T05:57:37.804807+00:00"
     }
   ],
   "processed": [
@@ -4667,17 +4667,6 @@
         "reason": "Obituary of a prominent business figure; significant but falls under public interest rather than geopolitical crisis."
       },
       "classified_at": "2026-12-02T05:31:21.607804+00:00"
-    },
-    {
-      "title": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention: US Ranking Member",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/huang-admitted-chip-diversion-to-china-under-oath-flags-white-house-intervention-us-ranking-member-2026-12-02-142332",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "Involves a major tech CEO, potential violations of export controls, and direct allegations of White House intervention."
-      },
-      "classified_at": "2026-12-02T05:31:21.607826+00:00"
     },
     {
       "title": "Jensen Huang Revealed 'Trump Admin Solicited Donation from Nvidia, Later Okayed Chip Sale to China'",
