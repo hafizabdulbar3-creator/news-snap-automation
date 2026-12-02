@@ -4798,6 +4798,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/shabana-azmi-reveals-she-fractured-her-foot-aparna-sen-visits-her-in-hospital-ws-l-10450337.html?comscorekw=jionews",
+      "title": "Shabana Azmi Reveals She Fractured Her Foot, Aparna Sen Visits Her In Hospital",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T17:08:52.099681+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [],
