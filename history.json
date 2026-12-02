@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/cbi-coordinates-return-of-wanted-fugitive-mohd-mazin-from-uae-to-india-2026-11-20-141445",
-      "title": "CBI Coordinates Return of Wanted Fugitive Mohd Mazin From UAE to India",
-      "headline": "CBI Coordinates Return of Fugitive Mohd Mazin From UAE to India",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18414766495091683",
-      "timestamp": "2026-11-20T07:35:39.269715+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/sc-rejects-tamil-nadu-s-plea-seeking-11-tmc-extra-cauvery-water-from-karnataka-2026-11-20-141444",
       "title": "SC Rejects Tamil Nadu's Plea Seeking 11 TMC Extra Cauvery Water From Karnataka",
       "headline": "SC Rejects Tamil Nadu's Plea for Extra Cauvery Water",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17952138366067811",
       "timestamp": "2026-12-02T11:36:52.009715+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/bollywood/the-dirty-picture-2-the-movie-celebrates-zeenat-aman-who-redefined-the-leading-lady-2026-12-02-142364",
+      "title": "The Dirty Picture 2: The Movie Celebrates Zeenat Aman, Who Redefined The Leading Lady",
+      "headline": "The Dirty Picture 2 To Focus On Zeenat Aman's Career",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17938043178144615",
+      "timestamp": "2026-12-02T12:02:58.677229+00:00"
     }
   ],
   "processed": [
@@ -4738,17 +4738,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "The Dirty Picture 2: The Movie Celebrates Zeenat Aman, Who Redefined The Leading Lady",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/bollywood/the-dirty-picture-2-the-movie-celebrates-zeenat-aman-who-redefined-the-leading-lady-2026-12-02-142364",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T11:27:33.359224+00:00"
-    },
     {
       "title": "Rajya Sabha Takes Up Delimitation Bill As Intense Political Debates Heat Up",
       "domain": "republicworld.com",
