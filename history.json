@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/iran-rejects-us-claims-of-biological-and-chemical-weapons-programme-invokes-iraq-s-2003-wmd-controversy-2026-11-20-141418",
-      "title": "Iran Rejects US Claims of Biological and Chemical Weapons Programme, Invokes Iraq's 2003 WMD Controversy",
-      "headline": "Iran Rejects US Claims of Biological and Chemical Weapons Programme",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17997145565848364",
-      "timestamp": "2026-11-20T02:17:54.849323+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/us-senate-republicans-block-iran-war-powers-resolution-backing-trump-s-authority-to-continue-military-operations-2026-11-20-141416",
       "title": "Republicans Block Iran War Powers Resolution, Backing Trump's Authority",
       "headline": "Senate Republicans Block Iran War Powers Resolution",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118622335857667",
       "timestamp": "2026-12-02T05:05:35.039742+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/jensen-huang-revealed-us-vp-vance-called-nvidia-board-to-push-for-his-reinstatement-as-ceo-ro-khanna-2026-12-02-142333",
+      "title": "Jensen Huang Revealed US VP Vance Called Nvidia Board to Push for His Reinstatement as CEO: RO Khanna",
+      "headline": "Jensen Huang Reveals VP Vance Called Nvidia Board to Push for His Reinstatement",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18128153186293597",
+      "timestamp": "2026-12-02T05:31:57.308464+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,85 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Warren Buffett Dies at 96 With $158 Billion Fortune: The Investing Secrets That Made Him a Billionaire",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/warren-buffett-dies-at-96-with-158-billion-fortune-the-investing-secrets-that-made-him-a-billionaire-2026-12-02-142330",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Obituary of a prominent business figure; significant but falls under public interest rather than geopolitical crisis."
+      },
+      "classified_at": "2026-12-02T05:31:21.607804+00:00"
+    },
+    {
+      "title": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention: US Ranking Member",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/huang-admitted-chip-diversion-to-china-under-oath-flags-white-house-intervention-us-ranking-member-2026-12-02-142332",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "Involves a major tech CEO, potential violations of export controls, and direct allegations of White House intervention."
+      },
+      "classified_at": "2026-12-02T05:31:21.607826+00:00"
+    },
+    {
+      "title": "Jensen Huang Revealed 'Trump Admin Solicited Donation from Nvidia, Later Okayed Chip Sale to China'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/jensen-huang-revealed-trump-admin-solicited-donation-from-nvidia-later-okayed-chip-sale-to-china-2026-12-02-142334",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "Involves a major tech CEO, allegations of political solicitation of donations, and national security implications regarding chip sales."
+      },
+      "classified_at": "2026-12-02T05:31:21.607828+00:00"
+    },
+    {
+      "title": "Nvidia's Jensen Huang Wraps Marathon 12-Hour Interview, but Leaves Lawmakers Frustrated",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/nvidia-s-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated-2026-12-02-142336",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "Involves a major tech CEO testifying before Congress regarding national security and trade policies."
+      },
+      "classified_at": "2026-12-02T05:31:21.607830+00:00"
+    },
+    {
+      "title": "'Powerful Democratic Expression': PM Modi Hails Passage of Women's Reservation Bills in Lok Sabha",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/powerful-democratic-expression-pm-modi-hails-passage-of-women-s-reservation-bills-in-lok-sabha-2026-12-02-142335",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Major legislative milestone in a major global democracy (India) regarding gender representation."
+      },
+      "classified_at": "2026-12-02T05:31:21.607832+00:00"
+    },
+    {
+      "title": "Delhi Air Quality Remains 'Poor' at 281 AQI; 19 Stations Hit 'Very Poor' Levels",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-281-aqi-19-stations-hit-very-poor-levels-2026-12-02-142337",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Environment",
+        "reason": "Local environmental issue affecting a major city; significant for residents but lacks broad international consequence."
+      },
+      "classified_at": "2026-12-02T05:31:21.607834+00:00"
+    },
+    {
+      "title": "John Wayne Airport to Be Renamed Orange County Airport Amid Controversy Over Actor's 1971 Remarks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/john-wayne-airport-to-be-renamed-orange-county-airport-amid-controversy-over-actor-s-1971-remarks-2026-12-02-142331",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "Administrative change and local controversy regarding a specific airport; regional impact only."
+      },
+      "classified_at": "2026-12-02T05:31:21.607837+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-11-22T08:00:00.038622+00:00",
