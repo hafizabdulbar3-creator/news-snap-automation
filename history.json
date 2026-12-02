@@ -4681,20 +4681,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/anupam-kher-pays-tribute-to-sir-michael-caine-warren-buffett-the-world-feels-a-little-poorer-today-ws-l-10449752.html?comscorekw=jionews",
+      "title": "Anupam Kher Pays Tribute To Sir Michael Caine, Warren Buffett: 'The World Feels A Little Poorer Today'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T11:06:44.794164+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Anupam Kher Pays Tribute To Sir Michael Caine, Warren Buffett: 'The World Feels A Little Poorer Today'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/anupam-kher-pays-tribute-to-sir-michael-caine-warren-buffett-the-world-feels-a-little-poorer-today-ws-l-10449752.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T11:02:17.921292+00:00"
-    },
     {
       "title": "Sharad Pawar's Power Politics: A Legacy Of Ideology Or A Search For Relevance?",
       "domain": "news18.com",
