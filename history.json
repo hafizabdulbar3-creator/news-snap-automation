@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/visakhapatnam/cyclone-akvan-disrupts-flights-air-india-indigo-issue-alerts-check-affected-routes-ws-l-10433391.html?comscorekw=jionews",
-      "title": "Cyclone Akvan Disrupts Flights: Air India, IndiGo Issue Alerts – Check Affected Routes",
-      "headline": "Cyclone Akvan Disrupts Flights: Air India, IndiGo Issue Alerts",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17994308430096122",
-      "timestamp": "2026-11-20T04:07:13.256407+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/i-am-extremely-pleased-anupam-kher-expresses-happiness-at-appreciation-for-his-jatayu-role-in-ramayana-2026-11-20-141440",
       "title": "Anupam Kher 'Extremely Pleased' with 'Ramayana' Role, Defends Ravana Portrayal",
       "headline": "Anupam Kher 'Extremely Pleased' with Jatayu Role, Defends Ravana Portrayal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18223511575351706",
       "timestamp": "2026-12-02T06:55:00.582871+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-281-aqi-19-stations-hit-very-poor-levels-2026-12-02-142337",
+      "title": "Delhi Air Quality Remains 'Poor' at 281 AQI; 19 Stations Hit 'Very Poor' Levels",
+      "headline": "Delhi Air Quality Remains 'Poor' at 281 AQI",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18120659159098630",
+      "timestamp": "2026-12-02T07:26:17.099434+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Delhi Air Quality Remains 'Poor' at 281 AQI; 19 Stations Hit 'Very Poor' Levels",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-281-aqi-19-stations-hit-very-poor-levels-2026-12-02-142337",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Environment",
-        "reason": "Local environmental issue affecting a major city; significant for residents but lacks broad international consequence."
-      },
-      "classified_at": "2026-12-02T05:31:21.607834+00:00"
-    },
     {
       "title": "John Wayne Airport to Be Renamed Orange County Airport Amid Controversy Over Actor's 1971 Remarks",
       "domain": "republicworld.com",
