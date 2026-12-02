@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/you-too-are-an-opportunist-dayanidhi-maran-rebukes-rahul-gandhi-at-mk-stalin-meet-ws-klrt-10446313.html?comscorekw=jionews",
-      "title": "'Rahul Gandhi, You Are Also An Opportunist': Why Dayanidhi Maran Rebuked Congress Leader At Stalin Meet",
-      "domain": "news18.com",
-      "timestamp": "2026-11-30T09:56:25.089785+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/lifestyle/travel/heading-to-hornbill-festival-2026-nagaland-rolls-out-mandatory-registration-app-all-you-need-to-know-ws-l-10446444.html?comscorekw=jionews",
-      "title": "Heading To Hornbill Festival 2026? Nagaland Rolls Out Mandatory Registration App; All You Need To Know",
-      "domain": "news18.com",
-      "timestamp": "2026-11-30T10:01:52.917458+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Heading To Hornbill Festival 2026? Nagaland Rolls Out Mandatory Registration App; All You Need To Know'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/entertainment/celebrities/usha-mangeshkar-receives-inaugural-bhupen-hazarika-national-award-from-pm-modi-2026-11-30-142207",
-      "title": "Usha Mangeshkar Receives Inaugural Bhupen Hazarika National Award From PM Modi",
-      "domain": "republicworld.com",
-      "timestamp": "2026-11-30T10:33:10.334801+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.news18.com/viral/indian-man-in-ireland-shares-5-reasons-why-he-wants-to-move-back-salaries-arent-lucrative-40-taxes-ws-l-10446512.html?comscorekw=jionews",
       "title": "Indian Man In Ireland Shares 5 Reasons Why He Wants To Move Back: 'Salaries Aren't Lucrative, 40% Taxes'",
       "domain": "news18.com",
@@ -4681,20 +4654,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.news18.com/india/farm-fires-26-3-higher-than-last-year-despite-steep-decline-since-2021-ws-l-10449497.html?comscorekw=jionews",
+      "title": "Farm Fires 26.3% Higher Than Last Year Despite Steep Decline Since 2021",
+      "domain": "news18.com",
+      "timestamp": "2026-12-02T10:51:24.524004+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Farm Fires 26.3% Higher Than Last Year Despite Steep Decline Since 2021",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/farm-fires-26-3-higher-than-last-year-despite-steep-decline-since-2021-ws-l-10449497.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Environment",
-        "reason": "A report on agricultural pollution levels, which is a matter of public interest and environmental policy."
-      },
-      "classified_at": "2026-12-02T08:18:05.335929+00:00"
-    },
     {
       "title": "Shehbaz Sharif In Moscow: Three Reasons India Would Be Watching Pakistan's Russia Outreach",
       "domain": "news18.com",
