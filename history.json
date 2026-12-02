@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/kushner-says-russia-is-comfortable-with-nato-like-security-guarantees-for-ukraine-as-us-pushes-for-peace-deal-2026-11-20-141427",
-      "title": "Kushner: Russia Open to NATO-Like Security Guarantees for Ukraine",
-      "headline": "Kushner: Russia Open to NATO-Like Security Guarantees for Ukraine",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18111297635253609",
-      "timestamp": "2026-11-20T03:15:15.529401+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/oil-prices-rise-as-houthi-attacks-on-riyadh-and-strait-of-hormuz-tanker-incidents-fuel-supply-fears-2026-11-20-141434",
       "title": "Oil Prices Rise as Houthi Attacks on Riyadh and Strait of Hormuz Tanker Incidents Fuel Supply Fears",
       "headline": "Oil Prices Rise Amid Houthi Attacks and Hormuz Tanker Incidents",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116925884272342",
       "timestamp": "2026-12-02T05:57:37.804807+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nvidia-s-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated-2026-12-02-142336",
+      "title": "Nvidia's Jensen Huang Wraps Marathon 12-Hour Interview, but Leaves Lawmakers Frustrated",
+      "headline": "Nvidia CEO's 12-Hour Grilling Leaves Lawmakers Frustrated",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122163650054308",
+      "timestamp": "2026-12-02T06:28:51.422751+00:00"
     }
   ],
   "processed": [
@@ -4667,17 +4667,6 @@
         "reason": "Obituary of a prominent business figure; significant but falls under public interest rather than geopolitical crisis."
       },
       "classified_at": "2026-12-02T05:31:21.607804+00:00"
-    },
-    {
-      "title": "Nvidia's Jensen Huang Wraps Marathon 12-Hour Interview, but Leaves Lawmakers Frustrated",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/nvidia-s-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated-2026-12-02-142336",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "Involves a major tech CEO testifying before Congress regarding national security and trade policies."
-      },
-      "classified_at": "2026-12-02T05:31:21.607830+00:00"
     },
     {
       "title": "'Powerful Democratic Expression': PM Modi Hails Passage of Women's Reservation Bills in Lok Sabha",
