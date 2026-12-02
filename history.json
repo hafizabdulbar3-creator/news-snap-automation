@@ -4708,21 +4708,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    }
-  ],
-  "classified_pool": [
+    },
     {
+      "url": "https://www.news18.com/movies/bollywood/kangana-ranaut-to-bring-back-tanu-weds-manu-era-magic-in-queen-sequel-rahul-shetty-gives-update-exclusive-ws-l-10449355.html?comscorekw=jionews",
       "title": "Kangana Ranaut To Bring Back Tanu Weds Manu-Era Magic In Next Film? Rahul Shetty Gives Update | Exclusive",
       "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/kangana-ranaut-to-bring-back-tanu-weds-manu-era-magic-in-queen-sequel-rahul-shetty-gives-update-exclusive-ws-l-10449355.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Classified by local heuristic: standard national or international news report."
-      },
-      "classified_at": "2026-12-02T11:02:17.921306+00:00"
+      "timestamp": "2026-12-02T11:22:22.435751+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": true,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
