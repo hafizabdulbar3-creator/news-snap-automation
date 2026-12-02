@@ -4735,21 +4735,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    }
-  ],
-  "classified_pool": [
+    },
     {
+      "url": "https://www.republicworld.com/india/west-bengal-lop-row-state-assembly-speaker-calls-both-tmc-factions-for-meeting-on-december-3-2026-12-02-142371",
       "title": "West Bengal LoP Row: State Assembly Speaker Calls Both TMC Factions for Meeting on December 3",
       "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/west-bengal-lop-row-state-assembly-speaker-calls-both-tmc-factions-for-meeting-on-december-3-2026-12-02-142371",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political dispute within a state assembly involving leadership factions."
-      },
-      "classified_at": "2026-12-02T13:04:55.526144+00:00"
+      "timestamp": "2026-12-02T14:40:47.145698+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": true,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
