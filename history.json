@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/father-seeks-first-flight-certificate-for-daughter-indigo-suggests-printing-one-internet-jokes-flight-khud-uda-le-ws-l-10434411.html?comscorekw=jionews",
-      "title": "Airline's First Flight Certificate Advice for Daughter Sparks Viral Debate",
-      "headline": "Airline Refuses First Flight Certificate Request, Suggests Printing One",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17894549469618993",
-      "timestamp": "2026-11-20T13:56:14.061020+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/cyclone-akvan-weakens-after-landfall-near-gopalpur-heavy-rainfall-projected-in-odishas-coastal-and-northern-districts-imd-2026-11-20-141476",
       "title": "Cyclone Akvan Weakens After Landfall, Heavy Rains Forecast for Odisha",
       "headline": "Cyclone Akvan Weakens After Landfall Near Gopalpur",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18027825986939883",
       "timestamp": "2026-12-03T12:47:43.338112+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/chinese/china-cracks-down-on-ai-microdramas-with-harmful-vulgar-themes-recurring-plotlines-as-industry-booms-ws-l-10451566.html?comscorekw=jionews",
+      "title": "China Cracks Down On AI Microdramas With 'Harmful, Vulgar' Themes, Recurring Plotlines As Industry Booms",
+      "headline": "China Cracks Down On AI Microdramas Amid Industry Boom",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18081482294735061",
+      "timestamp": "2026-12-03T13:14:04.944236+00:00"
     }
   ],
   "processed": [
@@ -4818,7 +4818,19 @@
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Tech Companies Back US Call to Upgrade Encryption Systems as Cybersecurity Fears Mount",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount-2026-12-03-142461",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "Details a policy response and industry alignment regarding cybersecurity standards, which is a significant but standard development in the tech sector."
+      },
+      "classified_at": "2026-12-03T13:13:37.250820+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
