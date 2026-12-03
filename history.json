@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/we-work-with-our-trusted-partners-that-includes-india-quad-us-ambassador-sergio-gor-onboard-uss-george-washington-2026-11-20-141478",
-      "title": "'We Work With Our Trusted Partners That Includes India, Quad': US Amb Gor Onboard USS George Washington",
-      "headline": "US Ambassador Gor Highlights India as a Trusted Partner in Quad",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18101523803404198",
-      "timestamp": "2026-11-20T15:13:49.148692+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/uttarakhand-is-first-indian-state-to-implement-ucc-will-it-impact-poll-outcome-news18-mega-survey-finds-out-ws-klrt-10433885.html?comscorekw=jionews",
       "title": "Uttarakhand Was First To Implement UCC: Will It Shape Poll Outcome? News18 Mega Survey Finds Out",
       "headline": "Uttarakhand First State To Implement UCC: Will It Shape Poll Outcome?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18194095045406680",
       "timestamp": "2026-12-03T14:11:54.470622+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/tamil-nadu-cm-vijay-gets-centre-s-nod-to-visit-oslo-for-nobel-peace-prize-ceremony-2026-12-03-142464",
+      "title": "Tamil Nadu CM Vijay Gets Centre's Nod To Visit Oslo For Nobel Peace Prize Ceremony",
+      "headline": "Tamil Nadu CM Vijay Gets Centre's Nod To Visit Oslo For Nobel Peace Prize",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18096481367279048",
+      "timestamp": "2026-12-03T14:37:44.378242+00:00"
     }
   ],
   "processed": [
@@ -4829,17 +4829,6 @@
         "reason": "Political discord within a coalition is a standard national political story."
       },
       "classified_at": "2026-12-03T14:11:28.490747+00:00"
-    },
-    {
-      "title": "Tamil Nadu CM Vijay Gets Centre's Nod To Visit Oslo For Nobel Peace Prize Ceremony",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/tamil-nadu-cm-vijay-gets-centre-s-nod-to-visit-oslo-for-nobel-peace-prize-ceremony-2026-12-03-142464",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A Chief Minister attending an international ceremony is a standard regional political event."
-      },
-      "classified_at": "2026-12-03T14:11:28.490750+00:00"
     },
     {
       "title": "PM Modi Hails Women Reservation Bill Bringing Fresh Faces",
