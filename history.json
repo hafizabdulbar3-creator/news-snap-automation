@@ -4503,69 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/india-vs-new-zealand-live-cricket-score-2nd-test-day-5-ind-vs-nz-latest-scorecard-christchurch-match-updates-liveblog-ws-l-10447326.html?comscorekw=jionews",
-      "title": "India Vs New Zealand Live Score, 2nd Test Day 5: IND Need 303 To Win Match & Series",
-      "domain": "news18.com",
-      "timestamp": "2026-11-30T22:07:20.823844+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.republicworld.com/india/dmk-prevented-major-danger-to-tamil-nadu-former-cm-mk-stalin-on-backing-delimitation-second-bill-2026-12-01-142252",
-      "title": "'DMK Prevented Major Danger to Tamil Nadu': Former CM MK Stalin on Backing Delimitation (Second) Bill",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-01T01:30:51.137734+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/cricket/kl-rahul-and-devdutt-padikkal-become-1st-indian-pair-to-add-100-plus-runs-for-2nd-wicket-in-4th-innings-of-away-test-against-new-zealand-ws-l-10447356.html?comscorekw=jionews",
-      "title": "KL Rahul And Devdutt Padikkal Create New 2nd Wicket Partnership Record For India In 2nd Test",
-      "domain": "news18.com",
-      "timestamp": "2026-12-01T02:09:39.515043+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
-    },
-    {
-      "url": "https://www.republicworld.com/india/women-s-quota-delimitation-bill-trigger-sharp-lok-sabha-exchanges-as-shah-defends-bills-congress-opposes-centre-s-move-2026-12-01-142254",
-      "title": "Women's Quota, Delimitation Bill Spark Heated Lok Sabha Debate",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-01T02:15:00.777560+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/india/eating-out-just-got-costlier-lpg-cylinder-prices-hiked-from-december-1-2026-12-01-142255",
-      "title": "Eating Out Just Got Costlier? LPG Cylinder Prices Hiked From December 1; See How Much You'll Pay Now",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-01T02:18:06.892187+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 19."
-    },
-    {
-      "url": "https://www.republicworld.com/videos/india/arnab-on-delimitation-rahul-gandhi-s-arrogance-has-led-to-stalin-supriya-sule-allies-dumping-him-2026-12-01-142275",
-      "title": "Arnab On Delimitation: Rahul Gandhi's Arrogance Has Led To Stalin, Supriya Sule & Allies Dumping Him",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-01T07:25:31.478376+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 19."
-    },
-    {
-      "url": "https://www.news18.com/india/ncp-sharad-pawar-rebellion-deepens-amar-kale-to-vote-against-delimitation-bill-more-mps-threaten-to-defy-party-ws-l-10447607.html?comscorekw=jionews",
-      "title": "NCP-SP Rebellion Deepens: Amar Kale To Oppose Delimitation Bill, More MPs Threaten To Defy Party Line",
-      "domain": "news18.com",
-      "timestamp": "2026-12-01T07:30:20.629999+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/german-ai-researcher-philipp-weidmann-found-dead-at-bhopal-home-final-github-farewell-stuns-tech-world-ws-lrt-10448971.html?comscorekw=jionews",
       "title": "German AI Researcher Philipp Weidmann Found Dead At Bhopal Home; Final GitHub Farewell Stuns Tech World",
       "domain": "news18.com",
@@ -4816,9 +4753,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "url": "https://www.republicworld.com/galleries/tech/asus-expertbook-p5-review-a-premium-business-laptop-that-gets-most-things-right-2026-12-03-142466",
+      "title": "ASUS ExpertBook P5 Review: A Premium Business Laptop That Gets Most Things Right",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-03T15:55:43.395120+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 16."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'False, Completely Without Merit': Trump Slams Reports on Replacing War Secretary Hegseth",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/false-completely-without-merit-trump-slams-reports-on-replacing-war-secretary-hegseth-2026-12-03-142469",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political reaction to media reports regarding a cabinet appointment, which is a standard political news item."
+      },
+      "classified_at": "2026-12-03T15:55:38.585352+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
