@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/india-boycott-blind-cricket-asia-cup-final-trophy-ceremony-after-pakistan-declared-sole-winners-despite-no-play-ws-l-10434272.html?comscorekw=jionews",
-      "title": "Blind Cricket Asia Cup: India Boycotts Ceremony After Pakistan Declared Sole Winners",
-      "headline": "India Boycotts Asia Cup Ceremony After Pakistan Declared Sole Winners",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18240846631316667",
-      "timestamp": "2026-11-20T12:35:24.015077+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/up-cm-yogi-adityanath-arrives-in-ancestral-village-panchur-pays-floral-tributes-after-mother-s-demise-2026-11-20-141474",
       "title": "UP CM Yogi Adityanath Arrives in Ancestral Village Panchur, Pays Floral Tributes after Mother's Demise",
       "headline": "UP CM Yogi Adityanath Visits Ancestral Village After Mother's Demise",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18119627351123412",
       "timestamp": "2026-12-02T17:19:00.499927+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/need-15-trillion-military-budget-to-match-china-trump-2026-12-03-142407",
+      "title": "Need $1.5 Trillion Military Budget to Match China: Trump",
+      "headline": "Trump Calls for $1.5 Trillion Defense Budget to Match China",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18079568126757571",
+      "timestamp": "2026-12-03T11:55:42.664035+00:00"
     }
   ],
   "processed": [
@@ -4818,9 +4818,32 @@
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Asian Market Rebound Battles Into Sixth Day As Nvidia, US Fed Loom Large",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/asian-market-rebound-battles-into-sixth-day-as-nvidia-us-fed-loom-large-ws-l-10450530.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A standard financial market report regarding stock performance and economic indicators."
+      },
+      "classified_at": "2026-12-03T11:55:11.412045+00:00"
+    },
+    {
+      "title": "US Treasury Blocks Pakistan's United Bank Limited's UAE Branches | Here's Why",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/us-treasury-blocks-pakistans-united-bank-limiteds-uae-branches-for-helping-iran-evade-sanctions-2026-12-03-142406",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A report on a regulatory action affecting a specific financial institution."
+      },
+      "classified_at": "2026-12-03T11:55:11.412050+00:00"
+    }
+  ],
   "quota_cooldown": {
-    "active": true,
+    "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
     "reason": "Gemini API quota exhausted. Retry required in 75462s (20h 57m 42s).",
     "provider": "gemini",
@@ -4828,7 +4851,7 @@
   },
   "quota_cooldowns": {
     "gemini": {
-      "active": true,
+      "active": false,
       "resets_at": "2026-12-03T08:00:00.010971+00:00",
       "reason": "Gemini API quota exhausted. Retry required in 75462s (20h 57m 42s).",
       "provider": "gemini",
