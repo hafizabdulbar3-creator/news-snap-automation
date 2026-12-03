@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/hollywood/the-nightingale-teaser-out-dakota-and-elle-fanning-unite-for-first-film-together-india-release-date-revealed-ws-kl-10434536.html?comscorekw=jionews",
-      "title": "Fanning Sisters' First Film: Dakota and Elle Star in 'The Nightingale' Teaser.",
-      "headline": "Dakota and Elle Fanning Star in First Film Together: 'The Nightingale' Teaser",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17866754808693748",
-      "timestamp": "2026-11-20T18:11:52.077932+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/nia-writes-to-uae-seeking-access-to-suspects-in-flydubai-mid-air-attack-on-indian-pilot-smit-machchhar-ws-l-10434690.html?comscorekw=jionews",
       "title": "NIA Writes To UAE Seeking Access To Suspects In Flydubai Mid-Air Attack On Indian Pilot Smit Machchhar",
       "headline": "NIA Seeks Access To UAE Suspects In Flydubai Pilot Attack",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18132495184860730",
       "timestamp": "2026-12-03T16:53:55.935200+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/nvidia-ceo-jensen-huang-admits-ai-chips-are-being-smuggled-into-china-cites-complex-global-supply-chain-2026-12-03-142472",
+      "title": "Nvidia CEO Jensen Huang Admits AI Chips Are Being Smuggled Into China, Cites Complex Global Supply Chain",
+      "headline": "Nvidia CEO Admits AI Chips Being Smuggled Into China",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17917581861664440",
+      "timestamp": "2026-12-03T17:19:30.935465+00:00"
     }
   ],
   "processed": [
@@ -4775,17 +4775,6 @@
         "reason": "Discussion regarding the finalization and delays of the India-US trade deal falls under legitimate national/regional policy and economic trends."
       },
       "classified_at": "2026-12-03T16:53:19.403309+00:00"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang Admits AI Chips Are Being Smuggled Into China, Cites Complex Global Supply Chain",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/nvidia-ceo-jensen-huang-admits-ai-chips-are-being-smuggled-into-china-cites-complex-global-supply-chain-2026-12-03-142472",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "Nvidia CEO Jensen Huang admitting to the smuggling of AI chips into China addresses a major technological and geopolitical issue with broad international consequence."
-      },
-      "classified_at": "2026-12-03T16:53:19.403313+00:00"
     },
     {
       "title": "'Regretfully, I Do...': Jensen Huang Admits Sensitive Nvidia Chips Being Smuggled Overseas",
