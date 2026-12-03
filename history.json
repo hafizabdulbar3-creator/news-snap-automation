@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/dhami-gets-a-big-thumbs-up-but-what-about-mlas-news18-mega-survey-looks-at-spots-of-bother-ws-klrt-10434228.html?comscorekw=jionews",
-      "title": "Dhami Gets Thumbs Up, But What About Uttarakhand MLAs? News18 Mega Survey Looks At 'Spots Of Bother'",
-      "headline": "Dhami Gets Thumbs Up, But What About Uttarakhand MLAs?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17992914219086186",
-      "timestamp": "2026-11-20T14:48:00.415246+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/we-work-with-our-trusted-partners-that-includes-india-quad-us-ambassador-sergio-gor-onboard-uss-george-washington-2026-11-20-141478",
       "title": "'We Work With Our Trusted Partners That Includes India, Quad': US Amb Gor Onboard USS George Washington",
       "headline": "US Ambassador Gor Highlights India as a Trusted Partner in Quad",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18145179238627116",
       "timestamp": "2026-12-03T13:45:07.953857+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/web-series/heeramandi-season-2-to-be-sanjay-leela-bhansalis-next-after-love-war-shoot-planned-for-2027-report-ws-klt-10451709.html?comscorekw=jionews",
+      "title": "Heeramandi Season 2 To Be Sanjay Leela Bhansali's Next After Love & War, Shoot Planned For 2027: Report",
+      "headline": "Heeramandi Season 2 Planned For 2027 After Love & War",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18194095045406680",
+      "timestamp": "2026-12-03T14:11:54.470622+00:00"
     }
   ],
   "processed": [
@@ -4818,7 +4818,41 @@
       "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Congress, DMK Patch Up Possible? Rahul Gandhi Says He Is 'Disappointed'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/congress-dmk-patch-up-possible-rahul-gandhi-says-he-is-disappointed-ws-lt-10451663.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political discord within a coalition is a standard national political story."
+      },
+      "classified_at": "2026-12-03T14:11:28.490747+00:00"
+    },
+    {
+      "title": "Tamil Nadu CM Vijay Gets Centre's Nod To Visit Oslo For Nobel Peace Prize Ceremony",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/tamil-nadu-cm-vijay-gets-centre-s-nod-to-visit-oslo-for-nobel-peace-prize-ceremony-2026-12-03-142464",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A Chief Minister attending an international ceremony is a standard regional political event."
+      },
+      "classified_at": "2026-12-03T14:11:28.490750+00:00"
+    },
+    {
+      "title": "PM Modi Hails Women Reservation Bill Bringing Fresh Faces",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/fresh-faces-will-now-be-in-politics-pm-modi-hails-women-s-reservation-bill-says-over-250-new-mps-and-2000-mlas-will-join-legislatures-2026-12-03-142463",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A government minister commenting on a legislative bill is standard political news."
+      },
+      "classified_at": "2026-12-03T14:11:28.490753+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
