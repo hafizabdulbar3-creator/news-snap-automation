@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/nia-writes-to-uae-seeking-access-to-suspects-in-flydubai-mid-air-attack-on-indian-pilot-smit-machchhar-ws-l-10434690.html?comscorekw=jionews",
-      "title": "NIA Writes To UAE Seeking Access To Suspects In Flydubai Mid-Air Attack On Indian Pilot Smit Machchhar",
-      "headline": "NIA Seeks Access To UAE Suspects In Flydubai Pilot Attack",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18154418995555502",
-      "timestamp": "2026-11-20T18:59:38.259224+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/379-billion-in-one-day-gta-vi-just-broke-every-launch-record-in-history-2026-11-20-141486",
       "title": "$3.79 Billion In One Day: GTA VI Just Broke Every Launch Record In History",
       "headline": "GTA VI Shatters Sales Records With $3.79 Billion In One Day",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17917581861664440",
       "timestamp": "2026-12-03T17:19:30.935465+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/nvidia-has-not-sold-restricted-chips-jensen-huang-testifies-before-key-senate-committee-ws-l-10451879.html?comscorekw=jionews",
+      "title": "'Regretfully, I Do...': Jensen Huang Admits Sensitive Nvidia Chips Being Smuggled Overseas",
+      "headline": "Nvidia CEO Admits Restricted Chips Being Smuggled Overseas",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17887558968529739",
+      "timestamp": "2026-12-03T17:45:56.564238+00:00"
     }
   ],
   "processed": [
@@ -4775,17 +4775,6 @@
         "reason": "Discussion regarding the finalization and delays of the India-US trade deal falls under legitimate national/regional policy and economic trends."
       },
       "classified_at": "2026-12-03T16:53:19.403309+00:00"
-    },
-    {
-      "title": "'Regretfully, I Do...': Jensen Huang Admits Sensitive Nvidia Chips Being Smuggled Overseas",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/nvidia-has-not-sold-restricted-chips-jensen-huang-testifies-before-key-senate-committee-ws-l-10451879.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A direct quote from Jensen Huang regarding the smuggling of chips is a notable public interest story regarding a major corporate figure and technology policy, though less critical than the specific allegations in Article 1."
-      },
-      "classified_at": "2026-12-03T16:53:19.403316+00:00"
     }
   ],
   "quota_cooldown": {
