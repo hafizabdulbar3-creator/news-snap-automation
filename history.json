@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/up-cm-yogi-adityanath-arrives-in-ancestral-village-panchur-pays-floral-tributes-after-mother-s-demise-2026-11-20-141474",
-      "title": "UP CM Yogi Adityanath Arrives in Ancestral Village Panchur, Pays Floral Tributes after Mother's Demise",
-      "headline": "UP CM Yogi Adityanath Visits Ancestral Village After Mother's Demise",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18012377996779723",
-      "timestamp": "2026-11-20T13:03:37.204762+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/women-confront-man-for-dumping-waste-into-polluted-yamuna-already-itna-ganda-hai-aap-phir-ws-l-10434289.html?comscorekw=jionews",
       "title": "Women Confront Man For Dumping Waste Into Polluted Yamuna: 'Already Itna Ganda Hai, Aap Phir…'",
       "headline": "Women Confront Man Dumping Waste Into Polluted Yamuna",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18079568126757571",
       "timestamp": "2026-12-03T11:55:42.664035+00:00"
+    },
+    {
+      "url": "https://www.news18.com/business/markets/asian-market-rebound-battles-into-sixth-day-as-nvidia-us-fed-loom-large-ws-l-10450530.html?comscorekw=jionews",
+      "title": "Asian Market Rebound Battles Into Sixth Day As Nvidia, US Fed Loom Large",
+      "headline": "Asian Markets Rally Into Sixth Consecutive Day",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18017235242761178",
+      "timestamp": "2026-12-03T12:21:26.987575+00:00"
     }
   ],
   "processed": [
@@ -4819,17 +4819,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Asian Market Rebound Battles Into Sixth Day As Nvidia, US Fed Loom Large",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/business/markets/asian-market-rebound-battles-into-sixth-day-as-nvidia-us-fed-loom-large-ws-l-10450530.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A standard financial market report regarding stock performance and economic indicators."
-      },
-      "classified_at": "2026-12-03T11:55:11.412045+00:00"
-    },
     {
       "title": "US Treasury Blocks Pakistan's United Bank Limited's UAE Branches | Here's Why",
       "domain": "republicworld.com",
