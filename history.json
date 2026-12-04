@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/china-backed-pakistan-during-operation-sindoor-to-curb-india-s-rise-says-us-congressional-report-2026-11-21-141542",
-      "title": "China Backed Pakistan in 'Operation Sindoor' to Curb India's Power, US Report Reveals.",
-      "headline": "US Report: China Supported Pakistan in 'Operation Sindoor' to Curb India",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18137750254741477",
-      "timestamp": "2026-11-21T11:48:28.701002+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-near-oman-no-casualties-reported-ukmto-2026-11-21-141540",
       "title": "Tanker Hit By Unknown Projectile In Strait Of Hormuz Near Oman, No Casualties Reported: UKMTO",
       "headline": "Tanker Struck By Unknown Projectile In Strait Of Hormuz",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17886283536536246",
       "timestamp": "2026-12-04T11:07:20.560264+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/rbi-s-50-bps-repo-rate-hike-how-much-more-you-may-pay-on-home-car-personal-and-education-loans-2026-12-04-142526",
+      "title": "RBI's 50 BPS Repo Rate Hike: How Much More You May Pay on Home, Car, Personal and Education Loans",
+      "headline": "RBI Hikes Repo Rate by 50 BPS to 6%",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17983478796141346",
+      "timestamp": "2026-12-04T11:33:30.389036+00:00"
     }
   ],
   "processed": [
@@ -4797,17 +4797,6 @@
         "reason": "A report on a legislative leadership change following a court order."
       },
       "classified_at": "2026-12-04T11:06:57.068335+00:00"
-    },
-    {
-      "title": "RBI's 50 BPS Repo Rate Hike: How Much More You May Pay on Home, Car, Personal and Education Loans",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/rbi-s-50-bps-repo-rate-hike-how-much-more-you-may-pay-on-home-car-personal-and-education-loans-2026-12-04-142526",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Economics",
-        "reason": "A central bank (RBI) has announced a significant monetary policy decision affecting the entire economy."
-      },
-      "classified_at": "2026-12-04T11:06:57.068337+00:00"
     }
   ],
   "quota_cooldown": {
