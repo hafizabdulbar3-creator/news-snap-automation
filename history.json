@@ -4764,7 +4764,52 @@
       "rejection_reason": "Caption must contain 20–80 words, got 16."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Survivors Claim US Army Ignored Drone Warnings Before Strike Killed Troops",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/us-army-ignored-warnings-before-iranian-drone-killed-6-troops-in-kuwait-claim-survivors-contradicting-armys-finding-2026-12-04-142482",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Claims of military negligence regarding the deaths of troops constitute a significant geopolitical and human interest story."
+      },
+      "classified_at": "2026-12-04T01:44:13.982771+00:00"
+    },
+    {
+      "title": "Maharashtra Bans Selling Ordinary Borewell Water As Packaged Mineral Water",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/no-more-borewell-water-as-mineral-water-maharashtra-fda-issues-strict-order-on-selling-ordinary-water-as-packaged-drinking-water-2026-12-04-142483",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional Policy",
+        "reason": "This is a specific state-level administrative regulation regarding water safety and public health."
+      },
+      "classified_at": "2026-12-04T01:44:13.982791+00:00"
+    },
+    {
+      "title": "More Than Bridal Art, How India's Beloved Mehendi Tradition Earned A Spot On UNESCO's Global Stage",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/lifestyle/art-culture/more-than-bridal-art-how-indias-beloved-mehendi-tradition-earned-a-spot-on-unescos-global-stage-2026-12-04-142481",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Culture",
+        "reason": "This is a cultural heritage recognition story of regional significance rather than a global event."
+      },
+      "classified_at": "2026-12-04T01:44:13.982795+00:00"
+    },
+    {
+      "title": "J&K Weather Alert: Fresh Snowfall, Rain Forecast Through December 12; Travellers Cautioned On Key Passes",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/j-travellers-cautioned-on-key-passes-ws-lrt-10452007.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "This is a standard weather advisory affecting a specific region, which is a routine public service update."
+      },
+      "classified_at": "2026-12-04T01:44:13.982796+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
