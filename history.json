@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/d-company-shooter-killed-after-delhi-murder-how-a-gang-war-ended-with-naseem-durranis-killing-ws-l-10435083.html?comscorekw=jionews",
-      "title": "D-Company Shooter Killed After Delhi Murder: How A Gang War Ended With Naseem Durrani's Killing",
-      "headline": "D-Company Shooter Killed After Delhi Murder",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17915058183482504",
-      "timestamp": "2026-11-21T08:25:02.874833+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/no-local-terrorists-left-in-kashmir-valley-amit-shah-says-last-known-local-let-operative-killed-in-pulwama-2026-11-21-141528",
       "title": "Historic Claim: Amit Shah Declares Kashmir Valley Free of Local Terrorists",
       "headline": "Amit Shah Claims Last Local Lashkar-e-Taiba Operative Neutralised",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122094254087918",
       "timestamp": "2026-12-04T08:04:39.786869+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/resuming-israeli-strikes-on-iran-after-new-govt-forms-would-certainly-make-sense-trump-2026-12-04-142517",
+      "title": "Resuming Israeli Strikes on Iran After New Govt Forms 'Would Certainly Make Sense': Trump",
+      "headline": "Trump: Resuming Israeli Strikes on Iran 'Would Certainly Make Sense",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18105246254423627",
+      "timestamp": "2026-12-04T08:30:47.582419+00:00"
     }
   ],
   "processed": [
@@ -4764,7 +4764,41 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Welcome Home, Captain Sahab': Rahul Gandhi's Message For Amarinder Singh's Return To Congress",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/politics/welcome-home-captain-sahab-rahul-gandhis-message-for-amarinder-singhs-return-to-congress-ws-l-10452669.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political development regarding a regional leader's return to a party, which is of national/regional interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-04T08:30:21.798001+00:00"
+    },
+    {
+      "title": "Assam Rifles, State Police, CRPF, BSF Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/guwahati/assam-rifles-state-police-crpf-bsf-destroy-510-acres-of-illegal-poppy-cultivation-in-manipur-ws-l-10452397.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime & Justice",
+        "reason": "A law enforcement operation to destroy illegal crops is a significant local/regional event but does not rise to the level of a major international crisis."
+      },
+      "classified_at": "2026-12-04T08:30:21.798022+00:00"
+    },
+    {
+      "title": "If Rebel TMC MPs Are Disqualified From June 14, Will Delimitation Bills Survive? What Constitution Says",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/if-rebel-tmc-mps-are-disqualified-from-june-14-will-delimitation-bills-survive-what-constitution-says-ws-lt-10452644.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political analysis regarding the disqualification of MPs and the survival of bills is a domestic legislative matter of national interest."
+      },
+      "classified_at": "2026-12-04T08:30:21.798025+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
