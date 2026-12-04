@@ -4503,87 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/world/cant-abandon-afghan-taliban-regime-russia-tells-pakistan-exclusive-ws-klrt-10449896.html?comscorekw=jionews",
-      "title": "Can't Abandon Afghan Taliban Regime, Russia Tells Pakistan | Exclusive",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T13:05:05.263254+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/samajwadi-party-says-it-will-seek-lok-sabha-speaker-s-report-expel-two-mps-who-skipped-voting-on-delimitation-bill-2026-12-02-142374",
-      "title": "Samajwadi Party to Seek Speaker Report and Expel MPs Who Skipped Voting",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T14:30:22.068259+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.republicworld.com/india/10-killed-as-tanker-overturns-onto-auto-rickshaw-in-jharkhand-s-gumla-2026-12-02-142373",
-      "title": "10 Killed as Tanker Overturns onto Auto-rickshaw in Jharkhand's Gumla",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T14:35:35.882307+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.republicworld.com/india/west-bengal-lop-row-state-assembly-speaker-calls-both-tmc-factions-for-meeting-on-december-3-2026-12-02-142371",
-      "title": "West Bengal LoP Row: State Assembly Speaker Calls Both TMC Factions for Meeting on December 3",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T14:40:47.145698+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.republicworld.com/india/dmk-s-mk-stalin-warns-congress-of-repercussions-after-delhi-protest-at-kanimozhis-residence-over-delimitation-bill-vote-2026-12-02-142379",
-      "title": "MK Stalin Warns Congress of Severe Repercussions Following Protest",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T14:47:55.648749+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.republicworld.com/india/cjp-activist-abhijeet-dipke-appears-before-sem-court-directed-to-furnish-fresh-surety-after-previous-surety-fails-to-turn-up-2026-12-02-142384",
-      "title": "CJP Activist Abhijeet Dipke Ordered To Furnish Fresh Surety By Court",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T14:51:20.385921+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.republicworld.com/india/zakir-naik-s-islamic-research-foundation-received-over-rs-100-crore-from-2003-2016-in-response-to-appeal-in-his-speeches-2026-12-02-142382",
-      "title": "Zakir Naik Foundation Received Over Rs 100 Crore In Donations",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T14:56:34.166589+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.republicworld.com/global-news/who-s-prof-k-vijayraghavan-the-scientist-appointed-first-indian-foreign-secretary-of-the-royal-society-2026-12-02-142380",
-      "title": "Who's Prof K VijayRaghavan, the scientist appointed first Indian Foreign Secretary of the Royal Society?",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T15:01:47.517895+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/bhuvan-bam-issues-apology-over-parul-university-show-controversy-i-assure-you-this-will-not-happen-again-ws-l-10450293.html?comscorekw=jionews",
-      "title": "Bhuvan Bam Apologizes Over University Performance Controversy",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T15:57:35.989801+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected verified quotation: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/no-need-for-military-action-marco-rubio-reiterates-trump-s-call-of-no-strikes-on-iran-till-new-year-2026-12-02-142392",
       "title": "'No Need for Military Action': Marco Rubio Reiterates Trump's Call of No Strikes on Iran Till New Year",
       "domain": "republicworld.com",
@@ -4663,20 +4582,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 19."
+    },
+    {
+      "url": "https://www.republicworld.com/sports/sanju-samson-dropped-from-t20is-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series-2026-12-04-142552",
+      "title": "India Drops Sanju Samson From T20Is And Names Squads For Sri Lanka",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-04T16:41:28.921461+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "India Drops Sanju Samson From T20Is And Names Squads For Sri Lanka",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/sanju-samson-dropped-from-t20is-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series-2026-12-04-142552",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "Standard sports roster updates and team selection."
-      },
-      "classified_at": "2026-12-04T14:51:26.217695+00:00"
-    },
     {
       "title": "Nitin Nabin Says BJP To Contest Uttarakhand Polls Under Modi, Dhami's Leadership, Predicts 3rd Record Win",
       "domain": "news18.com",
