@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/china-pakistan-operation-sindoor-wider-bid-suppress-india-rise-us-commission-report-ws-l-10435044.html?comscorekw=jionews",
-      "title": "China's Pakistan Backing In Op Sindoor Part Of Wider Bid To Suppress India's Rise, Says US Commission",
-      "headline": "China's Pakistan Backing In Op Sindoor Part Of Wider Bid To Suppress India's Rise",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18162960265512745",
-      "timestamp": "2026-11-21T07:07:16.427046+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/us-india-partnership-in-action-sergio-gor-hails-operation-monsoon-thunder-after-major-drug-bust-2026-11-21-141522",
       "title": "'US-India Partnership in Action': Sergio Gor Hails Operation Monsoon Thunder After Major Drug Bust",
       "headline": "US-India Partnership in Action: Gor Hails Operation Monsoon Thunder",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17916507201577840",
       "timestamp": "2026-12-04T06:46:20.754500+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/varanasi-delhi-vande-bharat-sleeper-records-114-occupancy-check-route-timings-and-fare-ws-l-10452353.html?comscorekw=jionews",
+      "title": "Varanasi-Delhi Vande Bharat Sleeper Records 114% Occupancy. Check Route, Timings And Fare",
+      "headline": "Vande Bharat Sleeper Hits 114% Occupancy on Varanasi-Delhi Route",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17932147767185804",
+      "timestamp": "2026-12-04T07:12:30.539082+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Varanasi-Delhi Vande Bharat Sleeper Records 114% Occupancy. Check Route, Timings And Fare",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/new-delhi-news/varanasi-delhi-vande-bharat-sleeper-records-114-occupancy-check-route-timings-and-fare-ws-l-10452353.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Transport",
-        "reason": "A report on train occupancy and operational details, which is a matter of public interest but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-04T06:35:39.207329+00:00"
-    },
     {
       "title": "PM Modi To Attend Grand Naaree Sakthi Harathi Event In Tirupati Today",
       "domain": "news18.com",
