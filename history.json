@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/fbi-s-criminal-information-database-hacked-reports-2026-11-21-141556",
-      "title": "FBI's Criminal Information Database Hacked: Reports",
-      "headline": "FBI's Criminal Database Hacked: Reports",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17971606344250262",
-      "timestamp": "2026-11-21T16:02:34.934525+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/defence/brahmos-missile-that-gave-sleepless-nights-to-enemy-now-made-in-up-pm-modi-2026-11-21-141554",
       "title": "'BrahMos Missile that Gave Sleepless Nights To Enemy Now Made in UP': PM Modi",
       "headline": "BrahMos Missiles Now Manufactured in Uttar Pradesh",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17955468096055114",
       "timestamp": "2026-12-04T15:23:10.664271+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/no-leadership-change-no-confusion-nitin-nabin-makes-bjps-modi-yogi-formula-clear-for-up-2027-exclusive-ws-l-10453363.html?comscorekw=jionews",
+      "title": "Nitin Nabin Confirms BJP's Modi-Yogi Formula For UP 2027",
+      "headline": "Nitin Nabin Confirms BJP's Modi-Yogi Formula For UP 2027",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17896048527619918",
+      "timestamp": "2026-12-04T15:49:10.713383+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "Standard sports roster updates and team selection."
       },
       "classified_at": "2026-12-04T14:51:26.217695+00:00"
-    },
-    {
-      "title": "Nitin Nabin Confirms BJP's Modi-Yogi Formula For UP 2027",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/no-leadership-change-no-confusion-nitin-nabin-makes-bjps-modi-yogi-formula-clear-for-up-2027-exclusive-ws-l-10453363.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Regional political strategy and candidate confirmation."
-      },
-      "classified_at": "2026-12-04T14:51:26.217697+00:00"
     },
     {
       "title": "Nitin Nabin Says BJP To Contest Uttarakhand Polls Under Modi, Dhami's Leadership, Predicts 3rd Record Win",
