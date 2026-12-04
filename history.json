@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/us-india-partnership-in-action-sergio-gor-hails-operation-monsoon-thunder-after-major-drug-bust-2026-11-21-141522",
-      "title": "'US-India Partnership in Action': Sergio Gor Hails Operation Monsoon Thunder After Major Drug Bust",
-      "headline": "US-India Partnership in Action: Gor Hails Operation Monsoon Thunder",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18105831275647227",
-      "timestamp": "2026-11-21T07:33:17.375571+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/makes-me-smile-amit-shahs-jibe-at-congress-on-modi-govts-golden-contribution-to-northeast-ws-l-10435160.html?comscorekw=jionews",
       "title": "'Makes Me Smile': Amit Shah's Jibe At Congress On Modi Govt's 'Golden' Contribution To Northeast",
       "headline": "Amit Shah Jabs Congress Over 'Golden' Northeast Development",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17932147767185804",
       "timestamp": "2026-12-04T07:12:30.539082+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/pm-modi-to-attend-naaree-sakthi-harathi-in-tirupati-today-cm-naidu-3-lakh-people-to-witness-grand-event-ws-klrt-10452355.html?comscorekw=jionews",
+      "title": "PM Modi To Attend Grand Naaree Sakthi Harathi Event In Tirupati Today",
+      "headline": "PM Modi To Attend Grand Naaree Sakthi Harathi Event In Tirupati",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17947146255091960",
+      "timestamp": "2026-12-04T07:38:26.118035+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "PM Modi To Attend Grand Naaree Sakthi Harathi Event In Tirupati Today",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/pm-modi-to-attend-naaree-sakthi-harathi-in-tirupati-today-cm-naidu-3-lakh-people-to-witness-grand-event-ws-klrt-10452355.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A report on a Prime Minister's attendance at a specific cultural event, which is a minor political story of public interest."
-      },
-      "classified_at": "2026-12-04T06:35:39.207333+00:00"
-    },
     {
       "title": "Bengaluru Clears 25,748 Footpath Encroachments, Sets Up Committees To Stop Them From Returning",
       "domain": "news18.com",
