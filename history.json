@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/german-ai-researcher-philipp-weidmann-found-dead-at-bhopal-home-final-github-farewell-stuns-tech-world-ws-lrt-10448971.html?comscorekw=jionews",
-      "title": "German AI Researcher Philipp Weidmann Found Dead At Bhopal Home; Final GitHub Farewell Stuns Tech World",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T00:55:08.038162+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/jensen-huang-revealed-trump-admin-solicited-donation-from-nvidia-later-okayed-chip-sale-to-china-2026-12-02-142334",
-      "title": "Jensen Huang Revealed 'Trump Admin Solicited Donation from Nvidia, Later Okayed Chip Sale to China'",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T06:23:55.625706+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/business/warren-buffett-dies-at-96-with-158-billion-fortune-the-investing-secrets-that-made-him-a-billionaire-2026-12-02-142330",
       "title": "Warren Buffett Dies at 96 With $158 Billion Fortune: The Investing Secrets That Made Him a Billionaire",
       "domain": "republicworld.com",
@@ -4762,9 +4744,74 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 16."
+    },
+    {
+      "url": "https://www.republicworld.com/india/rijiju-targets-congress-over-its-mp-absence-during-ls-delimitation-voting-says-prashant-patole-creating-drama-2026-12-04-142504",
+      "title": "Rijiju Slams Congress MP Over Absence From Lok Sabha Delimitation Voting Drama",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-04T06:35:44.185686+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Rahul Gandhi Can't Claim Moral High Ground In Delimitation Vote. Congress Started 'Mandate Chori'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/rahul-gandhi-cant-claim-moral-high-ground-in-delimitation-vote-congress-started-mandate-chori-ws-l-10452381.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political commentary regarding a specific legislative vote (delimitation) and party strategy, which is a matter of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-04T06:35:39.207306+00:00"
+    },
+    {
+      "title": "Varanasi-Delhi Vande Bharat Sleeper Records 114% Occupancy. Check Route, Timings And Fare",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/new-delhi-news/varanasi-delhi-vande-bharat-sleeper-records-114-occupancy-check-route-timings-and-fare-ws-l-10452353.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Transport",
+        "reason": "A report on train occupancy and operational details, which is a matter of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-04T06:35:39.207329+00:00"
+    },
+    {
+      "title": "Debate With Arnab: Delimitation & Women's Bill Done, Modi Wave Gets Bigger",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-delimitation-womens-bill-done-modi-wave-gets-bigger-2026-12-04-142506",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political commentary discussing legislative bills and electoral sentiment, which is a matter of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-04T06:35:39.207331+00:00"
+    },
+    {
+      "title": "PM Modi To Attend Grand Naaree Sakthi Harathi Event In Tirupati Today",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/pm-modi-to-attend-naaree-sakthi-harathi-in-tirupati-today-cm-naidu-3-lakh-people-to-witness-grand-event-ws-klrt-10452355.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A report on a Prime Minister's attendance at a specific cultural event, which is a minor political story of public interest."
+      },
+      "classified_at": "2026-12-04T06:35:39.207333+00:00"
+    },
+    {
+      "title": "Bengaluru Clears 25,748 Footpath Encroachments, Sets Up Committees To Stop Them From Returning",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-clears-25748-footpath-encroachments-sets-up-committees-to-stop-them-from-returning-ws-l-10452365.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A report on local administrative action regarding footpath encroachments in Bengaluru, which is a matter of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-04T06:35:39.207335+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
