@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/special-parliament-session-live-rajya-sabha-takes-up-delimitation-bill-today-will-centre-secure-another-big-win-live-news-2026-12-02-142339",
-      "title": "Rajya Sabha Takes Up Delimitation Bill As Intense Political Debates Heat Up",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T12:29:58.999105+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
       "url": "https://www.news18.com/world/cant-abandon-afghan-taliban-regime-russia-tells-pakistan-exclusive-ws-klrt-10449896.html?comscorekw=jionews",
       "title": "Can't Abandon Afghan Taliban Regime, Russia Tells Pakistan | Exclusive",
       "domain": "news18.com",
@@ -4663,9 +4654,63 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nvidia-faces-challenges-despite-huang-s-return-from-congressional-scrutiny-to-lack-of-successor-2026-12-04-142540",
+      "title": "Nvidia Faces Congressional Scrutiny And Succession Issues Despite Jensen Huang's Return",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-04T12:56:11.159796+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/captains-congress-return-was-inevitable-how-else-could-he-alter-punjabs-political-equations-ws-blrt-10453150.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional political story regarding a leader's return and its potential impact on state-level politics."
+      },
+      "classified_at": "2026-12-04T12:56:06.685242+00:00"
+    },
+    {
+      "title": "'Doesn't Matter Where He Goes': Sukhbir Badal Dismisses Amarinder Singh's Return to Congress",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/doesn-t-matter-where-he-goes-sukhbir-badal-dismisses-amarinder-singh-s-return-to-congress-2026-12-04-142529",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional political statement regarding a leader's return, typical of local political discourse."
+      },
+      "classified_at": "2026-12-04T12:56:06.685265+00:00"
+    },
+    {
+      "title": "PM Modi Holds Roadshow In Tirupati With Chandrababu Naidu, Gets Grand Welcome Ahead Of Temple Visit",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pm-modi-holds-roadshow-in-tirupati-with-chandrababu-naidu-gets-grand-welcome-ahead-of-temple-visit-2026-12-04-142537",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A high-profile visit by the Prime Minister of India involving a roadshow and a meeting with a regional leader, indicating significant political activity."
+      },
+      "classified_at": "2026-12-04T12:56:06.685268+00:00"
+    },
+    {
+      "title": "India, US Hold Counter-terrorism Talks in Canberra; Reaffirm Joint Fight against all Forms of Terror",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/india-us-hold-counter-terrorism-talks-in-canberra-reaffirm-joint-fight-against-all-forms-of-terror-2026-12-04-142538",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A bilateral meeting between India and the US on counter-terrorism is a major geopolitical event with international consequence."
+      },
+      "classified_at": "2026-12-04T12:56:06.685270+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
