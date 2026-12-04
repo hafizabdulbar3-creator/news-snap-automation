@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/tech/us-is-10-years-ahead-because-of-huang-says-trump-urges-board-to-bring-him-back-2026-11-21-141496",
-      "title": "US Is 10 Years Ahead Because Of Huang, Says Trump, Urges Nvidia To Bring Him Back",
-      "headline": "Trump Urges Nvidia To Rehire Jensen Huang",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18124211758926759",
-      "timestamp": "2026-11-21T02:26:57.499603+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/india-france-condemn-pahalgam-and-red-fort-terror-attacks-at-counter-terrorism-meeting-in-delhi-2026-11-21-141498",
       "title": "India, France Condemn Pahalgam and Red Fort Terror Attacks at Counter-Terrorism Meeting in Delhi",
       "headline": "India, France Condemn Pahalgam and Red Fort Terror Attacks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17889791847503418",
       "timestamp": "2026-12-04T02:15:44.497535+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/no-more-borewell-water-as-mineral-water-maharashtra-fda-issues-strict-order-on-selling-ordinary-water-as-packaged-drinking-water-2026-12-04-142483",
+      "title": "Maharashtra Bans Selling Ordinary Borewell Water As Packaged Mineral Water",
+      "headline": "Maharashtra Bans Selling Ordinary Borewell Water As Packaged Mineral Water",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18574501708078517",
+      "timestamp": "2026-12-04T02:41:42.417847+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Maharashtra Bans Selling Ordinary Borewell Water As Packaged Mineral Water",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/no-more-borewell-water-as-mineral-water-maharashtra-fda-issues-strict-order-on-selling-ordinary-water-as-packaged-drinking-water-2026-12-04-142483",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional Policy",
-        "reason": "This is a specific state-level administrative regulation regarding water safety and public health."
-      },
-      "classified_at": "2026-12-04T01:44:13.982791+00:00"
-    },
     {
       "title": "More Than Bridal Art, How India's Beloved Mehendi Tradition Earned A Spot On UNESCO's Global Stage",
       "domain": "republicworld.com",
