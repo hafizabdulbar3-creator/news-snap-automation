@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/makes-me-smile-amit-shahs-jibe-at-congress-on-modi-govts-golden-contribution-to-northeast-ws-l-10435160.html?comscorekw=jionews",
-      "title": "'Makes Me Smile': Amit Shah's Jibe At Congress On Modi Govt's 'Golden' Contribution To Northeast",
-      "headline": "Amit Shah Jabs Congress Over 'Golden' Northeast Development",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18160700164510080",
-      "timestamp": "2026-11-21T07:59:10.086681+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/d-company-shooter-killed-after-delhi-murder-how-a-gang-war-ended-with-naseem-durranis-killing-ws-l-10435083.html?comscorekw=jionews",
       "title": "D-Company Shooter Killed After Delhi Murder: How A Gang War Ended With Naseem Durrani's Killing",
       "headline": "D-Company Shooter Killed After Delhi Murder",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17947146255091960",
       "timestamp": "2026-12-04T07:38:26.118035+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-clears-25748-footpath-encroachments-sets-up-committees-to-stop-them-from-returning-ws-l-10452365.html?comscorekw=jionews",
+      "title": "Bengaluru Clears 25,748 Footpath Encroachments, Sets Up Committees To Stop Them From Returning",
+      "headline": "Bengaluru Clears 25,748 Footpath Encroachments",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18122094254087918",
+      "timestamp": "2026-12-04T08:04:39.786869+00:00"
     }
   ],
   "processed": [
@@ -4764,19 +4764,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Bengaluru Clears 25,748 Footpath Encroachments, Sets Up Committees To Stop Them From Returning",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-clears-25748-footpath-encroachments-sets-up-committees-to-stop-them-from-returning-ws-l-10452365.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A report on local administrative action regarding footpath encroachments in Bengaluru, which is a matter of public interest but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-04T06:35:39.207335+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
