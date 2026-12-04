@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/4-cubs-born-in-kuno-botswana-cheetah-komg-3-gives-birth-in-the-wild-pushing-india-s-count-to-62-2026-11-20-141480",
-      "title": "4 Cubs Born In Kuno: Botswana Cheetah KOMG 3 Gives Birth In The Wild, Pushing India's Count To 62",
-      "headline": "4 Cubs Born In Kuno: Botswana Cheetah KOMG 3 Gives Birth In The Wild",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18108894086198632",
-      "timestamp": "2026-11-21T02:01:19.254403+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/us-is-10-years-ahead-because-of-huang-says-trump-urges-board-to-bring-him-back-2026-11-21-141496",
       "title": "US Is 10 Years Ahead Because Of Huang, Says Trump, Urges Nvidia To Bring Him Back",
       "headline": "Trump Urges Nvidia To Rehire Jensen Huang",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18080382719778947",
       "timestamp": "2026-12-04T01:49:47.840727+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/j-travellers-cautioned-on-key-passes-ws-lrt-10452007.html?comscorekw=jionews",
+      "title": "J&K Weather Alert: Fresh Snowfall, Rain Forecast Through December 12; Travellers Cautioned On Key Passes",
+      "headline": "J&K Weather Alert: Heavy Snowfall, Rain Forecast Through Dec 12",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17889791847503418",
+      "timestamp": "2026-12-04T02:15:44.497535+00:00"
     }
   ],
   "processed": [
@@ -4786,17 +4786,6 @@
         "reason": "This is a cultural heritage recognition story of regional significance rather than a global event."
       },
       "classified_at": "2026-12-04T01:44:13.982795+00:00"
-    },
-    {
-      "title": "J&K Weather Alert: Fresh Snowfall, Rain Forecast Through December 12; Travellers Cautioned On Key Passes",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/j-travellers-cautioned-on-key-passes-ws-lrt-10452007.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "This is a standard weather advisory affecting a specific region, which is a routine public service update."
-      },
-      "classified_at": "2026-12-04T01:44:13.982796+00:00"
     }
   ],
   "quota_cooldown": {
