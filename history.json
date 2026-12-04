@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/agniveer-data-on-dark-web-14-year-old-questioned-in-delhi-over-suspected-attempt-to-sell-sensitive-files-2026-11-21-141531",
-      "title": "Dark Web Data Leak: 14-year-old questioned over alleged Agniveer files sale.",
-      "headline": "14-year-old questioned over alleged Agniveer data leak",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18113881859228017",
-      "timestamp": "2026-11-21T09:17:09.344667+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/iit-kharagpur-turns-75-pm-modi-joins-platinum-jubilee-celebrations-interacts-with-students-2026-11-21-141529",
       "title": "IIT Kharagpur Turns 75: PM Modi Joins Platinum Jubilee Celebrations, Interacts with Students",
       "headline": "PM Modi Attends IIT Kharagpur's 75th Platinum Jubilee",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18107053064037218",
       "timestamp": "2026-12-04T08:56:54.469978+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/assam-rifles-state-police-crpf-bsf-destroy-510-acres-of-illegal-poppy-cultivation-in-manipur-ws-l-10452397.html?comscorekw=jionews",
+      "title": "Assam Rifles, State Police, CRPF, BSF Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
+      "headline": "Security Forces Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18121379159112461",
+      "timestamp": "2026-12-04T09:23:09.711475+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Assam Rifles, State Police, CRPF, BSF Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/guwahati/assam-rifles-state-police-crpf-bsf-destroy-510-acres-of-illegal-poppy-cultivation-in-manipur-ws-l-10452397.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime & Justice",
-        "reason": "A law enforcement operation to destroy illegal crops is a significant local/regional event but does not rise to the level of a major international crisis."
-      },
-      "classified_at": "2026-12-04T08:30:21.798022+00:00"
-    },
     {
       "title": "If Rebel TMC MPs Are Disqualified From June 14, Will Delimitation Bills Survive? What Constitution Says",
       "domain": "news18.com",
