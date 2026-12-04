@@ -4753,6 +4753,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-delimitation-womens-bill-done-modi-wave-gets-bigger-2026-12-04-142506",
+      "title": "Debate With Arnab: Delimitation & Women's Bill Done, Modi Wave Gets Bigger",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-04T06:40:52.410353+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
@@ -4777,17 +4786,6 @@
         "reason": "A report on train occupancy and operational details, which is a matter of public interest but not a major geopolitical event."
       },
       "classified_at": "2026-12-04T06:35:39.207329+00:00"
-    },
-    {
-      "title": "Debate With Arnab: Delimitation & Women's Bill Done, Modi Wave Gets Bigger",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-delimitation-womens-bill-done-modi-wave-gets-bigger-2026-12-04-142506",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political commentary discussing legislative bills and electoral sentiment, which is a matter of public interest but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-04T06:35:39.207331+00:00"
     },
     {
       "title": "PM Modi To Attend Grand Naaree Sakthi Harathi Event In Tirupati Today",
