@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/big-news-india-s-first-bullet-train-moves-closer-as-50-km-surat-billimora-section-gets-power-supply-2026-11-21-141548",
-      "title": "India's First Bullet Train Moves Closer As 50-Km Surat-Bilimora Section Gets Power Supply",
-      "headline": "India's First Bullet Train Moves Closer As 50-Km Section Gets Power Supply",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18132246229850874",
-      "timestamp": "2026-11-21T15:31:28.088768+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/fbi-s-criminal-information-database-hacked-reports-2026-11-21-141556",
       "title": "FBI's Criminal Information Database Hacked: Reports",
       "headline": "FBI's Criminal Database Hacked: Reports",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18101292104480126",
       "timestamp": "2026-12-04T14:51:52.755250+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/moscow-demands-journalists-release-from-ice-custody-dhs-says-he-shouldnt-have-been-admitted-to-us-2026-12-04-142551",
+      "title": "Moscow Demands Journalist's Release From Ice Custody. DHS Says He Shouldn't Have Been Admitted to US",
+      "headline": "Moscow Demands Journalist's Release From ICE Custody",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17955468096055114",
+      "timestamp": "2026-12-04T15:23:10.664271+00:00"
     }
   ],
   "processed": [
@@ -4709,17 +4709,6 @@
         "reason": "Regional political strategy and election prediction."
       },
       "classified_at": "2026-12-04T14:51:26.217699+00:00"
-    },
-    {
-      "title": "Moscow Demands Journalist's Release From Ice Custody. DHS Says He Shouldn't Have Been Admitted to US",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/moscow-demands-journalists-release-from-ice-custody-dhs-says-he-shouldnt-have-been-admitted-to-us-2026-12-04-142551",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Significant diplomatic incident involving international law, journalist detention, and US immigration policy."
-      },
-      "classified_at": "2026-12-04T14:51:26.217700+00:00"
     }
   ],
   "quota_cooldown": {
