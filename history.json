@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-near-oman-no-casualties-reported-ukmto-2026-11-21-141540",
-      "title": "Tanker Hit By Unknown Projectile In Strait Of Hormuz Near Oman, No Casualties Reported: UKMTO",
-      "headline": "Tanker Struck By Unknown Projectile In Strait Of Hormuz",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18034456085683903",
-      "timestamp": "2026-11-21T12:19:32.968493+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/australia-vs-england-live-cricket-score-1st-t20i-aus-vs-eng-latest-scorecard-melbourne-match-updates-liveblog-ws-l-10435039.html?comscorekw=jionews",
       "title": "Australia Vs England 1st T20I Highlights: Chaudhary's 66 Powers AUS To Narrow Win Over ENG",
       "headline": "Australia Beats England in 1st T20I via Narrow Margin",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17983478796141346",
       "timestamp": "2026-12-04T11:33:30.389036+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/the-silent-thief-why-inflation-makes-safe-savings-risky-2026-12-04-142528",
+      "title": "The Silent Thief: Why Inflation Makes 'Safe' Savings Risky",
+      "headline": "Why Inflation Makes 'Safe' Savings Risky",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18193001842416445",
+      "timestamp": "2026-12-04T12:04:32.403395+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "The Silent Thief: Why Inflation Makes 'Safe' Savings Risky",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/the-silent-thief-why-inflation-makes-safe-savings-risky-2026-12-04-142528",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economics",
-        "reason": "A consumer-focused article discussing the economic impact of inflation on personal savings."
-      },
-      "classified_at": "2026-12-04T11:06:57.068309+00:00"
-    },
     {
       "title": "West Bengal Speaker Reappoints Ritabrata Banerjee as LoP, Akhruzzaman as Chief Whip After Court Order",
       "domain": "republicworld.com",
