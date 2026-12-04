@@ -4503,114 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/business/warren-buffett-dies-at-96-with-158-billion-fortune-the-investing-secrets-that-made-him-a-billionaire-2026-12-02-142330",
-      "title": "Warren Buffett Dies at 96 With $158 Billion Fortune: The Investing Secrets That Made Him a Billionaire",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T07:20:46.514659+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/us-house-approves-bill-to-force-disclosure-of-more-epstein-files-2026-12-02-142348",
-      "title": "US House Approves Bill to Force Disclosure of More Epstein Files",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T08:46:30.829298+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
-    },
-    {
-      "url": "https://www.news18.com/india/angry-rahul-gandhi-supriya-sule-on-phone-reporters-account-of-what-happened-behind-the-scenes-before-delimitation-vote-ws-lrt-10449496.html?comscorekw=jionews",
-      "title": "Inside Parliament Drama: Rahul Gandhi's Anger And Supriya Sule On Phone Before Vote",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T08:52:35.030833+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
-    },
-    {
-      "url": "https://www.news18.com/india/farm-fires-26-3-higher-than-last-year-despite-steep-decline-since-2021-ws-l-10449497.html?comscorekw=jionews",
-      "title": "Farm Fires 26.3% Higher Than Last Year Despite Steep Decline Since 2021",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T10:51:24.524004+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
-    },
-    {
-      "url": "https://www.news18.com/world/shehbaz-sharif-in-moscow-three-reasons-india-would-be-watching-pakistans-russia-outreach-ws-lrt-10449476.html?comscorekw=jionews",
-      "title": "Shehbaz Sharif In Moscow: Three Reasons India Would Be Watching Pakistan's Russia Outreach",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T10:56:41.984533+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: All available AI providers failed. Last error: Gemini API permanent failure (HTTP 503): HTTP Error 503: Service Unavailable"
-    },
-    {
-      "url": "https://www.republicworld.com/india/supreme-court-panel-rejects-100-metre-rule-to-define-aravalli-hills-calls-for-stricter-mining-curbs-across-6-states-2026-12-02-142361",
-      "title": "Supreme Court Panel Rejects Aravalli Rule and Seeks Stricter Mining Curbs",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-02T11:04:10.730615+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/anupam-kher-pays-tribute-to-sir-michael-caine-warren-buffett-the-world-feels-a-little-poorer-today-ws-l-10449752.html?comscorekw=jionews",
-      "title": "Anupam Kher Pays Tribute To Sir Michael Caine, Warren Buffett: 'The World Feels A Little Poorer Today'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T11:06:44.794164+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.news18.com/india/sharad-pawars-power-politics-a-legacy-of-ideology-or-a-search-for-relevance-ws-l-10449815.html?comscorekw=jionews",
-      "title": "Sharad Pawar's Power Politics: A Legacy Of Ideology Or A Search For Relevance?",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T11:11:54.299952+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/ekta-kapoor-announces-the-dirty-picture-2-inspired-by-zeenat-amans-life-the-original-baddie-is-back-ws-kl-10449843.html?comscorekw=jionews",
-      "title": "Ekta Kapoor Announces The Dirty Picture 2, Inspired By Zeenat Aman's Life: 'The Original Baddie Is Back'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T11:16:59.587800+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/kangana-ranaut-to-bring-back-tanu-weds-manu-era-magic-in-queen-sequel-rahul-shetty-gives-update-exclusive-ws-l-10449355.html?comscorekw=jionews",
-      "title": "Kangana Ranaut To Bring Back Tanu Weds Manu-Era Magic In Next Film? Rahul Shetty Gives Update | Exclusive",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T11:22:22.435751+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.timesnownews.com/india/full-list-of-lok-sabha-mps-who-cross-voted-in-favour-of-the-delimitation-bill-misa-bharti-rjd-pappu-yadav-article-156600227",
-      "title": "Misa Bharti voted for Delimitation bill, Parliament records show, a day after her denial: Reports",
-      "domain": "timesnownews.com",
-      "timestamp": "2026-12-02T11:29:25.218049+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
-      "url": "https://www.news18.com/lifestyle/health-and-fitness/indias-life-expectancy-rises-to-72-5-years-up-3-2-years-in-a-decade-what-undp-report-reveals-ws-l-10449821.html?comscorekw=jionews",
-      "title": "India's Life Expectancy Rises To 72.5 Years, Up 3.2 Years In A Decade: What UNDP Report Reveals",
-      "domain": "news18.com",
-      "timestamp": "2026-12-02T11:32:48.978012+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Generation failed: Production post generation failed: Cloudflare Workers AI failed after 3 attempts: The read operation timed out"
-    },
-    {
       "url": "https://www.republicworld.com/india/special-parliament-session-live-rajya-sabha-takes-up-delimitation-bill-today-will-centre-secure-another-big-win-live-news-2026-12-02-142339",
       "title": "Rajya Sabha Takes Up Delimitation Bill As Intense Political Debates Heat Up",
       "domain": "republicworld.com",
@@ -4762,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/india/no-woman-minister-worried-farmers-and-a-waiting-opposition-d-k-shivakumars-belagavi-test-ws-kl-10452902.html?comscorekw=jionews",
+      "title": "No Woman Minister, Worried Farmers And A Waiting Opposition: DK Shivakumar's Belagavi Test",
+      "domain": "news18.com",
+      "timestamp": "2026-12-04T11:58:58.660777+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
@@ -4775,17 +4676,6 @@
         "reason": "A consumer-focused article discussing the economic impact of inflation on personal savings."
       },
       "classified_at": "2026-12-04T11:06:57.068309+00:00"
-    },
-    {
-      "title": "No Woman Minister, Worried Farmers And A Waiting Opposition: DK Shivakumar's Belagavi Test",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/no-woman-minister-worried-farmers-and-a-waiting-opposition-d-k-shivakumars-belagavi-test-ws-kl-10452902.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political analysis regarding a state leader's challenges."
-      },
-      "classified_at": "2026-12-04T11:06:57.068332+00:00"
     },
     {
       "title": "West Bengal Speaker Reappoints Ritabrata Banerjee as LoP, Akhruzzaman as Chief Whip After Court Order",
