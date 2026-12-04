@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/real-issue-is-people-of-up-not-food-owaisi-responds-to-azam-khan-s-hyderabadi-biryani-jibe-wishes-sp-veteran-good-health-2026-11-21-141550",
-      "title": "Owaisi Rejects 'Biryani' Jibe, Prioritizes UP Voters; New Alliance Emerges.",
-      "headline": "Owaisi Rejects 'Biryani' Jibe, Prioritizes UP Voters",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18104886929547668",
-      "timestamp": "2026-11-21T14:39:40.029563+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/lumio-aura-5-review-powerful-sound-deep-bass-and-a-soundbar-alternative-worth-considering-2026-11-21-141547",
       "title": "Lumio Aura 5 Review: Powerful Sound, Deep Bass, And A Soundbar Alternative Worth Considering",
       "headline": "Lumio Aura 5 Review: Powerful Sound, Deep Bass, And A Soundbar Alternative Worth Considering",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18107077031379070",
       "timestamp": "2026-12-04T13:59:23.154627+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/doesn-t-matter-where-he-goes-sukhbir-badal-dismisses-amarinder-singh-s-return-to-congress-2026-12-04-142529",
+      "title": "'Doesn't Matter Where He Goes': Sukhbir Badal Dismisses Amarinder Singh's Return to Congress",
+      "headline": "Sukhbir Badal: Amarinder Singh's Return Holds No Significance",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18006853176031969",
+      "timestamp": "2026-12-04T14:25:18.753992+00:00"
     }
   ],
   "processed": [
@@ -4665,19 +4665,7 @@
       "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'Doesn't Matter Where He Goes': Sukhbir Badal Dismisses Amarinder Singh's Return to Congress",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/doesn-t-matter-where-he-goes-sukhbir-badal-dismisses-amarinder-singh-s-return-to-congress-2026-12-04-142529",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political statement regarding a leader's return, typical of local political discourse."
-      },
-      "classified_at": "2026-12-04T12:56:06.685265+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
