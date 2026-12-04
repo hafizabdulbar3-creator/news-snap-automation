@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/people-support-elections-but-seek-greater-democratic-representation-says-leh-apex-body-2026-11-21-141551",
-      "title": "People Support Elections, But Seek Greater Democratic Representation, Says Leh Apex Body",
-      "headline": "Ladakh Leaders Seek Greater Democratic Representation",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18121788760778466",
-      "timestamp": "2026-11-21T14:13:41.683424+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/real-issue-is-people-of-up-not-food-owaisi-responds-to-azam-khan-s-hyderabadi-biryani-jibe-wishes-sp-veteran-good-health-2026-11-21-141550",
       "title": "Owaisi Rejects 'Biryani' Jibe, Prioritizes UP Voters; New Alliance Emerges.",
       "headline": "Owaisi Rejects 'Biryani' Jibe, Prioritizes UP Voters",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18042032972851482",
       "timestamp": "2026-12-04T13:33:22.224568+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/captains-congress-return-was-inevitable-how-else-could-he-alter-punjabs-political-equations-ws-blrt-10453150.html?comscorekw=jionews",
+      "title": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
+      "headline": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18107077031379070",
+      "timestamp": "2026-12-04T13:59:23.154627+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/captains-congress-return-was-inevitable-how-else-could-he-alter-punjabs-political-equations-ws-blrt-10453150.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political story regarding a leader's return and its potential impact on state-level politics."
-      },
-      "classified_at": "2026-12-04T12:56:06.685242+00:00"
-    },
     {
       "title": "'Doesn't Matter Where He Goes': Sukhbir Badal Dismisses Amarinder Singh's Return to Congress",
       "domain": "republicworld.com",
