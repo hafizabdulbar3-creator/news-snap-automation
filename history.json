@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/second-cyber-breach-fbi-investigates-hack-of-sensitive-us-criminal-records-database-2026-11-21-141517",
-      "title": "'Second Cyber Breach': FBI Investigates Hack of Sensitive US Criminal Records Database",
-      "headline": "FBI Investigates Hack of Sensitive US Criminal Records Database",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18379130566241135",
-      "timestamp": "2026-11-21T05:13:23.924391+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/onion-prices-may-sting-nashik-expects-49-drop-in-kharif-and-late-kharif-output-ws-l-10435016.html?comscorekw=jionews",
       "title": "Onion Prices May Sting: Nashik Expects 49% Drop In Kharif And Late Kharif Output",
       "headline": "Nashik Expects 49% Drop In Kharif And Late Kharif Onion Output",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17962836801266206",
       "timestamp": "2026-12-04T04:52:01.650832+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/travel/winter-charm-returns-to-himachal-fresh-snowfall-in-manali-raises-hopes-of-a-strong-tourist-season-2026-12-04-142503",
+      "title": "Winter Charm Returns To Himachal - Fresh Snowfall In Manali Raises Hopes Of A Strong Tourist Season",
+      "headline": "Manali Blanketed In Snow As Winter Charm Returns To Himachal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18114585617243299",
+      "timestamp": "2026-12-04T05:18:00.504240+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Winter Charm Returns To Himachal - Fresh Snowfall In Manali Raises Hopes Of A Strong Tourist Season",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/travel/winter-charm-returns-to-himachal-fresh-snowfall-in-manali-raises-hopes-of-a-strong-tourist-season-2026-12-04-142503",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A regional tourism story about snowfall in Manali, which is of local interest but not of broad international consequence."
-      },
-      "classified_at": "2026-12-04T04:51:36.976660+00:00"
-    },
     {
       "title": "RJD's Only MP To Vote Against Delimitation: Sudhakar Singh And His Politics Of Defiance",
       "domain": "news18.com",
