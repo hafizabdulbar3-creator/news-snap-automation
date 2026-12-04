@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/defence/brahmos-missile-that-gave-sleepless-nights-to-enemy-now-made-in-up-pm-modi-2026-11-21-141554",
-      "title": "'BrahMos Missile that Gave Sleepless Nights To Enemy Now Made in UP': PM Modi",
-      "headline": "BrahMos Missiles Now Manufactured in Uttar Pradesh",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18393317482232461",
-      "timestamp": "2026-11-21T16:28:29.620459+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/ladakh-panchayat-elections-record-7003-turnout-5240-in-municipal-polls-2026-11-21-141555",
       "title": "Ladakh Panchayat Elections Record 70.03% Turnout, 52.40% in Municipal Polls",
       "headline": "Ladakh Panchayat Elections Record 70.03% Turnout",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17896048527619918",
       "timestamp": "2026-12-04T15:49:10.713383+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/parliament-s-winter-session-to-begin-on-december-21-continue-till-december-30-2026-12-04-142555",
+      "title": "Parliament's Winter Session From December 21 To 30, FCRA Amendment Bill Likely On Agenda",
+      "headline": "Parliament Winter Session Set For Dec 21-30",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17981010506932860",
+      "timestamp": "2026-12-04T16:15:14.377174+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Parliament's Winter Session From December 21 To 30, FCRA Amendment Bill Likely On Agenda",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/parliament-s-winter-session-to-begin-on-december-21-continue-till-december-30-2026-12-04-142555",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Legitimate legislative agenda regarding a parliamentary session and a specific bill."
-      },
-      "classified_at": "2026-12-04T14:51:26.217672+00:00"
-    },
     {
       "title": "India Drops Sanju Samson From T20Is And Names Squads For Sri Lanka",
       "domain": "republicworld.com",
