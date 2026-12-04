@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/mocked-me-for-talking-about-toilets-pm-modi-cites-world-bank-report-on-50-crore-lifted-out-of-poverty-2026-11-21-141527",
-      "title": "'Mocked Me for Talking About Toilets': PM Modi Cites World Bank Report on 50 Crore Lifted Out of Poverty",
-      "headline": "PM Modi Cites World Bank Report on 50 Crore Lifted Out of Poverty",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17971335573208436",
-      "timestamp": "2026-11-21T13:11:43.640623+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/spoiler-not-winner-how-amritpal-singh-could-reshape-punjabs-2027-electoral-maths-ws-blrt-10435544.html?comscorekw=jionews",
       "title": "Spoiler, Not Winner: How Amritpal Singh Could Reshape Punjab's 2027 Electoral Maths",
       "headline": "Amritpal Singh Could Reshape Punjab's 2027 Electoral Maths",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18646174837039046",
       "timestamp": "2026-12-04T12:30:43.728240+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/pm-modi-holds-roadshow-in-tirupati-with-chandrababu-naidu-gets-grand-welcome-ahead-of-temple-visit-2026-12-04-142537",
+      "title": "PM Modi Holds Roadshow In Tirupati With Chandrababu Naidu, Gets Grand Welcome Ahead Of Temple Visit",
+      "headline": "PM Modi Holds Grand Roadshow in Tirupati With Chandrababu Naidu",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18110602469346325",
+      "timestamp": "2026-12-04T13:01:41.940168+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "A regional political statement regarding a leader's return, typical of local political discourse."
       },
       "classified_at": "2026-12-04T12:56:06.685265+00:00"
-    },
-    {
-      "title": "PM Modi Holds Roadshow In Tirupati With Chandrababu Naidu, Gets Grand Welcome Ahead Of Temple Visit",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/pm-modi-holds-roadshow-in-tirupati-with-chandrababu-naidu-gets-grand-welcome-ahead-of-temple-visit-2026-12-04-142537",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A high-profile visit by the Prime Minister of India involving a roadshow and a meeting with a regional leader, indicating significant political activity."
-      },
-      "classified_at": "2026-12-04T12:56:06.685268+00:00"
     },
     {
       "title": "India, US Hold Counter-terrorism Talks in Canberra; Reaffirm Joint Fight against all Forms of Terror",
