@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/look-at-india-trump-slams-us-federal-reserve-over-high-interest-rates-makes-stunning-20-gdp-growth-claim-ws-lrt-10434783.html?comscorekw=jionews",
-      "title": "Trump Slams Fed Over High Rates, Cites India's 20% GDP Growth Claim",
-      "headline": "Trump Slams Fed Over High Rates, Cites India's Growth",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17958440694030594",
-      "timestamp": "2026-11-21T01:24:21.975280+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/4-cubs-born-in-kuno-botswana-cheetah-komg-3-gives-birth-in-the-wild-pushing-india-s-count-to-62-2026-11-20-141480",
       "title": "4 Cubs Born In Kuno: Botswana Cheetah KOMG 3 Gives Birth In The Wild, Pushing India's Count To 62",
       "headline": "4 Cubs Born In Kuno: Botswana Cheetah KOMG 3 Gives Birth In The Wild",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18102559496427224",
       "timestamp": "2026-12-04T01:14:55.960702+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/us-army-ignored-warnings-before-iranian-drone-killed-6-troops-in-kuwait-claim-survivors-contradicting-armys-finding-2026-12-04-142482",
+      "title": "Survivors Claim US Army Ignored Drone Warnings Before Strike Killed Troops",
+      "headline": "Survivors Claim US Army Ignored Drone Warnings Before Strike",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18080382719778947",
+      "timestamp": "2026-12-04T01:49:47.840727+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Survivors Claim US Army Ignored Drone Warnings Before Strike Killed Troops",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/us-army-ignored-warnings-before-iranian-drone-killed-6-troops-in-kuwait-claim-survivors-contradicting-armys-finding-2026-12-04-142482",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Claims of military negligence regarding the deaths of troops constitute a significant geopolitical and human interest story."
-      },
-      "classified_at": "2026-12-04T01:44:13.982771+00:00"
-    },
     {
       "title": "Maharashtra Bans Selling Ordinary Borewell Water As Packaged Mineral Water",
       "domain": "republicworld.com",
