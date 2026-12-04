@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/onion-prices-may-sting-nashik-expects-49-drop-in-kharif-and-late-kharif-output-ws-l-10435016.html?comscorekw=jionews",
-      "title": "Onion Prices May Sting: Nashik Expects 49% Drop In Kharif And Late Kharif Output",
-      "headline": "Nashik Expects 49% Drop In Kharif And Late Kharif Onion Output",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18134773711707608",
-      "timestamp": "2026-11-21T05:44:09.035550+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/restore-accounts-within-7-days-youth-congress-workers-damage-meta-office-in-hyderabad-21-detained-2026-11-21-141520",
       "title": "'Restore Accounts Within 7 Days': Youth Congress Workers Damage Meta Office in Hyderabad, 21 Detained",
       "headline": "Youth Congress Workers Vandalize Meta Office in Hyderabad Over Account Restrictions",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18114585617243299",
       "timestamp": "2026-12-04T05:18:00.504240+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/rjds-only-mp-to-vote-against-delimitation-sudhakar-singh-and-his-politics-of-defiance-ws-lt-10452202.html?comscorekw=jionews",
+      "title": "RJD's Only MP To Vote Against Delimitation: Sudhakar Singh And His Politics Of Defiance",
+      "headline": "RJD's Only MP Votes Against Delimitation Bill",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18360202762265179",
+      "timestamp": "2026-12-04T05:43:55.756404+00:00"
     }
   ],
   "processed": [
@@ -4765,17 +4765,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "RJD's Only MP To Vote Against Delimitation: Sudhakar Singh And His Politics Of Defiance",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/rjds-only-mp-to-vote-against-delimitation-sudhakar-singh-and-his-politics-of-defiance-ws-lt-10452202.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political story regarding a specific MP's vote on a legislative matter, which is a standard political update."
-      },
-      "classified_at": "2026-12-04T04:51:36.976677+00:00"
-    },
     {
       "title": "Akhilesh Vs Rahul Gandhi: Will Delimitation Fallout Give SP Chief His 'Big Brother' Moment?",
       "domain": "news18.com",
