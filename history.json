@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/cricket/men-s-asia-cup-rising-stars-2026-pakistan-a-win-toss-elect-to-bat-against-india-a-in-doha-2026-11-22-141602",
-      "title": "Men's Asia Cup Rising Stars 2026: Pakistan A Win Toss, Elect to Bat Against India A in Doha",
-      "headline": "Pakistan A Win Toss, Bat First vs India A in Doha",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18115492879886802",
-      "timestamp": "2026-11-22T12:16:48.939691+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/air-raid-alert-sounds-in-russia-s-kaliningrad-as-finland-battles-fire-on-drone-hit-cargo-ship-2026-11-22-141611",
       "title": "Air Raid Alert Sounds in Russia's Kaliningrad as Finland Battles Fire on Drone-Hit Cargo Ship",
       "headline": "Air Raid Alert Sounded in Kaliningrad Amid Baltic Drone Activity",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137983357823284",
       "timestamp": "2026-12-05T16:31:51.904157+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/women-wrestlers-case-delhi-court-hears-arguments-on-appeal-against-brij-bhushan-sharan-singh-s-acquittal-2026-12-05-142607",
+      "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
+      "headline": "Delhi Court Hears Arguments on Appeal Against Brij Bhushan's Acquittal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18361060273172291",
+      "timestamp": "2026-12-05T17:02:42.867158+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/women-wrestlers-case-delhi-court-hears-arguments-on-appeal-against-brij-bhushan-sharan-singh-s-acquittal-2026-12-05-142607",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Legal proceedings regarding a high-profile political figure and a public interest case."
-      },
-      "classified_at": "2026-12-05T14:47:12.098035+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
