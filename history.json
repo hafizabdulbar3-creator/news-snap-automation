@@ -4602,7 +4602,30 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Firing Squad. Dead Islamist. Justice': US War Secy Pete Hegseth Ahead of Fort Hood Shooter's Execution",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/firing-squad-dead-islamist-justice-us-war-secy-pete-hegseth-ahead-of-fort-hood-shooter-s-execution-2026-12-05-142619",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The execution of a mass shooter at Fort Hood is a significant geopolitical event involving military justice and national security."
+      },
+      "classified_at": "2026-12-05T17:28:51.622860+00:00"
+    },
+    {
+      "title": "Former India Cricketer Vinod Kambli Hospitalised in Thane After Blood Clot Detected in Brain",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/former-india-cricketer-vinod-kambli-hospitalised-in-thane-after-blood-clot-detected-in-brain-2026-12-05-142618",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "While a health scare involving a former cricketer is notable, it falls under sports news rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-05T17:28:51.622879+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
