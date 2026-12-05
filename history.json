@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/rjd-workers-tear-down-pm-modi-s-posters-at-nitish-setu-after-inauguration-trigger-political-row-2026-11-22-141599",
-      "title": "RJD Workers Tear Down PM Modi's Poster, Raise Lalu & Tejashwi Slogans at Newly Inaugurated Nitish Setu",
-      "headline": "RJD Workers Tear Down PM Modi Posters at Nitish Setu",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18120104966171871",
-      "timestamp": "2026-11-22T10:58:53.441126+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/mitwa-singer-shafqat-amanat-ali-reveals-battle-with-blood-cancer-recalls-spending-a-year-on-bed-rest-ws-kl-10436149.html?comscorekw=jionews",
       "title": "Mitwa Singer Shafqat Amanat Ali Reveals Battle With Blood Cancer, Recalls Spending A Year On Bed Rest",
       "headline": "Mitwa Singer Shafqat Amanat Ali Reveals Battle With Blood Cancer",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18083714855724325",
       "timestamp": "2026-12-05T14:52:40.313779+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event-2026-12-05-142610",
+      "title": "Even Without a Livestream, Military Execution of Hasan for Killing 13 People Is a Media Event",
+      "headline": "Hasan Execution Sparks Debate Over Media Transparency",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17944883223396984",
+      "timestamp": "2026-12-05T15:23:51.346233+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "Routine parliamentary procedure regarding the scheduling of a session."
       },
       "classified_at": "2026-12-05T14:47:12.098005+00:00"
-    },
-    {
-      "title": "Even Without a Livestream, Military Execution of Hasan for Killing 13 People Is a Media Event",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event-2026-12-05-142610",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Military execution of a soldier for a mass shooting is a significant geopolitical and human rights event."
-      },
-      "classified_at": "2026-12-05T14:47:12.098027+00:00"
     },
     {
       "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
