@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/opportunity-to-strengthen-enduring-multifaceted-partnership-mea-as-nepal-pm-begins-india-visit-2026-11-22-141607",
-      "title": "'Opportunity to Strengthen Enduring, Multifaceted Partnership': MEA as Nepal PM Begins India Visit",
-      "headline": "MEA Welcomes Nepal PM Balendra Shah to India",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18453668251130685",
-      "timestamp": "2026-11-22T13:40:08.490447+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/nepal-pm-balendra-shah-arrives-for-two-day-india-visit-to-hold-bilateral-talks-with-pm-modi-2026-11-22-141605",
       "title": "Nepal PM Shah in India for Key Bilateral Talks with PM Modi",
       "headline": "Nepal PM Balendra Shah Arrives in India for Key Bilateral Talks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18084856169720586",
       "timestamp": "2026-12-05T18:11:37.180958+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/over-50-killed-in-balochistan-mine-camp-attack-24-hostages-including-foreign-nationals-held-in-pakistan-2026-12-05-142585",
+      "title": "Pakistan Says All 7 Gunmen Killed After Balochistan Mining Camp Attack Leaves 8 Hostages Dead",
+      "headline": "All 7 Gunmen Killed in Pakistan Balochistan Attack",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18124676993063648",
+      "timestamp": "2026-12-05T18:42:12.176537+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "FDA Finds Rats In Karan's Neuma, Poor Hygiene In Malaika's Restaurant; Dhurandhar Franchise To Re-Release",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/tukaram-mundhe-fda-rats-in-karan-johar-neuma-poor-hygiene-malaika-arora-scarlett-house-dhurandhar-re-release-ws-l-10454687.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "The article reports on food safety violations and the subsequent business decision to re-release a restaurant franchise. This is a regional business and public health issue rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-05T18:41:46.689937+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
