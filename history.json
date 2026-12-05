@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/modi-ji-saved-lakhs-from-debt-traders-body-thanks-pm-modi-for-appeal-to-curb-gold-purchases-2026-11-22-141585",
-      "title": "'Modi Ji Saved Lakhs From Debt': Traders' Body Thanks PM Modi for Appeal to Curb Gold Purchases",
-      "headline": "Traders' Body Thanks PM Modi for Curb on Gold Purchases",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17877415134680171",
-      "timestamp": "2026-11-22T06:28:51.616487+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/washington-governor-condemns-ice-arrests-of-two-travelers-at-seattle-airport-demands-agency-leave-2026-11-22-141587",
       "title": "Washington Governor Condemns ICE Arrests of Two Travelers at Seattle Airport, Demands Agency Leave",
       "headline": "Washington Governor Demands ICE Leave After Seattle Airport Arrests",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18110485541202980",
       "timestamp": "2026-12-05T10:17:34.867086+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/lucknow-news/samajwadi-party-youth-leader-shot-in-broad-daylight-in-saharanpur-4-bullets-hit-both-legs-ws-l-10454134.html?comscorekw=jionews",
+      "title": "Samajwadi Party Youth Leader Shot In Broad Daylight In Saharanpur, 4 Bullets Hit Both Legs",
+      "headline": "Samajwadi Party Youth Leader Shot In Saharanpur, 4 Bullets Hit Both Legs",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17890273983624440",
+      "timestamp": "2026-12-05T10:43:32.546254+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,74 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Sitharaman Slams Congress Over Past CEC Appointment Amid Delimitation Debate",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/politics/no-business-raising-questions-sitharaman-reminds-congress-of-naveen-chawlas-appointment-as-cec-amid-delimitation-concerns-ws-l-10454280.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A domestic political dispute regarding delimitation and past appointments, relevant to Indian electoral politics but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-05T10:43:05.106157+00:00"
+    },
+    {
+      "title": "IEM-UEM Group Secures 847 Placement Offers For 2027 Batch",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/iem-uem-group-records-847-placement-offers-for-the-2027-graduating-batch-alongside-india-s-leading-engineering-institutions-2026-12-05-142593",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate milestone regarding student placements, which is a standard business news item."
+      },
+      "classified_at": "2026-12-05T10:43:05.106175+00:00"
+    },
+    {
+      "title": "How an Emerging Indian Brand, Durell, Is Bringing Performance-Driven Surfaces to Modern Interiors",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/how-an-emerging-indian-brand-durell-is-bringing-performance-driven-surfaces-to-modern-interiors-2026-12-05-142592",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A business profile on a brand entering the market, which is standard industry news."
+      },
+      "classified_at": "2026-12-05T10:43:05.106179+00:00"
+    },
+    {
+      "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/transline-technologies-showcases-integrated-security-solutions-at-ifsec-india-2026-2026-12-05-142589",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate showcase of security solutions at an industry trade fair."
+      },
+      "classified_at": "2026-12-05T10:43:05.106182+00:00"
+    },
+    {
+      "title": "Industrial Growth to Drive Real Estate Demand in Dholera: Aaiji Group MD",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/industrial-growth-to-drive-real-estate-demand-in-dholera-aaiji-group-md-2026-12-05-142588",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A regional economic outlook regarding industrial growth and real estate."
+      },
+      "classified_at": "2026-12-05T10:43:05.106184+00:00"
+    },
+    {
+      "title": "Bengaluru Woman Detained After Viral Bank Confrontation Video; ASI Suspended Over Hair-Grabbing Incident",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bengaluru-woman-detained-after-viral-bank-confrontation-video-asi-suspended-over-hair-grabbing-incident-2026-12-05-142587",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A report on a viral incident involving a bank confrontation and police misconduct, which is a notable public safety issue."
+      },
+      "classified_at": "2026-12-05T10:43:05.106186+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
