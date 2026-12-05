@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/agniveers-allowed-to-marry-during-second-tour-of-duty-sources-clarify-ws-klrt-10435952.html?comscorekw=jionews",
-      "title": "Agniveers Allowed To Marry During Second Tour Of Duty, Sources Clarify",
-      "headline": "Agniveers Allowed To Marry During Second Tour Of Duty",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18004079981993512",
-      "timestamp": "2026-11-22T08:18:41.866974+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/resign-or-get-fired-indian-employee-claims-project-manager-pressured-him-to-quit-shares-workplace-ordeal-ws-l-10435991.html?comscorekw=jionews",
       "title": "Manager's Ultimatum: Resign or Be Fired. Employee's Viral Ordeal Sparks Debate",
       "headline": "Indian Employee Claims Manager Demanded Resignation or Termination",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18104750543059526",
       "timestamp": "2026-12-05T12:01:21.932129+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/transline-technologies-showcases-integrated-security-solutions-at-ifsec-india-2026-2026-12-05-142589",
+      "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
+      "headline": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18114964535246460",
+      "timestamp": "2026-12-05T12:27:14.818327+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/transline-technologies-showcases-integrated-security-solutions-at-ifsec-india-2026-2026-12-05-142589",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A corporate showcase of security solutions at an industry trade fair."
-      },
-      "classified_at": "2026-12-05T10:43:05.106182+00:00"
-    },
     {
       "title": "Industrial Growth to Drive Real Estate Demand in Dholera: Aaiji Group MD",
       "domain": "republicworld.com",
