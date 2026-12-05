@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/pant-s-128-rahul-s-136-put-india-261-ahead-of-new-zealand-at-lunch-on-day-4-2026-11-22-141569",
-      "title": "Pant's 128, Rahul's 136 Put India 261 Ahead Of New Zealand At Lunch On Day 4",
-      "headline": "Pant 128, Rahul 136: India Lead NZ By 261 At Lunch On Day 4",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18065728955685995",
-      "timestamp": "2026-11-22T01:38:21.594339+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/science/mercury-gets-first-visitor-in-over-a-decade-as-bepicolombo-arrives-after-8-year-6-billion-mile-journey-2026-11-22-141571",
       "title": "Mercury Gets First Visitor In Over A Decade As BepiColombo Arrives After 8-Year, 6-Billion-Mile Journey",
       "headline": "Mercury Gets First Visitor In Over A Decade As BepiColombo Arrives",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18138395488817318",
       "timestamp": "2026-12-05T06:18:59.543169+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/himalayan-glaciers-melting-chhota-shigri-himachal-pradesh-drang-drung-ladakh-el-nino-iit-indore-report-ws-el-10453870.html?comscorekw=jionews",
+      "title": "Two Himalayan Glaciers In Himachal Pradesh, Ladakh Record Highest-Ever Annual Ice Loss In 2025-26",
+      "headline": "Two Himalayan Glaciers Record Highest-Ever Ice Loss in 2025-26",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17870434434676949",
+      "timestamp": "2026-12-05T06:44:33.495523+00:00"
     }
   ],
   "processed": [
@@ -4584,7 +4584,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Bengaluru Techie Alleges Bumble Match Sexually Exploited Her, Took Lakhs After Promising Marriage",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-techie-alleges-bumble-match-sexually-exploited-her-took-lakhs-after-promising-marriage-ws-l-10453878.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A specific legal case involving a corporate platform and alleged fraud, falling under notable public interest and crime reporting."
+      },
+      "classified_at": "2026-12-05T06:44:08.325291+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
