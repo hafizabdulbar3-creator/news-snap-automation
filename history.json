@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/science/mercury-gets-first-visitor-in-over-a-decade-as-bepicolombo-arrives-after-8-year-6-billion-mile-journey-2026-11-22-141571",
-      "title": "Mercury Gets First Visitor In Over A Decade As BepiColombo Arrives After 8-Year, 6-Billion-Mile Journey",
-      "headline": "Mercury Gets First Visitor In Over A Decade As BepiColombo Arrives",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18115327307520221",
-      "timestamp": "2026-11-22T02:04:38.978593+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/9-pilgrims-including-children-killed-as-cruiser-rams-stationary-truck-on-kota-udaipur-highway-2026-11-22-141570",
       "title": "Pilgrimage Tragedy: 9 Dead, Including Children, on Kota-Udaipur Highway",
       "headline": "Nine Pilgrims Killed in Fatal Crash on Kota-Udaipur Highway",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17870434434676949",
       "timestamp": "2026-12-05T06:44:33.495523+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-techie-alleges-bumble-match-sexually-exploited-her-took-lakhs-after-promising-marriage-ws-l-10453878.html?comscorekw=jionews",
+      "title": "Bengaluru Techie Alleges Bumble Match Sexually Exploited Her, Took Lakhs After Promising Marriage",
+      "headline": "Bengaluru Techie Alleges Bumble Match Sexually Exploited Her, Took Lakhs",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17932776621433157",
+      "timestamp": "2026-12-05T07:10:31.241659+00:00"
     }
   ],
   "processed": [
@@ -4584,19 +4584,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Bengaluru Techie Alleges Bumble Match Sexually Exploited Her, Took Lakhs After Promising Marriage",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-techie-alleges-bumble-match-sexually-exploited-her-took-lakhs-after-promising-marriage-ws-l-10453878.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A specific legal case involving a corporate platform and alleged fraud, falling under notable public interest and crime reporting."
-      },
-      "classified_at": "2026-12-05T06:44:08.325291+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
