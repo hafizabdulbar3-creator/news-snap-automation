@@ -4602,7 +4602,74 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "President Droupadi Murmu Approves Summoning Both Houses of Parliament for Winter Session",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/president-droupadi-murmu-approves-summoning-both-houses-of-parliament-for-winter-session-2026-12-05-142611",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Routine parliamentary procedure regarding the scheduling of a session."
+      },
+      "classified_at": "2026-12-05T14:47:12.098005+00:00"
+    },
+    {
+      "title": "Democrats See New Leverage to Restrict Trump's War in Iran as a Possible Government Shutdown Looms",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms-2026-12-05-142604",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Involves potential government shutdown, foreign policy (Iran), and significant political leverage."
+      },
+      "classified_at": "2026-12-05T14:47:12.098023+00:00"
+    },
+    {
+      "title": "Even Without a Livestream, Military Execution of Hasan for Killing 13 People Is a Media Event",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event-2026-12-05-142610",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Military execution of a soldier for a mass shooting is a significant geopolitical and human rights event."
+      },
+      "classified_at": "2026-12-05T14:47:12.098027+00:00"
+    },
+    {
+      "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/russia-ukraine-look-towards-india-s-leadership-for-peace-rajnath-singh-2026-12-05-142605",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Statement regarding a geopolitical conflict by a government official, though relevant to the war, it is a standard diplomatic statement rather than a major event itself."
+      },
+      "classified_at": "2026-12-05T14:47:12.098029+00:00"
+    },
+    {
+      "title": "What to Know About Fort Hood Shooter Nidal Hasan's Execution in US",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/what-to-know-about-fort-hood-shooter-nidal-hasan-s-execution-in-us-2026-12-05-142608",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Execution of a shooter responsible for a mass casualty event is a major news story."
+      },
+      "classified_at": "2026-12-05T14:47:12.098032+00:00"
+    },
+    {
+      "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/women-wrestlers-case-delhi-court-hears-arguments-on-appeal-against-brij-bhushan-sharan-singh-s-acquittal-2026-12-05-142607",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Legal proceedings regarding a high-profile political figure and a public interest case."
+      },
+      "classified_at": "2026-12-05T14:47:12.098035+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
