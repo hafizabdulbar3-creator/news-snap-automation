@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/4-awami-league-leaders-likely-to-head-to-bengal-border-explore-route-for-hasinas-bangladesh-return-exclusive-ws-lrt-10435754.html?comscorekw=jionews",
-      "title": "Awami League Leaders Recon Border Routes for Hasina's Bangladesh Return",
-      "headline": "Awami League Leaders Recon Border Routes for Hasina's Bangladesh Return",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17964485847257185",
-      "timestamp": "2026-11-21T21:21:29.072434+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/arsenal-lose-david-raya-in-2-2-draw-with-newcastle-united-ws-l-10435776.html?comscorekw=jionews",
       "title": "Arsenal Lose David Raya In 2-2 Draw With Newcastle United",
       "headline": "Arsenal Miss Top Spot After 2-2 Draw With Newcastle",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18121417997595704",
       "timestamp": "2026-12-05T03:32:33.818587+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/carney-to-welcome-pm-modi-in-canada-on-december-11-first-bilateral-visit-by-indian-pm-since-2015-2026-12-04-142563",
+      "title": "Carney to Welcome PM Modi in Canada on December 11; First Bilateral Visit by Indian PM Since 2015",
+      "headline": "PM Modi to Visit Canada on December 11 for First Bilateral Visit Since 2015",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18104765066657901",
+      "timestamp": "2026-12-05T03:58:22.984903+00:00"
     }
   ],
   "processed": [
@@ -4576,17 +4576,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Carney to Welcome PM Modi in Canada on December 11; First Bilateral Visit by Indian PM Since 2015",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/carney-to-welcome-pm-modi-in-canada-on-december-11-first-bilateral-visit-by-indian-pm-since-2015-2026-12-04-142563",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A high-profile diplomatic visit by the Prime Minister of India to Canada marks a significant geopolitical event."
-      },
-      "classified_at": "2026-12-04T18:30:40.773905+00:00"
-    },
     {
       "title": "No Leadership Change, No Confusion: Nitin Nabin Makes BJP's Modi-Yogi Formula Clear for Up 2027",
       "domain": "republicworld.com",
