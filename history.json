@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/us-imposed-blockade-an-act-of-war-iran-dy-fm-vows-to-break-siege-2026-11-22-141573",
-      "title": "US-Imposed Blockade an 'Act of War': Iran Dy FM Vows to Break Siege",
-      "headline": "Iran Vows to Break US Blockade, Calls It 'Act of War",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18118284197033527",
-      "timestamp": "2026-11-22T03:38:20.259713+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/veteran-bjp-rajya-sabha-mp-ramrao-vadkute-dies-at-72-in-new-delhi-2026-11-22-141582",
       "title": "Veteran BJP Rajya Sabha MP Ramrao Vadkute Dies at 72 After Suffering A Cardiac Arrest in New Delhi",
       "headline": "Veteran BJP MP Ramrao Vadkute Passes Away at 72 in New Delhi",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18171471472491126",
       "timestamp": "2026-12-05T08:02:15.436600+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/we-can-finish-them-off-whenever-we-want-trump-warns-iran-of-fresh-us-military-action-2026-12-05-142575",
+      "title": "'We Can Finish Them Off Whenever We Want': Trump Warns Iran Of Fresh US Military Action",
+      "headline": "Trump Warns Iran Of Fresh US Military Action",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18003300258014593",
+      "timestamp": "2026-12-05T08:28:17.166852+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'We Can Finish Them Off Whenever We Want': Trump Warns Iran Of Fresh US Military Action",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/we-can-finish-them-off-whenever-we-want-trump-warns-iran-of-fresh-us-military-action-2026-12-05-142575",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Statement by a former US President regarding potential military action against Iran constitutes a significant geopolitical escalation."
-      },
-      "classified_at": "2026-12-05T07:36:03.786604+00:00"
-    },
     {
       "title": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
       "domain": "republicworld.com",
