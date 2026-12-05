@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/roadways-bus-rams-tempo-in-up-s-hathras-four-killed-including-three-women-and-a-child-six-others-injured-2026-11-22-141613",
-      "title": "Deadly UP Bus Crash: Four Killed, Including Child, Six Injured",
-      "headline": "Deadly UP Bus Crash: Four Killed, Including Child",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18205385569378988",
-      "timestamp": "2026-11-22T14:42:42.431318+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/petrol-diesel-prices-rose-just-7-in-india-over-four-years-against-50-70-global-surge-hardeep-puri-2026-11-22-141612",
       "title": "Petrol, Diesel Prices Rose Just 7% in India Over Four Years Against 50-70% Global Surge: Hardeep Puri",
       "headline": "Petrol, Diesel Prices Rose Just 7% in India Over Four Years",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18240086473318968",
       "timestamp": "2026-12-05T19:08:25.818186+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nidal-hasan-executed-by-firing-squad-at-fort-hood-for-killing-13-in-front-of-70-witnesses-2026-12-05-142622",
+      "title": "Nidal Hasan Executed By Firing Squad At Texas Military Base For Killing 13 in 2009 Fort Hood Massacre",
+      "headline": "Nidal Hasan Executed By Firing Squad At Fort Hood",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122348591055483",
+      "timestamp": "2026-12-05T20:05:53.665126+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Nidal Hasan Executed By Firing Squad At Texas Military Base For Killing 13 in 2009 Fort Hood Massacre",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/nidal-hasan-executed-by-firing-squad-at-fort-hood-for-killing-13-in-front-of-70-witnesses-2026-12-05-142622",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The execution of a mass shooter at a major military base constitutes a significant geopolitical event and a major criminal justice milestone."
-      },
-      "classified_at": "2026-12-05T19:33:44.146640+00:00"
-    },
     {
       "title": "Jensen Huang's Legal Team Received White House 'Guidance' Before Congressional Testimony: Report",
       "domain": "republicworld.com",
