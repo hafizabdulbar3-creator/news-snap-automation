@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/clearest-security-guarantee-for-ukraine-is-nato-membership-zelenskyy-seeks-long-lasting-solutions-2026-11-22-141574",
-      "title": "'Clearest Security Guarantee for Ukraine Is NATO Membership': Zelenskyy Seeks Long-Lasting Solutions",
-      "headline": "Zelenskyy Seeks Long-Lasting Solutions, Calls for NATO Membership",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18121187288004501",
-      "timestamp": "2026-11-22T03:09:53.026664+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/us-imposed-blockade-an-act-of-war-iran-dy-fm-vows-to-break-siege-2026-11-22-141573",
       "title": "US-Imposed Blockade an 'Act of War': Iran Dy FM Vows to Break Siege",
       "headline": "Iran Vows to Break US Blockade, Calls It 'Act of War",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18040583699853732",
       "timestamp": "2026-12-05T07:36:28.374181+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/china-tests-space-based-weapon-to-intercept-earth-launched-missile-what-we-know-ws-l-10453995.html?comscorekw=jionews",
+      "title": "China Tests Space-Based Weapon To Intercept Earth-Launched Missile: What We Know",
+      "headline": "China Tests Space-Based Weapon To Intercept Earth-Launched Missile",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18171471472491126",
+      "timestamp": "2026-12-05T08:02:15.436600+00:00"
     }
   ],
   "processed": [
@@ -4606,17 +4606,6 @@
         "reason": "A judicial development regarding an election law in a specific country is a standard political news item."
       },
       "classified_at": "2026-12-05T07:36:03.786619+00:00"
-    },
-    {
-      "title": "China Tests Space-Based Weapon To Intercept Earth-Launched Missile: What We Know",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/china-tests-space-based-weapon-to-intercept-earth-launched-missile-what-we-know-ws-l-10453995.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "China testing a space-based anti-missile system represents a major advancement in military technology with global strategic implications."
-      },
-      "classified_at": "2026-12-05T07:36:03.786623+00:00"
     },
     {
       "title": "BJP National President Nitin Nabin Arrives In Lucknow; Key Meet On 2027 UP Polls Today",
