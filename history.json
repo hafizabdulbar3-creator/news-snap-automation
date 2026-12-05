@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/galleries/tech/asus-expertbook-p5-review-a-premium-business-laptop-that-gets-most-things-right-2026-12-03-142466",
-      "title": "ASUS ExpertBook P5 Review: A Premium Business Laptop That Gets Most Things Right",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-03T15:55:43.395120+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 16."
-    },
-    {
       "url": "https://www.republicworld.com/india/rijiju-targets-congress-over-its-mp-absence-during-ls-delimitation-voting-says-prashant-patole-creating-drama-2026-12-04-142504",
       "title": "Rijiju Slams Congress MP Over Absence From Lok Sabha Delimitation Voting Drama",
       "domain": "republicworld.com",
@@ -4600,20 +4591,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/president-droupadi-murmu-approves-summoning-both-houses-of-parliament-for-winter-session-2026-12-05-142611",
+      "title": "President Droupadi Murmu Approves Summoning Both Houses of Parliament for Winter Session",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-05T16:15:35.498892+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "President Droupadi Murmu Approves Summoning Both Houses of Parliament for Winter Session",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/president-droupadi-murmu-approves-summoning-both-houses-of-parliament-for-winter-session-2026-12-05-142611",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Routine parliamentary procedure regarding the scheduling of a session."
-      },
-      "classified_at": "2026-12-05T14:47:12.098005+00:00"
-    },
     {
       "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
       "domain": "republicworld.com",
