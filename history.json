@@ -4602,7 +4602,30 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Nidal Hasan Executed By Firing Squad At Texas Military Base For Killing 13 in 2009 Fort Hood Massacre",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/nidal-hasan-executed-by-firing-squad-at-fort-hood-for-killing-13-in-front-of-70-witnesses-2026-12-05-142622",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The execution of a mass shooter at a major military base constitutes a significant geopolitical event and a major criminal justice milestone."
+      },
+      "classified_at": "2026-12-05T19:33:44.146640+00:00"
+    },
+    {
+      "title": "Jensen Huang's Legal Team Received White House 'Guidance' Before Congressional Testimony: Report",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/jensen-huang-s-legal-team-received-white-house-guidance-before-congressional-testimony-report-2026-12-05-142623",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "This involves corporate legal matters and congressional testimony regarding a prominent tech executive, which is a notable public interest story but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-05T19:33:44.146660+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
