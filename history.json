@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/four-houses-gutted-in-jk-s-ramban-fire-affected-families-to-receive-up-to-rs-35-lakh-aid-2026-11-22-141597",
-      "title": "Four Houses Gutted in J&K's Ramban Fire, Affected Families to Receive Up to Rs 3.5 Lakh Aid",
-      "headline": "Four Houses Gutted in Ramban Fire, Families to Get Up to Rs 3.5 Lakh",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18080355605439290",
-      "timestamp": "2026-11-22T10:06:56.276476+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/us-startup-hires-36-year-old-gamer-to-play-gta-6-with-over-100000-salary-heres-what-he-has-to-do-ws-l-10436158.html?comscorekw=jionews",
       "title": "US Startup Hires 36-Year-Old Gamer To Play GTA 6 With Over $100,000 Salary, Here's What He Has To Do",
       "headline": "Gamer Hired To Play GTA 6 For $100,000 Salary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126196465947928",
       "timestamp": "2026-12-05T13:55:43.371613+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/violent-protests-at-jaisalmer-cement-plant-after-labourer-s-death-vehicles-vandalised-100-cops-deployed-2026-12-05-142601",
+      "title": "Violent Protests at Jaisalmer Cement Plant After Labourer's Death; Vehicles Vandalised, 100 Cops Deployed",
+      "headline": "Violent Protests Erupt at Jaisalmer Cement Plant After Labourer's Death",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18243890338316787",
+      "timestamp": "2026-12-05T14:22:02.490826+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Violent Protests at Jaisalmer Cement Plant After Labourer's Death; Vehicles Vandalised, 100 Cops Deployed",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/violent-protests-at-jaisalmer-cement-plant-after-labourer-s-death-vehicles-vandalised-100-cops-deployed-2026-12-05-142601",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A labor dispute and protest at a specific industrial plant involving local law enforcement is a regional incident rather than a major international event."
-      },
-      "classified_at": "2026-12-05T13:24:00.481741+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
