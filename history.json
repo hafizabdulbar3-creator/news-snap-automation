@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/washington-governor-condemns-ice-arrests-of-two-travelers-at-seattle-airport-demands-agency-leave-2026-11-22-141587",
-      "title": "Washington Governor Condemns ICE Arrests of Two Travelers at Seattle Airport, Demands Agency Leave",
-      "headline": "Washington Governor Demands ICE Leave After Seattle Airport Arrests",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18110602619307751",
-      "timestamp": "2026-11-22T06:54:42.204512+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/her-father-has-a-gun-officer-recalls-911-call-before-husband-killed-purdue-professor-2-daughters-in-murder-suicide-ws-klrt-10435954.html?comscorekw=jionews",
       "title": "Chilling 911 Call Preceded Purdue Professor, Two Daughters Killed in Murder-Suicide",
       "headline": "Chilling 911 Call Preceded Purdue Professor, Two Daughters Killed in Murder-Suicide",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17890273983624440",
       "timestamp": "2026-12-05T10:43:32.546254+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/iem-uem-group-records-847-placement-offers-for-the-2027-graduating-batch-alongside-india-s-leading-engineering-institutions-2026-12-05-142593",
+      "title": "IEM-UEM Group Secures 847 Placement Offers For 2027 Batch",
+      "headline": "IEM-UEM Group Records 847 Placement Offers For 2027 Batch",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17995416974861160",
+      "timestamp": "2026-12-05T11:09:14.098870+00:00"
     }
   ],
   "processed": [
@@ -4604,17 +4604,6 @@
         "reason": "A domestic political dispute regarding delimitation and past appointments, relevant to Indian electoral politics but not a major geopolitical event."
       },
       "classified_at": "2026-12-05T10:43:05.106157+00:00"
-    },
-    {
-      "title": "IEM-UEM Group Secures 847 Placement Offers For 2027 Batch",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/iem-uem-group-records-847-placement-offers-for-the-2027-graduating-batch-alongside-india-s-leading-engineering-institutions-2026-12-05-142593",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A corporate milestone regarding student placements, which is a standard business news item."
-      },
-      "classified_at": "2026-12-05T10:43:05.106175+00:00"
     },
     {
       "title": "How an Emerging Indian Brand, Durell, Is Bringing Performance-Driven Surfaces to Modern Interiors",
