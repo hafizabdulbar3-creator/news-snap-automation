@@ -4573,6 +4573,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 17."
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/china-tunnel-fire-26-killed-after-truck-catches-fire-in-fujian-province-rescue-operation-ends-in-tragedy-2026-12-05-142570",
+      "title": "Tragic Tunnel Fire In China Leaves Twenty-Six Dead After Truck Blazes",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-05T04:55:20.192253+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
