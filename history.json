@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/two-killed-10-injured-as-russian-missile-strikes-building-in-ukraines-lviv-2026-11-22-141592",
-      "title": "Two Killed, 10 Injured as Russian Missile Strikes Building in Ukraine's Lviv",
-      "headline": "Two Killed, 10 Injured as Russian Missile Strikes Building in Ukraine's Lviv",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18403111366160148",
-      "timestamp": "2026-11-22T07:46:35.995605+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/agniveers-allowed-to-marry-during-second-tour-of-duty-sources-clarify-ws-klrt-10435952.html?comscorekw=jionews",
       "title": "Agniveers Allowed To Marry During Second Tour Of Duty, Sources Clarify",
       "headline": "Agniveers Allowed To Marry During Second Tour Of Duty",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18138441493672404",
       "timestamp": "2026-12-05T11:35:11.887444+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/how-an-emerging-indian-brand-durell-is-bringing-performance-driven-surfaces-to-modern-interiors-2026-12-05-142592",
+      "title": "How an Emerging Indian Brand, Durell, Is Bringing Performance-Driven Surfaces to Modern Interiors",
+      "headline": "Indian Brand Durell Expands Manufacturing with 1 Crore Sq. Ft. Facility",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18104750543059526",
+      "timestamp": "2026-12-05T12:01:21.932129+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "How an Emerging Indian Brand, Durell, Is Bringing Performance-Driven Surfaces to Modern Interiors",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/how-an-emerging-indian-brand-durell-is-bringing-performance-driven-surfaces-to-modern-interiors-2026-12-05-142592",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A business profile on a brand entering the market, which is standard industry news."
-      },
-      "classified_at": "2026-12-05T10:43:05.106179+00:00"
-    },
     {
       "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
       "domain": "republicworld.com",
