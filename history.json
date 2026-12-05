@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/air-raid-alert-sounds-in-russia-s-kaliningrad-as-finland-battles-fire-on-drone-hit-cargo-ship-2026-11-22-141611",
-      "title": "Air Raid Alert Sounds in Russia's Kaliningrad as Finland Battles Fire on Drone-Hit Cargo Ship",
-      "headline": "Air Raid Alert Sounded in Kaliningrad Amid Baltic Drone Activity",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18194617090407417",
-      "timestamp": "2026-11-22T12:48:22.333814+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/migration-stops-population-rises-in-40-china-border-villages-amit-shah-on-growth-in-arunachal-pradesh-2026-11-22-141606",
       "title": "Migration Stops, Population Rises in 40 China-Border Villages: Amit Shah On Growth in Arunachal Pradesh",
       "headline": "Migration Stops, Population Rises in 40 China-Border Villages",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18361060273172291",
       "timestamp": "2026-12-05T17:02:42.867158+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/firing-squad-dead-islamist-justice-us-war-secy-pete-hegseth-ahead-of-fort-hood-shooter-s-execution-2026-12-05-142619",
+      "title": "'Firing Squad. Dead Islamist. Justice': US War Secy Pete Hegseth Ahead of Fort Hood Shooter's Execution",
+      "headline": "US War Secy Hegseth Calls Fort Hood Shooter's Execution 'Justice",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122348591055483",
+      "timestamp": "2026-12-05T17:39:38.471864+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Firing Squad. Dead Islamist. Justice': US War Secy Pete Hegseth Ahead of Fort Hood Shooter's Execution",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/firing-squad-dead-islamist-justice-us-war-secy-pete-hegseth-ahead-of-fort-hood-shooter-s-execution-2026-12-05-142619",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The execution of a mass shooter at Fort Hood is a significant geopolitical event involving military justice and national security."
-      },
-      "classified_at": "2026-12-05T17:28:51.622860+00:00"
-    },
     {
       "title": "Former India Cricketer Vinod Kambli Hospitalised in Thane After Blood Clot Detected in Brain",
       "domain": "republicworld.com",
