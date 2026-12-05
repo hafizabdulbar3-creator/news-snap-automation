@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/her-father-has-a-gun-officer-recalls-911-call-before-husband-killed-purdue-professor-2-daughters-in-murder-suicide-ws-klrt-10435954.html?comscorekw=jionews",
-      "title": "Chilling 911 Call Preceded Purdue Professor, Two Daughters Killed in Murder-Suicide",
-      "headline": "Chilling 911 Call Preceded Purdue Professor, Two Daughters Killed in Murder-Suicide",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17912257371666584",
-      "timestamp": "2026-11-22T07:20:57.177678+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/two-killed-10-injured-as-russian-missile-strikes-building-in-ukraines-lviv-2026-11-22-141592",
       "title": "Two Killed, 10 Injured as Russian Missile Strikes Building in Ukraine's Lviv",
       "headline": "Two Killed, 10 Injured as Russian Missile Strikes Building in Ukraine's Lviv",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17995416974861160",
       "timestamp": "2026-12-05T11:09:14.098870+00:00"
+    },
+    {
+      "url": "https://www.news18.com/politics/no-business-raising-questions-sitharaman-reminds-congress-of-naveen-chawlas-appointment-as-cec-amid-delimitation-concerns-ws-l-10454280.html?comscorekw=jionews",
+      "title": "Sitharaman Slams Congress Over Past CEC Appointment Amid Delimitation Debate",
+      "headline": "Sitharaman Slams Congress Over Past CEC Appointment Amid Delimitation Debate",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18138441493672404",
+      "timestamp": "2026-12-05T11:35:11.887444+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sitharaman Slams Congress Over Past CEC Appointment Amid Delimitation Debate",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/politics/no-business-raising-questions-sitharaman-reminds-congress-of-naveen-chawlas-appointment-as-cec-amid-delimitation-concerns-ws-l-10454280.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A domestic political dispute regarding delimitation and past appointments, relevant to Indian electoral politics but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-05T10:43:05.106157+00:00"
-    },
     {
       "title": "How an Emerging Indian Brand, Durell, Is Bringing Performance-Driven Surfaces to Modern Interiors",
       "domain": "republicworld.com",
