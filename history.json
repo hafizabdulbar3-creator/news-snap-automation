@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/bahrain-facility-fire-drone-claim-f-16-damage-row-gulf-crisis-spirals-in-24-hours-2026-11-21-141563",
-      "title": "Bahrain Facility Fire, Drone Claim, F-16 Damage Row: Gulf Crisis Spirals In 24 Hours",
-      "headline": "Bahrain Fire, Drone Claims, and F-16 Damage Row Escalate Gulf Crisis",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18230875393336128",
-      "timestamp": "2026-11-21T23:44:26.108704+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/irgc-claims-missile-drone-strike-on-2-us-patriot-radars-at-al-riffa-and-awali-bases-in-bahrain-2026-11-21-141565",
       "title": "IRGC Claims Missile-Drone Strike On 2 US Patriot Radars At Al-Riffa And Awali Bases In Bahrain",
       "headline": "IRGC Claims Missile-Drone Strike On US Patriot Radars In Bahrain",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116687000190451",
       "timestamp": "2026-12-05T04:29:49.612306+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/china-linked-hackers-target-fbi-cia-networks-using-ai-powered-tool-artex-report-2026-12-05-142569",
+      "title": "China-Linked Hackers Target FBI, CIA Networks Using AI-Powered Tool Artex: Report",
+      "headline": "China-Linked Hackers Use AI Tool Artex to Target FBI, CIA Networks",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18073965197507716",
+      "timestamp": "2026-12-05T05:01:13.146271+00:00"
     }
   ],
   "processed": [
