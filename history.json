@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/us-startup-hires-36-year-old-gamer-to-play-gta-6-with-over-100000-salary-heres-what-he-has-to-do-ws-l-10436158.html?comscorekw=jionews",
-      "title": "US Startup Hires 36-Year-Old Gamer To Play GTA 6 With Over $100,000 Salary, Here's What He Has To Do",
-      "headline": "Gamer Hired To Play GTA 6 For $100,000 Salary",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18643835488024306",
-      "timestamp": "2026-11-22T10:32:59.502145+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/rjd-workers-tear-down-pm-modi-s-posters-at-nitish-setu-after-inauguration-trigger-political-row-2026-11-22-141599",
       "title": "RJD Workers Tear Down PM Modi's Poster, Raise Lalu & Tejashwi Slogans at Newly Inaugurated Nitish Setu",
       "headline": "RJD Workers Tear Down PM Modi Posters at Nitish Setu",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18243890338316787",
       "timestamp": "2026-12-05T14:22:02.490826+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms-2026-12-05-142604",
+      "title": "Democrats See New Leverage to Restrict Trump's War in Iran as a Possible Government Shutdown Looms",
+      "headline": "Democrats Seek Leverage to Limit Iran War Funding Amid Shutdown Threat",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18083714855724325",
+      "timestamp": "2026-12-05T14:52:40.313779+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "Routine parliamentary procedure regarding the scheduling of a session."
       },
       "classified_at": "2026-12-05T14:47:12.098005+00:00"
-    },
-    {
-      "title": "Democrats See New Leverage to Restrict Trump's War in Iran as a Possible Government Shutdown Looms",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms-2026-12-05-142604",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Involves potential government shutdown, foreign policy (Iran), and significant political leverage."
-      },
-      "classified_at": "2026-12-05T14:47:12.098023+00:00"
     },
     {
       "title": "Even Without a Livestream, Military Execution of Hasan for Killing 13 People Is a Media Event",
