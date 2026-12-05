@@ -4564,6 +4564,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/trump-touts-tariff-success-as-tsmc-pumps-another-100-billion-into-us-chip-manufacturing-2026-12-05-142565",
+      "title": "Trump Touts Tariff Success As TSMC Pumps Another $100 Billion Into US Chip Manufacturing",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-05T01:48:04.945918+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 17."
     }
   ],
   "classified_pool": [
