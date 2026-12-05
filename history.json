@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/mitwa-singer-shafqat-amanat-ali-reveals-battle-with-blood-cancer-recalls-spending-a-year-on-bed-rest-ws-kl-10436149.html?comscorekw=jionews",
-      "title": "Mitwa Singer Shafqat Amanat Ali Reveals Battle With Blood Cancer, Recalls Spending A Year On Bed Rest",
-      "headline": "Mitwa Singer Shafqat Amanat Ali Reveals Battle With Blood Cancer",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18114394316589752",
-      "timestamp": "2026-11-22T11:25:09.441715+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/rahul-gandhi-calls-bjp-rss-uncouth-greedy-casteist-male-chauvinists-questions-understanding-of-spiritual-traditions-2026-11-22-141604",
       "title": "Rahul Gandhi's Fiery Attack: BJP, RSS Lack Spiritual Understanding, Are 'Uncouth'",
       "headline": "Rahul Gandhi Attacks BJP, RSS as 'Uncouth, Greedy, Casteist",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17944883223396984",
       "timestamp": "2026-12-05T15:23:51.346233+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/what-to-know-about-fort-hood-shooter-nidal-hasan-s-execution-in-us-2026-12-05-142608",
+      "title": "What to Know About Fort Hood Shooter Nidal Hasan's Execution in US",
+      "headline": "Fort Hood Shooter Nidal Hasan Faces Firing Squad After Supreme Court Rejects Appeal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18047100665845282",
+      "timestamp": "2026-12-05T15:49:45.213869+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "Statement regarding a geopolitical conflict by a government official, though relevant to the war, it is a standard diplomatic statement rather than a major event itself."
       },
       "classified_at": "2026-12-05T14:47:12.098029+00:00"
-    },
-    {
-      "title": "What to Know About Fort Hood Shooter Nidal Hasan's Execution in US",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/what-to-know-about-fort-hood-shooter-nidal-hasan-s-execution-in-us-2026-12-05-142608",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Execution of a shooter responsible for a mass casualty event is a major news story."
-      },
-      "classified_at": "2026-12-05T14:47:12.098032+00:00"
     },
     {
       "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
