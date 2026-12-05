@@ -4582,6 +4582,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/cities/hyderabad-news/hyderabad-police-bust-international-human-trafficking-racket-6-bangladeshi-women-rescued-two-arrested-ws-l-10453974.html?comscorekw=jionews",
+      "title": "Hyderabad Police Bust International Human Trafficking Racket; 6 Bangladeshi Women Rescued, Two Arrested",
+      "domain": "news18.com",
+      "timestamp": "2026-12-05T08:54:11.451183+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
@@ -4617,17 +4626,6 @@
         "reason": "The execution of a convicted criminal following a legal process is a standard legal/criminal justice story."
       },
       "classified_at": "2026-12-05T07:36:03.786628+00:00"
-    },
-    {
-      "title": "Hyderabad Police Bust International Human Trafficking Racket; 6 Bangladeshi Women Rescued, Two Arrested",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/hyderabad-news/hyderabad-police-bust-international-human-trafficking-racket-6-bangladeshi-women-rescued-two-arrested-ws-l-10453974.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The busting of a human trafficking ring is a significant crime story, but it is localized to a specific city and police action rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-05T07:36:03.786631+00:00"
     },
     {
       "title": "13 States Plan Special Sessions To Ratify Women's Quota Bill; NDA Has Numbers Advantage",
