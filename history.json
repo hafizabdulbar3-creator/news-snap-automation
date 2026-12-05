@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/rahul-gandhi-calls-bjp-rss-uncouth-greedy-casteist-male-chauvinists-questions-understanding-of-spiritual-traditions-2026-11-22-141604",
-      "title": "Rahul Gandhi's Fiery Attack: BJP, RSS Lack Spiritual Understanding, Are 'Uncouth'",
-      "headline": "Rahul Gandhi Attacks BJP, RSS as 'Uncouth, Greedy, Casteist",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18096172025198495",
-      "timestamp": "2026-11-22T11:51:01.298188+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/cricket/men-s-asia-cup-rising-stars-2026-pakistan-a-win-toss-elect-to-bat-against-india-a-in-doha-2026-11-22-141602",
       "title": "Men's Asia Cup Rising Stars 2026: Pakistan A Win Toss, Elect to Bat Against India A in Doha",
       "headline": "Pakistan A Win Toss, Bat First vs India A in Doha",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18047100665845282",
       "timestamp": "2026-12-05T15:49:45.213869+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/russia-ukraine-look-towards-india-s-leadership-for-peace-rajnath-singh-2026-12-05-142605",
+      "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
+      "headline": "Russia, Ukraine Seek India's Leadership for Peace",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18137983357823284",
+      "timestamp": "2026-12-05T16:31:51.904157+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/russia-ukraine-look-towards-india-s-leadership-for-peace-rajnath-singh-2026-12-05-142605",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Statement regarding a geopolitical conflict by a government official, though relevant to the war, it is a standard diplomatic statement rather than a major event itself."
-      },
-      "classified_at": "2026-12-05T14:47:12.098029+00:00"
-    },
     {
       "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
       "domain": "republicworld.com",
