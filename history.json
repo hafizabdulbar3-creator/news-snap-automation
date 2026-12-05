@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/lawlessness-caught-on-cam-minor-boys-assault-couple-in-mumbai-s-kurla-garden-2026-11-22-141583",
-      "title": "Lawlessness Caught on Cam: Minor Boys Assault Couple in Mumbai's Kurla Garden, Viral Video Sparks Outrage",
-      "headline": "Minor Boys Assault Couple in Viral Mumbai Video",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17951573112067053",
-      "timestamp": "2026-11-22T05:11:10.476096+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/indian-origin-couple-shot-dead-outside-walmart-in-canada-police-suspect-targeted-attack-2026-11-22-141584",
       "title": "Indian-Origin Couple Shot Dead Outside Walmart in Canada; Police Suspect Targeted Attack",
       "headline": "Indian-Origin Couple Shot Dead Outside Walmart in Canada",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18093886052252270",
       "timestamp": "2026-12-05T08:59:28.026454+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bjp-national-president-nitin-nabin-arrives-in-lucknow-key-meet-on-2027-up-polls-today-2026-12-05-142572",
+      "title": "BJP National President Nitin Nabin Arrives In Lucknow; Key Meet On 2027 UP Polls Today",
+      "headline": "BJP National President Arrives in Lucknow for 2027 UP Polls Meet",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18003067272012823",
+      "timestamp": "2026-12-05T09:25:41.732363+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BJP National President Nitin Nabin Arrives In Lucknow; Key Meet On 2027 UP Polls Today",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/bjp-national-president-nitin-nabin-arrives-in-lucknow-key-meet-on-2027-up-polls-today-2026-12-05-142572",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political leader arriving for a meeting regarding upcoming state elections is a standard regional political update."
-      },
-      "classified_at": "2026-12-05T07:36:03.786625+00:00"
-    },
     {
       "title": "US Supreme Court Rejects Last-Minute Appeal, Clears Way For Fort Hood Shooter's Execution",
       "domain": "republicworld.com",
