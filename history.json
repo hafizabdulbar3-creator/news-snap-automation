@@ -4591,20 +4591,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/industrial-growth-to-drive-real-estate-demand-in-dholera-aaiji-group-md-2026-12-05-142588",
+      "title": "Industrial Growth to Drive Real Estate Demand in Dholera: Aaiji Group MD",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-05T12:52:51.196635+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Industrial Growth to Drive Real Estate Demand in Dholera: Aaiji Group MD",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/industrial-growth-to-drive-real-estate-demand-in-dholera-aaiji-group-md-2026-12-05-142588",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A regional economic outlook regarding industrial growth and real estate."
-      },
-      "classified_at": "2026-12-05T10:43:05.106184+00:00"
-    },
     {
       "title": "Bengaluru Woman Detained After Viral Bank Confrontation Video; ASI Suspended Over Hair-Grabbing Incident",
       "domain": "republicworld.com",
