@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/veteran-bjp-rajya-sabha-mp-ramrao-vadkute-dies-at-72-in-new-delhi-2026-11-22-141582",
-      "title": "Veteran BJP Rajya Sabha MP Ramrao Vadkute Dies at 72 After Suffering A Cardiac Arrest in New Delhi",
-      "headline": "Veteran BJP MP Ramrao Vadkute Passes Away at 72 in New Delhi",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18132309577699511",
-      "timestamp": "2026-11-22T04:35:36.232154+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/lawlessness-caught-on-cam-minor-boys-assault-couple-in-mumbai-s-kurla-garden-2026-11-22-141583",
       "title": "Lawlessness Caught on Cam: Minor Boys Assault Couple in Mumbai's Kurla Garden, Viral Video Sparks Outrage",
       "headline": "Minor Boys Assault Couple in Viral Mumbai Video",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18003300258014593",
       "timestamp": "2026-12-05T08:28:17.166852+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/supreme-court-forms-5-judge-bench-to-hear-challenge-to-2023-election-commissioner-appointment-law-2026-12-05-142577",
+      "title": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
+      "headline": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18093886052252270",
+      "timestamp": "2026-12-05T08:59:28.026454+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/supreme-court-forms-5-judge-bench-to-hear-challenge-to-2023-election-commissioner-appointment-law-2026-12-05-142577",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A judicial development regarding an election law in a specific country is a standard political news item."
-      },
-      "classified_at": "2026-12-05T07:36:03.786619+00:00"
-    },
     {
       "title": "BJP National President Nitin Nabin Arrives In Lucknow; Key Meet On 2027 UP Polls Today",
       "domain": "republicworld.com",
