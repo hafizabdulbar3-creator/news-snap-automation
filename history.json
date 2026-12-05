@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/deaf-and-mute-minor-rape-survivor-allegedly-strangled-by-mother-brother-in-bihar-s-muzaffarpur-over-social-taunts-2026-11-22-141567",
-      "title": "Deaf-Mute Teen Raped, Then Strangled By Mother And Brother Over Social Taunts In Bihar's Muzaffarpur",
-      "headline": "Deaf-Mute Teen Strangled by Mother and Brother in Bihar Over Social Taunts",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18124360129821916",
-      "timestamp": "2026-11-22T01:02:15.433757+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/pant-s-128-rahul-s-136-put-india-261-ahead-of-new-zealand-at-lunch-on-day-4-2026-11-22-141569",
       "title": "Pant's 128, Rahul's 136 Put India 261 Ahead Of New Zealand At Lunch On Day 4",
       "headline": "Pant 128, Rahul 136: India Lead NZ By 261 At Lunch On Day 4",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116789774132684",
       "timestamp": "2026-12-05T05:52:49.401397+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/no-leadership-change-no-confusion-nitin-nabin-makes-bjps-modi-yogi-formula-clear-for-up-2027-2026-12-04-142562",
+      "title": "No Leadership Change, No Confusion: Nitin Nabin Makes BJP's Modi-Yogi Formula Clear for Up 2027",
+      "headline": "BJP to Fight UP 2027 Polls Under Modi, Yogi Adityanath Leadership",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18138395488817318",
+      "timestamp": "2026-12-05T06:18:59.543169+00:00"
     }
   ],
   "processed": [
@@ -4584,19 +4584,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "No Leadership Change, No Confusion: Nitin Nabin Makes BJP's Modi-Yogi Formula Clear for Up 2027",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/no-leadership-change-no-confusion-nitin-nabin-makes-bjps-modi-yogi-formula-clear-for-up-2027-2026-12-04-142562",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A clarification of political strategy and leadership structure within a regional political party."
-      },
-      "classified_at": "2026-12-04T18:30:40.773919+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
