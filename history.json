@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/anand-mahindra-praises-aizawls-no-honking-traffic-culture-says-quietness-has-become-a-rare-luxury-ws-l-10436122.html?comscorekw=jionews",
-      "title": "Anand Mahindra Praises Aizawl's No-Honking Traffic Culture, Says 'Quietness Has Become A Rare Luxury'",
-      "headline": "Anand Mahindra Praises Aizawl's No-Honking Traffic Culture",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18652313827049425",
-      "timestamp": "2026-11-22T09:40:43.570696+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/four-houses-gutted-in-jk-s-ramban-fire-affected-families-to-receive-up-to-rs-35-lakh-aid-2026-11-22-141597",
       "title": "Four Houses Gutted in J&K's Ramban Fire, Affected Families to Receive Up to Rs 3.5 Lakh Aid",
       "headline": "Four Houses Gutted in Ramban Fire, Families to Get Up to Rs 3.5 Lakh",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18111631610219404",
       "timestamp": "2026-12-05T13:24:24.683349+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/asian-games-medalist-rp-singh-elected-hockey-india-president-defeats-hitesh-sindwani-48-2-2026-12-05-142600",
+      "title": "Asian Games Medalist RP Singh Elected Hockey India President, Defeats Hitesh Sindwani 48-2",
+      "headline": "Asian Games Medalist RP Singh Elected Hockey India President",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18126196465947928",
+      "timestamp": "2026-12-05T13:55:43.371613+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Asian Games Medalist RP Singh Elected Hockey India President, Defeats Hitesh Sindwani 48-2",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/asian-games-medalist-rp-singh-elected-hockey-india-president-defeats-hitesh-sindwani-48-2-2026-12-05-142600",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "Election of a sports official to a national governing body is a notable event within the sports community but lacks broad geopolitical significance."
-      },
-      "classified_at": "2026-12-05T13:24:00.481723+00:00"
-    },
     {
       "title": "Violent Protests at Jaisalmer Cement Plant After Labourer's Death; Vehicles Vandalised, 100 Cops Deployed",
       "domain": "republicworld.com",
