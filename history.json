@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/five-cops-stabbed-inside-delhi-s-jama-masjid-police-station-accused-shot-during-capture-2026-11-23-141683",
-      "title": "'Five Cops Stabbed Inside Delhi's Jama Masjid Police Station': Accused Shot During Capture",
-      "headline": "Five Cops Stabbed Inside Delhi Police Station, Accused Shot During Capture",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17912563635327666",
-      "timestamp": "2026-11-23T13:36:02.175953+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/west-bengal-to-paschim-banga-a-renaming-push-that-goes-back-nearly-27-years-ws-l-10437667.html?comscorekw=jionews",
       "title": "West Bengal To Paschim Banga: A Renaming Push That Goes Back Nearly 27 Years",
       "headline": "West Bengal Renaming Push: 27-Year History Explained",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116561900172070",
       "timestamp": "2026-12-06T17:12:59.480708+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/bangladesh-demands-knf-release-abducted-personnel-says-evidence-links-two-countries-to-militant-supplies-2026-12-06-142664",
+      "title": "Bangladesh Demands KNF Release Abducted Personnel; Says Evidence Links Two Countries to Militant Supplies",
+      "headline": "Bangladesh Demands KNF Release of Abducted Personnel",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18660679696042313",
+      "timestamp": "2026-12-06T17:44:07.779562+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A political dispute regarding law and order issues (escaped prisoners and wildlife) within a specific state (Tamil Nadu)."
       },
       "classified_at": "2026-12-06T17:38:36.529078+00:00"
-    },
-    {
-      "title": "Bangladesh Demands KNF Release Abducted Personnel; Says Evidence Links Two Countries to Militant Supplies",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/bangladesh-demands-knf-release-abducted-personnel-says-evidence-links-two-countries-to-militant-supplies-2026-12-06-142664",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "International Relations",
-        "reason": "A diplomatic incident involving allegations of militant supply links between two countries and the demand for the release of abducted personnel."
-      },
-      "classified_at": "2026-12-06T17:38:36.529094+00:00"
     },
     {
       "title": "Bruce Willis' Dementia Battle: Family Stays Close As Actor Faces Growing Communication Difficulties",
