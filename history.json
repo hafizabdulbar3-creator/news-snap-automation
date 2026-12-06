@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/india-has-run-out-of-excuses-but-diabetes-is-no-longer-a-disease-we-can-outrun-ws-l-10437328.html?comscorekw=jionews",
-      "title": "India Has Run Out Of Excuses But Diabetes Is No Longer A Disease We Can Outrun",
-      "headline": "India Has Run Out Of Excuses But Diabetes Is No Longer A Disease We",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17894401329618817",
-      "timestamp": "2026-11-23T12:07:28.541896+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/100-missiles-worth-of-chemicals-millions-of-sim-cards-china-to-bangladesh-cargo-ship-seized-2026-11-23-141681",
       "title": "Cargo Ship Seized: Missile Chemicals, Millions of SIM Cards Found",
       "headline": "Indonesian Navy Seizes Ship Carrying Missile Chemicals and SIM Cards",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18141505603728156",
       "timestamp": "2026-12-06T15:54:40.772240+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/maharashtra-cm-devendra-fadnavis-hints-at-cabinet-reshuffle-after-mahayuti-government-completes-25-years-2026-12-06-142660",
+      "title": "Maharashtra CM Devendra Fadnavis Hints at Cabinet Reshuffle After Mahayuti Government Completes 2.5 Years",
+      "headline": "Maharashtra CM Fadnavis Hints at Cabinet Reshuffle After 2.5 Years",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18155366590557396",
+      "timestamp": "2026-12-06T16:20:40.310527+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Maharashtra CM Devendra Fadnavis Hints at Cabinet Reshuffle After Mahayuti Government Completes 2.5 Years",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/maharashtra-cm-devendra-fadnavis-hints-at-cabinet-reshuffle-after-mahayuti-government-completes-25-years-2026-12-06-142660",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A cabinet reshuffle within a state government is a standard political development of national/regional significance."
-      },
-      "classified_at": "2026-12-06T15:23:20.808258+00:00"
-    },
     {
       "title": "PM Modi Sits on Temple Floor, Listens to Young Girl Diya's Thiruppugazh Rendition in Madurai | WATCH",
       "domain": "republicworld.com",
