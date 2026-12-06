@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/amtrak-train-carrying-95-passengers-derails-after-colliding-with-bulldozer-carrying-truck-in-louisiana-four-injured-2026-11-23-141646",
-      "title": "Amtrak Train Derails in Louisiana After Bulldozer Truck Collision",
-      "headline": "Amtrak Train Derails After Colliding With Bulldozer Truck",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18293444674288833",
-      "timestamp": "2026-11-23T05:00:12.301441+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/whatsapp-espionage-scare-nationwide-audit-launched-across-defence-security-establishments-exclusive-ws-kl-10436789.html?comscorekw=jionews",
       "title": "WhatsApp Espionage Scare: Nationwide Audit Launched Across Defence, Security Establishments | Exclusive",
       "headline": "WhatsApp Espionage Scare: Nationwide Audit Launched Across Defence Establishments",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17873138148660019",
       "timestamp": "2026-12-06T09:09:32.033814+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/cia-chief-flags-china-s-intelligence-links-in-nvidia-chip-controversy-says-jensen-huang-should-have-disclosed-ties-with-alice-huang-2026-12-06-142638",
+      "title": "CIA Director John Ratcliffe Flags China Links In Nvidia Chip Controversy",
+      "headline": "CIA Director John Ratcliffe Flags China Links In Nvidia Chip Controversy",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17979479325153497",
+      "timestamp": "2026-12-06T09:35:29.991751+00:00"
     }
   ],
   "processed": [
@@ -4642,17 +4642,6 @@
         "reason": "Addresses the impact of AI on misinformation and credibility, a topic of significant public and policy interest."
       },
       "classified_at": "2026-12-06T09:09:06.989934+00:00"
-    },
-    {
-      "title": "CIA Director John Ratcliffe Flags China Links In Nvidia Chip Controversy",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/cia-chief-flags-china-s-intelligence-links-in-nvidia-chip-controversy-says-jensen-huang-should-have-disclosed-ties-with-alice-huang-2026-12-06-142638",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "Involves the CIA Director commenting on national security implications regarding Nvidia chips and China."
-      },
-      "classified_at": "2026-12-06T09:09:06.989937+00:00"
     },
     {
       "title": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg Amid Import Delays",
