@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/congress-firm-on-60-category-a-seats-in-up-polls-signals-little-room-for-compromise-in-talks-with-sp-ws-lr-10436980.html?comscorekw=jionews",
-      "title": "Congress Firm On 60 'Category A' Seats In UP Polls, Signals Little Room For Compromise In Talks With SP",
-      "headline": "Congress Firm On 60 'Category A' Seats In UP Polls",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18131652019882085",
-      "timestamp": "2026-11-23T07:16:39.629179+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/10-stops-19-hours-2-countries-new-train-to-connect-rams-ayodhya-with-sitas-janakpur-in-nepal-ws-klrt-10437040.html?comscorekw=jionews",
       "title": "From Ram's Ayodhya To Sita's Janakpur In Nepal: New Train To Connect 2 Countries In 19 Hours",
       "headline": "New Train Connects Ayodhya To Janakpur In 19 Hours",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123441853778417",
       "timestamp": "2026-12-06T11:24:49.063981+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/mumbai-traders-body-moves-court-against-bmcs-plan-to-install-91-smart-hawker-carts-ws-klrt-10455031.html?comscorekw=jionews",
+      "title": "Mumbai Traders' Body Moves Court Against BMC's Plan To Install 91 Smart Hawker Carts",
+      "headline": "Mumbai Traders' Body Challenges BMC's 91 Smart Hawker Cart Plan",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17879249181637835",
+      "timestamp": "2026-12-06T11:50:16.060931+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Mumbai Traders' Body Moves Court Against BMC's Plan To Install 91 Smart Hawker Carts",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/mumbai-traders-body-moves-court-against-bmcs-plan-to-install-91-smart-hawker-carts-ws-klrt-10455031.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A legal dispute regarding municipal policy and public infrastructure (smart hawker carts) in Mumbai is a standard regional administrative and civic issue."
-      },
-      "classified_at": "2026-12-06T11:23:57.941418+00:00"
-    },
     {
       "title": "54-year-old Peon Arrested for Alleged Sexual Harassment of Class 8 Student in Thane School",
       "domain": "republicworld.com",
