@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/ayodhya-up-cm-yogi-adityanath-offers-prayers-to-ram-lalla-at-shri-ram-janmabhoomi-temple-2026-11-23-141671",
-      "title": "Ayodhya: UP CM Yogi Adityanath Offers Prayers To Ram Lalla At Shri Ram Janmabhoomi Temple",
-      "headline": "UP CM Yogi Adityanath Offers Prayers To Ram Lalla At Ayodhya Temple",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18377514853212278",
-      "timestamp": "2026-11-23T11:37:20.368505+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/india-has-run-out-of-excuses-but-diabetes-is-no-longer-a-disease-we-can-outrun-ws-l-10437328.html?comscorekw=jionews",
       "title": "India Has Run Out Of Excuses But Diabetes Is No Longer A Disease We Can Outrun",
       "headline": "India Has Run Out Of Excuses But Diabetes Is No Longer A Disease We",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18109933523358634",
       "timestamp": "2026-12-06T15:23:48.113324+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/ladakhs-political-map-redrawn-congress-surges-bjp-slips-independents-rise-ws-klt-10455287.html?comscorekw=jionews",
+      "title": "Ladakh's Political Map Redrawn: Congress Surges, BJP Slips, Independents Rise",
+      "headline": "Ladakh's Political Map Redrawn: Congress Surges, BJP Slips, Independents Rise",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18141505603728156",
+      "timestamp": "2026-12-06T15:54:40.772240+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A cabinet reshuffle within a state government is a standard political development of national/regional significance."
       },
       "classified_at": "2026-12-06T15:23:20.808258+00:00"
-    },
-    {
-      "title": "Ladakh's Political Map Redrawn: Congress Surges, BJP Slips, Independents Rise",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/ladakhs-political-map-redrawn-congress-surges-bjp-slips-independents-rise-ws-klt-10455287.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Changes in political representation in a specific region (Ladakh) constitute a notable regional political development."
-      },
-      "classified_at": "2026-12-06T15:23:20.808275+00:00"
     },
     {
       "title": "PM Modi Sits on Temple Floor, Listens to Young Girl Diya's Thiruppugazh Rendition in Madurai | WATCH",
