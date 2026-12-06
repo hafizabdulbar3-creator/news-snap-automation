@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/water-for-sale-what-next-air-how-bisleri-got-indians-to-pay-for-paani-ws-l-10437329.html?comscorekw=jionews",
-      "title": "'Water For Sale? What Next, Air?': How Bisleri Got Indians To Pay For Paani",
-      "headline": "Water For Sale? What Next, Air?: How Bisleri Changed Indian Consumption",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18136677703775586",
-      "timestamp": "2026-11-23T11:10:13.584057+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/ayodhya-up-cm-yogi-adityanath-offers-prayers-to-ram-lalla-at-shri-ram-janmabhoomi-temple-2026-11-23-141671",
       "title": "Ayodhya: UP CM Yogi Adityanath Offers Prayers To Ram Lalla At Shri Ram Janmabhoomi Temple",
       "headline": "UP CM Yogi Adityanath Offers Prayers To Ram Lalla At Ayodhya Temple",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18152376913575250",
       "timestamp": "2026-12-06T14:57:40.119488+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/iran-launches-long-delayed-motorcycle-licensing-scheme-for-women-first-licences-to-be-issued-on-dec-22-2026-12-06-142661",
+      "title": "Iran Launches Long-Delayed Motorcycle Licensing Scheme for Women, First Licences to Be Issued on Dec 22",
+      "headline": "Iran Launches Motorcycle Licensing Scheme for Women",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18109933523358634",
+      "timestamp": "2026-12-06T15:23:48.113324+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,52 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Maharashtra CM Devendra Fadnavis Hints at Cabinet Reshuffle After Mahayuti Government Completes 2.5 Years",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/maharashtra-cm-devendra-fadnavis-hints-at-cabinet-reshuffle-after-mahayuti-government-completes-25-years-2026-12-06-142660",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A cabinet reshuffle within a state government is a standard political development of national/regional significance."
+      },
+      "classified_at": "2026-12-06T15:23:20.808258+00:00"
+    },
+    {
+      "title": "Ladakh's Political Map Redrawn: Congress Surges, BJP Slips, Independents Rise",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/ladakhs-political-map-redrawn-congress-surges-bjp-slips-independents-rise-ws-klt-10455287.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Changes in political representation in a specific region (Ladakh) constitute a notable regional political development."
+      },
+      "classified_at": "2026-12-06T15:23:20.808275+00:00"
+    },
+    {
+      "title": "PM Modi Sits on Temple Floor, Listens to Young Girl Diya's Thiruppugazh Rendition in Madurai | WATCH",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pm-modi-sits-on-temple-floor-listens-to-young-girl-diya-s-thiruppugazh-rendition-in-madurai-watch-2026-12-06-142659",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A meeting between a Prime Minister and a citizen is a standard public engagement event, though notable, it does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-06T15:23:20.808282+00:00"
+    },
+    {
+      "title": "India's First Electric Hydrofoil Water Taxi Devyaan Unveiled in Mumbai",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/lifestyle/travel/mumbai-to-get-indias-first-electric-hydrofoil-water-taxi-devyaan-gateway-of-india-to-navi-mumbai-airport-in-20-25-minutes-ws-l-10455268.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "The unveiling of a new electric water taxi is a notable technological milestone and economic development story."
+      },
+      "classified_at": "2026-12-06T15:23:20.808285+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
