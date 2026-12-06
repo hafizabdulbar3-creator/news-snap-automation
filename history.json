@@ -4609,6 +4609,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/viral/bittu-tabahi-praises-clean-russian-streets-sparks-debate-over-indias-civic-sense-spitting-facts-isnt-disrespect-ws-l-10454867.html?comscorekw=jionews",
+      "title": "Bittu Tabahi Praises Russian Cleanliness, Sparking Major Civic Sense Debate",
+      "domain": "news18.com",
+      "timestamp": "2026-12-06T05:36:29.145566+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [],
