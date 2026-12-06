@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/nvidia-scandal-deepens-alice-huang-reportedly-contacted-china-s-spy-agency-during-jensen-huang-affair-2026-11-23-141644",
-      "title": "Nvidia Scandal Deepens: Alice Huang Reportedly Contacted China's Spy Agency During Jensen Huang Affair",
-      "headline": "Nvidia Scandal Deepens: Alice Huang Reportedly Contacted China's Spy Agency",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18400650925207952",
-      "timestamp": "2026-11-23T04:29:01.188787+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/amtrak-train-carrying-95-passengers-derails-after-colliding-with-bulldozer-carrying-truck-in-louisiana-four-injured-2026-11-23-141646",
       "title": "Amtrak Train Derails in Louisiana After Bulldozer Truck Collision",
       "headline": "Amtrak Train Derails After Colliding With Bulldozer Truck",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116781650137082",
       "timestamp": "2026-12-06T08:43:27.670653+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/this-is-the-winter-ukrainians-will-fall-cia-chief-on-putin-s-war-plans-and-ukraine-s-next-move-2026-12-06-142640",
+      "title": "'This Is The Winter Ukrainians Will Fall': CIA Chief On Putin's War Plans And Ukraine's Next Move",
+      "headline": "CIA Chief Warns Of 'Winter Ukrainians Will Fall' In Putin's War Plans",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17873138148660019",
+      "timestamp": "2026-12-06T09:09:32.033814+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,52 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "CM Fadnavis Hospital Visit Fuels Political Speculation Around Sharad Pawar Party Alignment",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/is-sharad-pawar-s-ncpsp-moving-closer-to-bjp-fadnavis-s-hospital-visit-fuels-buzz-2026-12-06-142637",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Reports on a political visit and speculation regarding party alignments, which is a standard regional political story."
+      },
+      "classified_at": "2026-12-06T09:09:06.989930+00:00"
+    },
+    {
+      "title": "AI Has Made Falsehoods Cheaper, Don't Trade Credibility For Clicks: Rajya Sabha Deputy Chairman",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/ai-has-made-falsehoods-cheaper-dont-trade-credibility-for-clicks-rajya-sabha-deputy-chairman-ws-l-10455030.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "Addresses the impact of AI on misinformation and credibility, a topic of significant public and policy interest."
+      },
+      "classified_at": "2026-12-06T09:09:06.989934+00:00"
+    },
+    {
+      "title": "CIA Director John Ratcliffe Flags China Links In Nvidia Chip Controversy",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/cia-chief-flags-china-s-intelligence-links-in-nvidia-chip-controversy-says-jensen-huang-should-have-disclosed-ties-with-alice-huang-2026-12-06-142638",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "Involves the CIA Director commenting on national security implications regarding Nvidia chips and China."
+      },
+      "classified_at": "2026-12-06T09:09:06.989937+00:00"
+    },
+    {
+      "title": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg Amid Import Delays",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/pakistan-faces-fresh-flour-crisis-fears-as-prices-may-hit-pkr-250-per-kg-by-january-amid-wheat-import-delay-2026-12-06-142636",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "Reports on rising food prices and import delays, which is a significant economic trend."
+      },
+      "classified_at": "2026-12-06T09:09:06.989939+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
