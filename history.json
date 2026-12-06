@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/hyderabad-on-terror-alert-let-named-email-threatens-2611-style-attacks-police-tighten-security-2026-11-23-141656",
-      "title": "26/11-Style Attack Threat? Hyderabad Police on High Alert, Tighten Security After LeT-Named Email",
-      "headline": "Hyderabad Police Tighten Security After LeT-Named Email Threat",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17995007022078275",
-      "timestamp": "2026-11-23T06:50:21.111279+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/congress-firm-on-60-category-a-seats-in-up-polls-signals-little-room-for-compromise-in-talks-with-sp-ws-lr-10436980.html?comscorekw=jionews",
       "title": "Congress Firm On 60 'Category A' Seats In UP Polls, Signals Little Room For Compromise In Talks With SP",
       "headline": "Congress Firm On 60 'Category A' Seats In UP Polls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18128117623926536",
       "timestamp": "2026-12-06T10:58:25.838160+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc-2026-12-06-142649",
+      "title": "Tanker Struck Naval Mine after Ignoring Warnings, Catches Fire in Strait of Hormuz: IRGC",
+      "headline": "Tanker Catches Fire in Strait of Hormuz After Ignoring Warnings",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123441853778417",
+      "timestamp": "2026-12-06T11:24:49.063981+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,41 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Mumbai Traders' Body Moves Court Against BMC's Plan To Install 91 Smart Hawker Carts",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/mumbai-traders-body-moves-court-against-bmcs-plan-to-install-91-smart-hawker-carts-ws-klrt-10455031.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A legal dispute regarding municipal policy and public infrastructure (smart hawker carts) in Mumbai is a standard regional administrative and civic issue."
+      },
+      "classified_at": "2026-12-06T11:23:57.941418+00:00"
+    },
+    {
+      "title": "54-year-old Peon Arrested for Alleged Sexual Harassment of Class 8 Student in Thane School",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/54-year-old-peon-arrested-for-alleged-sexual-harassment-of-class-8-student-in-thane-school-2026-12-06-142646",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "The arrest of an individual for alleged sexual harassment is a serious crime but is classified as a local legal matter rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-06T11:23:57.941423+00:00"
+    },
+    {
+      "title": "SpiceJet Auditors Flag 'Going Concern' Risks as Airline Reports Rs 1,843 Crore Net Loss in FY26",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/spicejet-auditors-flag-going-concern-risks-as-airline-reports-rs-1843-crore-net-loss-in-fy26-2026-12-06-142647",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Financial reporting regarding a major airline's losses and auditor concerns is a standard economic and corporate news story."
+      },
+      "classified_at": "2026-12-06T11:23:57.941426+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
