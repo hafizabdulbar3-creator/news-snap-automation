@@ -4620,7 +4620,52 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "AIADMK Slams Tamil Nadu Govt Over Escaped Prisoners And Tigers",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/a-bizarre-govt-where-prisoners-tiger-escape-aiadmk-s-edappadi-palaniswami-makes-big-allegations-against-vijay-led-tvk-govt-2026-12-06-142665",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Politics",
+        "reason": "A political dispute regarding law and order issues (escaped prisoners and wildlife) within a specific state (Tamil Nadu)."
+      },
+      "classified_at": "2026-12-06T17:38:36.529078+00:00"
+    },
+    {
+      "title": "Bangladesh Demands KNF Release Abducted Personnel; Says Evidence Links Two Countries to Militant Supplies",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/bangladesh-demands-knf-release-abducted-personnel-says-evidence-links-two-countries-to-militant-supplies-2026-12-06-142664",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "International Relations",
+        "reason": "A diplomatic incident involving allegations of militant supply links between two countries and the demand for the release of abducted personnel."
+      },
+      "classified_at": "2026-12-06T17:38:36.529094+00:00"
+    },
+    {
+      "title": "Bruce Willis' Dementia Battle: Family Stays Close As Actor Faces Growing Communication Difficulties",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/hollywood/bruce-willis-dementia-battle-family-stays-close-as-actor-faces-growing-communication-difficulties-ws-klt-10455442.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A personal health update regarding a celebrity, which is of public interest but falls under entertainment/gossip rather than geopolitical consequence."
+      },
+      "classified_at": "2026-12-06T17:38:36.529098+00:00"
+    },
+    {
+      "title": "Rajnath Singh Tells Youth True Greatness Lies in Humility",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/personal-stature-greater-than-political-stature-rajnath-singh-addresses-youth-says-true-greatness-lies-in-humility-2026-12-06-142663",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Politics",
+        "reason": "A speech or statement by a government official regarding personal values, which is a standard political activity rather than a major event."
+      },
+      "classified_at": "2026-12-06T17:38:36.529101+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
