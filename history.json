@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/democrats-hit-258-house-seats-largest-majority-of-the-century-after-north-carolina-win-2026-11-23-141629",
-      "title": "Democrats Hit 258 House Seats, Largest Majority Of The Century After North Carolina Win",
-      "headline": "Democrats Reach 258 Seats, Largest Majority Of The Century",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18192875686406970",
-      "timestamp": "2026-11-23T01:16:37.602490+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/delta-flights-to-and-from-atlanta-delayed-after-weight-balance-system-fails-2026-11-23-141628",
       "title": "Delta Flights To And From Atlanta Delayed After Weight-Balance System Fails",
       "headline": "Delta Flights To And From Atlanta Delayed After Weight-Balance System Fails",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18512247616097716",
       "timestamp": "2026-12-06T05:06:00.674013+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/china-linked-hackers-breach-fbi-network-using-ai-tool-artex-days-after-trump-says-its-life-ws-lrt-10454857.html?comscorekw=jionews",
+      "title": "China-Linked Hackers Breach FBI Network Using AI Tool Artex, Days After Trump Says 'It's Life'",
+      "headline": "China-Linked Hackers Use AI Tool Artex to Breach FBI Network",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18200031223393640",
+      "timestamp": "2026-12-06T05:41:55.519275+00:00"
     }
   ],
   "processed": [
