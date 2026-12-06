@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/other-sports/fide-world-chess-championship-2026-d-gukesh-vs-javokhir-sindarov-format-prize-money-schedule-start-time-live-streaming-more-ws-klrt-10436924.html?comscorekw=jionews",
-      "title": "Chess World Title: Youngest Champions Gukesh, Sindarov Clash for $2.5M Prize",
-      "headline": "Gukesh vs Sindarov: Youngest Champions Clash for $2.5M",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18198083038395400",
-      "timestamp": "2026-11-23T08:54:47.483943+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/beyond-bisleri-fssai-launches-nationwide-quality-check-on-all-packaged-water-brands-2026-11-23-141661",
       "title": "Beyond Bisleri: FSSAI Launches Nationwide Quality Check on All Packaged Water Brands",
       "headline": "FSSAI Launches Nationwide Quality Check on All Packaged Water Brands",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18086445122711173",
       "timestamp": "2026-12-06T12:47:29.454023+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/we-instruct-nato-zelenskyy-claims-ukraines-army-among-worlds-best-russia-reacts-ws-lr-10455256.html?comscorekw=jionews",
+      "title": "'We Instruct NATO': Zelenskyy Claims Ukraine's Army Among World's Best. Russia Reacts",
+      "headline": "Zelenskyy Claims Ukraine's Army Among World's Best, Instructs NATO",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18133438804886110",
+      "timestamp": "2026-12-06T13:13:42.992095+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,52 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Sharing Treaty",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/eagerly-awaiting-bangladesh-pms-adviser-says-as-dhaka-seeks-dialogue-with-delhi-on-ganges-water-treaty-ws-lr-10455230.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A bilateral diplomatic issue regarding water sharing treaties is a regional policy matter."
+      },
+      "classified_at": "2026-12-06T13:13:16.681805+00:00"
+    },
+    {
+      "title": "Chuck Schumer to Retire From US Senate in 2028, Says It's Time to 'Pass the Torch' to New Leaders",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/chuck-schumer-to-retire-from-us-senate-in-2028-says-it-s-time-to-pass-the-torch-to-new-leaders-2026-12-06-142651",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A leadership transition in the US Senate is a significant political development."
+      },
+      "classified_at": "2026-12-06T13:13:16.681808+00:00"
+    },
+    {
+      "title": "West Bengal Proposes Major Land Use Reforms To Ease Conversion Rules",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/no-prior-permission-required-to-change-land-use-bengal-proposes-reforms-amendment-bill-to-be-tabled-in-assembly-ws-klrt-10455231.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Proposed land use reforms in a state are a regional policy matter."
+      },
+      "classified_at": "2026-12-06T13:13:16.681811+00:00"
+    },
+    {
+      "title": "Nepal Returns Remains of 10 Flood Victims to Families After DNA Identification in First Such Handover",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/nepal-returns-remains-of-10-flood-victims-to-families-after-dna-identification-in-first-such-handover-2026-12-06-142654",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "The return of remains to families is a humanitarian and administrative matter."
+      },
+      "classified_at": "2026-12-06T13:13:16.681814+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
