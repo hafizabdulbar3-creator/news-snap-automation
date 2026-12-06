@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/bla-claims-18-pakistani-soldiers-killed-in-mastung-suicide-attack-reports-confirm-civilian-deaths-ws-l-10437357.html?comscorekw=jionews",
-      "title": "BLA Claims 18 Pakistani Soldiers Killed In Mastung Suicide Attack, Reports Confirm Civilian Deaths",
-      "headline": "BLA Claims 18 Pakistani Soldiers Killed In Mastung Suicide Attack",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17899650528421116",
-      "timestamp": "2026-11-23T10:12:58.569649+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/bangladesh-vows-to-arrest-sheikh-hasina-if-she-returns-from-india-amid-rising-political-tensions-and-protests-2026-11-23-141673",
       "title": "'She Will Have to Face the Music': Bangladesh Vows to Arrest Sheikh Hasina if She Returns From India",
       "headline": "Bangladesh Vows Arrest of Sheikh Hasina if She Returns",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18042684488902540",
       "timestamp": "2026-12-06T14:05:37.526459+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nepal-returns-remains-of-10-flood-victims-to-families-after-dna-identification-in-first-such-handover-2026-12-06-142654",
+      "title": "Nepal Returns Remains of 10 Flood Victims to Families After DNA Identification in First Such Handover",
+      "headline": "Nepal Returns Remains of 10 Flood Victims to Families",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18133524736879712",
+      "timestamp": "2026-12-06T14:31:32.485991+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "Proposed land use reforms in a state are a regional policy matter."
       },
       "classified_at": "2026-12-06T13:13:16.681811+00:00"
-    },
-    {
-      "title": "Nepal Returns Remains of 10 Flood Victims to Families After DNA Identification in First Such Handover",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/nepal-returns-remains-of-10-flood-victims-to-families-after-dna-identification-in-first-such-handover-2026-12-06-142654",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "The return of remains to families is a humanitarian and administrative matter."
-      },
-      "classified_at": "2026-12-06T13:13:16.681814+00:00"
     }
   ],
   "quota_cooldown": {
