@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/150-cctv-cameras-additional-security-forces-security-tightened-for-jhiri-mela-in-jammu-ws-klr-10437434.html?comscorekw=jionews",
-      "title": "150 CCTV Cameras, Additional Forces: Security Tightened For Jhiri Mela In Jammu",
-      "headline": "150 CCTV Cameras, Additional Forces: Security Tightened For Jhiri Mela In Jammu",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18138154702675574",
-      "timestamp": "2026-11-23T14:27:54.224035+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/emergency-phone-alerts-only-pencils-for-exam-no-wi-fi-why-s-korea-ministers-anti-cheating-measures-cost-him-his-job-ws-klr-10437145.html?comscorekw=jionews",
       "title": "No Cheating In Exams: Why South Korean Minister's Strict Measures Cost Him His Job",
       "headline": "Strict Anti-Cheating Measures Cost South Korean Minister His Job",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18346044613261205",
       "timestamp": "2026-12-06T18:10:09.247924+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/a-bizarre-govt-where-prisoners-tiger-escape-aiadmk-s-edappadi-palaniswami-makes-big-allegations-against-vijay-led-tvk-govt-2026-12-06-142665",
+      "title": "AIADMK Slams Tamil Nadu Govt Over Escaped Prisoners And Tigers",
+      "headline": "AIADMK Slams TN Govt Over Escaped Prisoners And Tigers",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18121727845994160",
+      "timestamp": "2026-12-06T18:46:36.839022+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "AIADMK Slams Tamil Nadu Govt Over Escaped Prisoners And Tigers",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/a-bizarre-govt-where-prisoners-tiger-escape-aiadmk-s-edappadi-palaniswami-makes-big-allegations-against-vijay-led-tvk-govt-2026-12-06-142665",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Politics",
-        "reason": "A political dispute regarding law and order issues (escaped prisoners and wildlife) within a specific state (Tamil Nadu)."
-      },
-      "classified_at": "2026-12-06T17:38:36.529078+00:00"
-    },
     {
       "title": "Rajnath Singh Tells Youth True Greatness Lies in Humility",
       "domain": "republicworld.com",
