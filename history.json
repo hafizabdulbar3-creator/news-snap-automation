@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/neighborhood-first-boost-pm-modi-greets-nepal-pm-balendra-shah-at-rashtrapati-bhavan-in-delhi-2026-11-23-141658",
-      "title": "Neighborhood First Boost! PM Modi Greets Nepal PM Balendra Shah At Rashtrapati Bhavan In Delhi",
-      "headline": "PM Modi Greets Nepal PM Balendra Shah At Rashtrapati Bhavan",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18029629748864586",
-      "timestamp": "2026-11-23T09:46:52.152974+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/bla-claims-18-pakistani-soldiers-killed-in-mastung-suicide-attack-reports-confirm-civilian-deaths-ws-l-10437357.html?comscorekw=jionews",
       "title": "BLA Claims 18 Pakistani Soldiers Killed In Mastung Suicide Attack, Reports Confirm Civilian Deaths",
       "headline": "BLA Claims 18 Pakistani Soldiers Killed In Mastung Suicide Attack",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18095280677206386",
       "timestamp": "2026-12-06T13:39:31.946757+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/eagerly-awaiting-bangladesh-pms-adviser-says-as-dhaka-seeks-dialogue-with-delhi-on-ganges-water-treaty-ws-lr-10455230.html?comscorekw=jionews",
+      "title": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Sharing Treaty",
+      "headline": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Treaty",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18042684488902540",
+      "timestamp": "2026-12-06T14:05:37.526459+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Sharing Treaty",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/eagerly-awaiting-bangladesh-pms-adviser-says-as-dhaka-seeks-dialogue-with-delhi-on-ganges-water-treaty-ws-lr-10455230.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A bilateral diplomatic issue regarding water sharing treaties is a regional policy matter."
-      },
-      "classified_at": "2026-12-06T13:13:16.681805+00:00"
-    },
     {
       "title": "West Bengal Proposes Major Land Use Reforms To Ease Conversion Rules",
       "domain": "news18.com",
