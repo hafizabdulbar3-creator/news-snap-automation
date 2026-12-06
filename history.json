@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/10-stops-19-hours-2-countries-new-train-to-connect-rams-ayodhya-with-sitas-janakpur-in-nepal-ws-klrt-10437040.html?comscorekw=jionews",
-      "title": "From Ram's Ayodhya To Sita's Janakpur In Nepal: New Train To Connect 2 Countries In 19 Hours",
-      "headline": "New Train Connects Ayodhya To Janakpur In 19 Hours",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18097990967658229",
-      "timestamp": "2026-11-23T07:53:08.541587+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/sp-congress-begin-seat-sharing-talks-for-up-assembly-polls-leaders-confident-of-smooth-process-2026-11-23-141660",
       "title": "'Cordial Atmosphere': SP-Congress Concludes First Round of UP-Seat-Sharing Talks, Next Meeting on Tuesday",
       "headline": "SP-Congress Conclude First Round of UP Seat-Sharing Talks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17879249181637835",
       "timestamp": "2026-12-06T11:50:16.060931+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/54-year-old-peon-arrested-for-alleged-sexual-harassment-of-class-8-student-in-thane-school-2026-12-06-142646",
+      "title": "54-year-old Peon Arrested for Alleged Sexual Harassment of Class 8 Student in Thane School",
+      "headline": "54-Year-Old Peon Arrested for Alleged Sexual Harassment in Thane School",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18116598863129264",
+      "timestamp": "2026-12-06T12:21:37.630232+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "54-year-old Peon Arrested for Alleged Sexual Harassment of Class 8 Student in Thane School",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/54-year-old-peon-arrested-for-alleged-sexual-harassment-of-class-8-student-in-thane-school-2026-12-06-142646",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "The arrest of an individual for alleged sexual harassment is a serious crime but is classified as a local legal matter rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-06T11:23:57.941423+00:00"
-    },
     {
       "title": "SpiceJet Auditors Flag 'Going Concern' Risks as Airline Reports Rs 1,843 Crore Net Loss in FY26",
       "domain": "republicworld.com",
