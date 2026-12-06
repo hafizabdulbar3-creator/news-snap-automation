@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/alcaraz-beats-zverev-to-win-atp-finals-joins-federer-djokovic-in-elite-club-2026-11-23-141626",
-      "title": "Alcaraz Beats Zverev To Win ATP Finals, Joins Federer, Djokovic In Elite Club",
-      "headline": "Alcaraz Beats Zverev To Win ATP Finals, Joins Federer, Djokovic In Elite Club",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18232927333333285",
-      "timestamp": "2026-11-23T02:08:51.195047+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-says-inclined-to-resume-war-on-iran-if-no-deal-reached-by-new-year-2026-11-23-141634",
       "title": "'All They Do Is Talk': Trump Signals Possible Military Action Against Iran If No Deal Reached by New Year",
       "headline": "Trump Signals Possible Military Action Against Iran If No Deal Reached",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17981056461177705",
       "timestamp": "2026-12-06T06:33:42.761566+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/iran-has-been-militarily-destroyed-pete-hegseth-says-us-operations-will-ensure-tehran-never-gets-nuclear-weapons-2026-12-06-142632",
+      "title": "US Officials Say Military Operations Ensure Iran Will Never Get Nuclear Weapons",
+      "headline": "US Officials Say Military Ops Ensure Iran Never Gets Nuclear Weapons",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18082217762436486",
+      "timestamp": "2026-12-06T06:59:37.798077+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Nidal Hasan Executed By Firing Squad After Seventeen Years As Trump Applauds Justice",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/ready-aim-fire-nidal-hasan-executed-by-firing-squad-after-17-years-trump-calls-it-act-of-justice-pentagon-may-release-footage-2026-12-06-142631",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "US News",
+        "reason": "Execution of a convicted criminal is a significant legal event, though it is a domestic matter rather than a major geopolitical crisis."
+      },
+      "classified_at": "2026-12-06T06:59:16.165613+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
