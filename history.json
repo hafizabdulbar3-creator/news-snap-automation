@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/kim-jong-un-ghosts-trump-us-president-s-calls-go-unanswered-letter-reportedly-returned-unopened-2026-11-23-141641",
-      "title": "Kim Jong Un Ghosts Trump? US President's Calls Go Unanswered, Letter Reportedly Returned Unopened",
-      "headline": "Kim Jong Un Ghosts Trump? Calls Go Unanswered",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18085821761397270",
-      "timestamp": "2026-11-23T05:52:24.420145+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/big-disappointment-nations-fail-to-reach-deal-at-cop31-even-as-climate-crisis-deepens-ws-l-10436866.html?comscorekw=jionews",
       "title": "'Big Disappointment': Nations Fail To Reach Deal At COP31 Even As Climate Crisis Deepens",
       "headline": "Nations Fail To Reach Deal At COP31 As Climate Crisis Deepens",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18154296745568379",
       "timestamp": "2026-12-06T10:01:13.796842+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/is-sharad-pawar-s-ncpsp-moving-closer-to-bjp-fadnavis-s-hospital-visit-fuels-buzz-2026-12-06-142637",
+      "title": "CM Fadnavis Hospital Visit Fuels Political Speculation Around Sharad Pawar Party Alignment",
+      "headline": "Fadnavis Hospital Visit Fuels Speculation Over NCP(SP) Alignment",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18018068144970754",
+      "timestamp": "2026-12-06T10:32:43.912530+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "CM Fadnavis Hospital Visit Fuels Political Speculation Around Sharad Pawar Party Alignment",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/is-sharad-pawar-s-ncpsp-moving-closer-to-bjp-fadnavis-s-hospital-visit-fuels-buzz-2026-12-06-142637",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Reports on a political visit and speculation regarding party alignments, which is a standard regional political story."
-      },
-      "classified_at": "2026-12-06T09:09:06.989930+00:00"
-    },
     {
       "title": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg Amid Import Delays",
       "domain": "republicworld.com",
