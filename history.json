@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/info/historic-first-symbolism-of-surya-bhagavan-randal-maa-brahma-dev-and-gayatri-maa-discussed-at-uk-parliament-diwali-celebrations-2026-2026-11-22-141620",
-      "title": "UK Parliament Hosts Historic Diwali Talks on Hindu Deities' Symbolism",
-      "headline": "UK Parliament Hosts Historic Diwali Talks on Hindu Deities' Symbolism",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18132278023836702",
-      "timestamp": "2026-11-22T17:34:04.507633+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/pakistan-minister-musadik-malik-evades-responsibility-for-past-indus-waters-treaty-remarks-pleads-with-india-for-talks-2026-11-22-141618",
       "title": "From Threats to Pleas: Pakistan Minister Seeks India Talks on Water Treaty",
       "headline": "Pakistan Minister Evades Responsibility for IWT Threats, Seeks Talks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18105313787388637",
       "timestamp": "2026-12-06T01:32:49.884504+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/odisha-spurious-liquor-tragedy-34-dead-140-hospitalised-in-balasore-7-excise-officials-suspended-2026-12-06-142625",
+      "title": "Odisha Spurious Liquor Tragedy: 34 Dead, 140 Hospitalised In Balasore; 7 Excise Officials Suspended",
+      "headline": "Odisha Spurious Liquor Tragedy: 34 Dead, 140 Hospitalised",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18042867383848286",
+      "timestamp": "2026-12-06T01:58:53.059009+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Pentagon May Release Nidal Hasan's Execution Footage After Scrapping Livestream Plan: Report",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/pentagon-may-release-nidal-hasan-s-execution-footage-after-scrapping-livestream-plan-report-2026-12-06-142624",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The potential release of execution footage related to a high-profile domestic terrorism case involving a U.S. Army major has significant geopolitical and human rights implications."
+      },
+      "classified_at": "2026-12-06T01:58:22.519749+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
