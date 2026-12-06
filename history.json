@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/whatsapp-espionage-scare-nationwide-audit-launched-across-defence-security-establishments-exclusive-ws-kl-10436789.html?comscorekw=jionews",
-      "title": "WhatsApp Espionage Scare: Nationwide Audit Launched Across Defence, Security Establishments | Exclusive",
-      "headline": "WhatsApp Espionage Scare: Nationwide Audit Launched Across Defence Establishments",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17994343745865367",
-      "timestamp": "2026-11-23T05:26:16.050802+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/kim-jong-un-ghosts-trump-us-president-s-calls-go-unanswered-letter-reportedly-returned-unopened-2026-11-23-141641",
       "title": "Kim Jong Un Ghosts Trump? US President's Calls Go Unanswered, Letter Reportedly Returned Unopened",
       "headline": "Kim Jong Un Ghosts Trump? Calls Go Unanswered",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17979479325153497",
       "timestamp": "2026-12-06T09:35:29.991751+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/ai-has-made-falsehoods-cheaper-dont-trade-credibility-for-clicks-rajya-sabha-deputy-chairman-ws-l-10455030.html?comscorekw=jionews",
+      "title": "AI Has Made Falsehoods Cheaper, Don't Trade Credibility For Clicks: Rajya Sabha Deputy Chairman",
+      "headline": "AI Has Made Falsehoods Cheaper, Don't Trade Credibility For Clicks: Rajya Sabha Deputy Chairman",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18154296745568379",
+      "timestamp": "2026-12-06T10:01:13.796842+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "Reports on a political visit and speculation regarding party alignments, which is a standard regional political story."
       },
       "classified_at": "2026-12-06T09:09:06.989930+00:00"
-    },
-    {
-      "title": "AI Has Made Falsehoods Cheaper, Don't Trade Credibility For Clicks: Rajya Sabha Deputy Chairman",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/ai-has-made-falsehoods-cheaper-dont-trade-credibility-for-clicks-rajya-sabha-deputy-chairman-ws-l-10455030.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "Addresses the impact of AI on misinformation and credibility, a topic of significant public and policy interest."
-      },
-      "classified_at": "2026-12-06T09:09:06.989934+00:00"
     },
     {
       "title": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg Amid Import Delays",
