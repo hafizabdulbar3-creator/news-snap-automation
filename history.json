@@ -4602,7 +4602,30 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Raphinha Reaches 100 Barcelona Goals As Catalans Extend La Liga Lead To 9 Points",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/football/raphinha-reaches-100-barcelona-goals-as-catalans-extend-la-liga-lead-to-9-points-ws-l-10454728.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A notable milestone for a football player and a positive result for the team, but falls under sports coverage rather than major geopolitical events."
+      },
+      "classified_at": "2026-12-06T00:56:02.507259+00:00"
+    },
+    {
+      "title": "Inter Milan Make Super Comeback To Play 4-4 Draw, Napoli Lose Again In Serie A",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/football/inter-milan-make-super-comeback-to-play-4-4-draw-napoli-lose-again-in-serie-a-ws-l-10454730.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A significant football match result and a negative outcome for a rival team, but remains within the scope of sports reporting."
+      },
+      "classified_at": "2026-12-06T00:56:02.507279+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
