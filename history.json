@@ -4602,7 +4602,30 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Barrick Mining Halts Reko Diq Operations After 8 Killed; Pakistan's Security Questioned",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/barrick-mining-halts-reko-diq-operations-after-8-killed-pakistan-s-security-questioned-2026-12-06-142627",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A mining operation halt following a fatal incident involving eight casualties raises significant concerns regarding national security and industrial safety in Pakistan."
+      },
+      "classified_at": "2026-12-06T03:37:07.780045+00:00"
+    },
+    {
+      "title": "Delhi AQI Remains 'Very Poor' At 330 As Winter Chill Intensifies; Sirifort Hits 400",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-aqi-remains-very-poor-at-330-as-winter-chill-intensifies-sirifort-hits-400-2026-12-06-142626",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Environment",
+        "reason": "Air quality issues in a major city are a matter of public health and environmental concern, though they are typically classified as regional or local news rather than major geopolitical events."
+      },
+      "classified_at": "2026-12-06T03:37:07.780061+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
