@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/india-flags-lack-of-equity-dilution-of-climate-responsibilities-as-cop31-talks-collapse-without-pact-2026-11-22-141619",
-      "title": "India Flags Lack of Equity, Dilution of Climate Responsibilities as COP31 Talks Collapse Without Pact",
-      "headline": "India Flags Lack of Equity, Dilution of Climate Responsibilities as COP31 Talks Collapse",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18173530321476290",
-      "timestamp": "2026-11-22T16:42:44.781044+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/india-eu-fta-likely-to-be-signed-during-pm-modi-s-europe-visit-in-december-official-2026-11-22-141621",
       "title": "India-EU FTA Likely to be Signed During PM Modi's Europe Visit in December: Official",
       "headline": "India-EU FTA Likely to be Signed During PM Modi's Europe Visit in December: Official",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113795912631345",
       "timestamp": "2026-12-06T00:09:53.840819+00:00"
+    },
+    {
+      "url": "https://www.news18.com/sports/football/raphinha-reaches-100-barcelona-goals-as-catalans-extend-la-liga-lead-to-9-points-ws-l-10454728.html?comscorekw=jionews",
+      "title": "Raphinha Reaches 100 Barcelona Goals As Catalans Extend La Liga Lead To 9 Points",
+      "headline": "Raphinha Reaches 100 Barcelona Goals As Catalans Extend La Liga Lead To 9 Points",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120339338095128",
+      "timestamp": "2026-12-06T01:06:53.556753+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Raphinha Reaches 100 Barcelona Goals As Catalans Extend La Liga Lead To 9 Points",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/sports/football/raphinha-reaches-100-barcelona-goals-as-catalans-extend-la-liga-lead-to-9-points-ws-l-10454728.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A notable milestone for a football player and a positive result for the team, but falls under sports coverage rather than major geopolitical events."
-      },
-      "classified_at": "2026-12-06T00:56:02.507259+00:00"
-    },
     {
       "title": "Inter Milan Make Super Comeback To Play 4-4 Draw, Napoli Lose Again In Serie A",
       "domain": "news18.com",
