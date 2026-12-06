@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/beyond-bisleri-fssai-launches-nationwide-quality-check-on-all-packaged-water-brands-2026-11-23-141661",
-      "title": "Beyond Bisleri: FSSAI Launches Nationwide Quality Check on All Packaged Water Brands",
-      "headline": "FSSAI Launches Nationwide Quality Check on All Packaged Water Brands",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18227130103347508",
-      "timestamp": "2026-11-23T09:20:53.346458+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/neighborhood-first-boost-pm-modi-greets-nepal-pm-balendra-shah-at-rashtrapati-bhavan-in-delhi-2026-11-23-141658",
       "title": "Neighborhood First Boost! PM Modi Greets Nepal PM Balendra Shah At Rashtrapati Bhavan In Delhi",
       "headline": "PM Modi Greets Nepal PM Balendra Shah At Rashtrapati Bhavan",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18133438804886110",
       "timestamp": "2026-12-06T13:13:42.992095+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/chuck-schumer-to-retire-from-us-senate-in-2028-says-it-s-time-to-pass-the-torch-to-new-leaders-2026-12-06-142651",
+      "title": "Chuck Schumer to Retire From US Senate in 2028, Says It's Time to 'Pass the Torch' to New Leaders",
+      "headline": "Chuck Schumer to Retire From US Senate in 2028",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18095280677206386",
+      "timestamp": "2026-12-06T13:39:31.946757+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A bilateral diplomatic issue regarding water sharing treaties is a regional policy matter."
       },
       "classified_at": "2026-12-06T13:13:16.681805+00:00"
-    },
-    {
-      "title": "Chuck Schumer to Retire From US Senate in 2028, Says It's Time to 'Pass the Torch' to New Leaders",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/chuck-schumer-to-retire-from-us-senate-in-2028-says-it-s-time-to-pass-the-torch-to-new-leaders-2026-12-06-142651",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A leadership transition in the US Senate is a significant political development."
-      },
-      "classified_at": "2026-12-06T13:13:16.681808+00:00"
     },
     {
       "title": "West Bengal Proposes Major Land Use Reforms To Ease Conversion Rules",
