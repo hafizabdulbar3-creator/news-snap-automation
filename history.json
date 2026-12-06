@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/nepal-pm-balendra-shah-welcomed-with-traditional-folk-dance-on-his-first-india-visit-2026-11-22-141617",
-      "title": "Nepal PM Balendra Shah Welcomed with Traditional Folk Dance on his First India Visit",
-      "headline": "Nepal PM Balendra Shah Arrives in India for First Visit",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18129338918313186",
-      "timestamp": "2026-11-22T18:51:58.584031+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/is-your-bisleri-water-bottle-safe-sample-failed-twice-fssai-sanctions-prosecution-2026-11-22-141622",
       "title": "Is Your Bisleri Water Bottle Safe? Sample Failed Twice, FSSAI Sanctions Prosecution",
       "headline": "Bisleri Faces Prosecution After Water Samples Fail Safety Tests",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17975547063083571",
       "timestamp": "2026-12-06T02:24:59.059705+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/barrick-mining-halts-reko-diq-operations-after-8-killed-pakistan-s-security-questioned-2026-12-06-142627",
+      "title": "Barrick Mining Halts Reko Diq Operations After 8 Killed; Pakistan's Security Questioned",
+      "headline": "Barrick Halts Reko Diq Operations After 8 Killed",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17895088257457505",
+      "timestamp": "2026-12-06T03:42:45.173871+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Barrick Mining Halts Reko Diq Operations After 8 Killed; Pakistan's Security Questioned",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/barrick-mining-halts-reko-diq-operations-after-8-killed-pakistan-s-security-questioned-2026-12-06-142627",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A mining operation halt following a fatal incident involving eight casualties raises significant concerns regarding national security and industrial safety in Pakistan."
-      },
-      "classified_at": "2026-12-06T03:37:07.780045+00:00"
-    },
     {
       "title": "Delhi AQI Remains 'Very Poor' At 330 As Winter Chill Intensifies; Sirifort Hits 400",
       "domain": "republicworld.com",
