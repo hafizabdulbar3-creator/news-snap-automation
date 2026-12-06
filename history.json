@@ -4620,7 +4620,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Rebel MLA Rohit Pawar Self-Invites To Opposition Meet After NCP-SP Snub",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/consider-me-in-after-congress-snubs-sharad-pawars-ncp-sp-faction-rebel-rohit-pawar-self-invites-himself-to-oppn-meet-ws-lr-10454903.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This is a domestic political development involving a regional political figure and a party dispute. While relevant to local politics, it does not meet the threshold for a major geopolitical event."
+      },
+      "classified_at": "2026-12-06T06:28:13.663194+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
