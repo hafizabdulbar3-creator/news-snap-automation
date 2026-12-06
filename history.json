@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/big-disappointment-nations-fail-to-reach-deal-at-cop31-even-as-climate-crisis-deepens-ws-l-10436866.html?comscorekw=jionews",
-      "title": "'Big Disappointment': Nations Fail To Reach Deal At COP31 Even As Climate Crisis Deepens",
-      "headline": "Nations Fail To Reach Deal At COP31 As Climate Crisis Deepens",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18028862330926104",
-      "timestamp": "2026-11-23T06:18:20.454478+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/hyderabad-on-terror-alert-let-named-email-threatens-2611-style-attacks-police-tighten-security-2026-11-23-141656",
       "title": "26/11-Style Attack Threat? Hyderabad Police on High Alert, Tighten Security After LeT-Named Email",
       "headline": "Hyderabad Police Tighten Security After LeT-Named Email Threat",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18018068144970754",
       "timestamp": "2026-12-06T10:32:43.912530+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/pakistan-faces-fresh-flour-crisis-fears-as-prices-may-hit-pkr-250-per-kg-by-january-amid-wheat-import-delay-2026-12-06-142636",
+      "title": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg Amid Import Delays",
+      "headline": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg By January",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18128117623926536",
+      "timestamp": "2026-12-06T10:58:25.838160+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Pakistan Flour Prices Could Surge To PKR 250 Per Kg Amid Import Delays",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/pakistan-faces-fresh-flour-crisis-fears-as-prices-may-hit-pkr-250-per-kg-by-january-amid-wheat-import-delay-2026-12-06-142636",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "Reports on rising food prices and import delays, which is a significant economic trend."
-      },
-      "classified_at": "2026-12-06T09:09:06.989939+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
