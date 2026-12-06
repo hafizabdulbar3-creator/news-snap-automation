@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/100-missiles-worth-of-chemicals-millions-of-sim-cards-china-to-bangladesh-cargo-ship-seized-2026-11-23-141681",
-      "title": "Cargo Ship Seized: Missile Chemicals, Millions of SIM Cards Found",
-      "headline": "Indonesian Navy Seizes Ship Carrying Missile Chemicals and SIM Cards",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18005766461797953",
-      "timestamp": "2026-11-23T12:43:59.458348+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/well-not-beg-for-our-lives-jaac-leader-umar-nazir-kashmiri-amid-military-siege-in-pok-ws-l-10437643.html?comscorekw=jionews",
       "title": "'We'll Not Beg For Our Lives': JAAC Leader Umar Nazir Kashmiri Amid Military Siege In PoK",
       "headline": "JAAC Leader Vows Not To Beg Amid Military Siege In PoK",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18155366590557396",
       "timestamp": "2026-12-06T16:20:40.310527+00:00"
+    },
+    {
+      "url": "https://www.news18.com/lifestyle/travel/mumbai-to-get-indias-first-electric-hydrofoil-water-taxi-devyaan-gateway-of-india-to-navi-mumbai-airport-in-20-25-minutes-ws-l-10455268.html?comscorekw=jionews",
+      "title": "India's First Electric Hydrofoil Water Taxi Devyaan Unveiled in Mumbai",
+      "headline": "India's First Electric Hydrofoil Water Taxi Unveiled in Mumbai",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18157731931550279",
+      "timestamp": "2026-12-06T16:46:55.058419+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A meeting between a Prime Minister and a citizen is a standard public engagement event, though notable, it does not rise to the level of a major geopolitical event."
       },
       "classified_at": "2026-12-06T15:23:20.808282+00:00"
-    },
-    {
-      "title": "India's First Electric Hydrofoil Water Taxi Devyaan Unveiled in Mumbai",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/lifestyle/travel/mumbai-to-get-indias-first-electric-hydrofoil-water-taxi-devyaan-gateway-of-india-to-navi-mumbai-airport-in-20-25-minutes-ws-l-10455268.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "The unveiling of a new electric water taxi is a notable technological milestone and economic development story."
-      },
-      "classified_at": "2026-12-06T15:23:20.808285+00:00"
     }
   ],
   "quota_cooldown": {
