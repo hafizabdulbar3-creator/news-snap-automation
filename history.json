@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/west-bengal-to-paschim-banga-a-renaming-push-that-goes-back-nearly-27-years-ws-l-10437667.html?comscorekw=jionews",
-      "title": "West Bengal To Paschim Banga: A Renaming Push That Goes Back Nearly 27 Years",
-      "headline": "West Bengal Renaming Push: 27-Year History Explained",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18115508198331382",
-      "timestamp": "2026-11-23T14:01:46.390340+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/150-cctv-cameras-additional-security-forces-security-tightened-for-jhiri-mela-in-jammu-ws-klr-10437434.html?comscorekw=jionews",
       "title": "150 CCTV Cameras, Additional Forces: Security Tightened For Jhiri Mela In Jammu",
       "headline": "150 CCTV Cameras, Additional Forces: Security Tightened For Jhiri Mela In Jammu",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18660679696042313",
       "timestamp": "2026-12-06T17:44:07.779562+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/hollywood/bruce-willis-dementia-battle-family-stays-close-as-actor-faces-growing-communication-difficulties-ws-klt-10455442.html?comscorekw=jionews",
+      "title": "Bruce Willis' Dementia Battle: Family Stays Close As Actor Faces Growing Communication Difficulties",
+      "headline": "Bruce Willis' Communication Declines Amid Dementia Battle",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18346044613261205",
+      "timestamp": "2026-12-06T18:10:09.247924+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A political dispute regarding law and order issues (escaped prisoners and wildlife) within a specific state (Tamil Nadu)."
       },
       "classified_at": "2026-12-06T17:38:36.529078+00:00"
-    },
-    {
-      "title": "Bruce Willis' Dementia Battle: Family Stays Close As Actor Faces Growing Communication Difficulties",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/hollywood/bruce-willis-dementia-battle-family-stays-close-as-actor-faces-growing-communication-difficulties-ws-klt-10455442.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "A personal health update regarding a celebrity, which is of public interest but falls under entertainment/gossip rather than geopolitical consequence."
-      },
-      "classified_at": "2026-12-06T17:38:36.529098+00:00"
     },
     {
       "title": "Rajnath Singh Tells Youth True Greatness Lies in Humility",
