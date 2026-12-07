@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/delhi-startup-founder-says-he-prefers-not-to-hire-people-living-over-40-minutes-away-heres-why-ws-l-10438448.html?comscorekw=jionews",
-      "title": "Delhi Startup Founder Says He Prefers Not To Hire People Living Over 40 Minutes Away, Here's Why",
-      "headline": "Delhi Startup Founder Prefers Not To Hire Candidates Over 40 Minutes Away",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18186844429424992",
-      "timestamp": "2026-11-24T07:23:43.215812+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/major-general-gd-bakshi-retd-at-republic-summit-kolkata-2026-an-ode-to-netaji-2026-11-24-141743",
       "title": "Major General Bakshi Honors Netaji's Legacy at Republic Summit 2026",
       "headline": "Major General Bakshi Honors Netaji at Republic Summit 2026",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18115770902225817",
       "timestamp": "2026-12-07T10:58:55.106737+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/mayawati-renews-demand-to-split-up-akhilesh-jabs-bsp-supreme-as-sp-leaders-trade-barbs-2026-12-07-142733",
+      "title": "Mayawati Renews Demand To Split UP: Akhilesh Jabs BSP Supreme As SP Leaders Trade Barbs",
+      "headline": "Mayawati Reiterates Demand To Split UP As SP Leaders Trade Barbs",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18457622323133613",
+      "timestamp": "2026-12-07T11:25:06.580066+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Mayawati Renews Demand To Split UP: Akhilesh Jabs BSP Supreme As SP Leaders Trade Barbs",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/mayawati-renews-demand-to-split-up-akhilesh-jabs-bsp-supreme-as-sp-leaders-trade-barbs-2026-12-07-142733",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary regarding internal party dynamics and leadership disputes in Uttar Pradesh."
-      },
-      "classified_at": "2026-12-07T09:51:10.666142+00:00"
-    },
     {
       "title": "'They Did Not Stand By Us': Bihar Congress Ends Alliance With RJD After Cross-Voting Row",
       "domain": "republicworld.com",
