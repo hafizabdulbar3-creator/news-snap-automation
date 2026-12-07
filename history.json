@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/punjab-people-will-never-forget-chitta-beadbi-during-2007-2017-akali-bjp-rule-bhagwant-mann-ws-l-10439293.html?comscorekw=jionews",
-      "title": "'Punjab People Will Never Forget 'Chitta', 'Beadbi' During 2007-2017 Akali-BJP Rule': Bhagwant Mann",
-      "headline": "Punjab People Will Never Forget 'Chitta', 'Beadbi' During 2007-2017 Akali-BJP Rule: Bhagwant Mann",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18605626432069452",
-      "timestamp": "2026-11-24T15:44:56.345046+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/alliance-intact-sp-offers-congress-26-seats-for-2027-up-polls-next-round-of-seat-sharing-talks-likely-on-november-27-2026-11-24-141773",
       "title": "Alliance Solid: SP Offers Congress 26 Seats for 2027 UP Elections.",
       "headline": "SP Offers Congress 26 Seats for 2027 UP Elections",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18082506863737870",
       "timestamp": "2026-12-07T18:24:51.309750+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch-2026-12-07-142760",
+      "title": "India Takes Its Next Step Towards Democratising Robotic Surgery with Meril's MIZZO ORION Launch",
+      "headline": "India Launches MIZZO ORION to Democratize Robotic Surgery",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18234497806326520",
+      "timestamp": "2026-12-07T18:51:08.213760+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "India Takes Its Next Step Towards Democratising Robotic Surgery with Meril's MIZZO ORION Launch",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch-2026-12-07-142760",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "This is a regional news story about a medical technology product launch in India, which is a notable corporate milestone but lacks broad international geopolitical significance."
-      },
-      "classified_at": "2026-12-07T17:45:57.514906+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
