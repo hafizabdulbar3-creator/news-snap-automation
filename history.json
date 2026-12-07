@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/waqf-law-meant-to-strengthen-institutions-not-trouble-muslims-rijiju-in-srinagar-2026-11-23-141696",
-      "title": "Waqf Law Meant to Strengthen Institutions, Not Trouble Muslims: Rijiju in Srinagar",
-      "headline": "Waqf Law Meant to Strengthen Institutions, Not Trouble Muslims: Rijiju",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18149797048601031",
-      "timestamp": "2026-11-23T17:09:35.188241+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/kerala-orders-crackdown-on-illegal-fairness-creams-after-teen-develops-kidney-damage-ws-l-10437894.html?comscorekw=jionews",
       "title": "Kerala Orders Crackdown On Illegal Fairness Creams After Teen Develops Kidney Damage",
       "headline": "Kerala Orders Crackdown On Illegal Fairness Creams After Teenage Kidney Damage",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18131384041910373",
       "timestamp": "2026-12-07T02:13:44.512513+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/tensions-rise-in-gulf-saudi-arabia-s-riyadh-hit-by-drone-attack-office-tower-damaged-video-shows-aftermath-2026-12-07-142669",
+      "title": "Gulf Tensions Rise as Drone Strike Damages Office Tower in Saudi Capital",
+      "headline": "Drone Strike Damages Office Tower in Riyadh",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18357990742283279",
+      "timestamp": "2026-12-07T02:39:45.530814+00:00"
     }
   ],
   "processed": [
@@ -4595,17 +4595,6 @@
         "reason": "A safety dispute involving a commercial airline is a notable regional news item but does not rise to the level of a major geopolitical event or international crisis."
       },
       "classified_at": "2026-12-07T02:13:19.670425+00:00"
-    },
-    {
-      "title": "Gulf Tensions Rise as Drone Strike Damages Office Tower in Saudi Capital",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/tensions-rise-in-gulf-saudi-arabia-s-riyadh-hit-by-drone-attack-office-tower-damaged-video-shows-aftermath-2026-12-07-142669",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A drone strike damaging a commercial building in a major capital city (Riyadh) indicates a heightened risk of regional conflict and instability."
-      },
-      "classified_at": "2026-12-07T02:13:19.670446+00:00"
     }
   ],
   "quota_cooldown": {
