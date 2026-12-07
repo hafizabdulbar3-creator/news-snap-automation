@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/eam-jaishankar-holds-telephonic-talk-with-russian-fm-lavrov-on-recent-developments-2026-11-24-141708",
-      "title": "EAM Jaishankar Holds Telephonic Talk With Russian FM Lavrov On Recent Developments",
-      "headline": "EAM Jaishankar Holds Telephonic Talk With Russian FM Lavrov",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18123688217071468",
-      "timestamp": "2026-11-24T01:09:00.701051+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/lmil-unlocks-commercial-launch-of-radiation-free-breast-cancer-screening-device-with-official-manufacturing-license-2026-11-24-141707",
       "title": "LMIL Launches Radiation-Free Breast Cancer Screening Device with License",
       "headline": "LMIL Launches Radiation-Free Breast Cancer Screening Device with License",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18117713804579727",
       "timestamp": "2026-12-07T05:16:33.645644+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/fir-registered-against-congress-mla-harish-for-alleged-threats-to-uttarakhand-cm-dhami-2026-12-07-142693",
+      "title": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM Dhami",
+      "headline": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18034935737684083",
+      "timestamp": "2026-12-07T05:47:22.384130+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM Dhami",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/fir-registered-against-congress-mla-harish-for-alleged-threats-to-uttarakhand-cm-dhami-2026-12-07-142693",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "A legal matter involving a state legislator and a complaint against a Chief Minister, which falls under standard political news."
-      },
-      "classified_at": "2026-12-07T05:16:06.499982+00:00"
-    },
     {
       "title": "Aspiring Actor With US, Turkish-Made Pistols Arrested; Probe Uncovers Suspected Pakistan Links",
       "domain": "republicworld.com",
