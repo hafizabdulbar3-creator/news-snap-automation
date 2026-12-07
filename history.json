@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/bjp-gives-sad-big-brother-role-in-punjab-amit-shah-hints-at-cm-s-post-but-who-gets-how-many-seats-in-2027-2026-11-24-141755",
-      "title": "BJP-SAD Alliance: Amit Shah Hints at CM Post for Akali Dal in Punjab 2027",
-      "headline": "Amit Shah Hints at CM Post for SAD in Punjab 2027",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18210695248329112",
-      "timestamp": "2026-11-24T11:24:06.590833+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/hyderabad-news/hyderabads-gold-man-under-it-scanner-amid-youtube-videos-properties-attached-over-benami-dealings-ws-klr-10438521.html?comscorekw=jionews",
       "title": "Hyderabad's 'Gold Man' Under IT Scanner Amid YouTube Videos: Properties Attached Over Benami Dealings",
       "headline": "Hyderabad's 'Gold Man' Faces IT Probe Over Benami Properties",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17912509188327069",
       "timestamp": "2026-12-07T14:33:12.188607+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/vaibhav-sooryavanshi-says-he-doesnt-have-fans-anyone-who-supports-me-is-my-friend-ws-bklt-10456512.html?comscorekw=jionews",
+      "title": "Vaibhav Sooryavanshi Says He Doesn't Have Fans: 'Anyone Who Supports Me Is My Friend'",
+      "headline": "Teen Star Vaibhav Sooryavanshi Says He Doesn't Have Fans",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18662016997038454",
+      "timestamp": "2026-12-07T14:59:10.607468+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Vaibhav Sooryavanshi Says He Doesn't Have Fans: 'Anyone Who Supports Me Is My Friend'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/vaibhav-sooryavanshi-says-he-doesnt-have-fans-anyone-who-supports-me-is-my-friend-ws-bklt-10456512.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "A standard celebrity interview or quote regarding fan culture."
-      },
-      "classified_at": "2026-12-07T13:56:08.766661+00:00"
-    },
     {
       "title": "Suniel Shetty Praises Son Ahan's 'Madness And Obsession' After His Intense Sanki First Look",
       "domain": "news18.com",
