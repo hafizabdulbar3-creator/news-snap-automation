@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/pune-horror-techie-beats-girlfriend-to-death-sits-beside-her-body-all-night-before-calling-cops-2026-11-24-141720",
-      "title": "Pune Horror: Techie Beats Girlfriend To Death, Sits Beside Her Body All Night Before Calling Cops",
-      "headline": "Pune Horror: Techie Beats Girlfriend To Death, Calls Cops",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18655525549005318",
-      "timestamp": "2026-11-24T04:16:31.801317+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/sonia-gandhi-gets-legal-notice-over-savarkar-depiction-in-memoir-kin-seeks-apology-correction-ws-kl-10438158.html?comscorekw=jionews",
       "title": "Sonia Gandhi Gets Legal Notice Over Savarkar Depiction In Memoir; Kin Seeks Apology, Correction",
       "headline": "Sonia Gandhi Receives Legal Notice Over Savarkar Depiction in Memoir",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17923622772466167",
       "timestamp": "2026-12-07T07:56:54.894993+00:00"
+    },
+    {
+      "url": "https://www.news18.com/explainers/mayawatis-four-state-formula-for-uttar-pradesh-the-regions-the-rationale-and-the-roadblocks-ws-l-10455771.html?comscorekw=jionews",
+      "title": "Mayawati's Four-State Formula For Uttar Pradesh: The Regions, The Rationale And The Roadblocks",
+      "headline": "Mayawati's Four-State Formula: Regions, Rationale And Roadblocks",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18168185002501218",
+      "timestamp": "2026-12-07T08:23:11.023652+00:00"
     }
   ],
   "processed": [
@@ -4617,17 +4617,6 @@
         "reason": "A reaction from a political leader to a PM's remark is a standard political news item."
       },
       "classified_at": "2026-12-07T07:04:42.639663+00:00"
-    },
-    {
-      "title": "Mayawati's Four-State Formula For Uttar Pradesh: The Regions, The Rationale And The Roadblocks",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/explainers/mayawatis-four-state-formula-for-uttar-pradesh-the-regions-the-rationale-and-the-roadblocks-ws-l-10455771.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Analysis of a political party's strategy is a regional/national policy story."
-      },
-      "classified_at": "2026-12-07T07:04:42.639670+00:00"
     },
     {
       "title": "Hit-And-Run Mystery in Central Delhi: SUV Rams Into Bike, Rider Severely Injured; Cops Find No CCTV",
