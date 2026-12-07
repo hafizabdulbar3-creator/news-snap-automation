@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/sonia-gandhi-gets-legal-notice-over-savarkar-depiction-in-memoir-kin-seeks-apology-correction-ws-kl-10438158.html?comscorekw=jionews",
-      "title": "Sonia Gandhi Gets Legal Notice Over Savarkar Depiction In Memoir; Kin Seeks Apology, Correction",
-      "headline": "Sonia Gandhi Receives Legal Notice Over Savarkar Depiction in Memoir",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18117678308153708",
-      "timestamp": "2026-11-24T04:48:12.055004+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/cant-force-parents-to-share-home-delhi-high-court-orders-couple-to-vacate-85-year-old-fathers-house-ws-l-10438129.html?comscorekw=jionews",
       "title": "'Can't Force Parents To Share Home': Delhi High Court Orders Couple To Vacate 85-Year-Old Father's House",
       "headline": "Delhi HC Orders Couple To Vacate Father's Home",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18168185002501218",
       "timestamp": "2026-12-07T08:23:11.023652+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/fcra-bill-row-escalates-bjp-rejects-minority-targeting-charge-congress-vows-to-oppose-legislation-2026-12-07-142713",
+      "title": "Is FCRA Bill Targeting Minorities? BJP Rejects Congress Charge Ahead Of Parliament's Winter Session",
+      "headline": "BJP Rejects Congress Charge That FCRA Bill Targets Minorities",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17914796883309785",
+      "timestamp": "2026-12-07T08:49:14.867506+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Is FCRA Bill Targeting Minorities? BJP Rejects Congress Charge Ahead Of Parliament's Winter Session",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/fcra-bill-row-escalates-bjp-rejects-minority-targeting-charge-congress-vows-to-oppose-legislation-2026-12-07-142713",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political dispute regarding a bill and parliamentary session, relevant to domestic politics but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-07T07:04:42.639637+00:00"
-    },
     {
       "title": "Skip Kashmir And Himachal Crowds - Sarathal Valley, Bhalessa Offer Best Snowy Winter Escape",
       "domain": "republicworld.com",
