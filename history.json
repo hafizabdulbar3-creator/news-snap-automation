@@ -4602,7 +4602,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Katz Is Lying': Israeli Party Rejects Claim That Eisenkot Opposed Joint US-Israel Attack On Iran",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/katz-is-lying-israeli-party-rejects-claim-that-eisenkot-opposed-joint-us-israel-attack-on-iran-2026-12-07-142745",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Involves a significant geopolitical conflict (Israel-Iran tensions) and high-level political statements regarding military action."
+      },
+      "classified_at": "2026-12-07T13:56:08.766639+00:00"
+    },
+    {
+      "title": "'New Leader Makes No Difference': Iran Reacts As Eisenkot Tells Trump He Backs Fresh Strikes",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/new-leader-makes-no-difference-to-us-iran-reacts-as-incoming-israel-pm-eisenkot-tells-trump-he-backs-fresh-strikes-ws-lr-10456317.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Involves a significant geopolitical conflict (Israel-Iran tensions) and high-level political statements regarding military action."
+      },
+      "classified_at": "2026-12-07T13:56:08.766658+00:00"
+    },
+    {
+      "title": "Vaibhav Sooryavanshi Says He Doesn't Have Fans: 'Anyone Who Supports Me Is My Friend'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/vaibhav-sooryavanshi-says-he-doesnt-have-fans-anyone-who-supports-me-is-my-friend-ws-bklt-10456512.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A standard celebrity interview or quote regarding fan culture."
+      },
+      "classified_at": "2026-12-07T13:56:08.766661+00:00"
+    },
+    {
+      "title": "Suniel Shetty Praises Son Ahan's 'Madness And Obsession' After His Intense Sanki First Look",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/suniel-shetty-praises-son-ahans-madness-and-obsession-after-his-intense-sanki-first-look-ws-kl-10456560.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A standard entertainment industry update regarding a film promotion."
+      },
+      "classified_at": "2026-12-07T13:56:08.766663+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
