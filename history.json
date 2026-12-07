@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/global-news/trump-touts-tariff-success-as-tsmc-pumps-another-100-billion-into-us-chip-manufacturing-2026-12-05-142565",
-      "title": "Trump Touts Tariff Success As TSMC Pumps Another $100 Billion Into US Chip Manufacturing",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-05T01:48:04.945918+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 17."
-    },
-    {
-      "url": "https://www.republicworld.com/global-news/china-tunnel-fire-26-killed-after-truck-catches-fire-in-fujian-province-rescue-operation-ends-in-tragedy-2026-12-05-142570",
-      "title": "Tragic Tunnel Fire In China Leaves Twenty-Six Dead After Truck Blazes",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-05T04:55:20.192253+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/cities/hyderabad-news/hyderabad-police-bust-international-human-trafficking-racket-6-bangladeshi-women-rescued-two-arrested-ws-l-10453974.html?comscorekw=jionews",
-      "title": "Hyderabad Police Bust International Human Trafficking Racket; 6 Bangladeshi Women Rescued, Two Arrested",
-      "domain": "news18.com",
-      "timestamp": "2026-12-05T08:54:11.451183+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/industrial-growth-to-drive-real-estate-demand-in-dholera-aaiji-group-md-2026-12-05-142588",
       "title": "Industrial Growth to Drive Real Estate Demand in Dholera: Aaiji Group MD",
       "domain": "republicworld.com",
@@ -4582,20 +4555,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/travel/skip-kashmir-and-himachal-crowds-sarathal-valley-bhalessa-offer-best-snowy-winter-escape-2026-12-07-142708",
+      "title": "Skip Kashmir And Himachal Crowds - Sarathal Valley, Bhalessa Offer Best Snowy Winter Escape",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-07T09:14:45.639724+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Skip Kashmir And Himachal Crowds - Sarathal Valley, Bhalessa Offer Best Snowy Winter Escape",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/travel/skip-kashmir-and-himachal-crowds-sarathal-valley-bhalessa-offer-best-snowy-winter-escape-2026-12-07-142708",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Travel",
-        "reason": "A travel guide or suggestion for winter destinations is a regional public interest story, not a major news event."
-      },
-      "classified_at": "2026-12-07T07:04:42.639659+00:00"
-    },
     {
       "title": "'Narendra Modi Supported Us': DMK's TKS Elangovan Reacts to PM's Thiruparankundram Deepam Remarks",
       "domain": "republicworld.com",
