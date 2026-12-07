@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/chennai-news/karthigai-deepam-2026-why-has-lighting-a-lamp-on-a-tamil-nadu-hill-become-a-matter-for-the-supreme-court-ws-l-10438373.html?comscorekw=jionews",
-      "title": "Karthigai Deepam: Hilltop lamp ignites Supreme Court battle in Tamil Nadu.",
-      "headline": "Karthigai Deepam: Supreme Court battle erupts over Tamil Nadu hilltop lamp",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17994575223080150",
-      "timestamp": "2026-11-24T08:20:53.546505+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/china-gained-most-trump-went-as-lame-duck-maj-gen-gd-bakshi-decodes-xi-trump-putin-summit-2026-11-24-141745",
       "title": "'China Gained Most, Trump Went As Lame Duck!': Maj Gen GD Bakshi Decodes Xi-Trump-Putin Summit",
       "headline": "China Gained Most, Trump Went As Lame Duck: Maj Gen GD Bakshi Decodes Xi-Trump-Putin",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18428377210155266",
       "timestamp": "2026-12-07T11:56:21.400207+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/delhi-assembly-to-hold-special-session-on-dec-11-to-approve-women-s-reservation-delimitation-provisions-2026-12-07-142743",
+      "title": "Delhi Assembly To Hold Special Session On Dec 11 To Approve Women's Reservation, Delimitation Provisions",
+      "headline": "Delhi Assembly To Hold Special Session On Dec 11",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123921727948166",
+      "timestamp": "2026-12-07T12:22:29.422715+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,41 @@
       "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'She Changed The Image Of The Heroine': Shatrughan Sinha On The Dirty Picture 2 Inspired By Zeenat Aman",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/shatrughan-sinha-on-the-dirty-picture-2-inspired-by-zeenat-aman-ws-l-10456390.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This is a commentary on a film and a celebrity's opinion, falling under entertainment trivia rather than major news."
+      },
+      "classified_at": "2026-12-07T12:22:04.272611+00:00"
+    },
+    {
+      "title": "'If You Shoot Enough, You Hit Something': US Aircraft Mistakenly Targets Its Own F-16, Trump Reacts",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/global/if-you-shoot-enough-you-hit-something-us-aircraft-mistakenly-targets-its-own-f-16-trump-reacts-2026-12-07-142738",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "An incident involving the US military mistakenly targeting its own aircraft and the reaction from a former President constitutes a significant geopolitical and military event."
+      },
+      "classified_at": "2026-12-07T12:22:04.272617+00:00"
+    },
+    {
+      "title": "Makkal Kaavalan Controversy Explained: Why Has CBFC Muted Ambedkar's Name In Manikandan's Tamil Film?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/tamil-cinema/makkal-kaavalan-controversy-explained-why-has-cbfc-muted-ambedkars-name-in-manikandans-tamil-film-ws-kl-10456338.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This article discusses a controversy regarding a specific film's content and censorship, which is a regional entertainment matter rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-07T12:22:04.272621+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
