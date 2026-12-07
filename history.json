@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/hyderabad-news/hyderabads-gold-man-under-it-scanner-amid-youtube-videos-properties-attached-over-benami-dealings-ws-klr-10438521.html?comscorekw=jionews",
-      "title": "Hyderabad's 'Gold Man' Under IT Scanner Amid YouTube Videos: Properties Attached Over Benami Dealings",
-      "headline": "Hyderabad's 'Gold Man' Faces IT Probe Over Benami Properties",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17898068628683036",
-      "timestamp": "2026-11-24T11:50:02.967583+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/republic-summit-kolkata-2026-ajay-bagga-ratun-lahiri-on-why-india-is-the-world-s-case-study-2026-11-24-141759",
       "title": "Republic Summit Kolkata 2026: Ajay Bagga & Ratun Lahiri On Why India Is The World's Case Study",
       "headline": "Republic Summit Kolkata 2026: Why India Is The World's Case Study",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18662016997038454",
       "timestamp": "2026-12-07T14:59:10.607468+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/suniel-shetty-praises-son-ahans-madness-and-obsession-after-his-intense-sanki-first-look-ws-kl-10456560.html?comscorekw=jionews",
+      "title": "Suniel Shetty Praises Son Ahan's 'Madness And Obsession' After His Intense Sanki First Look",
+      "headline": "Suniel Shetty Praises Son Ahan's 'Madness And Obsession' After Intense Sanki Look",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17995240020116998",
+      "timestamp": "2026-12-07T15:25:08.114122+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Suniel Shetty Praises Son Ahan's 'Madness And Obsession' After His Intense Sanki First Look",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/suniel-shetty-praises-son-ahans-madness-and-obsession-after-his-intense-sanki-first-look-ws-kl-10456560.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "A standard entertainment industry update regarding a film promotion."
-      },
-      "classified_at": "2026-12-07T13:56:08.766663+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
