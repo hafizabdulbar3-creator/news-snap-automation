@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/highway-infrastructure-ltd-signs-3-major-projects-worth-63017-crore-in-a-single-day-a-turning-point-for-the-company-2026-11-24-141706",
-      "title": "Highway Infrastructure Ltd Secures ₹630.17 Crore Projects in Single Day",
-      "headline": "Highway Infrastructure Ltd Bags ₹630.17 Crore Projects in Single Day",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18119697509026952",
-      "timestamp": "2026-11-24T00:37:46.733516+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/eam-jaishankar-holds-telephonic-talk-with-russian-fm-lavrov-on-recent-developments-2026-11-24-141708",
       "title": "EAM Jaishankar Holds Telephonic Talk With Russian FM Lavrov On Recent Developments",
       "headline": "EAM Jaishankar Holds Telephonic Talk With Russian FM Lavrov",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18112685348293268",
       "timestamp": "2026-12-07T04:50:12.904389+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/fervour-of-faith-warmth-of-people-pm-modi-recalls-thiruparankundram-visit-in-madurai-2026-12-07-142694",
+      "title": "'Fervour of Faith, Warmth of People': PM Modi Recalls Thiruparankundram Visit in Madurai",
+      "headline": "PM Modi Recalls Madurai Visit: 'Fervour of Faith, Warmth of People",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18117713804579727",
+      "timestamp": "2026-12-07T05:16:33.645644+00:00"
     }
   ],
   "processed": [
@@ -4584,7 +4584,41 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM Dhami",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/fir-registered-against-congress-mla-harish-for-alleged-threats-to-uttarakhand-cm-dhami-2026-12-07-142693",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "A legal matter involving a state legislator and a complaint against a Chief Minister, which falls under standard political news."
+      },
+      "classified_at": "2026-12-07T05:16:06.499982+00:00"
+    },
+    {
+      "title": "Aspiring Actor With US, Turkish-Made Pistols Arrested; Probe Uncovers Suspected Pakistan Links",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/aspiring-actor-with-us-turkish-made-pistols-arrested-probe-uncovers-suspected-pakistan-links-2026-12-07-142696",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A criminal arrest related to weapons and national security concerns, which is a standard crime and security news item."
+      },
+      "classified_at": "2026-12-07T05:16:06.499985+00:00"
+    },
+    {
+      "title": "Assam Assembly to Table Women Reservation, Delimitation Bills; Assam Minister Calls It 'Historic Day'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/assam-assembly-to-table-women-reservation-delimitation-bills-assam-minister-calls-it-historic-day-2026-12-07-142692",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "A legislative update regarding bills in the state assembly, which is standard regional political news."
+      },
+      "classified_at": "2026-12-07T05:16:06.499988+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
