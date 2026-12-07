@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/tukaram-mundhe-as-maharashtra-cm-heres-what-fda-chief-said-also-his-warning-on-protein-shakes-for-fitness-enthusiasts-ws-klr-10437818.html?comscorekw=jionews",
-      "title": "Tukaram Mundhe As Chief Minister Of Maharashtra? Here's What FDA Chief Said",
-      "headline": "FDA Chief Responds to Speculation on Tukaram Mundhe as Maharashtra CM",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18475347352140764",
-      "timestamp": "2026-11-23T18:27:46.819630+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-court-denies-bail-to-pg-operator-in-satya-niketan-collapse-that-killed-7-says-he-put-profit-over-lives-2026-11-23-141705",
       "title": "\"Profit Over Lives\": PG Operator Denied Bail in Fatal Building Collapse",
       "headline": "Delhi Court Denies Bail to PG Operator in Fatal Collapse",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18094867091695751",
       "timestamp": "2026-12-07T03:31:53.540888+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-since-july-centcom-2026-12-07-142680",
+      "title": "US Forces Disable Tanker in Gulf of Oman Over Iran Blockade Breach",
+      "headline": "US Forces Disable Tanker in Gulf of Oman Over Iran Blockade Breach",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17913862971597630",
+      "timestamp": "2026-12-07T03:57:53.408900+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "US Forces Disable Tanker in Gulf of Oman Over Iran Blockade Breach",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-since-july-centcom-2026-12-07-142680",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Major geopolitical event involving military action in a strategic waterway and tensions with Iran."
-      },
-      "classified_at": "2026-12-07T03:31:30.786756+00:00"
-    },
     {
       "title": "15 Workers Injured After Bus Overturns Near Kompally in Telangana",
       "domain": "republicworld.com",
