@@ -4591,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/global/if-you-shoot-enough-you-hit-something-us-aircraft-mistakenly-targets-its-own-f-16-trump-reacts-2026-12-07-142738",
+      "title": "'If You Shoot Enough, You Hit Something': US Aircraft Mistakenly Targets Its Own F-16, Trump Reacts",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-07T12:48:20.130007+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 14."
     }
   ],
   "classified_pool": [
@@ -4604,17 +4613,6 @@
         "reason": "This is a commentary on a film and a celebrity's opinion, falling under entertainment trivia rather than major news."
       },
       "classified_at": "2026-12-07T12:22:04.272611+00:00"
-    },
-    {
-      "title": "'If You Shoot Enough, You Hit Something': US Aircraft Mistakenly Targets Its Own F-16, Trump Reacts",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/global/if-you-shoot-enough-you-hit-something-us-aircraft-mistakenly-targets-its-own-f-16-trump-reacts-2026-12-07-142738",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "An incident involving the US military mistakenly targeting its own aircraft and the reaction from a former President constitutes a significant geopolitical and military event."
-      },
-      "classified_at": "2026-12-07T12:22:04.272617+00:00"
     },
     {
       "title": "Makkal Kaavalan Controversy Explained: Why Has CBFC Muted Ambedkar's Name In Manikandan's Tamil Film?",
