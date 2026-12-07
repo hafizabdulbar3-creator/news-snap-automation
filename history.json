@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/china-gained-most-trump-went-as-lame-duck-maj-gen-gd-bakshi-decodes-xi-trump-putin-summit-2026-11-24-141745",
-      "title": "'China Gained Most, Trump Went As Lame Duck!': Maj Gen GD Bakshi Decodes Xi-Trump-Putin Summit",
-      "headline": "China Gained Most, Trump Went As Lame Duck: Maj Gen GD Bakshi Decodes Xi-Trump-Putin",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18642821821002361",
-      "timestamp": "2026-11-24T08:57:59.919978+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/viral-video-indian-entrepreneur-celebrates-her-roots-cycles-and-runs-in-saree-in-dubai-ws-l-10438695.html?comscorekw=jionews",
       "title": "Viral Video: Indian Entrepreneur Celebrates Her Roots, Cycles And Runs In Saree In Dubai",
       "headline": "Indian Entrepreneur Celebrates Heritage By Cycling And Running In Saree In Dubai",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123921727948166",
       "timestamp": "2026-12-07T12:22:29.422715+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/shatrughan-sinha-on-the-dirty-picture-2-inspired-by-zeenat-aman-ws-l-10456390.html?comscorekw=jionews",
+      "title": "'She Changed The Image Of The Heroine': Shatrughan Sinha On The Dirty Picture 2 Inspired By Zeenat Aman",
+      "headline": "Shatrughan Sinha Praises Dirty Picture 2 For Zeenat Aman Inspiration",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18114407441245487",
+      "timestamp": "2026-12-07T12:59:10.108359+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'She Changed The Image Of The Heroine': Shatrughan Sinha On The Dirty Picture 2 Inspired By Zeenat Aman",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/shatrughan-sinha-on-the-dirty-picture-2-inspired-by-zeenat-aman-ws-l-10456390.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "This is a commentary on a film and a celebrity's opinion, falling under entertainment trivia rather than major news."
-      },
-      "classified_at": "2026-12-07T12:22:04.272611+00:00"
-    },
     {
       "title": "Makkal Kaavalan Controversy Explained: Why Has CBFC Muted Ambedkar's Name In Manikandan's Tamil Film?",
       "domain": "news18.com",
