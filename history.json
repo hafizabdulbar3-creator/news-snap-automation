@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/keralam-to-increase-women-s-representation-in-police-force-to-30-per-cent-2026-11-24-141771",
-      "title": "Keralam to Increase Women's Representation in Police Force to 30 Per Cent",
-      "headline": "Kerala to Increase Women's Representation in Police Force to 30%",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18166665688538325",
-      "timestamp": "2026-11-24T14:47:33.674407+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/why-sindh-is-on-the-boil-thousands-protest-in-karachi-as-pakistan-s-new-provinces-plan-triggers-fears-of-division-2026-11-24-141767",
       "title": "Sindh on Edge: Pakistan's New Province Plan Fuels Division Fears, Mass Protests",
       "headline": "Sindh on Edge: Protests Erupt Over Pakistan's New Province Plan",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18038155058856773",
       "timestamp": "2026-12-07T17:20:07.068406+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/unless-europe-shifts-posture-no-resolution-to-ukraine-crisis-russian-envoy-says-eu-needs-to-honour-moscow-s-security-concerns-2026-12-07-142762",
+      "title": "Russian Envoy Warns Europe Over Ukraine Crisis Resolution",
+      "headline": "Russian Envoy Warns Europe Over Ukraine Crisis Resolution",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18654733936011604",
+      "timestamp": "2026-12-07T17:46:24.026894+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,30 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "India Takes Its Next Step Towards Democratising Robotic Surgery with Meril's MIZZO ORION Launch",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch-2026-12-07-142760",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "This is a regional news story about a medical technology product launch in India, which is a notable corporate milestone but lacks broad international geopolitical significance."
+      },
+      "classified_at": "2026-12-07T17:45:57.514906+00:00"
+    },
+    {
+      "title": "Anjali Verma Arms Case: AICWA Seeks SIT Investigation, Enhanced Security For Bollywood Stars",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/anjali-verma-arms-case-aicwa-seeks-sit-investigation-enhanced-security-for-bollywood-stars-ws-kl-10456804.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "This involves a legal case and a request for investigation into the safety of celebrities, which is a matter of public interest but falls under local/regional crime reporting rather than a major global event."
+      },
+      "classified_at": "2026-12-07T17:45:57.514911+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
