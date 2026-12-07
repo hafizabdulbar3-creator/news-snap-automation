@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/akali-dal-bjp-alliance-on-cards-amit-shah-sukhbir-badal-call-for-news-conference-2026-11-24-141737",
-      "title": "Akali Dal-BJP Alliance on Cards, Amit Shah-Sukhbir Badal Call for News Conference",
-      "headline": "Akali Dal-BJP Alliance on Cards, Amit Shah-Sukhbir Badal Call for News Conference",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17937679791142706",
-      "timestamp": "2026-11-24T06:53:08.281456+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/delhi-startup-founder-says-he-prefers-not-to-hire-people-living-over-40-minutes-away-heres-why-ws-l-10438448.html?comscorekw=jionews",
       "title": "Delhi Startup Founder Says He Prefers Not To Hire People Living Over 40 Minutes Away, Here's Why",
       "headline": "Delhi Startup Founder Prefers Not To Hire Candidates Over 40 Minutes Away",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18115770902225817",
       "timestamp": "2026-12-07T10:27:48.398908+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-indi-bloc-in-its-last-breaths-2026-12-07-142732",
+      "title": "Congress, SP Filled with Distrust Toward Each Other: BJP MP Says INDI Bloc 'In Its Last Breaths'",
+      "headline": "BJP MP Claims INDIA Bloc 'In Its Last Breaths' Due to Distrust",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18115770902225817",
+      "timestamp": "2026-12-07T10:58:55.106737+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Congress, SP Filled with Distrust Toward Each Other: BJP MP Says INDI Bloc 'In Its Last Breaths'",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-indi-bloc-in-its-last-breaths-2026-12-07-142732",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary regarding internal party dynamics and opposition alliances in India."
-      },
-      "classified_at": "2026-12-07T09:51:10.666138+00:00"
-    },
     {
       "title": "Mayawati Renews Demand To Split UP: Akhilesh Jabs BSP Supreme As SP Leaders Trade Barbs",
       "domain": "republicworld.com",
