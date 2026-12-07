@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/viral-video-indian-entrepreneur-celebrates-her-roots-cycles-and-runs-in-saree-in-dubai-ws-l-10438695.html?comscorekw=jionews",
-      "title": "Viral Video: Indian Entrepreneur Celebrates Her Roots, Cycles And Runs In Saree In Dubai",
-      "headline": "Indian Entrepreneur Celebrates Heritage By Cycling And Running In Saree In Dubai",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17935082088162335",
-      "timestamp": "2026-11-24T09:23:48.978453+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/anupam-kher-shares-harrowing-flight-experience-says-plane-had-to-divert-from-mumbai-to-surat-i-am-a-nervous-flyer-ws-l-10438643.html?comscorekw=jionews",
       "title": "Anupam Kher's Flight Ordeal: Mumbai Landing Aborted, Diverted to Surat",
       "headline": "Anupam Kher's Flight Diverted to Surat After Abortive Mumbai Landing",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18114407441245487",
       "timestamp": "2026-12-07T12:59:10.108359+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/tamil-cinema/makkal-kaavalan-controversy-explained-why-has-cbfc-muted-ambedkars-name-in-manikandans-tamil-film-ws-kl-10456338.html?comscorekw=jionews",
+      "title": "Makkal Kaavalan Controversy Explained: Why Has CBFC Muted Ambedkar's Name In Manikandan's Tamil Film?",
+      "headline": "CBFC Allegedly Mutes Ambedkar's Name In Manikandan's New Film",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18140810452635817",
+      "timestamp": "2026-12-07T13:25:01.624458+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "Caption must contain 20–80 words, got 14."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Makkal Kaavalan Controversy Explained: Why Has CBFC Muted Ambedkar's Name In Manikandan's Tamil Film?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/tamil-cinema/makkal-kaavalan-controversy-explained-why-has-cbfc-muted-ambedkars-name-in-manikandans-tamil-film-ws-kl-10456338.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "This article discusses a controversy regarding a specific film's content and censorship, which is a regional entertainment matter rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-07T12:22:04.272621+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
