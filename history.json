@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/lmil-unlocks-commercial-launch-of-radiation-free-breast-cancer-screening-device-with-official-manufacturing-license-2026-11-24-141707",
-      "title": "LMIL Launches Radiation-Free Breast Cancer Screening Device with License",
-      "headline": "LMIL Launches Radiation-Free Breast Cancer Screening Device with License",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18098598830161998",
-      "timestamp": "2026-11-24T01:45:22.695534+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/53-magnitude-earthquake-rocks-nepal-tremors-felt-across-parts-of-bihar-2026-11-24-141715",
       "title": "5.3-Magnitude Earthquake Rocks Nepal, Tremors Felt Across Parts of Bihar",
       "headline": "5.3-Magnitude Earthquake Strikes Nepal, Tremors Felt in Bihar",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18034935737684083",
       "timestamp": "2026-12-07T05:47:22.384130+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/aspiring-actor-with-us-turkish-made-pistols-arrested-probe-uncovers-suspected-pakistan-links-2026-12-07-142696",
+      "title": "Aspiring Actor With US, Turkish-Made Pistols Arrested; Probe Uncovers Suspected Pakistan Links",
+      "headline": "Aspiring Actor Arrested With US, Turkish-Made Pistols",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17929852044202837",
+      "timestamp": "2026-12-07T06:13:11.508911+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Aspiring Actor With US, Turkish-Made Pistols Arrested; Probe Uncovers Suspected Pakistan Links",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/aspiring-actor-with-us-turkish-made-pistols-arrested-probe-uncovers-suspected-pakistan-links-2026-12-07-142696",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A criminal arrest related to weapons and national security concerns, which is a standard crime and security news item."
-      },
-      "classified_at": "2026-12-07T05:16:06.499985+00:00"
-    },
     {
       "title": "Assam Assembly to Table Women Reservation, Delimitation Bills; Assam Minister Calls It 'Historic Day'",
       "domain": "republicworld.com",
