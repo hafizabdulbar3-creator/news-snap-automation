@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/initiatives/industrial-growth-to-drive-real-estate-demand-in-dholera-aaiji-group-md-2026-12-05-142588",
-      "title": "Industrial Growth to Drive Real Estate Demand in Dholera: Aaiji Group MD",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-05T12:52:51.196635+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/india/president-droupadi-murmu-approves-summoning-both-houses-of-parliament-for-winter-session-2026-12-05-142611",
       "title": "President Droupadi Murmu Approves Summoning Both Houses of Parliament for Winter Session",
       "domain": "republicworld.com",
@@ -4600,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 14."
+    },
+    {
+      "url": "https://www.republicworld.com/india/from-prague-to-miami-pm-modi-s-4-nation-tour-to-focus-on-canada-ties-g20-summit-india-eu-partnership-2026-12-07-142744",
+      "title": "From Prague To Miami: PM Modi's 4-Nation Tour To Focus On Canada Ties, G20 Summit, India-EU Partnership",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-07T13:51:06.264553+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
