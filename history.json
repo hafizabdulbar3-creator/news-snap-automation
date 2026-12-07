@@ -4582,20 +4582,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Mumbai Beats Paris And Rome? 6 Indian Cities Feature In World's Best Food Cities Ranking'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/india/they-did-not-stand-by-us-bihar-congress-ends-alliance-with-rjd-after-cross-voting-row-2026-12-07-142731",
+      "title": "'They Did Not Stand By Us': Bihar Congress Ends Alliance With RJD After Cross-Voting Row",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-07T11:50:42.629739+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
     }
   ],
   "classified_pool": [
-    {
-      "title": "'They Did Not Stand By Us': Bihar Congress Ends Alliance With RJD After Cross-Voting Row",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/they-did-not-stand-by-us-bihar-congress-ends-alliance-with-rjd-after-cross-voting-row-2026-12-07-142731",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary regarding the dissolution of an alliance between Congress and RJD in Bihar."
-      },
-      "classified_at": "2026-12-07T09:51:10.666144+00:00"
-    },
     {
       "title": "'Was This Possible Before 2017? Never': Yogi Says UP Govt Gave Over Twice as Many Govt Jobs in 9 Years",
       "domain": "republicworld.com",
