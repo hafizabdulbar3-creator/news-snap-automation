@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/videos/world/us-blacklists-nvidia-chip-customer-megaspeed-amid-jensen-huang-espionage-probe-china-spy-allegations-ws-l-10438132.html?comscorekw=jionews",
-      "title": "US Blacklists Nvidia Chip Customer Megaspeed Amid Jensen Huang Espionage Probe, China Spy Allegations",
-      "headline": "US Blacklists Nvidia Customer Amid Espionage Probe",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17961366426016913",
-      "timestamp": "2026-11-24T03:50:20.843811+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pune-horror-techie-beats-girlfriend-to-death-sits-beside-her-body-all-night-before-calling-cops-2026-11-24-141720",
       "title": "Pune Horror: Techie Beats Girlfriend To Death, Sits Beside Her Body All Night Before Calling Cops",
       "headline": "Pune Horror: Techie Beats Girlfriend To Death, Calls Cops",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17998197783027055",
       "timestamp": "2026-12-07T07:31:02.294587+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/musk-calls-gates-scumbag-as-feud-escalates-over-doge-cuts-to-usaid-media-funding-2026-12-07-142705",
+      "title": "Musk Calls Gates 'Scumbag' as Feud Escalates Over DOGE Cuts to USAID, Media Funding",
+      "headline": "Musk Calls Gates 'Scumbag' as Feud Escalates Over DOGE Cuts",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17923622772466167",
+      "timestamp": "2026-12-07T07:56:54.894993+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
         "reason": "A hit-and-run incident in a specific city is a local crime story."
       },
       "classified_at": "2026-12-07T07:04:42.639673+00:00"
-    },
-    {
-      "title": "Musk Calls Gates 'Scumbag' as Feud Escalates Over DOGE Cuts to USAID, Media Funding",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/musk-calls-gates-scumbag-as-feud-escalates-over-doge-cuts-to-usaid-media-funding-2026-12-07-142705",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "A public feud between high-profile tech figures regarding government funding cuts is a major story of broad international consequence."
-      },
-      "classified_at": "2026-12-07T07:04:42.639676+00:00"
     }
   ],
   "quota_cooldown": {
