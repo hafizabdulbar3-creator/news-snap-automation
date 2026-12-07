@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/china-could-have-hired-him-trump-claims-beijing-was-eyeing-jensen-huang-for-top-role-2026-11-24-141714",
-      "title": "'China Could Have Hired Him': Trump Claims Beijing Was Eyeing Jensen Huang for Top Role",
-      "headline": "Trump Claims Beijing Was Eyeing Jensen Huang for Top Role",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18116174723149442",
-      "timestamp": "2026-11-24T02:37:23.353759+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/paras-mhambrey-joins-punjab-kings-as-bowling-coach-for-2027-ipl-ws-l-10438105.html?comscorekw=jionews",
       "title": "Paras Mhambrey Set To Join Punjab Kings As Bowling Coach For IPL 2027",
       "headline": "Paras Mhambrey Set To Join Punjab Kings As Bowling Coach For IPL 2027",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18115462628576355",
       "timestamp": "2026-12-07T06:39:05.034875+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/global/israel-s-gadi-eisenkot-ready-to-form-government-oust-benjamin-netanyahu-2026-12-07-142711",
+      "title": "Israel's Gadi Eisenkot Ready To Form Government, Oust Benjamin Netanyahu",
+      "headline": "Israel's Gadi Eisenkot Ready To Form Government, Oust Netanyahu",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18104505224397950",
+      "timestamp": "2026-12-07T07:05:12.818746+00:00"
     }
   ],
   "processed": [
@@ -4584,7 +4584,85 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Is FCRA Bill Targeting Minorities? BJP Rejects Congress Charge Ahead Of Parliament's Winter Session",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/fcra-bill-row-escalates-bjp-rejects-minority-targeting-charge-congress-vows-to-oppose-legislation-2026-12-07-142713",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political dispute regarding a bill and parliamentary session, relevant to domestic politics but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-07T07:04:42.639637+00:00"
+    },
+    {
+      "title": "Skip Kashmir And Himachal Crowds - Sarathal Valley, Bhalessa Offer Best Snowy Winter Escape",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/travel/skip-kashmir-and-himachal-crowds-sarathal-valley-bhalessa-offer-best-snowy-winter-escape-2026-12-07-142708",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Travel",
+        "reason": "A travel guide or suggestion for winter destinations is a regional public interest story, not a major news event."
+      },
+      "classified_at": "2026-12-07T07:04:42.639659+00:00"
+    },
+    {
+      "title": "'Narendra Modi Supported Us': DMK's TKS Elangovan Reacts to PM's Thiruparankundram Deepam Remarks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/party-acted-to-protect-tamil-nadu-s-legislative-strength-tks-elangovan-defends-dmk-s-support-for-delimitation-bill-2026-12-07-142702",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A reaction from a political leader to a PM's remark is a standard political news item."
+      },
+      "classified_at": "2026-12-07T07:04:42.639663+00:00"
+    },
+    {
+      "title": "Tehran Ready to Reopen Strait of Hormuz If US 'Implements' Demands: Iran FM Araghchi",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands-iran-fm-araghchi-2026-12-07-142707",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A threat by Iran to close the Strait of Hormuz is a major geopolitical event with significant global economic impact."
+      },
+      "classified_at": "2026-12-07T07:04:42.639666+00:00"
+    },
+    {
+      "title": "Mayawati's Four-State Formula For Uttar Pradesh: The Regions, The Rationale And The Roadblocks",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/explainers/mayawatis-four-state-formula-for-uttar-pradesh-the-regions-the-rationale-and-the-roadblocks-ws-l-10455771.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Analysis of a political party's strategy is a regional/national policy story."
+      },
+      "classified_at": "2026-12-07T07:04:42.639670+00:00"
+    },
+    {
+      "title": "Hit-And-Run Mystery in Central Delhi: SUV Rams Into Bike, Rider Severely Injured; Cops Find No CCTV",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/hit-and-run-mystery-in-central-delhi-suv-rams-into-bike-rider-severely-injured-cops-find-no-cctv-2026-12-07-142706",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A hit-and-run incident in a specific city is a local crime story."
+      },
+      "classified_at": "2026-12-07T07:04:42.639673+00:00"
+    },
+    {
+      "title": "Musk Calls Gates 'Scumbag' as Feud Escalates Over DOGE Cuts to USAID, Media Funding",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/musk-calls-gates-scumbag-as-feud-escalates-over-doge-cuts-to-usaid-media-funding-2026-12-07-142705",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "A public feud between high-profile tech figures regarding government funding cuts is a major story of broad international consequence."
+      },
+      "classified_at": "2026-12-07T07:04:42.639676+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
