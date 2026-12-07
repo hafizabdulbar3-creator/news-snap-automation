@@ -4573,9 +4573,85 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/lifestyle/food/mumbai-beats-paris-and-rome-6-indian-cities-feature-in-worlds-best-food-cities-ranking-ws-l-10456107.html?comscorekw=jionews",
+      "title": "Mumbai Beats Paris And Rome? 6 Indian Cities Feature In World's Best Food Cities Ranking",
+      "domain": "news18.com",
+      "timestamp": "2026-12-07T09:51:15.150992+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Mumbai Beats Paris And Rome? 6 Indian Cities Feature In World's Best Food Cities Ranking'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Congress, SP Filled With Distrust Toward Each Other: BJP MP Says INDIA Bloc 'In Its Last Breaths'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-india-bloc-in-its-last-breaths-2026-12-07-142736",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding internal party dynamics and opposition alliances in India."
+      },
+      "classified_at": "2026-12-07T09:51:10.666117+00:00"
+    },
+    {
+      "title": "Congress, SP Filled with Distrust Toward Each Other: BJP MP Says INDI Bloc 'In Its Last Breaths'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-indi-bloc-in-its-last-breaths-2026-12-07-142732",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding internal party dynamics and opposition alliances in India."
+      },
+      "classified_at": "2026-12-07T09:51:10.666138+00:00"
+    },
+    {
+      "title": "Mayawati Renews Demand To Split UP: Akhilesh Jabs BSP Supreme As SP Leaders Trade Barbs",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/mayawati-renews-demand-to-split-up-akhilesh-jabs-bsp-supreme-as-sp-leaders-trade-barbs-2026-12-07-142733",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding internal party dynamics and leadership disputes in Uttar Pradesh."
+      },
+      "classified_at": "2026-12-07T09:51:10.666142+00:00"
+    },
+    {
+      "title": "'They Did Not Stand By Us': Bihar Congress Ends Alliance With RJD After Cross-Voting Row",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/they-did-not-stand-by-us-bihar-congress-ends-alliance-with-rjd-after-cross-voting-row-2026-12-07-142731",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding the dissolution of an alliance between Congress and RJD in Bihar."
+      },
+      "classified_at": "2026-12-07T09:51:10.666144+00:00"
+    },
+    {
+      "title": "'Was This Possible Before 2017? Never': Yogi Says UP Govt Gave Over Twice as Many Govt Jobs in 9 Years",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/was-this-possible-before-2017-never-yogi-says-up-govt-gave-over-twice-as-many-govt-jobs-in-9-years-2026-12-07-142730",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding government employment statistics in Uttar Pradesh."
+      },
+      "classified_at": "2026-12-07T09:51:10.666149+00:00"
+    },
+    {
+      "title": "Bihar Assembly Ratifies Delimitation Bill; BJP MLA Trolls Misa Bharti, Says RJD MP Lost Her 'Disha'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/bihar-assembly-ratifies-delimitation-bill-bjp-mla-trolls-misa-bharti-says-rjd-mp-lost-her-disha-ws-lr-10455848.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary regarding the ratification of a legislative bill in Bihar."
+      },
+      "classified_at": "2026-12-07T09:51:10.666151+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
