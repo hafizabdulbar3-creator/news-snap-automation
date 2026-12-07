@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-court-denies-bail-to-pg-operator-in-satya-niketan-collapse-that-killed-7-says-he-put-profit-over-lives-2026-11-23-141705",
-      "title": "\"Profit Over Lives\": PG Operator Denied Bail in Fatal Building Collapse",
-      "headline": "Delhi Court Denies Bail to PG Operator in Fatal Collapse",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18094864904232506",
-      "timestamp": "2026-11-23T18:54:12.710872+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/entertainment-top-stories-november-23-ar-rahman-reveals-ravana-tandav-had-13-versions-avinash-takes-blame-for-breakup-with-eisha-ws-lr-10438017.html?comscorekw=jionews",
       "title": "AR Rahman's Ramayana: 13 Versions of Ravana Tandav! Plus, Celeb Breakups & Viral Reunions",
       "headline": "AR Rahman Reveals 13 Versions of Ravana Tandav",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17913862971597630",
       "timestamp": "2026-12-07T03:57:53.408900+00:00"
+    },
+    {
+      "url": "https://www.news18.com/business/cryptocurrency/bitcoin-price-today-btc-rebounds-over-6-after-sharp-selloff-etf-outflows-fed-decision-in-focus-ws-l-10455589.html?comscorekw=jionews",
+      "title": "Bitcoin Price Today: BTC Rebounds Over 6% After Sharp Selloff; ETF Outflows, Fed Decision In Focus",
+      "headline": "Bitcoin Rebounds Over 6% Following Sharp Selloff",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18123273476105578",
+      "timestamp": "2026-12-07T04:24:02.008108+00:00"
     }
   ],
   "processed": [
@@ -4595,17 +4595,6 @@
         "reason": "Report on a local traffic accident resulting in injuries."
       },
       "classified_at": "2026-12-07T03:31:30.786760+00:00"
-    },
-    {
-      "title": "Bitcoin Price Today: BTC Rebounds Over 6% After Sharp Selloff; ETF Outflows, Fed Decision In Focus",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/business/cryptocurrency/bitcoin-price-today-btc-rebounds-over-6-after-sharp-selloff-etf-outflows-fed-decision-in-focus-ws-l-10455589.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Financial market news regarding cryptocurrency price movements and economic indicators."
-      },
-      "classified_at": "2026-12-07T03:31:30.786761+00:00"
     }
   ],
   "quota_cooldown": {
