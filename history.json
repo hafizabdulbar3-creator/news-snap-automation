@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/no-terror-angle-established-yet-delhi-police-on-jama-masjid-s-knife-attack-accused-to-face-joint-interrogation-by-ib-2026-11-24-141761",
-      "title": "Jama Masjid Knife Attack: No Terror Link Yet, IB to Interrogate Accused",
-      "headline": "No Terror Link Yet: Jama Masjid Knife Attack Accused to Face IB Interrogation",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18146845441625901",
-      "timestamp": "2026-11-24T13:54:51.673056+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/at-unsc-india-invokes-1943-bengal-famine-to-warn-of-fallout-from-ukraine-conflict-s-impact-on-food-2026-11-24-141770",
       "title": "At UNSC, India Invokes 1943 Bengal Famine To Warn of Fallout from Ukraine Conflict's Impact on Food",
       "headline": "India Warns of Food Crisis Fallout at UNSC",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18049083533831422",
       "timestamp": "2026-12-07T16:17:07.849089+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/tamil-nadu-cm-joseph-vijay-to-visit-norway-to-attend-nobel-peace-prize-ceremony-2026-12-07-142753",
+      "title": "Tamil Nadu CM Joseph Vijay to Visit Norway to Attend Nobel Peace Prize Ceremony",
+      "headline": "Tamil Nadu CM Joseph Vijay to Visit Norway for Nobel Peace Prize Ceremony",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18137091451894525",
+      "timestamp": "2026-12-07T16:43:31.932595+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Tamil Nadu CM Joseph Vijay to Visit Norway to Attend Nobel Peace Prize Ceremony",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/tamil-nadu-cm-joseph-vijay-to-visit-norway-to-attend-nobel-peace-prize-ceremony-2026-12-07-142753",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political figure attending a ceremony, which is a notable public interest story but not a major global event."
-      },
-      "classified_at": "2026-12-07T15:50:44.074811+00:00"
-    },
     {
       "title": "Shah Rukh Khan's King To Feature Ajay Devgn's Golmaal 5 Trailer Ahead Of Its Release: Report",
       "domain": "news18.com",
