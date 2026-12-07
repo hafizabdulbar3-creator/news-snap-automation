@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/republic-summit-kolkata-2026-ajay-bagga-ratun-lahiri-on-why-india-is-the-world-s-case-study-2026-11-24-141759",
-      "title": "Republic Summit Kolkata 2026: Ajay Bagga & Ratun Lahiri On Why India Is The World's Case Study",
-      "headline": "Republic Summit Kolkata 2026: Why India Is The World's Case Study",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17979787311141066",
-      "timestamp": "2026-11-24T12:21:11.053414+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/deepathoon-row-tamil-nadu-bjp-chief-nainar-nagenthran-detained-by-police-in-tirunelveli-2026-11-24-141760",
       "title": "'Deepathoon' Row: Tamil Nadu BJP Chief Nainar Nagenthran Detained by Police in Tirunelveli",
       "headline": "Tamil Nadu BJP Chief Nainar Nagenthran Detained in Deepathoon Row",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17995240020116998",
       "timestamp": "2026-12-07T15:25:08.114122+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bombay-hc-seeks-fir-status-report-in-imran-khans-leave-india-notice-case-next-hearing-on-jan-4-2026-12-07-142754",
+      "title": "Bombay HC Seeks FIR Status Report in Imran Khan's 'Leave India' Notice Case; Next Hearing on Jan 4",
+      "headline": "Bombay HC Orders FIR Status Report in Imran Khan 'Leave India' Case",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17924566587530604",
+      "timestamp": "2026-12-07T15:51:09.332479+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,41 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Internet Debates Why Tourists Are Choosing Sri Lanka Over Goa: 'Cleanest Beaches, Good Roads, Clean Cabs'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/internet-debates-why-tourists-are-choosing-sri-lanka-over-goa-cleanest-beaches-good-roads-clean-cabs-cx-amz-ws-l-10456487.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Travel",
+        "reason": "A regional travel trend and consumer preference discussion, not a major geopolitical event."
+      },
+      "classified_at": "2026-12-07T15:50:44.074806+00:00"
+    },
+    {
+      "title": "Tamil Nadu CM Joseph Vijay to Visit Norway to Attend Nobel Peace Prize Ceremony",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/tamil-nadu-cm-joseph-vijay-to-visit-norway-to-attend-nobel-peace-prize-ceremony-2026-12-07-142753",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional political figure attending a ceremony, which is a notable public interest story but not a major global event."
+      },
+      "classified_at": "2026-12-07T15:50:44.074811+00:00"
+    },
+    {
+      "title": "Shah Rukh Khan's King To Feature Ajay Devgn's Golmaal 5 Trailer Ahead Of Its Release: Report",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khans-king-to-feature-ajay-devgns-golmaal-5-trailer-ahead-of-its-release-report-ws-kl-10456705.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A report regarding entertainment industry news and movie trailers, falling under public interest rather than major news."
+      },
+      "classified_at": "2026-12-07T15:50:44.074814+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
