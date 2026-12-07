@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/varanasi/gods-ganga-and-kargil-heroes-what-makes-varanasis-dev-deepawali-special-ws-l-10438231.html?comscorekw=jionews",
-      "title": "Gods, Ganga And Kargil Heroes: What Makes Varanasi's Dev Deepawali Special",
-      "headline": "Gods, Ganga And Kargil Heroes: What Makes Varanasi's Dev Deepawali Special",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18653684104005479",
-      "timestamp": "2026-11-24T06:16:00.645995+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/akali-dal-bjp-alliance-on-cards-amit-shah-sukhbir-badal-call-for-news-conference-2026-11-24-141737",
       "title": "Akali Dal-BJP Alliance on Cards, Amit Shah-Sukhbir Badal Call for News Conference",
       "headline": "Akali Dal-BJP Alliance on Cards, Amit Shah-Sukhbir Badal Call for News Conference",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18000227718101472",
       "timestamp": "2026-12-07T09:56:38.226102+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-india-bloc-in-its-last-breaths-2026-12-07-142736",
+      "title": "Congress, SP Filled With Distrust Toward Each Other: BJP MP Says INDIA Bloc 'In Its Last Breaths'",
+      "headline": "BJP MP Claims INDIA Bloc 'In Its Last Breaths' Amid Distrust",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18115770902225817",
+      "timestamp": "2026-12-07T10:27:48.398908+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Congress, SP Filled With Distrust Toward Each Other: BJP MP Says INDIA Bloc 'In Its Last Breaths'",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/congress-sp-filled-with-distrust-toward-each-other-bjp-mp-says-india-bloc-in-its-last-breaths-2026-12-07-142736",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary regarding internal party dynamics and opposition alliances in India."
-      },
-      "classified_at": "2026-12-07T09:51:10.666117+00:00"
-    },
     {
       "title": "Congress, SP Filled with Distrust Toward Each Other: BJP MP Says INDI Bloc 'In Its Last Breaths'",
       "domain": "republicworld.com",
