@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/entertainment-top-stories-november-23-ar-rahman-reveals-ravana-tandav-had-13-versions-avinash-takes-blame-for-breakup-with-eisha-ws-lr-10438017.html?comscorekw=jionews",
-      "title": "AR Rahman's Ramayana: 13 Versions of Ravana Tandav! Plus, Celeb Breakups & Viral Reunions",
-      "headline": "AR Rahman Reveals 13 Versions of Ravana Tandav",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18178345024453302",
-      "timestamp": "2026-11-23T19:19:42.375529+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/highway-infrastructure-ltd-signs-3-major-projects-worth-63017-crore-in-a-single-day-a-turning-point-for-the-company-2026-11-24-141706",
       "title": "Highway Infrastructure Ltd Secures ₹630.17 Crore Projects in Single Day",
       "headline": "Highway Infrastructure Ltd Bags ₹630.17 Crore Projects in Single Day",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123273476105578",
       "timestamp": "2026-12-07T04:24:02.008108+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/15-workers-injured-after-bus-overturns-near-kompally-in-telangana-2026-12-07-142678",
+      "title": "15 Workers Injured After Bus Overturns Near Kompally in Telangana",
+      "headline": "15 Workers Injured After Bus Overturns Near Kompally",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18112685348293268",
+      "timestamp": "2026-12-07T04:50:12.904389+00:00"
     }
   ],
   "processed": [
@@ -4584,19 +4584,7 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "15 Workers Injured After Bus Overturns Near Kompally in Telangana",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/15-workers-injured-after-bus-overturns-near-kompally-in-telangana-2026-12-07-142678",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disasters",
-        "reason": "Report on a local traffic accident resulting in injuries."
-      },
-      "classified_at": "2026-12-07T03:31:30.786760+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
