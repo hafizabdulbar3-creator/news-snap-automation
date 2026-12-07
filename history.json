@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/india-a-vs-uae-live-cricket-score-ind-a-vs-uae-asia-cup-rising-stars-2026-latest-scorecard-doha-match-updates-liveblog-ws-l-10438130.html?comscorekw=jionews",
-      "title": "India A Vs UAE Live Score, Asia Cup Rising Stars: Can Vaibhav Sooryavanshi Deliver In Must-Win Clash?",
-      "headline": "India A vs UAE Live: Can Vaibhav Sooryavanshi Deliver In Must-Win Clash?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17872069695658752",
-      "timestamp": "2026-11-24T05:50:12.370043+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/varanasi/gods-ganga-and-kargil-heroes-what-makes-varanasis-dev-deepawali-special-ws-l-10438231.html?comscorekw=jionews",
       "title": "Gods, Ganga And Kargil Heroes: What Makes Varanasi's Dev Deepawali Special",
       "headline": "Gods, Ganga And Kargil Heroes: What Makes Varanasi's Dev Deepawali Special",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18429977611155073",
       "timestamp": "2026-12-07T09:25:25.109761+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/bihar-assembly-ratifies-delimitation-bill-bjp-mla-trolls-misa-bharti-says-rjd-mp-lost-her-disha-ws-lr-10455848.html?comscorekw=jionews",
+      "title": "Bihar Assembly Ratifies Delimitation Bill; BJP MLA Trolls Misa Bharti, Says RJD MP Lost Her 'Disha'",
+      "headline": "Bihar Assembly Ratifies Delimitation Bill Amid BJP MLA's Remark",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18000227718101472",
+      "timestamp": "2026-12-07T09:56:38.226102+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
         "reason": "Political commentary regarding government employment statistics in Uttar Pradesh."
       },
       "classified_at": "2026-12-07T09:51:10.666149+00:00"
-    },
-    {
-      "title": "Bihar Assembly Ratifies Delimitation Bill; BJP MLA Trolls Misa Bharti, Says RJD MP Lost Her 'Disha'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/bihar-assembly-ratifies-delimitation-bill-bjp-mla-trolls-misa-bharti-says-rjd-mp-lost-her-disha-ws-lr-10455848.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary regarding the ratification of a legislative bill in Bihar."
-      },
-      "classified_at": "2026-12-07T09:51:10.666151+00:00"
     }
   ],
   "quota_cooldown": {
