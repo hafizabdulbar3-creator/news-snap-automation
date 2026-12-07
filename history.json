@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/visiting-sabarimala-dumping-clothes-or-waste-in-pamba-river-could-cost-you-rs-5000-ws-l-10437800.html?comscorekw=jionews",
-      "title": "Visiting Sabarimala? Dumping Clothes Or Waste In Pamba River Could Cost You Rs 5,000",
-      "headline": "Dumping Waste In Pamba River Could Cost Rs 5,000",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18107044097633655",
-      "timestamp": "2026-11-23T16:43:39.287301+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/waqf-law-meant-to-strengthen-institutions-not-trouble-muslims-rijiju-in-srinagar-2026-11-23-141696",
       "title": "Waqf Law Meant to Strengthen Institutions, Not Trouble Muslims: Rijiju in Srinagar",
       "headline": "Waqf Law Meant to Strengthen Institutions, Not Trouble Muslims: Rijiju",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18081007391443804",
       "timestamp": "2026-12-07T01:47:38.197019+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/after-centcom-s-account-iran-s-irgc-claims-us-carried-out-precise-strike-on-f-16c-2026-12-07-142671",
+      "title": "After CENTCOM's Account, Iran's IRGC Claims US Carried Out 'Precise Strike' on F-16C",
+      "headline": "IRGC Claims US F-16C Downed by 'Precise Strike",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18131384041910373",
+      "timestamp": "2026-12-07T02:13:44.512513+00:00"
     }
   ],
   "processed": [
@@ -4584,7 +4584,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Air India Refutes Claims of Safety Lapses on Kolkata-Delhi Flight, Says All Checks Completed",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/air-india-refutes-claims-of-safety-lapses-on-kolkata-delhi-flight-says-all-checks-completed-2026-12-07-142670",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Aviation",
+        "reason": "A safety dispute involving a commercial airline is a notable regional news item but does not rise to the level of a major geopolitical event or international crisis."
+      },
+      "classified_at": "2026-12-07T02:13:19.670425+00:00"
+    },
+    {
+      "title": "Gulf Tensions Rise as Drone Strike Damages Office Tower in Saudi Capital",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/tensions-rise-in-gulf-saudi-arabia-s-riyadh-hit-by-drone-attack-office-tower-damaged-video-shows-aftermath-2026-12-07-142669",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A drone strike damaging a commercial building in a major capital city (Riyadh) indicates a heightened risk of regional conflict and instability."
+      },
+      "classified_at": "2026-12-07T02:13:19.670446+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
