@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/sincerely-apologise-tamil-nadu-govt-apologises-to-supreme-court-says-temple-board-did-not-authorise-team-for-deepathoon-ritual-2026-11-25-141832",
-      "title": "Tamil Nadu Govt Apologizes to SC: Temple Board Blocked Deepam Ritual",
-      "headline": "Tamil Nadu Govt Apologizes to SC Over Deepam Ritual",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18030834584873013",
-      "timestamp": "2026-11-25T14:50:06.952849+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/us-proposes-25-tariffs-on-indian-goods-says-rate-could-drop-to-17-if-new-delhi-seals-trade-deal-2026-11-25-141846",
       "title": "US Proposes 25% Tariffs On Indian Goods, Says Rate Could Drop To 17% If New Delhi Seals Trade Deal",
       "headline": "US Proposes 25% Tariffs On Indian Goods",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17994440952110418",
       "timestamp": "2026-12-08T14:13:07.573233+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/iran-cites-influenza-to-declare-wednesday-public-holiday-as-fuel-crisis-bites-ws-lt-10458180.html?comscorekw=jionews",
+      "title": "Iran Cites 'Influenza' To Declare Wednesday Public Holiday As Fuel Crisis Bites Amid War With US",
+      "headline": "Iran Declares Public Holiday Amid Fuel Crisis",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18118896743150918",
+      "timestamp": "2026-12-08T14:39:22.178229+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Iran Cites 'Influenza' To Declare Wednesday Public Holiday As Fuel Crisis Bites Amid War With US",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/iran-cites-influenza-to-declare-wednesday-public-holiday-as-fuel-crisis-bites-ws-lt-10458180.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "While related to a war context, the declaration of a holiday due to 'influenza' amidst a fuel crisis is a localized administrative response rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-08T13:15:25.228152+00:00"
-    },
     {
       "title": "Akhilesh Yadav Taunts BJP, Declares Lord Ram Will Prevent Temple Donation Thefts",
       "domain": "news18.com",
