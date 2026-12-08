@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/how-does-margin-trading-work-in-india-and-what-are-the-risks-2026-11-25-141858",
-      "title": "How Does Margin Trading Work in India and What Are the Risks?",
-      "headline": "How Does Margin Trading Work in India and What Are the Risks?",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17969042280211792",
-      "timestamp": "2026-11-26T02:06:55.895466+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/how-colleges-and-employers-use-ai-checkers-and-what-applicants-should-know-2026-11-25-141857",
       "title": "How Colleges and Employers Use AI Checkers, and What Applicants Should Know",
       "headline": "How Colleges and Employers Use AI Checkers",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18172283779488709",
       "timestamp": "2026-12-08T20:14:30.441139+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/2611-conspiracy-case-nia-court-orders-proclamation-against-hafiz-saeed-lakhvi-in-indian-and-pakistani-papers-2026-12-08-142848",
+      "title": "NIA Court Orders Proclamation Against Hafiz Saeed And Lakhvi in 26/11 Case",
+      "headline": "NIA Court Orders Proclamation Against Hafiz Saeed And Lakhvi",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17883679455554993",
+      "timestamp": "2026-12-08T20:40:32.632673+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "After Leavitt, Cheung Exits: Trump Loses Another Top Communications Voice",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/after-leavitt-cheung-exits-trump-loses-another-top-communications-voice-2026-12-08-142849",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "The resignation of Cheung following the departure of Karoline Leavitt represents a routine personnel change within a political administration and falls under the category of national/regional political news rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-08T20:40:02.574612+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
