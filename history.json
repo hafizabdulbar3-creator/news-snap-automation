@@ -4602,7 +4602,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/first-far-right-german-state-leader-since-hitlers-defeat-afds-ulrich-siegmund-takes-power-in-saxony-anhalt-ws-lrt-10458729.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The election of a far-right leader in a German state marks a significant shift in European politics and historical context."
+      },
+      "classified_at": "2026-12-08T22:03:38.744522+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
