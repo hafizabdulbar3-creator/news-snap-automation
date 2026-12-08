@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/only-one-batch-flagged-no-stock-in-market-bisleri-welcomes-fssai-clarification-goa-fda-steps-up-water-quality-checks-2026-11-24-141772",
-      "title": "Bisleri Water Quality Row: FSSAI Clarifies, Goa FDA Boosts Checks",
-      "headline": "Bisleri Welcomes FSSAI Clarification Amid Goa Water Quality Checks",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18154982653538126",
-      "timestamp": "2026-11-24T17:35:01.199563+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/gukesh-survives-clock-nightmare-to-escape-with-draw-in-world-championship-opener-against-sindarov-2026-11-24-141786",
       "title": "Gukesh Survives Clock Nightmare To Escape With Draw In World Championship Opener Against Sindarov",
       "headline": "Gukesh Escapes Clock Nightmare To Draw Sindarov In World Chess Opener",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18107171963359357",
       "timestamp": "2026-12-08T01:11:41.138192+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/gukesh-strikes-back-champion-beats-sindarov-in-game-11-to-cut-lead-to-6-5-2026-12-08-142769",
+      "title": "Gukesh Strikes Back: Champion Beats Sindarov In Game 11 To Cut Lead To 6-5",
+      "headline": "Gukesh Beats Sindarov In Game 11 To Cut Lead To 6-5",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18156756538546392",
+      "timestamp": "2026-12-08T01:37:57.508117+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Names Mike Waltz As New White House Press Secretary",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/trump-names-mike-waltz-as-new-white-house-press-secretary-2026-12-08-142768",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A personnel appointment within the executive branch, which is a standard political development but does not rise to the level of a major geopolitical event or national election."
+      },
+      "classified_at": "2026-12-08T01:37:33.553955+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
