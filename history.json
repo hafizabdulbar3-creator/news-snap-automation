@@ -4602,7 +4602,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Afghan Taliban Claims Retaliatory Strike On Pakistani Intelligence Facility",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/afghan-taliban-claims-retaliatory-strike-on-pakistani-military-intelligence-facility-in-nushki-exclusive-details-ws-lr-10458732.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "This involves a retaliatory strike by the Taliban against a Pakistani intelligence facility, indicating an escalation in regional security tensions and geopolitical conflict."
+      },
+      "classified_at": "2026-12-08T22:34:34.664591+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
