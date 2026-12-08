@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/prabhas-joins-union-minister-g-kishan-reddy-for-hyderabad-walks-for-nasha-mukt-bharat-2026-11-24-141793",
-      "title": "Prabhas Joins Union Minister G Kishan Reddy For Hyderabad Walks For 'Nasha Mukt Bharat'",
-      "headline": "Prabhas Joins G Kishan Reddy For Hyderabad Walks For Nasha Mukt Bharat",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18122894129062265",
-      "timestamp": "2026-11-24T22:36:17.261533+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/akhilesh-establishes-who-is-the-boss-declares-5-seats-posts-congress-must-show-winnability-ws-lr-10439542.html?comscorekw=jionews",
       "title": "Akhilesh Establishes Who Is The Boss: Declares 5 Seats, Posts 'Congress Must Show Winnability'",
       "headline": "Akhilesh Declares 5 Seats, Demands Congress Show Winnability",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18456202996126946",
       "timestamp": "2026-12-08T03:22:07.557300+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/jensen-huang-not-under-investigation-hasn-t-been-jd-vance-defends-nvidia-ceo-urges-congress-to-strengthen-export-controls-2026-12-08-142779",
+      "title": "JD Vance Defends Nvidia CEO Jensen Huang And Urges Stronger Export Controls",
+      "headline": "JD Vance Defends Nvidia CEO Huang Against Investigation Claims",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17948267025092001",
+      "timestamp": "2026-12-08T03:47:58.085711+00:00"
     }
   ],
   "processed": [
@@ -4635,17 +4635,6 @@
         "reason": "This concerns the security details of political figures, which is a matter of national/regional policy and public interest."
       },
       "classified_at": "2026-12-08T03:21:40.352579+00:00"
-    },
-    {
-      "title": "JD Vance Defends Nvidia CEO Jensen Huang And Urges Stronger Export Controls",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/jensen-huang-not-under-investigation-hasn-t-been-jd-vance-defends-nvidia-ceo-urges-congress-to-strengthen-export-controls-2026-12-08-142779",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "This involves a high-profile US politician discussing export controls for a major technology company, a significant topic in tech policy and trade."
-      },
-      "classified_at": "2026-12-08T03:21:40.352582+00:00"
     },
     {
       "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
