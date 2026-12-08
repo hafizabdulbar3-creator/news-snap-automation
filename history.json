@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/economy/walmart-owned-flipkart-ceo-kalyan-krishnamurthy-to-step-down-after-11-years-ws-l-10440392.html?comscorekw=jionews",
-      "title": "Walmart-Owned Flipkart CEO Kalyan Krishnamurthy To Step Down After 11 Years",
-      "headline": "Flipkart CEO Kalyan Krishnamurthy To Step Down After 11 Years",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18143015797627697",
-      "timestamp": "2026-11-25T09:21:33.913329+00:00"
-    },
-    {
       "url": "https://www.news18.com/photogallery/cities/new-delhi-news/indias-expressway-boom-from-delhi-mumbai-to-bengaluru-vijayawada-10-big-road-projects-to-watch-ws-l-10440190.html?comscorekw=jionews",
       "title": "India's Expressway Boom: 10 Major Corridors That Are Bringing Cities Closer",
       "headline": "India's Expressway Boom: 10 Major Corridors Connecting Cities",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17881252419635492",
       "timestamp": "2026-12-08T10:18:45.571719+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/chabahar-is-the-best-route-for-india-to-reach-central-asia-afghanistan-trade-minister-ws-l-10457674.html?comscorekw=jionews",
+      "title": "Chabahar Is The Best Route For India To Reach Central Asia: Afghanistan Trade Minister",
+      "headline": "Afghan Trade Minister: Chabahar Is Best Route For India To Reach Central Asia",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18659698372039307",
+      "timestamp": "2026-12-08T10:49:57.982530+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Chabahar Is The Best Route For India To Reach Central Asia: Afghanistan Trade Minister",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/chabahar-is-the-best-route-for-india-to-reach-central-asia-afghanistan-trade-minister-ws-l-10457674.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business & Economy",
-        "reason": "Discussion regarding trade routes and economic strategy is a standard regional economic topic."
-      },
-      "classified_at": "2026-12-08T10:13:18.484341+00:00"
-    },
     {
       "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
       "domain": "news18.com",
