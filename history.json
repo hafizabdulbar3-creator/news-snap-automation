@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/crawled-back-to-bjp-punjab-congress-targets-sad-over-reunion-invokes-farmers-agitation-ws-l-10439793.html?comscorekw=jionews",
-      "title": "'Crawled Back To BJP': Punjab Congress Targets SAD Over Reunion, Invokes Farmers' Agitation",
-      "headline": "Punjab Congress Targets SAD Over Reunion, Calls It 'Crawling Back to BJP",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18105460148364413",
-      "timestamp": "2026-11-25T05:37:25.920109+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/congress-signals-unwillingness-to-compromise-on-less-than-120-seats-during-talks-with-sp-sources-2026-11-25-141808",
       "title": "Congress Signals Unwillingness to Compromise on Less Than 120 Seats During Talks with SP: Sources",
       "headline": "Congress Signals Unwillingness to Compromise on Less Than 120 Seats",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17970612762200035",
       "timestamp": "2026-12-08T07:21:13.690244+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/mckinsey-introduces-spotify-wrapped-style-ai-report-cards-for-35000-employees-tracks-their-usage-and-skills-ws-l-10457316.html?comscorekw=jionews",
+      "title": "McKinsey Launches Spotify Wrapped-Style AI Report Cards For 35,000 Employees",
+      "headline": "McKinsey Launches Spotify Wrapped-Style AI Report Cards For 35,000 Employees",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17930709096436642",
+      "timestamp": "2026-12-08T07:47:21.008479+00:00"
     }
   ],
   "processed": [
@@ -4615,17 +4615,6 @@
         "reason": "A rally by a national leader to mark a regional figure's birthday is a standard political event."
       },
       "classified_at": "2026-12-08T07:20:49.907582+00:00"
-    },
-    {
-      "title": "McKinsey Launches Spotify Wrapped-Style AI Report Cards For 35,000 Employees",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/mckinsey-introduces-spotify-wrapped-style-ai-report-cards-for-35000-employees-tracks-their-usage-and-skills-ws-l-10457316.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A corporate initiative regarding employee engagement tools is a business milestone of limited public consequence."
-      },
-      "classified_at": "2026-12-08T07:20:49.907584+00:00"
     },
     {
       "title": "SpiceJet Auditor Quits After Flagging Over Rs 4,000 Crore In Unverified Transactions",
