@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/13-dead-in-ras-al-khaimah-horror-crash-indians-among-victims-as-bus-with-41-passengers-hit-parked-lorry-2026-11-24-141785",
-      "title": "13 Dead In Ras Al Khaimah Horror Crash: Indians Among Victims As Bus With 41 Passengers Hit Parked Lorry",
-      "headline": "13 Dead In Ras Al Khaimah Bus Crash After Hitting Parked Lorry",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18099370853690037",
-      "timestamp": "2026-11-24T18:57:37.547380+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/nvidia-falls-59-anthropic-drops-below-ipo-price-as-ai-bubble-fears-roar-back-2026-11-24-141791",
       "title": "AI Bubble Fears Resurface as Nvidia, Anthropic Stocks Plummet",
       "headline": "AI Bubble Fears Return as Nvidia, Anthropic Stocks Plummet",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18162279811516268",
       "timestamp": "2026-12-08T02:03:58.772395+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-calls-new-york-subway-assault-death-terrible-demands-retribution-says-perpetrators-cannot-go-unchecked-2026-12-08-142770",
+      "title": "Trump Demands Retribution Over Brutal Subway Death",
+      "headline": "Trump Demands Retribution Over Brutal Subway Death",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18350386822276975",
+      "timestamp": "2026-12-08T02:29:50.405313+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "World Chess Championship: D Gukesh Finally Lands A Punch, Beats Javokhir Sindarov For 1st Win",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/chess/world-chess-championship-d-gukesh-finally-lands-a-punch-beats-javokhir-sindarov-for-1st-win-ws-klnt-10456933.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A significant achievement in a specific sport (Chess) but lacks broad geopolitical or international consequence."
+      },
+      "classified_at": "2026-12-08T02:29:21.885683+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
