@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/football/rayan-cherkis-late-goal-saves-manchester-city-from-defeat-against-napoli-ws-l-10439577.html?comscorekw=jionews",
-      "title": "Rayan Cherki's Late Goal Saves Manchester City From Defeat Against Napoli",
-      "headline": "Cherki's Late Goal Saves Manchester City From Defeat Against Napoli",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18016515515764028",
-      "timestamp": "2026-11-25T01:48:41.844217+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/hyderabadi-biryani-aur-pulao-sad-gaye-hain-azam-khan-dismisses-owaisi-chandrashekhar-tie-up-for-up-polls-exclusive-ws-blrt-10439354.html?comscorekw=jionews",
       "title": "Azam Khan Slams Owaisi-Azad Alliance: 'Stale Biryani' for UP Polls",
       "headline": "Azam Khan Slams Owaisi-Azad Alliance: 'Stale Biryani' for UP Polls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137883268783906",
       "timestamp": "2026-12-08T04:13:54.921276+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/goa-police-arrest-beach-hotel-worker-over-alleged-assault-of-14-year-old-french-tourist-2026-12-08-142782",
+      "title": "Goa Police Arrest Beach Hotel Worker Over Alleged Assault of 14-Year-Old French Tourist",
+      "headline": "Goa Police Arrest Beach Hotel Worker Over Alleged Assault of 14-Year-Old French Tourist",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18221848957360574",
+      "timestamp": "2026-12-08T04:39:47.822644+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "This involves threats regarding global troop deployments and foreign aid cuts, which are major geopolitical policy decisions."
       },
       "classified_at": "2026-12-08T03:21:40.352570+00:00"
-    },
-    {
-      "title": "Goa Police Arrest Beach Hotel Worker Over Alleged Assault of 14-Year-Old French Tourist",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/goa-police-arrest-beach-hotel-worker-over-alleged-assault-of-14-year-old-french-tourist-2026-12-08-142782",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "This is a local crime report involving the arrest of a worker for assault, which is a legitimate public interest story but of regional rather than global consequence."
-      },
-      "classified_at": "2026-12-08T03:21:40.352576+00:00"
     },
     {
       "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
