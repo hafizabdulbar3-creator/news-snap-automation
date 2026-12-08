@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/india-condemns-houthi-attack-on-riyadh-tower-that-injured-11-including-2-indians-mea-2026-11-25-141809",
-      "title": "India Condemns Houthi Attack on Riyadh Tower That Injured 11, Including 2 Indians: MEA",
-      "headline": "India Condemns Houthi Attack on Riyadh Tower Injuring 11, Including 2 Indians",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18113578112186727",
-      "timestamp": "2026-11-25T05:11:38.871537+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/crawled-back-to-bjp-punjab-congress-targets-sad-over-reunion-invokes-farmers-agitation-ws-l-10439793.html?comscorekw=jionews",
       "title": "'Crawled Back To BJP': Punjab Congress Targets SAD Over Reunion, Invokes Farmers' Agitation",
       "headline": "Punjab Congress Targets SAD Over Reunion, Calls It 'Crawling Back to BJP",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17954946930346790",
       "timestamp": "2026-12-08T06:55:40.725600+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/global/netanyahu-finally-ousted-knesset-starts-7-day-countdown-for-vote-on-gadi-eisenkot-coalition-2026-12-08-142807",
+      "title": "Netanyahu Finally Ousted? Knesset Starts 7-Day Countdown For Vote On Gadi Eisenkot Coalition",
+      "headline": "Knesset Begins 7-Day Countdown For Vote On Gadi Eisenkot Coalition",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17970612762200035",
+      "timestamp": "2026-12-08T07:21:13.690244+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,63 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Manali Turns into Winter Wonderland as Fresh Snowfall Blankets Solang Valley, Attracts Tourists",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/travel/manali-turns-into-winter-wonderland-as-fresh-snowfall-blankets-solang-valley-attracts-tourists-2026-12-08-142808",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A snowfall event in a tourist destination is a regional weather story of local public interest."
+      },
+      "classified_at": "2026-12-08T07:20:49.907578+00:00"
+    },
+    {
+      "title": "PM Modi to Address Public Rally in Punjab's Moga on Parkash Badal's 99th Birth Anniversary Today",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pm-modi-to-address-public-rally-in-punjab-s-moga-on-parkash-badal-s-99th-birth-anniversary-today-2026-12-08-142805",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A rally by a national leader to mark a regional figure's birthday is a standard political event."
+      },
+      "classified_at": "2026-12-08T07:20:49.907582+00:00"
+    },
+    {
+      "title": "McKinsey Launches Spotify Wrapped-Style AI Report Cards For 35,000 Employees",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/mckinsey-introduces-spotify-wrapped-style-ai-report-cards-for-35000-employees-tracks-their-usage-and-skills-ws-l-10457316.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate initiative regarding employee engagement tools is a business milestone of limited public consequence."
+      },
+      "classified_at": "2026-12-08T07:20:49.907584+00:00"
+    },
+    {
+      "title": "SpiceJet Auditor Quits After Flagging Over Rs 4,000 Crore In Unverified Transactions",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/spicejet-auditor-quits-after-flagging-over-rs-4000-crore-in-unverified-transactions-2026-12-08-142803",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "An internal corporate governance issue involving an auditor resignation is a business news item."
+      },
+      "classified_at": "2026-12-08T07:20:49.907587+00:00"
+    },
+    {
+      "title": "Karnataka Cabinet Approves Bill To Protect State's Identity, Cultural Icons And Monuments",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/karnataka-cabinet-approves-bill-to-protect-states-identity-cultural-icons-and-monuments-ws-kl-10457192.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "The approval of a bill to protect cultural icons is a standard legislative development."
+      },
+      "classified_at": "2026-12-08T07:20:49.907589+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
