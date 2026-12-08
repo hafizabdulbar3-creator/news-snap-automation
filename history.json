@@ -4593,7 +4593,85 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Chabahar Is The Best Route For India To Reach Central Asia: Afghanistan Trade Minister",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/chabahar-is-the-best-route-for-india-to-reach-central-asia-afghanistan-trade-minister-ws-l-10457674.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business & Economy",
+        "reason": "Discussion regarding trade routes and economic strategy is a standard regional economic topic."
+      },
+      "classified_at": "2026-12-08T10:13:18.484341+00:00"
+    },
+    {
+      "title": "Russia-Ukraine War: 'The Endgame Has Begun' Maj Gen GD Bakshi On Moscow's Next Move",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/russia-ukraine-war-the-endgame-has-begun-maj-gen-gd-bakshi-on-moscow-s-next-move-2026-12-08-142817",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The Russia-Ukraine war is a major ongoing geopolitical conflict with global consequences."
+      },
+      "classified_at": "2026-12-08T10:13:18.484361+00:00"
+    },
+    {
+      "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/2-debutants-hazlewood-out-australia-reveal-playing-xi-for-1st-test-vs-new-zealand-ws-klrt-10457676.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Cricket match announcements are standard sports news and do not meet the threshold for major geopolitical events."
+      },
+      "classified_at": "2026-12-08T10:13:18.484364+00:00"
+    },
+    {
+      "title": "SC Hearing On CEC Appointment: Constitution Bench Closes Recall Application, Lists Case For January",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/sc-hearing-on-cec-appointment-constitution-bench-closes-recall-application-lists-case-for-january-ws-kl-10457710.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Updates on Supreme Court hearings regarding constitutional appointments are standard legal and political news."
+      },
+      "classified_at": "2026-12-08T10:13:18.484367+00:00"
+    },
+    {
+      "title": "Mindy Kaling Slammed for Weight-Loss Drug Disclosure and Brand Deal",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/mindy-kaling-slammed-after-revealing-weight-loss-drug-use-alongside-brand-partnership-lying-by-omission-for-years-ws-l-10457692.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "Celebrity news regarding brand deals and public statements is standard entertainment reporting."
+      },
+      "classified_at": "2026-12-08T10:13:18.484369+00:00"
+    },
+    {
+      "title": "US Man Laid Off 6 Times, Twice By Microsoft, Says Repeated Job Losses Have Nearly Wiped Out His Savings",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/us-man-laid-off-6-times-twice-by-microsoft-says-repeated-job-losses-have-nearly-wiped-out-his-savings-ws-l-10457489.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business & Economy",
+        "reason": "A story about job losses and economic impact is a relevant economic trend, though specific to an individual."
+      },
+      "classified_at": "2026-12-08T10:13:18.484371+00:00"
+    },
+    {
+      "title": "From Operation Barga To Ease Of Doing Business: Is Bengal Rewriting Its Industrial Policy Philosophy?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/from-operation-barga-to-ease-of-doing-business-is-bengal-rewriting-its-industrial-policy-philosophy-ws-l-10457644.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Discussion regarding industrial policy is a standard regional political and economic topic."
+      },
+      "classified_at": "2026-12-08T10:13:18.484372+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
