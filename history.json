@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/same-turnover-different-rate-why-msme-loan-offers-vary-2026-11-25-141859",
-      "title": "Same Turnover, Different Rate: Why MSME Loan Offers Vary",
-      "headline": "Same Turnover, Different Rate: Why MSME Loan Offers Vary",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18395460964226797",
-      "timestamp": "2026-11-26T01:14:32.269159+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/aman-hemchand-and-karishni-khanna-hemchand-carry-forward-the-family-s-legacy-of-trust-through-ai-led-audit-planning-at-checkfirst-and-financial-services-at-rfs-2026-11-25-141856",
       "title": "Family Legacy: AI Audits & Financial Trust Across Generations",
       "headline": "Family Legacy: AI Audits & Financial Trust Across Generations",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17917570620564011",
       "timestamp": "2026-12-08T17:10:56.160866+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/national-herald-case-twist-subramanian-swamy-drops-2021-plea-ending-stay-on-trial-against-sonia-rahul-gandhi-ws-lrt-10458617.html?comscorekw=jionews",
+      "title": "Subramanian Swamy Withdraws 2021 Plea, Ending Trial Stay Against Sonia And Rahul Gandhi",
+      "headline": "Subramanian Swamy Withdraws Plea, Ending Stay on Sonia, Rahul Gandhi Trial",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18152955130491145",
+      "timestamp": "2026-12-08T17:37:26.841194+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Subramanian Swamy Withdraws 2021 Plea, Ending Trial Stay Against Sonia And Rahul Gandhi",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/national-herald-case-twist-subramanian-swamy-drops-2021-plea-ending-stay-on-trial-against-sonia-rahul-gandhi-ws-lrt-10458617.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A legal development involving a prominent political figure and their family members, relevant to domestic legal proceedings but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-08T17:05:35.576068+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
