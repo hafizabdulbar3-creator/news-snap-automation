@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/akhilesh-establishes-who-is-the-boss-declares-5-seats-posts-congress-must-show-winnability-ws-lr-10439542.html?comscorekw=jionews",
-      "title": "Akhilesh Establishes Who Is The Boss: Declares 5 Seats, Posts 'Congress Must Show Winnability'",
-      "headline": "Akhilesh Declares 5 Seats, Demands Congress Show Winnability",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18505999549099771",
-      "timestamp": "2026-11-25T01:18:05.308045+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/rayan-cherkis-late-goal-saves-manchester-city-from-defeat-against-napoli-ws-l-10439577.html?comscorekw=jionews",
       "title": "Rayan Cherki's Late Goal Saves Manchester City From Defeat Against Napoli",
       "headline": "Cherki's Late Goal Saves Manchester City From Defeat Against Napoli",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17948267025092001",
       "timestamp": "2026-12-08T03:47:58.085711+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/media-making-sensation-after-delimitation-cross-voting-row-rjd-clarifies-lalu-rabris-security-upgrade-ws-kl-10456977.html?comscorekw=jionews",
+      "title": "RJD Clarifies Lalu and Rabri Security Upgrade Amid Cross-Voting Row",
+      "headline": "RJD Clarifies Lalu, Rabri Devi Security Upgrade Amid Cross-Voting Row",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18137883268783906",
+      "timestamp": "2026-12-08T04:13:54.921276+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "This is a local crime report involving the arrest of a worker for assault, which is a legitimate public interest story but of regional rather than global consequence."
       },
       "classified_at": "2026-12-08T03:21:40.352576+00:00"
-    },
-    {
-      "title": "RJD Clarifies Lalu and Rabri Security Upgrade Amid Cross-Voting Row",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/media-making-sensation-after-delimitation-cross-voting-row-rjd-clarifies-lalu-rabris-security-upgrade-ws-kl-10456977.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This concerns the security details of political figures, which is a matter of national/regional policy and public interest."
-      },
-      "classified_at": "2026-12-08T03:21:40.352579+00:00"
     },
     {
       "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
