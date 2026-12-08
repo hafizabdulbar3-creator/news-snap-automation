@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/no-force-can-stop-womens-reservation-in-constitution-day-message-pm-modi-targets-oppn-ws-kl-10441212.html?comscorekw=jionews",
-      "title": "'No Force Can Stop Women's Reservation': In Constitution Day Message, PM Modi Targets Oppn",
-      "headline": "PM Modi Targets Opposition in Constitution Day Message",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18173524633473451",
-      "timestamp": "2026-11-26T02:58:57.039936+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/dhanvi-fuel-credit-kiosk-announces-hiring-for-fuel-outlets-across-nine-metropolitan-cities-2026-11-26-141872",
       "title": "Dhanvi Fuel Credit Kiosk Announces Hiring for Fuel Outlets Across Nine Metropolitan Cities",
       "headline": "Dhanvi Fuel Credit Kiosk Announces Hiring for Nine Metropolitan Cities",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18152651797579102",
       "timestamp": "2026-12-08T21:06:24.623209+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/pakistan-faces-diplomatic-heat-australia-demands-full-transparency-over-reko-diq-attack-exclusive-details-ws-lrt-10458726.html?comscorekw=jionews",
+      "title": "Australia Demands Full Transparency From Pakistan Over Deadly Reko Diq Mining Attack",
+      "headline": "Australia Demands Full Transparency Over Reko Diq Mining Attack",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17884719561632812",
+      "timestamp": "2026-12-08T21:37:50.320545+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Australia Demands Full Transparency From Pakistan Over Deadly Reko Diq Mining Attack",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/pakistan-faces-diplomatic-heat-australia-demands-full-transparency-over-reko-diq-attack-exclusive-details-ws-lrt-10458726.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The incident involves a deadly attack on a mining project, a critical infrastructure asset, and has prompted a formal diplomatic demand from a major nation (Australia), indicating significant geopolitical tension and international consequence."
-      },
-      "classified_at": "2026-12-08T21:32:13.183435+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
