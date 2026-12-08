@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/us-proposes-25-tariffs-on-indian-goods-says-rate-could-drop-to-17-if-new-delhi-seals-trade-deal-2026-11-25-141846",
-      "title": "US Proposes 25% Tariffs On Indian Goods, Says Rate Could Drop To 17% If New Delhi Seals Trade Deal",
-      "headline": "US Proposes 25% Tariffs On Indian Goods",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17911417275656784",
-      "timestamp": "2026-11-25T15:21:34.551799+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/india-china-held-talks-in-eastern-sector-recently-mea-2026-11-25-141848",
       "title": "India, China Held Talks in Eastern Sector Recently: MEA",
       "headline": "India, China Held Senior-Most Military Talks in Eastern Sector",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118896743150918",
       "timestamp": "2026-12-08T14:39:22.178229+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/lord-ram-wont-allow-chadhawa-chori-again-akhilesh-yadav-taunts-bjp-after-offering-dakshina-at-ayodhya-temple-ws-lrt-10458233.html?comscorekw=jionews",
+      "title": "Akhilesh Yadav Taunts BJP, Declares Lord Ram Will Prevent Temple Donation Thefts",
+      "headline": "Akhilesh Yadav Taunts BJP, Declares Lord Ram Will Prevent Temple Donation Thefts",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18135564610756030",
+      "timestamp": "2026-12-08T15:05:35.388901+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Akhilesh Yadav Taunts BJP, Declares Lord Ram Will Prevent Temple Donation Thefts",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/lord-ram-wont-allow-chadhawa-chori-again-akhilesh-yadav-taunts-bjp-after-offering-dakshina-at-ayodhya-temple-ws-lrt-10458233.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This involves a political figure making a statement regarding a religious issue, which is a notable public interest story, but lacks the scale of a major geopolitical event."
-      },
-      "classified_at": "2026-12-08T13:15:25.228158+00:00"
-    },
     {
       "title": "Karnataka's Free Bus Travel For Women Leaves Rs 6,365 Crore Hole In Transport Corporations' Coffers",
       "domain": "news18.com",
