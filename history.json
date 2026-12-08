@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/hyderabadi-biryani-aur-pulao-sad-gaye-hain-azam-khan-dismisses-owaisi-chandrashekhar-tie-up-for-up-polls-exclusive-ws-blrt-10439354.html?comscorekw=jionews",
-      "title": "Azam Khan Slams Owaisi-Azad Alliance: 'Stale Biryani' for UP Polls",
-      "headline": "Azam Khan Slams Owaisi-Azad Alliance: 'Stale Biryani' for UP Polls",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18145227229620867",
-      "timestamp": "2026-11-25T02:20:16.626212+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/us-administration-plans-new-tariff-hikes-on-china-india-and-other-trading-partners-2026-11-25-141798",
       "title": "US Administration Plans New Tariff Hikes on China, India and Other Trading Partners | Here's Why",
       "headline": "US Administration Plans New Tariff Hikes on China, India, and Others",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18221848957360574",
       "timestamp": "2026-12-08T04:39:47.822644+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/netanyahu-is-a-criminal-araghchi-says-iran-doesn-t-care-about-israel-s-politics-amid-possible-leadership-change-2026-12-08-142776",
+      "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
+      "headline": "Iran Dismisses Israel Politics Amid Leadership Changes",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18117836399582375",
+      "timestamp": "2026-12-08T05:06:02.553877+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "This involves threats regarding global troop deployments and foreign aid cuts, which are major geopolitical policy decisions."
       },
       "classified_at": "2026-12-08T03:21:40.352570+00:00"
-    },
-    {
-      "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/netanyahu-is-a-criminal-araghchi-says-iran-doesn-t-care-about-israel-s-politics-amid-possible-leadership-change-2026-12-08-142776",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "This is a diplomatic statement regarding leadership changes in a foreign nation, which is a standard geopolitical update but not a major crisis."
-      },
-      "classified_at": "2026-12-08T03:21:40.352585+00:00"
     }
   ],
   "quota_cooldown": {
