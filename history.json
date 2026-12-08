@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/how-karnataka-bagged-pixxels-350-crore-satellite-manufacturing-investment-in-just-two-weeks-ws-klt-10440177.html?comscorekw=jionews",
-      "title": "How Karnataka Bagged Pixxel's ₹350-Crore Satellite Manufacturing Investment In Just Two Weeks",
-      "headline": "Karnataka Secures ₹350-Crore Satellite Investment From Pixxel",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18113515613262561",
-      "timestamp": "2026-11-25T10:29:17.102948+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/jensen-huang-back-as-nvidia-ceo-within-11-days-of-resigning-who-are-the-big-winners-and-losers-ws-lrt-10440249.html?comscorekw=jionews",
       "title": "Jensen Huang Back As Nvidia CEO Within 11 Days Of Resigning: Who Are The Big Winners And Losers?",
       "headline": "Jensen Huang Returns As Nvidia CEO Within 11 Days Of Resigning",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17980860716934452",
       "timestamp": "2026-12-08T11:21:16.471733+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/mindy-kaling-slammed-after-revealing-weight-loss-drug-use-alongside-brand-partnership-lying-by-omission-for-years-ws-l-10457692.html?comscorekw=jionews",
+      "title": "Mindy Kaling Slammed for Weight-Loss Drug Disclosure and Brand Deal",
+      "headline": "Mindy Kaling Slammed for Weight-Loss Drug Disclosure",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18084329315389823",
+      "timestamp": "2026-12-08T11:47:18.544789+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Mindy Kaling Slammed for Weight-Loss Drug Disclosure and Brand Deal",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/mindy-kaling-slammed-after-revealing-weight-loss-drug-use-alongside-brand-partnership-lying-by-omission-for-years-ws-l-10457692.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "Celebrity news regarding brand deals and public statements is standard entertainment reporting."
-      },
-      "classified_at": "2026-12-08T10:13:18.484369+00:00"
-    },
     {
       "title": "US Man Laid Off 6 Times, Twice By Microsoft, Says Repeated Job Losses Have Nearly Wiped Out His Savings",
       "domain": "news18.com",
