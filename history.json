@@ -4602,7 +4602,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Australia Demands Full Transparency From Pakistan Over Deadly Reko Diq Mining Attack",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/pakistan-faces-diplomatic-heat-australia-demands-full-transparency-over-reko-diq-attack-exclusive-details-ws-lrt-10458726.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The incident involves a deadly attack on a mining project, a critical infrastructure asset, and has prompted a formal diplomatic demand from a major nation (Australia), indicating significant geopolitical tension and international consequence."
+      },
+      "classified_at": "2026-12-08T21:32:13.183435+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
