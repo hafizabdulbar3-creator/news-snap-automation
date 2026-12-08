@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/25-tankers-hit-hormuz-traffic-down-40-why-isnt-the-world-facing-an-oil-price-shock-shil-ws-l-10439944.html?comscorekw=jionews",
-      "title": "25 Tankers Hit, Hormuz Traffic Down 40%: Why Isn't The World Facing An Oil Price Shock?",
-      "headline": "25 Tankers Hit, Hormuz Traffic Down 40%",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18115887092125441",
-      "timestamp": "2026-11-25T08:09:19.912935+00:00"
-    },
-    {
       "url": "https://www.news18.com/business/savings-and-investments/gold-silver-rates-today-check-24k-22k-gold-prices-in-delhi-mumbai-chennai-and-other-cities-on-november-25-ws-l-10439834.html?comscorekw=jionews",
       "title": "Gold, Silver Prices Drop Across India: What You Need to Know Today",
       "headline": "Gold, Silver Prices Drop Across India Today",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136710118800387",
       "timestamp": "2026-12-08T09:10:51.334730+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/spicejet-auditor-quits-after-flagging-over-rs-4000-crore-in-unverified-transactions-2026-12-08-142803",
+      "title": "SpiceJet Auditor Quits After Flagging Over Rs 4,000 Crore In Unverified Transactions",
+      "headline": "SpiceJet Auditor Quits After Flagging Over Rs 4,000 Crore in Unverified Transactions",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122011870791076",
+      "timestamp": "2026-12-08T09:47:30.683643+00:00"
     }
   ],
   "processed": [
@@ -4593,19 +4593,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "SpiceJet Auditor Quits After Flagging Over Rs 4,000 Crore In Unverified Transactions",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/spicejet-auditor-quits-after-flagging-over-rs-4000-crore-in-unverified-transactions-2026-12-08-142803",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "An internal corporate governance issue involving an auditor resignation is a business news item."
-      },
-      "classified_at": "2026-12-08T07:20:49.907587+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
