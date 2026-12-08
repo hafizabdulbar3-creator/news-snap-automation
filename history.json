@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/personal-stature-greater-than-political-stature-rajnath-singh-addresses-youth-says-true-greatness-lies-in-humility-2026-12-06-142663",
-      "title": "Rajnath Singh Tells Youth True Greatness Lies in Humility",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-06T19:12:02.928925+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/world-news/is-netanyahu-s-exit-near-eisenkot-moves-to-oust-israeli-pm-signals-likud-outreach-2026-12-07-142667",
       "title": "Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach",
       "domain": "republicworld.com",
@@ -4600,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 18."
+    },
+    {
+      "url": "https://www.news18.com/india/ncp-sp-hasnt-left-progressive-ideology-jayant-patil-backs-delimitation-resolution-puts-maharashtras-case-ws-lrt-10458720.html?comscorekw=jionews",
+      "title": "NCP(SP) Leader Jayant Patil Backs Delimitation Resolution, Defends Progressive Stance",
+      "domain": "news18.com",
+      "timestamp": "2026-12-08T19:58:08.832029+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [],
