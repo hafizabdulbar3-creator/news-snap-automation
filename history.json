@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/lifestyle/health-and-fitness/cancer-linked-chemicals-in-bisleri-water-how-purification-by-products-bromate-and-pahs-raise-health-concerns-ws-l-10440559.html?comscorekw=jionews",
-      "title": "FSSAI Flags Cancer-Linked Chemicals in Bisleri Water, Raising Safety Questions",
-      "headline": "FSSAI Flags Cancer-Linked Chemicals in Bisleri Water",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18026494913941248",
-      "timestamp": "2026-11-25T14:03:10.002127+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/sincerely-apologise-tamil-nadu-govt-apologises-to-supreme-court-says-temple-board-did-not-authorise-team-for-deepathoon-ritual-2026-11-25-141832",
       "title": "Tamil Nadu Govt Apologizes to SC: Temple Board Blocked Deepam Ritual",
       "headline": "Tamil Nadu Govt Apologizes to SC Over Deepam Ritual",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18382558138213645",
       "timestamp": "2026-12-08T13:47:19.970710+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/aap-is-a-shraap-party-pm-modi-targets-bhagwant-mann-govt-at-punjab-rally-promises-crackdown-on-drugs-2026-12-08-142831",
+      "title": "'AAP Is A Shraap-Party': PM Modi Targets Bhagwant Mann Govt At Punjab Rally, Promises Crackdown On Drugs",
+      "headline": "PM Modi Calls AAP A 'Shraap-Party' At Punjab Rally",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17994440952110418",
+      "timestamp": "2026-12-08T14:13:07.573233+00:00"
     }
   ],
   "processed": [
@@ -4626,17 +4626,6 @@
         "reason": "This is a report on the financial impact of a specific government policy (free bus travel) on state transport corporations."
       },
       "classified_at": "2026-12-08T13:15:25.228161+00:00"
-    },
-    {
-      "title": "'AAP Is A Shraap-Party': PM Modi Targets Bhagwant Mann Govt At Punjab Rally, Promises Crackdown On Drugs",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/aap-is-a-shraap-party-pm-modi-targets-bhagwant-mann-govt-at-punjab-rally-promises-crackdown-on-drugs-2026-12-08-142831",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This involves a political rally and policy promises regarding drug control, which is a standard political news item."
-      },
-      "classified_at": "2026-12-08T13:15:25.228166+00:00"
     }
   ],
   "quota_cooldown": {
