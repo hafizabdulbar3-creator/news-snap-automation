@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/congress-signals-unwillingness-to-compromise-on-less-than-120-seats-during-talks-with-sp-sources-2026-11-25-141808",
-      "title": "Congress Signals Unwillingness to Compromise on Less Than 120 Seats During Talks with SP: Sources",
-      "headline": "Congress Signals Unwillingness to Compromise on Less Than 120 Seats",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18145600927714401",
-      "timestamp": "2026-11-25T06:08:57.587505+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/from-gokul-to-latur-congress-finds-new-political-momentum-in-maharashtras-cooperative-belt-ws-l-10439922.html?comscorekw=jionews",
       "title": "From Gokul To Latur: Congress Finds New Political Momentum In Maharashtra's Cooperative Belt",
       "headline": "Congress Seeks New Momentum In Maharashtra's Cooperative Belt",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17930709096436642",
       "timestamp": "2026-12-08T07:47:21.008479+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/travel/manali-turns-into-winter-wonderland-as-fresh-snowfall-blankets-solang-valley-attracts-tourists-2026-12-08-142808",
+      "title": "Manali Turns into Winter Wonderland as Fresh Snowfall Blankets Solang Valley, Attracts Tourists",
+      "headline": "Manali Transforms into Winter Wonderland with Fresh Snowfall",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18125001794057825",
+      "timestamp": "2026-12-08T08:18:49.106640+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Manali Turns into Winter Wonderland as Fresh Snowfall Blankets Solang Valley, Attracts Tourists",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/travel/manali-turns-into-winter-wonderland-as-fresh-snowfall-blankets-solang-valley-attracts-tourists-2026-12-08-142808",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A snowfall event in a tourist destination is a regional weather story of local public interest."
-      },
-      "classified_at": "2026-12-08T07:20:49.907578+00:00"
-    },
     {
       "title": "PM Modi to Address Public Rally in Punjab's Moga on Parkash Badal's 99th Birth Anniversary Today",
       "domain": "republicworld.com",
