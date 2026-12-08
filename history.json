@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/viral/bittu-tabahi-praises-clean-russian-streets-sparks-debate-over-indias-civic-sense-spitting-facts-isnt-disrespect-ws-l-10454867.html?comscorekw=jionews",
-      "title": "Bittu Tabahi Praises Russian Cleanliness, Sparking Major Civic Sense Debate",
-      "domain": "news18.com",
-      "timestamp": "2026-12-06T05:36:29.145566+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/india/personal-stature-greater-than-political-stature-rajnath-singh-addresses-youth-says-true-greatness-lies-in-humility-2026-12-06-142663",
       "title": "Rajnath Singh Tells Youth True Greatness Lies in Humility",
       "domain": "republicworld.com",
@@ -4591,20 +4582,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/cricket/2-debutants-hazlewood-out-australia-reveal-playing-xi-for-1st-test-vs-new-zealand-ws-klrt-10457676.html?comscorekw=jionews",
+      "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
+      "domain": "news18.com",
+      "timestamp": "2026-12-08T11:15:39.841992+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
-    {
-      "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/2-debutants-hazlewood-out-australia-reveal-playing-xi-for-1st-test-vs-new-zealand-ws-klrt-10457676.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "Cricket match announcements are standard sports news and do not meet the threshold for major geopolitical events."
-      },
-      "classified_at": "2026-12-08T10:13:18.484364+00:00"
-    },
     {
       "title": "SC Hearing On CEC Appointment: Constitution Bench Closes Recall Application, Lists Case For January",
       "domain": "news18.com",
