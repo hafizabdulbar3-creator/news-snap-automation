@@ -4591,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.republicworld.com/india/targeting-women-children-unacceptable-india-hits-out-at-pakistan-over-deadly-afghanistan-airstrikes-2026-12-08-142842",
+      "title": "'Targeting Women, Children Unacceptable': India Hits Out At Pakistan Over Deadly Afghanistan Airstrikes",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-08T16:07:54.597589+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
   "classified_pool": [],
