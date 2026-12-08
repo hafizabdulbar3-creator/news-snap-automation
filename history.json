@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/dhanvi-fuel-credit-kiosk-announces-hiring-for-fuel-outlets-across-nine-metropolitan-cities-2026-11-26-141872",
-      "title": "Dhanvi Fuel Credit Kiosk Announces Hiring for Fuel Outlets Across Nine Metropolitan Cities",
-      "headline": "Dhanvi Fuel Credit Kiosk Announces Hiring for Nine Metropolitan Cities",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17934832911165695",
-      "timestamp": "2026-11-26T03:24:46.713278+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/sporting-lisbon-vs-manchester-united-match-result-2-2-champions-league-draw-bruno-fernandes-mauricio-pochettino-ws-kl-10441207.html?comscorekw=jionews",
       "title": "Bruno Fernandes Scores Twice But Manchester United Held 2-2 At Sporting Lisbon",
       "headline": "Bruno Fernandes Scores Twice But United Held 2-2 At Sporting Lisbon",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17884719561632812",
       "timestamp": "2026-12-08T21:37:50.320545+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/first-far-right-german-state-leader-since-hitlers-defeat-afds-ulrich-siegmund-takes-power-in-saxony-anhalt-ws-lrt-10458729.html?comscorekw=jionews",
+      "title": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
+      "headline": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18205669930382914",
+      "timestamp": "2026-12-08T22:08:58.789293+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/first-far-right-german-state-leader-since-hitlers-defeat-afds-ulrich-siegmund-takes-power-in-saxony-anhalt-ws-lrt-10458729.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The election of a far-right leader in a German state marks a significant shift in European politics and historical context."
-      },
-      "classified_at": "2026-12-08T22:03:38.744522+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
