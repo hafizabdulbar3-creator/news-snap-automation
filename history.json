@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/jensen-huang-back-as-nvidia-ceo-within-11-days-of-resigning-who-are-the-big-winners-and-losers-ws-lrt-10440249.html?comscorekw=jionews",
-      "title": "Jensen Huang Back As Nvidia CEO Within 11 Days Of Resigning: Who Are The Big Winners And Losers?",
-      "headline": "Jensen Huang Returns As Nvidia CEO Within 11 Days Of Resigning",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17967148539223639",
-      "timestamp": "2026-11-25T11:10:54.758699+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/libyan-army-vows-retaliation-after-2-naval-officers-die-of-wounds-from-ukrainian-drone-attack-2026-11-25-141835",
       "title": "Libyan Army Vows Retaliation After Officers Die in Ukraine Drone Attack",
       "headline": "Libyan Army Vows Retaliation After Officers Die in Ukraine Drone Attack",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18084329315389823",
       "timestamp": "2026-12-08T11:47:18.544789+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/us-man-laid-off-6-times-twice-by-microsoft-says-repeated-job-losses-have-nearly-wiped-out-his-savings-ws-l-10457489.html?comscorekw=jionews",
+      "title": "US Man Laid Off 6 Times, Twice By Microsoft, Says Repeated Job Losses Have Nearly Wiped Out His Savings",
+      "headline": "US Tech Professional Laid Off Six Times, Twice By Microsoft",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17899550199616799",
+      "timestamp": "2026-12-08T12:13:15.846491+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "US Man Laid Off 6 Times, Twice By Microsoft, Says Repeated Job Losses Have Nearly Wiped Out His Savings",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/us-man-laid-off-6-times-twice-by-microsoft-says-repeated-job-losses-have-nearly-wiped-out-his-savings-ws-l-10457489.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business & Economy",
-        "reason": "A story about job losses and economic impact is a relevant economic trend, though specific to an individual."
-      },
-      "classified_at": "2026-12-08T10:13:18.484371+00:00"
-    },
     {
       "title": "From Operation Barga To Ease Of Doing Business: Is Bengal Rewriting Its Industrial Policy Philosophy?",
       "domain": "news18.com",
