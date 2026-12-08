@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/photogallery/cities/new-delhi-news/indias-expressway-boom-from-delhi-mumbai-to-bengaluru-vijayawada-10-big-road-projects-to-watch-ws-l-10440190.html?comscorekw=jionews",
-      "title": "India's Expressway Boom: 10 Major Corridors That Are Bringing Cities Closer",
-      "headline": "India's Expressway Boom: 10 Major Corridors Connecting Cities",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17970596085226791",
-      "timestamp": "2026-11-25T10:03:17.734214+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/how-karnataka-bagged-pixxels-350-crore-satellite-manufacturing-investment-in-just-two-weeks-ws-klt-10440177.html?comscorekw=jionews",
       "title": "How Karnataka Bagged Pixxel's ₹350-Crore Satellite Manufacturing Investment In Just Two Weeks",
       "headline": "Karnataka Secures ₹350-Crore Satellite Investment From Pixxel",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18659698372039307",
       "timestamp": "2026-12-08T10:49:57.982530+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/sc-hearing-on-cec-appointment-constitution-bench-closes-recall-application-lists-case-for-january-ws-kl-10457710.html?comscorekw=jionews",
+      "title": "SC Hearing On CEC Appointment: Constitution Bench Closes Recall Application, Lists Case For January",
+      "headline": "SC Constitution Bench Closes Recall Application, Lists CEC Case For January",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17980860716934452",
+      "timestamp": "2026-12-08T11:21:16.471733+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "SC Hearing On CEC Appointment: Constitution Bench Closes Recall Application, Lists Case For January",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/sc-hearing-on-cec-appointment-constitution-bench-closes-recall-application-lists-case-for-january-ws-kl-10457710.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Updates on Supreme Court hearings regarding constitutional appointments are standard legal and political news."
-      },
-      "classified_at": "2026-12-08T10:13:18.484367+00:00"
-    },
     {
       "title": "Mindy Kaling Slammed for Weight-Loss Drug Disclosure and Brand Deal",
       "domain": "news18.com",
