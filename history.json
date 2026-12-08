@@ -4602,7 +4602,30 @@
       "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "India And United States Nearing Bilateral Trade Deal Closure With Few Details Remaining",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/round-the-clock-negotiations-india-us-near-trade-deal-closure-as-vikram-misri-says-only-few-details-remain-2026-12-08-142846",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A potential bilateral trade deal between India and the United States is nearing closure, which has significant economic and geopolitical implications for both nations."
+      },
+      "classified_at": "2026-12-08T17:05:35.576050+00:00"
+    },
+    {
+      "title": "Subramanian Swamy Withdraws 2021 Plea, Ending Trial Stay Against Sonia And Rahul Gandhi",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/national-herald-case-twist-subramanian-swamy-drops-2021-plea-ending-stay-on-trial-against-sonia-rahul-gandhi-ws-lrt-10458617.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A legal development involving a prominent political figure and their family members, relevant to domestic legal proceedings but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-08T17:05:35.576068+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
