@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/from-gokul-to-latur-congress-finds-new-political-momentum-in-maharashtras-cooperative-belt-ws-l-10439922.html?comscorekw=jionews",
-      "title": "From Gokul To Latur: Congress Finds New Political Momentum In Maharashtra's Cooperative Belt",
-      "headline": "Congress Seeks New Momentum In Maharashtra's Cooperative Belt",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120532727008638",
-      "timestamp": "2026-11-25T06:55:29.149137+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/cjps-saurav-das-moves-delhi-high-court-after-being-stopped-at-airport-from-travelling-to-uk-ws-l-10439968.html?comscorekw=jionews",
       "title": "CJP's Saurav Das Moves Delhi High Court After Being Stopped At Airport From Travelling To UK",
       "headline": "CJP Saurav Das Seeks Court Intervention After UK Travel Stop",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18125001794057825",
       "timestamp": "2026-12-08T08:18:49.106640+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/karnataka-cabinet-approves-bill-to-protect-states-identity-cultural-icons-and-monuments-ws-kl-10457192.html?comscorekw=jionews",
+      "title": "Karnataka Cabinet Approves Bill To Protect State's Identity, Cultural Icons And Monuments",
+      "headline": "Karnataka Cabinet Approves Bill To Protect State's Identity, Cultural Icons And Monuments",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120230450618932",
+      "timestamp": "2026-12-08T08:44:38.356500+00:00"
     }
   ],
   "processed": [
@@ -4615,17 +4615,6 @@
         "reason": "An internal corporate governance issue involving an auditor resignation is a business news item."
       },
       "classified_at": "2026-12-08T07:20:49.907587+00:00"
-    },
-    {
-      "title": "Karnataka Cabinet Approves Bill To Protect State's Identity, Cultural Icons And Monuments",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/karnataka-cabinet-approves-bill-to-protect-states-identity-cultural-icons-and-monuments-ws-kl-10457192.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "The approval of a bill to protect cultural icons is a standard legislative development."
-      },
-      "classified_at": "2026-12-08T07:20:49.907589+00:00"
     }
   ],
   "quota_cooldown": {
