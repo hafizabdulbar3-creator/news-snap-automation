@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/tamil-nadu-to-sign-over-rs-50000-crore-in-fresh-deals-across-70-pacts-at-chennai-investor-meet-ws-lrt-10439559.html?comscorekw=jionews",
-      "title": "Tamil Nadu To Sign 'Over Rs 50,000 Crore' In Fresh Deals Across 70 Pacts At Chennai Investor Meet",
-      "headline": "Tamil Nadu To Sign Over Rs 50,000 Crore In Deals At Chennai Investor Meet",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18046206107838778",
-      "timestamp": "2026-11-24T22:10:23.071770+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/prabhas-joins-union-minister-g-kishan-reddy-for-hyderabad-walks-for-nasha-mukt-bharat-2026-11-24-141793",
       "title": "Prabhas Joins Union Minister G Kishan Reddy For Hyderabad Walks For 'Nasha Mukt Bharat'",
       "headline": "Prabhas Joins G Kishan Reddy For Hyderabad Walks For Nasha Mukt Bharat",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122370923518865",
       "timestamp": "2026-12-08T02:55:57.484458+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/vance-says-us-not-in-stage-of-major-combat-operations-after-f-16-incident-araghchi-warns-it-could-have-started-new-war-2026-12-08-142781",
+      "title": "US Rejects Major Combat Operations as Iran Warns Jet Incident Sparked War Risks",
+      "headline": "US Rejects Major Combat Operations After Iran Warns of War Risks",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18456202996126946",
+      "timestamp": "2026-12-08T03:22:07.557300+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,63 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Threatens Global Troop Pullout And Foreign Aid Cut Amid Shutdown Dispute",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/if-democrats-force-shutdown-trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-foreign-aid-including-ukraine-2026-12-08-142783",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "This involves threats regarding global troop deployments and foreign aid cuts, which are major geopolitical policy decisions."
+      },
+      "classified_at": "2026-12-08T03:21:40.352570+00:00"
+    },
+    {
+      "title": "Goa Police Arrest Beach Hotel Worker Over Alleged Assault of 14-Year-Old French Tourist",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/goa-police-arrest-beach-hotel-worker-over-alleged-assault-of-14-year-old-french-tourist-2026-12-08-142782",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "This is a local crime report involving the arrest of a worker for assault, which is a legitimate public interest story but of regional rather than global consequence."
+      },
+      "classified_at": "2026-12-08T03:21:40.352576+00:00"
+    },
+    {
+      "title": "RJD Clarifies Lalu and Rabri Security Upgrade Amid Cross-Voting Row",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/media-making-sensation-after-delimitation-cross-voting-row-rjd-clarifies-lalu-rabris-security-upgrade-ws-kl-10456977.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This concerns the security details of political figures, which is a matter of national/regional policy and public interest."
+      },
+      "classified_at": "2026-12-08T03:21:40.352579+00:00"
+    },
+    {
+      "title": "JD Vance Defends Nvidia CEO Jensen Huang And Urges Stronger Export Controls",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/jensen-huang-not-under-investigation-hasn-t-been-jd-vance-defends-nvidia-ceo-urges-congress-to-strengthen-export-controls-2026-12-08-142779",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "This involves a high-profile US politician discussing export controls for a major technology company, a significant topic in tech policy and trade."
+      },
+      "classified_at": "2026-12-08T03:21:40.352582+00:00"
+    },
+    {
+      "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/netanyahu-is-a-criminal-araghchi-says-iran-doesn-t-care-about-israel-s-politics-amid-possible-leadership-change-2026-12-08-142776",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "This is a diplomatic statement regarding leadership changes in a foreign nation, which is a standard geopolitical update but not a major crisis."
+      },
+      "classified_at": "2026-12-08T03:21:40.352585+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
