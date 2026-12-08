@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/egypt-ring-road-horror-at-least-30-killed-15-injured-after-petroleum-truck-catches-fire-2026-11-25-141861",
-      "title": "Egypt Ring Road Horror: At Least 30 Killed, 15 Injured After Petroleum Truck Catches Fire",
-      "headline": "Egypt Ring Road Horror: 31 Killed, 21 Injured in Fuel Tanker Fire",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18085077086709335",
-      "timestamp": "2026-11-26T00:33:38.534177+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/same-turnover-different-rate-why-msme-loan-offers-vary-2026-11-25-141859",
       "title": "Same Turnover, Different Rate: Why MSME Loan Offers Vary",
       "headline": "Same Turnover, Different Rate: Why MSME Loan Offers Vary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18075682055495977",
       "timestamp": "2026-12-08T16:39:49.145510+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/round-the-clock-negotiations-india-us-near-trade-deal-closure-as-vikram-misri-says-only-few-details-remain-2026-12-08-142846",
+      "title": "India And United States Nearing Bilateral Trade Deal Closure With Few Details Remaining",
+      "headline": "India, US Nearing Bilateral Trade Deal Closure",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17917570620564011",
+      "timestamp": "2026-12-08T17:10:56.160866+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "India And United States Nearing Bilateral Trade Deal Closure With Few Details Remaining",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/round-the-clock-negotiations-india-us-near-trade-deal-closure-as-vikram-misri-says-only-few-details-remain-2026-12-08-142846",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A potential bilateral trade deal between India and the United States is nearing closure, which has significant economic and geopolitical implications for both nations."
-      },
-      "classified_at": "2026-12-08T17:05:35.576050+00:00"
-    },
     {
       "title": "Subramanian Swamy Withdraws 2021 Plea, Ending Trial Stay Against Sonia And Rahul Gandhi",
       "domain": "news18.com",
