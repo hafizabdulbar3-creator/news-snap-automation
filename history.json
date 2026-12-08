@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/president-droupadi-murmu-approves-summoning-both-houses-of-parliament-for-winter-session-2026-12-05-142611",
-      "title": "President Droupadi Murmu Approves Summoning Both Houses of Parliament for Winter Session",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-05T16:15:35.498892+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/india/pm-modi-pays-tribute-to-dr-br-ambedkar-on-71st-mahaparinirvan-diwas-recalls-his-ideals-2026-12-06-142628",
-      "title": "PM Modi Pays Tribute To Dr BR Ambedkar On 71st Mahaparinirvan Diwas, Recalls His Ideals",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-06T05:00:05.421115+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/viral/bittu-tabahi-praises-clean-russian-streets-sparks-debate-over-indias-civic-sense-spitting-facts-isnt-disrespect-ws-l-10454867.html?comscorekw=jionews",
       "title": "Bittu Tabahi Praises Russian Cleanliness, Sparking Major Civic Sense Debate",
       "domain": "news18.com",
@@ -4597,6 +4579,15 @@
       "title": "From Prague To Miami: PM Modi's 4-Nation Tour To Focus On Canada Ties, G20 Summit, India-EU Partnership",
       "domain": "republicworld.com",
       "timestamp": "2026-12-07T13:51:06.264553+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/viral/family-lays-out-an-elaborate-feast-on-bengaluru-airport-benches-viral-video-sparks-civic-sense-debate-ws-l-10457191.html?comscorekw=jionews",
+      "title": "Family Lays Out An Elaborate Feast On Bengaluru Airport Benches, Viral Video Sparks Civic Sense Debate",
+      "domain": "news18.com",
+      "timestamp": "2026-12-08T05:31:34.126206+00:00",
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
