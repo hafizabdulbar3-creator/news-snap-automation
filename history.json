@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/bjp-s-face-is-lotus-mlas-will-decide-cm-keshav-maurya-backs-yogi-adityanath-rules-out-self-as-contender-for-up-s-top-post-2026-11-25-141836",
-      "title": "Who Will Lead UP? Maurya Backs Adityanath, Dismisses Own CM Bid",
-      "headline": "Maurya Backs Adityanath, Rules Out CM Bid",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18356180587271239",
-      "timestamp": "2026-11-25T13:00:34.205529+00:00"
-    },
-    {
       "url": "https://www.news18.com/lifestyle/health-and-fitness/cancer-linked-chemicals-in-bisleri-water-how-purification-by-products-bromate-and-pahs-raise-health-concerns-ws-l-10440559.html?comscorekw=jionews",
       "title": "FSSAI Flags Cancer-Linked Chemicals in Bisleri Water, Raising Safety Questions",
       "headline": "FSSAI Flags Cancer-Linked Chemicals in Bisleri Water",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18353771332284120",
       "timestamp": "2026-12-08T13:15:50.661407+00:00"
+    },
+    {
+      "url": "https://www.news18.com/explainers/india-bangladesh-ganga-water-sharing-treaty-expires-on-december-12-what-is-it-and-what-if-it-is-not-renewed-ws-klrt-10457618.html?comscorekw=jionews",
+      "title": "India-Bangladesh Ganga Water Sharing Treaty Expires On Dec 12: What Will Happen If It Is Not Renewed?",
+      "headline": "India-Bangladesh Water Treaty Expires Dec 12: What Happens Next?",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18382558138213645",
+      "timestamp": "2026-12-08T13:47:19.970710+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "India-Bangladesh Ganga Water Sharing Treaty Expires On Dec 12: What Will Happen If It Is Not Renewed?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/explainers/india-bangladesh-ganga-water-sharing-treaty-expires-on-december-12-what-is-it-and-what-if-it-is-not-renewed-ws-klrt-10457618.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "International Relations",
-        "reason": "The expiration of a bilateral water-sharing treaty is a significant regional policy issue with potential economic and diplomatic consequences, but it is not a global geopolitical crisis."
-      },
-      "classified_at": "2026-12-08T13:15:25.228132+00:00"
-    },
     {
       "title": "Iran Cites 'Influenza' To Declare Wednesday Public Holiday As Fuel Crisis Bites Amid War With US",
       "domain": "news18.com",
