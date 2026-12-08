@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/savings-and-investments/gold-silver-rates-today-check-24k-22k-gold-prices-in-delhi-mumbai-chennai-and-other-cities-on-november-25-ws-l-10439834.html?comscorekw=jionews",
-      "title": "Gold, Silver Prices Drop Across India: What You Need to Know Today",
-      "headline": "Gold, Silver Prices Drop Across India Today",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18053555171811296",
-      "timestamp": "2026-11-25T08:41:19.541139+00:00"
-    },
-    {
       "url": "https://www.news18.com/business/economy/walmart-owned-flipkart-ceo-kalyan-krishnamurthy-to-step-down-after-11-years-ws-l-10440392.html?comscorekw=jionews",
       "title": "Walmart-Owned Flipkart CEO Kalyan Krishnamurthy To Step Down After 11 Years",
       "headline": "Flipkart CEO Kalyan Krishnamurthy To Step Down After 11 Years",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122011870791076",
       "timestamp": "2026-12-08T09:47:30.683643+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/russia-ukraine-war-the-endgame-has-begun-maj-gen-gd-bakshi-on-moscow-s-next-move-2026-12-08-142817",
+      "title": "Russia-Ukraine War: 'The Endgame Has Begun' Maj Gen GD Bakshi On Moscow's Next Move",
+      "headline": "Russia-Ukraine War: 'The Endgame Has Begun' Maj Gen GD Bakshi On Moscow's Next Move",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17881252419635492",
+      "timestamp": "2026-12-08T10:18:45.571719+00:00"
     }
   ],
   "processed": [
@@ -4604,17 +4604,6 @@
         "reason": "Discussion regarding trade routes and economic strategy is a standard regional economic topic."
       },
       "classified_at": "2026-12-08T10:13:18.484341+00:00"
-    },
-    {
-      "title": "Russia-Ukraine War: 'The Endgame Has Begun' Maj Gen GD Bakshi On Moscow's Next Move",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/russia-ukraine-war-the-endgame-has-begun-maj-gen-gd-bakshi-on-moscow-s-next-move-2026-12-08-142817",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The Russia-Ukraine war is a major ongoing geopolitical conflict with global consequences."
-      },
-      "classified_at": "2026-12-08T10:13:18.484361+00:00"
     },
     {
       "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
