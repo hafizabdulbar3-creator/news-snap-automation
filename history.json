@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/they-did-not-stand-by-us-bihar-congress-ends-alliance-with-rjd-after-cross-voting-row-2026-12-07-142731",
-      "title": "'They Did Not Stand By Us': Bihar Congress Ends Alliance With RJD After Cross-Voting Row",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-07T11:50:42.629739+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
-    },
-    {
-      "url": "https://www.republicworld.com/videos/global/if-you-shoot-enough-you-hit-something-us-aircraft-mistakenly-targets-its-own-f-16-trump-reacts-2026-12-07-142738",
-      "title": "'If You Shoot Enough, You Hit Something': US Aircraft Mistakenly Targets Its Own F-16, Trump Reacts",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-07T12:48:20.130007+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 14."
-    },
-    {
       "url": "https://www.republicworld.com/india/from-prague-to-miami-pm-modi-s-4-nation-tour-to-focus-on-canada-ties-g20-summit-india-eu-partnership-2026-12-07-142744",
       "title": "From Prague To Miami: PM Modi's 4-Nation Tour To Focus On Canada Ties, G20 Summit, India-EU Partnership",
       "domain": "republicworld.com",
@@ -4591,9 +4573,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/business/swiggy-to-scale-back-instamart-operations-in-tier-ii-tier-iii-cities-amid-network-review-2026-12-09-142915",
+      "title": "Swiggy To Scale Back Instamart Operations In Tier-II, Tier-III Cities Amid Network Review",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-09T13:09:58.459030+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "UP Assembly Winter Session To Begin On December 11: Check Full Schedule And Key Dates",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/up-assembly-winter-session-to-begin-on-december-11-check-full-schedule-and-key-dates-2026-12-09-142913",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Scheduled legislative session and government agenda."
+      },
+      "classified_at": "2026-12-09T13:09:39.014220+00:00"
+    },
+    {
+      "title": "NCP-SP MP Bats For Supriya Sule As Maharashtra CM, Fadnavis's Delhi Visit Fuels Alliance Buzz",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/ncp-sp-mp-bats-for-supriya-sule-as-maharashtra-cm-fadnavis-s-delhi-visit-fuels-alliance-buzz-2026-12-09-142914",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political maneuvering and coalition speculation regarding state leadership."
+      },
+      "classified_at": "2026-12-09T13:09:39.014224+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
