@@ -4584,7 +4584,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Defying Trump's Demand? US Fed May Raise Interest Rates As Inflation Hits 3-Year High",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/fed-expected-to-raise-interest-rates-despite-pressure-from-trump-ws-l-10460362.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Central bank policy decisions regarding interest rates and inflation are major economic events with global financial implications."
+      },
+      "classified_at": "2026-12-09T18:14:04.495388+00:00"
+    },
+    {
+      "title": "New Zealand Finds Over 13,000 Airbus Aircraft Face Engine Shutdown Risk Due To Faulty Fire Switches",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/over-13000-airbus-aircraft-may-face-engine-shutdown-risk-due-to-faulty-fire-switches-new-zealand-finds-2026-12-09-142935",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A significant aviation safety issue affecting a major manufacturer's fleet is a matter of public safety and economic interest."
+      },
+      "classified_at": "2026-12-09T18:14:04.495406+00:00"
+    },
+    {
+      "title": "Search for Escaped Man Eater Tiger T-37 Enters Fifth Day in Tamil Nadu; Trained Elephants Join Operation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/search-for-escaped-man-eater-tiger-t-37-enters-fifth-day-in-tamil-nadu-trained-elephants-join-operation-2026-12-09-142934",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A search operation for a dangerous animal in a specific region is a notable public safety event."
+      },
+      "classified_at": "2026-12-09T18:14:04.495411+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
