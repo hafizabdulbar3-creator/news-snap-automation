@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/fifa-confirms-cyberattack-says-hackers-accessed-limited-set-of-personal-and-business-information-2026-11-26-141928",
-      "title": "FIFA Confirms Cyberattack, Says Hackers Accessed 'Limited Set' of Personal and Business Information",
-      "headline": "FIFA Confirms Cyberattack, Hackers Accessed Limited Data",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18190868476417331",
-      "timestamp": "2026-11-26T13:27:23.677462+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/terrorism-knows-no-borders-israel-backs-india-s-fight-against-terrorism-on-2611-anniversary-2026-11-26-141925",
       "title": "'Terrorism Knows No Borders': Israel Backs India's Fight against Terrorism on 26/11 Anniversary",
       "headline": "Israel Backs India's Fight Against Terrorism on 26/11 Anniversary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136233190776991",
       "timestamp": "2026-12-09T10:02:47.601511+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bhubaneswar/1018-arrested-in-6-days-after-odisha-hooch-tragedy-that-claimed-42-lives-ws-l-10459484.html?comscorekw=jionews",
+      "title": "1,018 Arrested In 6 Days After Odisha Hooch Tragedy That Claimed 42 Lives",
+      "headline": "1,018 Arrested In Odisha Hooch Crackdown After 42 Deaths",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18035329097881844",
+      "timestamp": "2026-12-09T10:34:00.322652+00:00"
     }
   ],
   "processed": [
@@ -4615,17 +4615,6 @@
         "reason": "Crowds seeking visas reflect diplomatic relations but are a routine social phenomenon rather than a major news event."
       },
       "classified_at": "2026-12-09T10:28:30.971539+00:00"
-    },
-    {
-      "title": "1,018 Arrested In 6 Days After Odisha Hooch Tragedy That Claimed 42 Lives",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/bhubaneswar/1018-arrested-in-6-days-after-odisha-hooch-tragedy-that-claimed-42-lives-ws-l-10459484.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A tragedy resulting in 42 deaths and mass arrests highlights serious public safety and governance issues."
-      },
-      "classified_at": "2026-12-09T10:28:30.971543+00:00"
     },
     {
       "title": "New WhatsApp Feature: Scam Alert Tool Can Help Protect You From Fraud; Here's How To Enable It",
