@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/terrorism-knows-no-borders-israel-backs-india-s-fight-against-terrorism-on-2611-anniversary-2026-11-26-141925",
-      "title": "'Terrorism Knows No Borders': Israel Backs India's Fight against Terrorism on 26/11 Anniversary",
-      "headline": "Israel Backs India's Fight Against Terrorism on 26/11 Anniversary",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17916733524504419",
-      "timestamp": "2026-11-26T13:53:11.987390+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/nc-joins-congress-to-raise-jk-statehood-restoration-at-constitution-march-bjp-hits-back-ws-l-10442261.html?comscorekw=jionews",
       "title": "NC Joins Congress To Raise J&K Statehood Restoration At Constitution March, BJP Hits Back",
       "headline": "NC Joins Congress To Demand J&K Statehood Restoration",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18035329097881844",
       "timestamp": "2026-12-09T10:34:00.322652+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/japan-airport-outage-84-flights-cancelled-over-9000-passengers-affected-ws-kl-10459622.html?comscorekw=jionews",
+      "title": "Japan Airport Outage: 84 Flights Cancelled, Over 9,000 Passengers Affected",
+      "headline": "Japan Airport Outage: 84 Flights Cancelled",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120208316037322",
+      "timestamp": "2026-12-09T10:59:55.129531+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Japan Airport Outage: 84 Flights Cancelled, Over 9,000 Passengers Affected",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/japan-airport-outage-84-flights-cancelled-over-9000-passengers-affected-ws-kl-10459622.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "Airport disruptions affecting thousands of passengers are significant operational issues but do not constitute a major geopolitical event."
-      },
-      "classified_at": "2026-12-09T10:28:30.971534+00:00"
-    },
     {
       "title": "Indians Line Up Early for Chinese Visas in Viral Video",
       "domain": "news18.com",
