@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-aqi-remains-poor-at-228-anand-vihar-records-332-sc-weighs-bs-vi-vehicle-curbs-2026-11-26-141876",
-      "title": "Delhi AQI Remains 'Poor' At 228, Anand Vihar Records 332; SC Weighs BS-VI Vehicle Curbs",
-      "headline": "Delhi AQI Remains 'Poor' At 228, Anand Vihar Records 332",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18035044457911374",
-      "timestamp": "2026-11-26T06:26:21.620179+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/gandhi-family-legacy-vs-sps-numbers-who-really-has-the-stronger-claim-to-amethi-rae-bareli-ws-kl-10441344.html?comscorekw=jionews",
       "title": "Gandhi Family Legacy Vs SP's Numbers: Who Really Has The Stronger Claim To Amethi-Rae Bareli?",
       "headline": "Gandhi Legacy Vs SP Numbers: Who Claims Amethi-Rae Bareli?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17945077752403699",
       "timestamp": "2026-12-09T03:16:19.885569+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/lord-ram-will-not-accept-his-puja-bjp-slams-akhilesh-yadav-over-ram-mandir-visit-exclusive-2026-12-09-142859",
+      "title": "'Lord Ram Will Not Accept His Puja': BJP Targets Akhilesh Yadav Over Ram Mandir Visit | EXCLUSIVE",
+      "headline": "BJP Targets Akhilesh Yadav Over Ram Mandir Visit",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17955182076055300",
+      "timestamp": "2026-12-09T03:47:32.309509+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Lord Ram Will Not Accept His Puja': BJP Targets Akhilesh Yadav Over Ram Mandir Visit | EXCLUSIVE",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/lord-ram-will-not-accept-his-puja-bjp-slams-akhilesh-yadav-over-ram-mandir-visit-exclusive-2026-12-09-142859",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary and targeting by a political party regarding a religious figure and a visit."
-      },
-      "classified_at": "2026-12-09T02:49:39.967827+00:00"
-    },
     {
       "title": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere'",
       "domain": "republicworld.com",
