@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/is-netanyahu-s-exit-near-eisenkot-moves-to-oust-israeli-pm-signals-likud-outreach-2026-12-07-142667",
-      "title": "Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-07T01:42:09.062688+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Is Netanyahu's Exit Near? Eisenkot Moves To Oust Israeli PM, Signals Likud Outreach'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
       "url": "https://www.republicworld.com/travel/skip-kashmir-and-himachal-crowds-sarathal-valley-bhalessa-offer-best-snowy-winter-escape-2026-12-07-142708",
       "title": "Skip Kashmir And Himachal Crowds - Sarathal Valley, Bhalessa Offer Best Snowy Winter Escape",
       "domain": "republicworld.com",
@@ -4600,9 +4591,52 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/delhis-biggest-mdma-haul-513-kg-of-ecstasy-seized-4-arrested-in-international-cartel-bust-ws-l-10458862.html?comscorekw=jionews",
+      "title": "Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust",
+      "domain": "news18.com",
+      "timestamp": "2026-12-09T04:39:59.177139+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Swiggy Instamart to Exit 10 Smaller Cities Amid Rising Losses; 340 Jobs Already Cut in Restructuring Push",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/swiggy-instamart-to-exit-10-smaller-cities-amid-rising-losses-340-jobs-already-cut-in-restructuring-push-2026-12-09-142870",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate restructuring story involving job cuts and the exit from smaller markets due to financial losses."
+      },
+      "classified_at": "2026-12-09T04:39:31.312329+00:00"
+    },
+    {
+      "title": "17-Year-Old Faces Murder Charges In NYC's Subway Attack That Killed Brooklyn Chef",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/17-year-old-faces-murder-charges-in-nyc-s-subway-attack-that-killed-brooklyn-chef-2026-12-09-142869",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A local crime story involving a fatal subway attack and the subsequent arrest of a minor, which is a notable public safety issue but lacks broad international consequence."
+      },
+      "classified_at": "2026-12-09T04:39:31.312334+00:00"
+    },
+    {
+      "title": "'It's Still Not Over': D Gukesh Not Losing Hope Despite Crushing Blow In World Chess Championship",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/chess/its-still-not-over-d-gukesh-not-losing-hope-despite-crushing-blow-in-world-chess-championship-ws-lr-10458884.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A sports update regarding a competitor in a World Chess Championship, which is of interest to the specific community but not a major global event."
+      },
+      "classified_at": "2026-12-09T04:39:31.312337+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
