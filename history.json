@@ -4627,11 +4627,11 @@
   "token_metadata": {
     "token_type": "bearer",
     "expires_in": 5184000,
-    "refreshed_at": "2026-12-08T14:50:17.317204+00:00",
-    "expires_at": "2027-02-06T14:50:17.317204+00:00",
+    "refreshed_at": "2026-12-09T17:15:39.372836+00:00",
+    "expires_at": "2027-02-07T17:15:39.372836+00:00",
     "secret_updated": true,
     "secret_status": "UPDATED_SUCCESSFULLY",
     "status": "HEALTHY",
-    "updated_at": "2026-12-08T14:50:19.055087+00:00"
+    "updated_at": "2026-12-09T17:15:40.769875+00:00"
   }
 }
