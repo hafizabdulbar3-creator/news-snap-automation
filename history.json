@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/heroes-who-gave-everything-priyanka-chopra-honours-26-11-mumbai-attack-martyrs-on-18th-anniversary-ws-kl-10442512.html?comscorekw=jionews",
-      "title": "'Heroes Who Gave Everything': Priyanka Chopra Honours 26/11 Mumbai Attack Martyrs On 18th Anniversary",
-      "headline": "Priyanka Chopra Honours 26/11 Martyrs On 18th Anniversary",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17992455879116900",
-      "timestamp": "2026-11-26T17:42:17.807401+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/samay-raina-becomes-worlds-first-youtuber-to-cross-1-million-channel-members-ws-klt-10442554.html?comscorekw=jionews",
       "title": "Samay Raina Becomes World's First YouTuber To Cross 1 Million Channel Members",
       "headline": "Samay Raina Becomes First YouTuber To Cross 1 Million Channel Members",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17971063365232745",
       "timestamp": "2026-12-09T14:18:38.849787+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-replace-netanyahu-as-pm-2026-12-09-142916",
+      "title": "Israel's Gadi Eisenkot Strikes Deal With Ultra-Orthodox Party, Boosting Bid to Replace Netanyahu as PM",
+      "headline": "Eisenkot Strikes Deal With Ultra-Orthodox Party to Replace Netanyahu",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18351442249253977",
+      "timestamp": "2026-12-09T14:44:10.974673+00:00"
     }
   ],
   "processed": [
@@ -4606,17 +4606,6 @@
         "reason": "A consumer advice article regarding the affordability of pet insurance, which is of limited public interest."
       },
       "classified_at": "2026-12-09T14:12:32.237330+00:00"
-    },
-    {
-      "title": "Israel's Gadi Eisenkot Strikes Deal With Ultra-Orthodox Party, Boosting Bid to Replace Netanyahu as PM",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-replace-netanyahu-as-pm-2026-12-09-142916",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major political development involving the formation of a coalition for a leadership challenge in a key geopolitical player, Israel, with broad international implications."
-      },
-      "classified_at": "2026-12-09T14:12:32.237339+00:00"
     }
   ],
   "quota_cooldown": {
