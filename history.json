@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/zakir-naiks-irf-ban-centre-empowers-states-uts-to-seize-funds-notify-premises-under-uapa-ws-l-10442725.html?comscorekw=jionews",
-      "title": "Zakir Naik's IRF Ban: Centre Empowers States, UTs To Seize Funds, Notify Premises Under UAPA",
-      "headline": "Centre Empowers States To Seize Zakir Naik's IRF Funds",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120260330007395",
-      "timestamp": "2026-11-27T02:05:52.558717+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-calls-the-pre-election-gdp-figures-fake-and-demands-an-investigation-of-commerce-department-2026-11-26-141941",
       "title": "Trump Calls the Pre-Election GDP Figures 'Fake' and Demands an Investigation of Commerce Department",
       "headline": "Trump Calls Pre-Election GDP Figures 'Fake' and Demands Probe",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18013887158778863",
       "timestamp": "2026-12-09T18:19:19.383817+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/over-13000-airbus-aircraft-may-face-engine-shutdown-risk-due-to-faulty-fire-switches-new-zealand-finds-2026-12-09-142935",
+      "title": "New Zealand Finds Over 13,000 Airbus Aircraft Face Engine Shutdown Risk Due To Faulty Fire Switches",
+      "headline": "New Zealand Warns 13,651 Airbus Aircraft Face Engine Shutdown Risk",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18339404701263295",
+      "timestamp": "2026-12-09T18:50:34.032106+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "New Zealand Finds Over 13,000 Airbus Aircraft Face Engine Shutdown Risk Due To Faulty Fire Switches",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/over-13000-airbus-aircraft-may-face-engine-shutdown-risk-due-to-faulty-fire-switches-new-zealand-finds-2026-12-09-142935",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A significant aviation safety issue affecting a major manufacturer's fleet is a matter of public safety and economic interest."
-      },
-      "classified_at": "2026-12-09T18:14:04.495406+00:00"
-    },
     {
       "title": "Search for Escaped Man Eater Tiger T-37 Enters Fifth Day in Tamil Nadu; Trained Elephants Join Operation",
       "domain": "republicworld.com",
