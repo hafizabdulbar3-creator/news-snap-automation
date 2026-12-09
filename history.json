@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-nato-chief-urge-putin-to-pull-back-and-avoid-actions-that-could-expand-the-war-in-ukraine-2026-11-26-141939",
-      "title": "Urgent Plea: Trump, NATO Chief Warn Putin Against Ukraine War Escalation",
-      "headline": "Trump and NATO Chief Warn Putin Against Escalation",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18362470966217806",
-      "timestamp": "2026-11-26T17:16:09.127329+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/heroes-who-gave-everything-priyanka-chopra-honours-26-11-mumbai-attack-martyrs-on-18th-anniversary-ws-kl-10442512.html?comscorekw=jionews",
       "title": "'Heroes Who Gave Everything': Priyanka Chopra Honours 26/11 Mumbai Attack Martyrs On 18th Anniversary",
       "headline": "Priyanka Chopra Honours 26/11 Martyrs On 18th Anniversary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18172973956478083",
       "timestamp": "2026-12-09T13:46:40.469206+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/guruvayur-blast-indian-oil-adani-gas-executive-among-6-arrested-after-png-leak-kills-three-elderly-siblings-2026-12-09-142921",
+      "title": "Six Arrested Over Gas Leak Explosion That Killed Three Siblings",
+      "headline": "Six Arrested Over Gas Leak Explosion That Killed Three Siblings",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17971063365232745",
+      "timestamp": "2026-12-09T14:18:38.849787+00:00"
     }
   ],
   "processed": [
@@ -4606,17 +4606,6 @@
         "reason": "A consumer advice article regarding the affordability of pet insurance, which is of limited public interest."
       },
       "classified_at": "2026-12-09T14:12:32.237330+00:00"
-    },
-    {
-      "title": "Six Arrested Over Gas Leak Explosion That Killed Three Siblings",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/guruvayur-blast-indian-oil-adani-gas-executive-among-6-arrested-after-png-leak-kills-three-elderly-siblings-2026-12-09-142921",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A serious incident involving a gas leak explosion resulting in multiple fatalities has led to arrests, indicating a significant public safety event."
-      },
-      "classified_at": "2026-12-09T14:12:32.237334+00:00"
     },
     {
       "title": "Israel's Gadi Eisenkot Strikes Deal With Ultra-Orthodox Party, Boosting Bid to Replace Netanyahu as PM",
