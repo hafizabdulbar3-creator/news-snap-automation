@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/explosion-at-major-oil-refinery-in-bangkok-triggers-evacuation-alert-no-casualties-reported-2026-11-26-141905",
-      "title": "Explosion At Major Bangkok Oil Refinery Sends Thick Black Smoke Into Sky, Residents Told To Evacuate",
-      "headline": "Explosion Rocks Major Bangkok Oil Refinery, Evacuation Alert Issued",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17897118450435733",
-      "timestamp": "2026-11-26T09:33:39.088227+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/huge-explosion-at-bangkok-oil-depot-sends-thick-black-smoke-into-sky-residents-asked-to-evacuate-10441871.html?comscorekw=jionews",
       "title": "Explosion at Bangkok oil depot; evacuation underway",
       "headline": "Massive explosion rocks Bangkok oil depot",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18017653748761727",
       "timestamp": "2026-12-09T06:29:00.134153+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/banke-bihari-temple-was-misused-pilgrims-harassed-cji-surya-kant-pulls-up-vrindavan-priests-ws-l-10459130.html?comscorekw=jionews",
+      "title": "'Banke Bihari Temple Was Misused, Pilgrims Harassed': CJI Surya Kant Pulls Up Vrindavan Priests",
+      "headline": "CJI Surya Kant Criticizes Vrindavan Priests Over Temple Misuse",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17897270775653740",
+      "timestamp": "2026-12-09T06:55:41.514717+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,96 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "All 30 Under Quarantine Test Negative for Nipah Virus; No New Cases Reported: Telangana Health Minister",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/all-30-under-quarantine-test-negative-for-nipah-virus-no-new-cases-reported-telangana-health-minister-2026-12-09-142884",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "A health update regarding a viral outbreak in a specific region, though positive, is a standard public health report rather than a global crisis."
+      },
+      "classified_at": "2026-12-09T06:55:05.415488+00:00"
+    },
+    {
+      "title": "Reach Out To Women On Reservation Bill, Fight Polls Unitedly: PM Modi's Message To BJP Leaders",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/reach-out-to-women-on-reservation-bill-fight-polls-unitedly-pm-modis-message-to-bjp-leaders-ws-kl-10459132.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "India",
+        "reason": "A political advisory message from a national leader to party members regarding internal strategy is a standard political update."
+      },
+      "classified_at": "2026-12-09T06:55:05.415510+00:00"
+    },
+    {
+      "title": "Air India's First Airbus A350-1000 Lands in Delhi, Marking a Major Milestone in Fleet Modernisation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/air-india-s-first-airbus-a350-1000-lands-in-delhi-marking-a-major-milestone-in-fleet-modernisation-2026-12-09-142883",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "The arrival of a new aircraft model for a national carrier is a corporate milestone and economic indicator."
+      },
+      "classified_at": "2026-12-09T06:55:05.415512+00:00"
+    },
+    {
+      "title": "Global Apple Outage Disrupts Music Streaming and App Downloads Worldwide",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/tech/can-t-download-apps-or-stream-music-major-apple-outage-hits-multiple-services-worldwide-what-went-wrong-2026-12-09-142881",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A global outage affecting major services is a significant technical event with broad international consequence."
+      },
+      "classified_at": "2026-12-09T06:55:05.415514+00:00"
+    },
+    {
+      "title": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic, Weapon-Like Object Recovered",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/2-men-found-dead-after-suspected-gunfire-at-japan-s-hiroshima-dental-clinic-weapon-like-object-recovered-2026-12-09-142877",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A violent crime incident in a foreign country is a standard news report on public safety."
+      },
+      "classified_at": "2026-12-09T06:55:05.415516+00:00"
+    },
+    {
+      "title": "Tragic Fire Claims One Life After Massive Blaze Engulfs MultiStorey Building",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/one-charred-body-recovered-after-massive-blaze-engulfs-multi-storey-building-in-delhi-s-chhatarpur-2026-12-09-142855",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "A fire incident resulting in loss of life is a standard report on a local disaster."
+      },
+      "classified_at": "2026-12-09T06:55:05.415518+00:00"
+    },
+    {
+      "title": "BJD Protests Spurious Liquor Deaths With Rail Roko",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/odisha-bandh-bjd-stages-rail-roko-protest-over-spurious-liquor-deaths-demands-excise-minister-s-resignation-2026-12-09-142879",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "India",
+        "reason": "A protest regarding alleged liquor deaths is a regional political and social event."
+      },
+      "classified_at": "2026-12-09T06:55:05.415519+00:00"
+    },
+    {
+      "title": "Actress Held With 4 Smuggled Guns In Mumbai, Was Promised Rs 24 Lakh For Their Delivery",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/actress-held-with-4-smuggled-guns-in-mumbai-was-promised-rs-24-lakh-for-their-delivery-ws-l-10459016.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The arrest of an actress for smuggling is a standard crime report."
+      },
+      "classified_at": "2026-12-09T06:55:05.415521+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
