@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/govt-moves-to-reconvene-parliament-from-november-30-to-december-3-2026-11-26-141934",
-      "title": "Govt Moves to Reconvene Parliament from November 30 to December 3",
-      "headline": "Govt Moves to Reconvene Parliament from Nov 30 to Dec 3",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18075988505787135",
-      "timestamp": "2026-11-26T15:22:00.091452+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/ioa-presents-india-s-vision-amdavad-s-preparedness-to-host-2036-olympics-to-ioc-2026-11-26-141932",
       "title": "India Pitches Ahmedabad to Host 2036 Olympics, Showcasing Readiness",
       "headline": "India Pitches Ahmedabad to Host 2036 Olympics",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18099671744161490",
       "timestamp": "2026-12-09T11:52:03.388537+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/mother-murdered-at-home-missing-19-year-old-son-found-dead-in-gujarat-village-ws-kl-10459551.html?comscorekw=jionews",
+      "title": "Mother Murdered At Home, Missing 19-Year-Old Son Found Dead In Gujarat Village",
+      "headline": "Mother Murdered At Home, Missing Son Found Dead In Gujarat Village",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18118524590171804",
+      "timestamp": "2026-12-09T12:18:15.262304+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Mother Murdered At Home, Missing 19-Year-Old Son Found Dead In Gujarat Village",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/mother-murdered-at-home-missing-19-year-old-son-found-dead-in-gujarat-village-ws-kl-10459551.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A double murder-suicide is a tragic local crime story but lacks broader international consequence."
-      },
-      "classified_at": "2026-12-09T10:28:30.971549+00:00"
-    },
     {
       "title": "Act Soon Or Face Trouble: National Conference's Dissident MLAs Meet Again, Put Omar Abdullah On Notice",
       "domain": "news18.com",
