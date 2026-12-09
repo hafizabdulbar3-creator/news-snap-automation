@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/ott/jo-bachay-hain-sang-samait-lo-government-asks-netflix-to-keep-pakistani-origin-content-off-its-india-platform-2026-11-26-141902",
-      "title": "India Directs Netflix: Block Pakistani Content Amid Security Concerns",
-      "headline": "India Orders Netflix to Block Pakistani Content",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18143837608730737",
-      "timestamp": "2026-11-26T10:30:33.162031+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/bjp-to-launch-seva-doot-abhiyan-from-december-1-to-mark-pm-modis-25-years-in-public-life-ws-l-10441921.html?comscorekw=jionews",
       "title": "BJP To Launch 'Seva Doot Abhiyan' From December 1 To Mark PM Modi's 25 Years In Public Life",
       "headline": "BJP To Launch 'Seva Doot Abhiyan' From Dec 1",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920127934471617",
       "timestamp": "2026-12-09T07:26:47.760907+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/reach-out-to-women-on-reservation-bill-fight-polls-unitedly-pm-modis-message-to-bjp-leaders-ws-kl-10459132.html?comscorekw=jionews",
+      "title": "Reach Out To Women On Reservation Bill, Fight Polls Unitedly: PM Modi's Message To BJP Leaders",
+      "headline": "PM Modi Urges BJP Leaders To Reach Out To Women On Reservation Bill",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18035488652858595",
+      "timestamp": "2026-12-09T07:52:30.827683+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Reach Out To Women On Reservation Bill, Fight Polls Unitedly: PM Modi's Message To BJP Leaders",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/reach-out-to-women-on-reservation-bill-fight-polls-unitedly-pm-modis-message-to-bjp-leaders-ws-kl-10459132.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "India",
-        "reason": "A political advisory message from a national leader to party members regarding internal strategy is a standard political update."
-      },
-      "classified_at": "2026-12-09T06:55:05.415510+00:00"
-    },
     {
       "title": "Global Apple Outage Disrupts Music Streaming and App Downloads Worldwide",
       "domain": "republicworld.com",
