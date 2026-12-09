@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/elon-musk-promises-2-spacex-shares-to-every-child-in-us-ws-l-10442612.html?comscorekw=jionews",
-      "title": "'One From The Company, One From Me': Elon Musk Promises 2 SpaceX Shares To Every Child In US",
-      "headline": "Elon Musk Promises 2 SpaceX Shares To Every Child In US",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18101981699431043",
-      "timestamp": "2026-11-26T19:05:21.607686+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/roadblocks-raids-and-revolt-fazlur-rehmans-showdown-with-islamabad-exclusive-details-ws-lrt-10442679.html?comscorekw=jionews",
       "title": "Roadblocks, Raids And Revolt: Fazlur Rehman's Showdown With Islamabad | Exclusive Details",
       "headline": "Roadblocks, Raids And Revolt: Fazlur Rehman's Showdown With Islamabad",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18121227863014846",
       "timestamp": "2026-12-09T15:52:14.673175+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/pm-modi-begins-4-nation-tour-today-czech-republic-canada-us-and-belgium-on-agenda-2026-12-09-142930",
+      "title": "PM Modi Begins 4-Nation Tour Today: Czech Republic, Canada, US And Belgium On Agenda",
+      "headline": "PM Modi Begins 4-Nation Tour: Czech Republic, Canada, US And Belgium",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18439168897148834",
+      "timestamp": "2026-12-09T16:18:40.861176+00:00"
     }
   ],
   "processed": [
@@ -4584,7 +4584,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Supreme Court Clarifies Why Reserved Categories Cannot Claim Additional EWS Quota Benefits",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/supreme-court-s-big-clarification-on-ews-quota-why-scs-sts-and-obcs-cannot-claim-additional-10-reservation-2026-12-09-142929",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Policy",
+        "reason": "A clarification regarding domestic reservation policies and legal eligibility."
+      },
+      "classified_at": "2026-12-09T16:18:15.574805+00:00"
+    },
+    {
+      "title": "Deputy NSA Pavan Kapoor Appointed Next Foreign Secretary, To Succeed Vikram Misri On Dec 30",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/deputy-nsa-pavan-kapoor-appointed-next-foreign-secretary-to-succeed-vikram-misri-on-dec-30-2026-12-09-142931",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Government Appointments",
+        "reason": "A significant bureaucratic appointment within the foreign ministry."
+      },
+      "classified_at": "2026-12-09T16:18:15.574828+00:00"
+    },
+    {
+      "title": "Delhi HC Asks Centre To Decide On Plea Seeking Scrutiny Of CJP, AISA Funding",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/delhi-hc-asks-centre-to-decide-plea-seeking-scrutiny-of-cjp-aisa-funding-ws-l-10459986.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Policy",
+        "reason": "A legal matter concerning political funding and scrutiny."
+      },
+      "classified_at": "2026-12-09T16:18:15.574831+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
