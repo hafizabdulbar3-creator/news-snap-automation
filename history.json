@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-calls-the-pre-election-gdp-figures-fake-and-demands-an-investigation-of-commerce-department-2026-11-26-141941",
-      "title": "Trump Calls the Pre-Election GDP Figures 'Fake' and Demands an Investigation of Commerce Department",
-      "headline": "Trump Calls Pre-Election GDP Figures 'Fake' and Demands Probe",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18119500589042898",
-      "timestamp": "2026-11-27T02:31:48.283693+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/bjps-delimitation-push-2-0-dmks-possible-shift-pawars-stand-and-the-new-numbers-game-ws-kl-10442774.html?comscorekw=jionews",
       "title": "BJP's Delimitation Push 2.0: DMK's Possible Shift, Pawar's Stand And The New Numbers Game",
       "headline": "BJP's Delimitation Push 2.0: DMK's Possible Shift, Pawar's Stand And The New Numbers Game",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18339404701263295",
       "timestamp": "2026-12-09T18:50:34.032106+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/search-for-escaped-man-eater-tiger-t-37-enters-fifth-day-in-tamil-nadu-trained-elephants-join-operation-2026-12-09-142934",
+      "title": "Search for Escaped Man Eater Tiger T-37 Enters Fifth Day in Tamil Nadu; Trained Elephants Join Operation",
+      "headline": "Search for Escaped Man-Eater Tiger T-37 Enters Fifth Day",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18103089620147046",
+      "timestamp": "2026-12-09T19:16:40.349909+00:00"
     }
   ],
   "processed": [
@@ -4584,19 +4584,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Search for Escaped Man Eater Tiger T-37 Enters Fifth Day in Tamil Nadu; Trained Elephants Join Operation",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/search-for-escaped-man-eater-tiger-t-37-enters-fifth-day-in-tamil-nadu-trained-elephants-join-operation-2026-12-09-142934",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A search operation for a dangerous animal in a specific region is a notable public safety event."
-      },
-      "classified_at": "2026-12-09T18:14:04.495411+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
