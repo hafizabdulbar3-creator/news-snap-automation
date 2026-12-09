@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/bjp-to-launch-seva-doot-abhiyan-from-december-1-to-mark-pm-modis-25-years-in-public-life-ws-l-10441921.html?comscorekw=jionews",
-      "title": "BJP To Launch 'Seva Doot Abhiyan' From December 1 To Mark PM Modi's 25 Years In Public Life",
-      "headline": "BJP To Launch 'Seva Doot Abhiyan' From Dec 1",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18125976274901849",
-      "timestamp": "2026-11-26T11:02:03.128955+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/lucknow-news/12-bangladesh-nationals-held-in-aligarh-police-now-probe-who-helped-them-get-indian-ids-ws-l-10441834.html?comscorekw=jionews",
       "title": "12 Bangladesh Nationals Held In Aligarh: Police Now Probe Who Helped Them Get Indian IDs",
       "headline": "12 Bangladesh Nationals Held In Aligarh: Police Probe Who Helped Them Get Indian IDs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18035488652858595",
       "timestamp": "2026-12-09T07:52:30.827683+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/tech/can-t-download-apps-or-stream-music-major-apple-outage-hits-multiple-services-worldwide-what-went-wrong-2026-12-09-142881",
+      "title": "Global Apple Outage Disrupts Music Streaming and App Downloads Worldwide",
+      "headline": "Global Apple Outage Disrupts Music Streaming and App Downloads",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18137870302829374",
+      "timestamp": "2026-12-09T08:18:22.339769+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Global Apple Outage Disrupts Music Streaming and App Downloads Worldwide",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/tech/can-t-download-apps-or-stream-music-major-apple-outage-hits-multiple-services-worldwide-what-went-wrong-2026-12-09-142881",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A global outage affecting major services is a significant technical event with broad international consequence."
-      },
-      "classified_at": "2026-12-09T06:55:05.415514+00:00"
-    },
     {
       "title": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic, Weapon-Like Object Recovered",
       "domain": "republicworld.com",
