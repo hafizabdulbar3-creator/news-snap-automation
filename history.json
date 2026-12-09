@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/akhilesh-yadav-opens-freebie-floodgates-but-is-uttar-pradeshs-treasury-ready-for-a-rs-10-lakh-crore-bill-ws-lrt-10442690.html?comscorekw=jionews",
-      "title": "Samajwadi Party's Massive Welfare Promises: Is Uttar Pradesh Ready for the Rs 10 Lakh Crore Cost?",
-      "headline": "Samajwadi Party's Welfare Pledges: Is UP Ready for Rs 10 Lakh Crore Cost?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18512225833103027",
-      "timestamp": "2026-11-26T23:56:12.725839+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/from-thane-to-konkan-maharashtra-bjp-plans-december-push-to-strengthen-grassroots-connect-ws-blrt-10442694.html?comscorekw=jionews",
       "title": "From Thane To Konkan, Maharashtra BJP Plans December Push To Strengthen Grassroots Connect",
       "headline": "Maharashtra BJP Launches December Campaign To Strengthen Grassroots Connect",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18035509493884136",
       "timestamp": "2026-12-09T16:55:11.975321+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/supreme-court-s-big-clarification-on-ews-quota-why-scs-sts-and-obcs-cannot-claim-additional-10-reservation-2026-12-09-142929",
+      "title": "Supreme Court Clarifies Why Reserved Categories Cannot Claim Additional EWS Quota Benefits",
+      "headline": "Supreme Court Rules EWS Quota Exclusive to General Category",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18421129846094774",
+      "timestamp": "2026-12-09T17:21:28.188467+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Supreme Court Clarifies Why Reserved Categories Cannot Claim Additional EWS Quota Benefits",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/supreme-court-s-big-clarification-on-ews-quota-why-scs-sts-and-obcs-cannot-claim-additional-10-reservation-2026-12-09-142929",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Policy",
-        "reason": "A clarification regarding domestic reservation policies and legal eligibility."
-      },
-      "classified_at": "2026-12-09T16:18:15.574805+00:00"
-    },
     {
       "title": "Deputy NSA Pavan Kapoor Appointed Next Foreign Secretary, To Succeed Vikram Misri On Dec 30",
       "domain": "republicworld.com",
