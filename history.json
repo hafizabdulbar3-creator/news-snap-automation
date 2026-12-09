@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/from-facebook-to-truecaller-87-apps-on-indian-armys-radar-what-can-soldiers-still-use-ws-l-10441329.html?comscorekw=jionews",
-      "title": "From Facebook To Truecaller: 87 Apps On Indian Army's Radar; What Can Soldiers Still Use?",
-      "headline": "87 Apps Face Scrutiny: Facebook, Truecaller, PUBG On Indian Army's Radar",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18205559734378563",
-      "timestamp": "2026-11-26T06:00:30.353625+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-aqi-remains-poor-at-228-anand-vihar-records-332-sc-weighs-bs-vi-vehicle-curbs-2026-11-26-141876",
       "title": "Delhi AQI Remains 'Poor' At 228, Anand Vihar Records 332; SC Weighs BS-VI Vehicle Curbs",
       "headline": "Delhi AQI Remains 'Poor' At 228, Anand Vihar Records 332",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18103151498424597",
       "timestamp": "2026-12-09T02:50:08.957478+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/afghanistan-strikes-pakistan-s-intelligence-site-in-retaliation-24-military-personnel-killed-or-injured-2026-12-09-142858",
+      "title": "Afghanistan Strikes Pakistan's Intelligence Site In Retaliation, 24 Military Personnel Killed Or Injured",
+      "headline": "Afghanistan Strikes Pakistan's Intelligence Site In Retaliation",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17945077752403699",
+      "timestamp": "2026-12-09T03:16:19.885569+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Afghanistan Strikes Pakistan's Intelligence Site In Retaliation, 24 Military Personnel Killed Or Injured",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/afghanistan-strikes-pakistan-s-intelligence-site-in-retaliation-24-military-personnel-killed-or-injured-2026-12-09-142858",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Details of military retaliation between Afghanistan and Pakistan resulting in casualties at an intelligence site."
-      },
-      "classified_at": "2026-12-09T02:49:39.967823+00:00"
-    },
     {
       "title": "'Lord Ram Will Not Accept His Puja': BJP Targets Akhilesh Yadav Over Ram Mandir Visit | EXCLUSIVE",
       "domain": "republicworld.com",
