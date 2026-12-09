@@ -4600,20 +4600,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/india/all-30-under-quarantine-test-negative-for-nipah-virus-no-new-cases-reported-telangana-health-minister-2026-12-09-142884",
+      "title": "All 30 Under Quarantine Test Negative for Nipah Virus; No New Cases Reported: Telangana Health Minister",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-09T07:21:09.955251+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
-    {
-      "title": "All 30 Under Quarantine Test Negative for Nipah Virus; No New Cases Reported: Telangana Health Minister",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/all-30-under-quarantine-test-negative-for-nipah-virus-no-new-cases-reported-telangana-health-minister-2026-12-09-142884",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "A health update regarding a viral outbreak in a specific region, though positive, is a standard public health report rather than a global crisis."
-      },
-      "classified_at": "2026-12-09T06:55:05.415488+00:00"
-    },
     {
       "title": "Reach Out To Women On Reservation Bill, Fight Polls Unitedly: PM Modi's Message To BJP Leaders",
       "domain": "news18.com",
