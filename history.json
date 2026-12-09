@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/opinion/the-constitution-our-guiding-force-2026-11-26-141879",
-      "title": "The Constitution - Our guiding force",
-      "headline": "PM Modi reflects on Constitution's role in shaping India's journey",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18101214050442206",
-      "timestamp": "2026-11-26T05:34:38.493164+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/from-facebook-to-truecaller-87-apps-on-indian-armys-radar-what-can-soldiers-still-use-ws-l-10441329.html?comscorekw=jionews",
       "title": "From Facebook To Truecaller: 87 Apps On Indian Army's Radar; What Can Soldiers Still Use?",
       "headline": "87 Apps Face Scrutiny: Facebook, Truecaller, PUBG On Indian Army's Radar",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17958228204293457",
       "timestamp": "2026-12-09T02:23:54.330224+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/kingdom-tower-hit-missile-rocks-riyadh-hours-after-houthi-evacuation-warning-2026-12-09-142851",
+      "title": "Kingdom Tower Hit: Missile Rocks Riyadh Hours After Houthi Evacuation Warning",
+      "headline": "Missile Strikes Riyadh's Kingdom Tower After Houthi Warning",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18103151498424597",
+      "timestamp": "2026-12-09T02:50:08.957478+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,41 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Afghanistan Strikes Pakistan's Intelligence Site In Retaliation, 24 Military Personnel Killed Or Injured",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/afghanistan-strikes-pakistan-s-intelligence-site-in-retaliation-24-military-personnel-killed-or-injured-2026-12-09-142858",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Details of military retaliation between Afghanistan and Pakistan resulting in casualties at an intelligence site."
+      },
+      "classified_at": "2026-12-09T02:49:39.967823+00:00"
+    },
+    {
+      "title": "'Lord Ram Will Not Accept His Puja': BJP Targets Akhilesh Yadav Over Ram Mandir Visit | EXCLUSIVE",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/lord-ram-will-not-accept-his-puja-bjp-slams-akhilesh-yadav-over-ram-mandir-visit-exclusive-2026-12-09-142859",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary and targeting by a political party regarding a religious figure and a visit."
+      },
+      "classified_at": "2026-12-09T02:49:39.967827+00:00"
+    },
+    {
+      "title": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pm-modi-calls-aap-a-shraap-party-asserts-sad-bjp-alliance-is-dominant-everywhere-2026-12-09-142857",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political rhetoric and alliance statements regarding upcoming elections and party dynamics."
+      },
+      "classified_at": "2026-12-09T02:49:39.967829+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
