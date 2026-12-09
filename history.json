@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/nc-joins-congress-to-raise-jk-statehood-restoration-at-constitution-march-bjp-hits-back-ws-l-10442261.html?comscorekw=jionews",
-      "title": "NC Joins Congress To Raise J&K Statehood Restoration At Constitution March, BJP Hits Back",
-      "headline": "NC Joins Congress To Demand J&K Statehood Restoration",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18419782129081116",
-      "timestamp": "2026-11-26T14:19:20.804781+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/info/vehant-technologies-brings-indigenous-full-body-screening-technology-to-lajpore-central-jail-surats-prison-security-infrastructure-2026-11-26-141926",
       "title": "Indigenous X-Ray Scanners Transform Prison Security, Ending Manual Frisking",
       "headline": "Indigenous X-Ray Scanners Transform Prison Security",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120208316037322",
       "timestamp": "2026-12-09T10:59:55.129531+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/hypocrisy-ki-bhi-seema-hoti-hai-indians-line-up-outside-chinese-embassy-in-delhi-as-early-as-7-am-for-visas-watch-ws-l-10459552.html?comscorekw=jionews",
+      "title": "Indians Line Up Early for Chinese Visas in Viral Video",
+      "headline": "Indians Line Up Early for Chinese Visas in Viral Video",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18132529150632105",
+      "timestamp": "2026-12-09T11:25:59.071560+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Indians Line Up Early for Chinese Visas in Viral Video",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/hypocrisy-ki-bhi-seema-hoti-hai-indians-line-up-outside-chinese-embassy-in-delhi-as-early-as-7-am-for-visas-watch-ws-l-10459552.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "Crowds seeking visas reflect diplomatic relations but are a routine social phenomenon rather than a major news event."
-      },
-      "classified_at": "2026-12-09T10:28:30.971539+00:00"
-    },
     {
       "title": "New WhatsApp Feature: Scam Alert Tool Can Help Protect You From Fraud; Here's How To Enable It",
       "domain": "news18.com",
