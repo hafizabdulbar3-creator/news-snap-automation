@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/from-prague-to-miami-pm-modi-s-4-nation-tour-to-focus-on-canada-ties-g20-summit-india-eu-partnership-2026-12-07-142744",
-      "title": "From Prague To Miami: PM Modi's 4-Nation Tour To Focus On Canada Ties, G20 Summit, India-EU Partnership",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-07T13:51:06.264553+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/viral/family-lays-out-an-elaborate-feast-on-bengaluru-airport-benches-viral-video-sparks-civic-sense-debate-ws-l-10457191.html?comscorekw=jionews",
       "title": "Family Lays Out An Elaborate Feast On Bengaluru Airport Benches, Viral Video Sparks Civic Sense Debate",
       "domain": "news18.com",
@@ -4582,9 +4573,63 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 18."
+    },
+    {
+      "url": "https://www.news18.com/india/nipah-alert-karnataka-issues-advisory-after-cases-reported-in-telangana-ws-l-10460096.html?comscorekw=jionews",
+      "title": "Nipah Alert: Karnataka Issues Advisory After Cases Reported In Telangana",
+      "domain": "news18.com",
+      "timestamp": "2026-12-09T14:12:35.224882+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "ORN.com Launches EMI Options, Making International Holidays More Accessible for Indian Travellers",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/orncom-launches-emi-options-making-international-holidays-more-accessible-for-indian-travellers-2026-12-09-142922",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate announcement regarding financial options for travelers, which is a niche commercial update rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-09T14:12:32.237312+00:00"
+    },
+    {
+      "title": "Can Pet Insurance Make Veterinary Treatment More Affordable?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/can-pet-insurance-make-veterinary-treatment-more-affordable-2026-12-09-142919",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "A consumer advice article regarding the affordability of pet insurance, which is of limited public interest."
+      },
+      "classified_at": "2026-12-09T14:12:32.237330+00:00"
+    },
+    {
+      "title": "Six Arrested Over Gas Leak Explosion That Killed Three Siblings",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/guruvayur-blast-indian-oil-adani-gas-executive-among-6-arrested-after-png-leak-kills-three-elderly-siblings-2026-12-09-142921",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A serious incident involving a gas leak explosion resulting in multiple fatalities has led to arrests, indicating a significant public safety event."
+      },
+      "classified_at": "2026-12-09T14:12:32.237334+00:00"
+    },
+    {
+      "title": "Israel's Gadi Eisenkot Strikes Deal With Ultra-Orthodox Party, Boosting Bid to Replace Netanyahu as PM",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-replace-netanyahu-as-pm-2026-12-09-142916",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major political development involving the formation of a coalition for a leadership challenge in a key geopolitical player, Israel, with broad international implications."
+      },
+      "classified_at": "2026-12-09T14:12:32.237339+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
