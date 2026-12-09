@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/steel-solar-pharma-which-indian-industries-are-in-trumps-25-pc-tariff-firing-line-ws-l-10441346.html?comscorekw=jionews",
-      "title": "Steel, Solar, Pharma: Which Indian Industries Are In Trump's 25% Tariff Firing Line?",
-      "headline": "Trump Targets Steel, Solar, and Pharma With 25% Tariffs",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18661811197024656",
-      "timestamp": "2026-11-26T07:18:25.305286+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/priceless-heritage-of-indian-democracy-pm-modi-pays-tribute-to-ambedkar-on-constitution-day-2026-11-26-141877",
       "title": "'Priceless Heritage Of Indian Democracy': PM Modi Pays Tribute To Ambedkar On Constitution Day",
       "headline": "PM Modi Calls Constitution 'Priceless Heritage' On Ambedkar's Birth Anniversary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18017732138995220",
       "timestamp": "2026-12-09T04:13:53.740217+00:00"
+    },
+    {
+      "url": "https://www.news18.com/sports/chess/its-still-not-over-d-gukesh-not-losing-hope-despite-crushing-blow-in-world-chess-championship-ws-lr-10458884.html?comscorekw=jionews",
+      "title": "'It's Still Not Over': D Gukesh Not Losing Hope Despite Crushing Blow In World Chess Championship",
+      "headline": "Gukesh Vows to Fight After Crushing Loss in World Chess Championship",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18357085753268613",
+      "timestamp": "2026-12-09T04:45:02.772683+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "A local crime story involving a fatal subway attack and the subsequent arrest of a minor, which is a notable public safety issue but lacks broad international consequence."
       },
       "classified_at": "2026-12-09T04:39:31.312334+00:00"
-    },
-    {
-      "title": "'It's Still Not Over': D Gukesh Not Losing Hope Despite Crushing Blow In World Chess Championship",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/sports/chess/its-still-not-over-d-gukesh-not-losing-hope-despite-crushing-blow-in-world-chess-championship-ws-lr-10458884.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A sports update regarding a competitor in a World Chess Championship, which is of interest to the specific community but not a major global event."
-      },
-      "classified_at": "2026-12-09T04:39:31.312337+00:00"
     }
   ],
   "quota_cooldown": {
