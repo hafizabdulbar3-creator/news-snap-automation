@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/tennis/spain-defeat-austria-to-set-up-davis-cup-semifinal-clash-against-britain-ws-l-10442705.html?comscorekw=jionews",
-      "title": "Spain Defeat Austria To Set Up Davis Cup Semifinal Clash Against Britain",
-      "headline": "Spain Defeats Austria To Face Britain In Davis Cup Semifinals",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18149963710581286",
-      "timestamp": "2026-11-27T01:15:16.236238+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/zakir-naiks-irf-ban-centre-empowers-states-uts-to-seize-funds-notify-premises-under-uapa-ws-l-10442725.html?comscorekw=jionews",
       "title": "Zakir Naik's IRF Ban: Centre Empowers States, UTs To Seize Funds, Notify Premises Under UAPA",
       "headline": "Centre Empowers States To Seize Zakir Naik's IRF Funds",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18096197966234539",
       "timestamp": "2026-12-09T17:47:59.534534+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/fed-expected-to-raise-interest-rates-despite-pressure-from-trump-ws-l-10460362.html?comscorekw=jionews",
+      "title": "Defying Trump's Demand? US Fed May Raise Interest Rates As Inflation Hits 3-Year High",
+      "headline": "US Fed May Raise Rates Despite Trump's Pressure",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18013887158778863",
+      "timestamp": "2026-12-09T18:19:19.383817+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Defying Trump's Demand? US Fed May Raise Interest Rates As Inflation Hits 3-Year High",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/fed-expected-to-raise-interest-rates-despite-pressure-from-trump-ws-l-10460362.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Central bank policy decisions regarding interest rates and inflation are major economic events with global financial implications."
-      },
-      "classified_at": "2026-12-09T18:14:04.495388+00:00"
-    },
     {
       "title": "New Zealand Finds Over 13,000 Airbus Aircraft Face Engine Shutdown Risk Due To Faulty Fire Switches",
       "domain": "republicworld.com",
