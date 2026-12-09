@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/lucknow-news/12-bangladesh-nationals-held-in-aligarh-police-now-probe-who-helped-them-get-indian-ids-ws-l-10441834.html?comscorekw=jionews",
-      "title": "12 Bangladesh Nationals Held In Aligarh: Police Now Probe Who Helped Them Get Indian IDs",
-      "headline": "12 Bangladesh Nationals Held In Aligarh: Police Probe Who Helped Them Get Indian IDs",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17875293543646485",
-      "timestamp": "2026-11-26T11:27:44.196300+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/hyderabad-news/hyderabad-gets-its-first-apple-store-check-location-opening-date-and-what-customers-can-expect-ws-l-10441808.html?comscorekw=jionews",
       "title": "Hyderabad Gets Its First Apple Store: Check Location, Opening Date And What Customers Can Expect",
       "headline": "Hyderabad Welcomes First Apple Store, Expanding to Six Indian Cities",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137870302829374",
       "timestamp": "2026-12-09T08:18:22.339769+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/actress-held-with-4-smuggled-guns-in-mumbai-was-promised-rs-24-lakh-for-their-delivery-ws-l-10459016.html?comscorekw=jionews",
+      "title": "Actress Held With 4 Smuggled Guns In Mumbai, Was Promised Rs 24 Lakh For Their Delivery",
+      "headline": "Actress Held With 4 Smuggled Guns In Mumbai",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18081351320461749",
+      "timestamp": "2026-12-09T08:44:38.066741+00:00"
     }
   ],
   "processed": [
@@ -4644,17 +4644,6 @@
         "reason": "A protest regarding alleged liquor deaths is a regional political and social event."
       },
       "classified_at": "2026-12-09T06:55:05.415519+00:00"
-    },
-    {
-      "title": "Actress Held With 4 Smuggled Guns In Mumbai, Was Promised Rs 24 Lakh For Their Delivery",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/actress-held-with-4-smuggled-guns-in-mumbai-was-promised-rs-24-lakh-for-their-delivery-ws-l-10459016.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The arrest of an actress for smuggling is a standard crime report."
-      },
-      "classified_at": "2026-12-09T06:55:05.415521+00:00"
     }
   ],
   "quota_cooldown": {
