@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/info/vehant-technologies-brings-indigenous-full-body-screening-technology-to-lajpore-central-jail-surats-prison-security-infrastructure-2026-11-26-141926",
-      "title": "Indigenous X-Ray Scanners Transform Prison Security, Ending Manual Frisking",
-      "headline": "Indigenous X-Ray Scanners Transform Prison Security",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18115368419164463",
-      "timestamp": "2026-11-26T14:50:37.865574+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/govt-moves-to-reconvene-parliament-from-november-30-to-december-3-2026-11-26-141934",
       "title": "Govt Moves to Reconvene Parliament from November 30 to December 3",
       "headline": "Govt Moves to Reconvene Parliament from Nov 30 to Dec 3",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18132529150632105",
       "timestamp": "2026-12-09T11:25:59.071560+00:00"
+    },
+    {
+      "url": "https://www.news18.com/tech/whatsapp-new-feature-scam-alert-tool-can-help-protect-you-from-fraud-heres-how-to-enable-it-shil-ws-l-10459536.html?comscorekw=jionews",
+      "title": "New WhatsApp Feature: Scam Alert Tool Can Help Protect You From Fraud; Here's How To Enable It",
+      "headline": "WhatsApp Launches New Scam Alert Tool To Help Users Avoid Fraud",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18099671744161490",
+      "timestamp": "2026-12-09T11:52:03.388537+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "New WhatsApp Feature: Scam Alert Tool Can Help Protect You From Fraud; Here's How To Enable It",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/tech/whatsapp-new-feature-scam-alert-tool-can-help-protect-you-from-fraud-heres-how-to-enable-it-shil-ws-l-10459536.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A new safety feature for a popular messaging app is a consumer technology update."
-      },
-      "classified_at": "2026-12-09T10:28:30.971546+00:00"
-    },
     {
       "title": "Mother Murdered At Home, Missing 19-Year-Old Son Found Dead In Gujarat Village",
       "domain": "news18.com",
