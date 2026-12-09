@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/did-trump-consider-using-a-1950-wartime-law-to-bring-back-nvidia-ceo-jensen-huang-ws-l-10441267.html?comscorekw=jionews",
-      "title": "Did Trump Consider Using A 1950 Wartime Law To Bring Back Nvidia CEO Jensen Huang?",
-      "headline": "Did Trump Consider Using 1950 Wartime Law To Bring Back Nvidia CEO?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17973126627193283",
-      "timestamp": "2026-11-26T04:42:38.696759+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/imd-weather-forecast-delhi-wakes-up-to-seasons-coldest-morning-aqi-stays-poor-at-226-ws-l-10441216.html?comscorekw=jionews",
       "title": "IMD Weather Forecast: Delhi Wakes Up To Season's Coldest Morning, AQI Stays Poor At 226",
       "headline": "Delhi Records Season's Coldest Morning, AQI Remains Poor At 226",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116680577265534",
       "timestamp": "2026-12-08T23:06:31.592089+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/world-does-not-need-iranian-oil-us-intelligence-says-amid-fresh-sanctions-2026-12-09-142853",
+      "title": "'World Does Not Need Iranian Oil', US Intelligence Says Amid Fresh Sanctions",
+      "headline": "US Intelligence: World Does Not Need Iranian Oil Amid New Sanctions",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18150814765583540",
+      "timestamp": "2026-12-09T01:57:53.170127+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'World Does Not Need Iranian Oil', US Intelligence Says Amid Fresh Sanctions",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/world-does-not-need-iranian-oil-us-intelligence-says-amid-fresh-sanctions-2026-12-09-142853",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Involves US intelligence assessment on global energy markets and international sanctions targeting a major geopolitical actor."
-      },
-      "classified_at": "2026-12-09T01:52:24.179570+00:00"
-    },
     {
       "title": "Kabul Hits Back: Afghanistan Claims It Bombed ISI Facility In Pakistan In Retaliatory Balochistan Strike",
       "domain": "republicworld.com",
