@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/travel/skip-kashmir-and-himachal-crowds-sarathal-valley-bhalessa-offer-best-snowy-winter-escape-2026-12-07-142708",
-      "title": "Skip Kashmir And Himachal Crowds - Sarathal Valley, Bhalessa Offer Best Snowy Winter Escape",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-07T09:14:45.639724+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 18."
-    },
-    {
-      "url": "https://www.republicworld.com/india/party-acted-to-protect-tamil-nadu-s-legislative-strength-tks-elangovan-defends-dmk-s-support-for-delimitation-bill-2026-12-07-142702",
-      "title": "'Narendra Modi Supported Us': DMK's TKS Elangovan Reacts to PM's Thiruparankundram Deepam Remarks",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-07T09:20:00.487330+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/lifestyle/food/mumbai-beats-paris-and-rome-6-indian-cities-feature-in-worlds-best-food-cities-ranking-ws-l-10456107.html?comscorekw=jionews",
-      "title": "Mumbai Beats Paris And Rome? 6 Indian Cities Feature In World's Best Food Cities Ranking",
-      "domain": "news18.com",
-      "timestamp": "2026-12-07T09:51:15.150992+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Mumbai Beats Paris And Rome? 6 Indian Cities Feature In World's Best Food Cities Ranking'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
       "url": "https://www.republicworld.com/india/they-did-not-stand-by-us-bihar-congress-ends-alliance-with-rjd-after-cross-voting-row-2026-12-07-142731",
       "title": "'They Did Not Stand By Us': Bihar Congress Ends Alliance With RJD After Cross-Voting Row",
       "domain": "republicworld.com",
@@ -4609,9 +4582,85 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.news18.com/india/woman-mastermind-drone-drops-and-pakistani-link-mumbai-arms-network-probe-deepens-ws-klrt-10459326.html?comscorekw=jionews",
+      "title": "Woman Mastermind, Drone Drops And Pakistani Link: Mumbai Arms Network Probe Deepens",
+      "domain": "news18.com",
+      "timestamp": "2026-12-09T10:28:48.260080+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Japan Airport Outage: 84 Flights Cancelled, Over 9,000 Passengers Affected",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/japan-airport-outage-84-flights-cancelled-over-9000-passengers-affected-ws-kl-10459622.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "Airport disruptions affecting thousands of passengers are significant operational issues but do not constitute a major geopolitical event."
+      },
+      "classified_at": "2026-12-09T10:28:30.971534+00:00"
+    },
+    {
+      "title": "Indians Line Up Early for Chinese Visas in Viral Video",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/hypocrisy-ki-bhi-seema-hoti-hai-indians-line-up-outside-chinese-embassy-in-delhi-as-early-as-7-am-for-visas-watch-ws-l-10459552.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "Crowds seeking visas reflect diplomatic relations but are a routine social phenomenon rather than a major news event."
+      },
+      "classified_at": "2026-12-09T10:28:30.971539+00:00"
+    },
+    {
+      "title": "1,018 Arrested In 6 Days After Odisha Hooch Tragedy That Claimed 42 Lives",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/bhubaneswar/1018-arrested-in-6-days-after-odisha-hooch-tragedy-that-claimed-42-lives-ws-l-10459484.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A tragedy resulting in 42 deaths and mass arrests highlights serious public safety and governance issues."
+      },
+      "classified_at": "2026-12-09T10:28:30.971543+00:00"
+    },
+    {
+      "title": "New WhatsApp Feature: Scam Alert Tool Can Help Protect You From Fraud; Here's How To Enable It",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/tech/whatsapp-new-feature-scam-alert-tool-can-help-protect-you-from-fraud-heres-how-to-enable-it-shil-ws-l-10459536.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A new safety feature for a popular messaging app is a consumer technology update."
+      },
+      "classified_at": "2026-12-09T10:28:30.971546+00:00"
+    },
+    {
+      "title": "Mother Murdered At Home, Missing 19-Year-Old Son Found Dead In Gujarat Village",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/mother-murdered-at-home-missing-19-year-old-son-found-dead-in-gujarat-village-ws-kl-10459551.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A double murder-suicide is a tragic local crime story but lacks broader international consequence."
+      },
+      "classified_at": "2026-12-09T10:28:30.971549+00:00"
+    },
+    {
+      "title": "Act Soon Or Face Trouble: National Conference's Dissident MLAs Meet Again, Put Omar Abdullah On Notice",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/act-soon-or-face-trouble-national-conferences-dissident-mlas-meet-again-put-omar-abdullah-on-notice-ws-l-10459549.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "Political infighting within a regional party is a standard domestic political development."
+      },
+      "classified_at": "2026-12-09T10:28:30.971551+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
