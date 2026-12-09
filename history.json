@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/hyderabad-news/hyderabad-gets-its-first-apple-store-check-location-opening-date-and-what-customers-can-expect-ws-l-10441808.html?comscorekw=jionews",
-      "title": "Hyderabad Gets Its First Apple Store: Check Location, Opening Date And What Customers Can Expect",
-      "headline": "Hyderabad Welcomes First Apple Store, Expanding to Six Indian Cities",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18111224570211870",
-      "timestamp": "2026-11-26T12:04:16.386686+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/rs-5000-monthly-allowance-for-unemployed-graduates-25-lakh-jobs-akhilesh-yadav-unveils-sp-s-pda-manifesto-for-2027-up-polls-2026-11-26-141921",
       "title": "Akhilesh Yadav's Manifesto: ₹5,000 for Unemployed, 25 Lakh Jobs, Women's Aid",
       "headline": "Akhilesh Yadav Unveils SP Manifesto for 2027 UP Polls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18081351320461749",
       "timestamp": "2026-12-09T08:44:38.066741+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/2-men-found-dead-after-suspected-gunfire-at-japan-s-hiroshima-dental-clinic-weapon-like-object-recovered-2026-12-09-142877",
+      "title": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic, Weapon-Like Object Recovered",
+      "headline": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18367356424221981",
+      "timestamp": "2026-12-09T09:10:16.926272+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic, Weapon-Like Object Recovered",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/2-men-found-dead-after-suspected-gunfire-at-japan-s-hiroshima-dental-clinic-weapon-like-object-recovered-2026-12-09-142877",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A violent crime incident in a foreign country is a standard news report on public safety."
-      },
-      "classified_at": "2026-12-09T06:55:05.415516+00:00"
-    },
     {
       "title": "Tragic Fire Claims One Life After Massive Blaze Engulfs MultiStorey Building",
       "domain": "republicworld.com",
