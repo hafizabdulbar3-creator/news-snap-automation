@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/rs-5000-monthly-allowance-for-unemployed-graduates-25-lakh-jobs-akhilesh-yadav-unveils-sp-s-pda-manifesto-for-2027-up-polls-2026-11-26-141921",
-      "title": "Akhilesh Yadav's Manifesto: ₹5,000 for Unemployed, 25 Lakh Jobs, Women's Aid",
-      "headline": "Akhilesh Yadav Unveils SP Manifesto for 2027 UP Polls",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18381182209214856",
-      "timestamp": "2026-11-26T12:35:12.818190+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/ott/fwice-urges-pm-modi-s-intervention-to-prevent-release-of-pakistani-series-in-india-2026-11-26-141904",
       "title": "FWICE Urges PM Modi's Intervention To Prevent Release Of Pakistani Series In India",
       "headline": "FWICE Urges PM Modi To Halt Pakistani Series Release In India",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18367356424221981",
       "timestamp": "2026-12-09T09:10:16.926272+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/one-charred-body-recovered-after-massive-blaze-engulfs-multi-storey-building-in-delhi-s-chhatarpur-2026-12-09-142855",
+      "title": "Tragic Fire Claims One Life After Massive Blaze Engulfs MultiStorey Building",
+      "headline": "One Life Lost After Massive Fire Engulfs Delhi Building",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18133873783923829",
+      "timestamp": "2026-12-09T09:36:51.068271+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Tragic Fire Claims One Life After Massive Blaze Engulfs MultiStorey Building",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/one-charred-body-recovered-after-massive-blaze-engulfs-multi-storey-building-in-delhi-s-chhatarpur-2026-12-09-142855",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "A fire incident resulting in loss of life is a standard report on a local disaster."
-      },
-      "classified_at": "2026-12-09T06:55:05.415518+00:00"
-    },
     {
       "title": "BJD Protests Spurious Liquor Deaths With Rail Roko",
       "domain": "republicworld.com",
