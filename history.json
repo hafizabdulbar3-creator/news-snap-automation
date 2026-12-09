@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/huge-explosion-at-bangkok-oil-depot-sends-thick-black-smoke-into-sky-residents-asked-to-evacuate-10441871.html?comscorekw=jionews",
-      "title": "Explosion at Bangkok oil depot; evacuation underway",
-      "headline": "Massive explosion rocks Bangkok oil depot",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18399077089207620",
-      "timestamp": "2026-11-26T09:59:35.139210+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/ott/jo-bachay-hain-sang-samait-lo-government-asks-netflix-to-keep-pakistani-origin-content-off-its-india-platform-2026-11-26-141902",
       "title": "India Directs Netflix: Block Pakistani Content Amid Security Concerns",
       "headline": "India Orders Netflix to Block Pakistani Content",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17897270775653740",
       "timestamp": "2026-12-09T06:55:41.514717+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/air-india-s-first-airbus-a350-1000-lands-in-delhi-marking-a-major-milestone-in-fleet-modernisation-2026-12-09-142883",
+      "title": "Air India's First Airbus A350-1000 Lands in Delhi, Marking a Major Milestone in Fleet Modernisation",
+      "headline": "Air India's First Airbus A350-1000 Lands in Delhi",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17920127934471617",
+      "timestamp": "2026-12-09T07:26:47.760907+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "A political advisory message from a national leader to party members regarding internal strategy is a standard political update."
       },
       "classified_at": "2026-12-09T06:55:05.415510+00:00"
-    },
-    {
-      "title": "Air India's First Airbus A350-1000 Lands in Delhi, Marking a Major Milestone in Fleet Modernisation",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/air-india-s-first-airbus-a350-1000-lands-in-delhi-marking-a-major-milestone-in-fleet-modernisation-2026-12-09-142883",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "The arrival of a new aircraft model for a national carrier is a corporate milestone and economic indicator."
-      },
-      "classified_at": "2026-12-09T06:55:05.415512+00:00"
     },
     {
       "title": "Global Apple Outage Disrupts Music Streaming and App Downloads Worldwide",
