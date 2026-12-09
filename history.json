@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/gandhi-family-legacy-vs-sps-numbers-who-really-has-the-stronger-claim-to-amethi-rae-bareli-ws-kl-10441344.html?comscorekw=jionews",
-      "title": "Gandhi Family Legacy Vs SP's Numbers: Who Really Has The Stronger Claim To Amethi-Rae Bareli?",
-      "headline": "Gandhi Legacy Vs SP Numbers: Who Claims Amethi-Rae Bareli?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18102732764407225",
-      "timestamp": "2026-11-26T06:52:26.311633+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/steel-solar-pharma-which-indian-industries-are-in-trumps-25-pc-tariff-firing-line-ws-l-10441346.html?comscorekw=jionews",
       "title": "Steel, Solar, Pharma: Which Indian Industries Are In Trump's 25% Tariff Firing Line?",
       "headline": "Trump Targets Steel, Solar, and Pharma With 25% Tariffs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17955182076055300",
       "timestamp": "2026-12-09T03:47:32.309509+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/pm-modi-calls-aap-a-shraap-party-asserts-sad-bjp-alliance-is-dominant-everywhere-2026-12-09-142857",
+      "title": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere'",
+      "headline": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18017732138995220",
+      "timestamp": "2026-12-09T04:13:53.740217+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere'",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/pm-modi-calls-aap-a-shraap-party-asserts-sad-bjp-alliance-is-dominant-everywhere-2026-12-09-142857",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political rhetoric and alliance statements regarding upcoming elections and party dynamics."
-      },
-      "classified_at": "2026-12-09T02:49:39.967829+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
