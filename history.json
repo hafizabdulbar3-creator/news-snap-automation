@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/defence/cds-gen-ns-raja-subramani-outlines-10-trends-shaping-future-warfare-warns-of-increasing-battlefield-risks-2026-11-27-142011",
-      "title": "Future Warfare: India's CDS Outlines 10 Trends, Warns of Lethal Battlefields",
-      "headline": "India's CDS Warns of Lethal Battlefields Amid 10 Future Warfare Trends",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18101524901682887",
-      "timestamp": "2026-11-27T16:49:53.020962+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/sukesh-chandrashekhar-documentary-row-ib-ministry-gives-netflix-7-days-to-respond-to-release-objection-ws-kl-10444056.html?comscorekw=jionews",
       "title": "Sukesh Chandrashekhar Documentary Row: I&B Ministry Gives Netflix 7 Days To Respond To Release Objection",
       "headline": "I&B Ministry Orders Netflix to Respond to Sukesh Chandrashekhar Documentary Objections",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18128420677941939",
       "timestamp": "2026-12-10T15:12:25.713162+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/pm-modi-arrives-in-czech-republic-begins-four-nation-visit-trade-deals-strategic-cooperation-on-agenda-2026-12-10-142992",
+      "title": "PM Modi Arrives in Czech Republic; Begins Four-Nation Visit, Trade Deals, Strategic Cooperation on Agenda",
+      "headline": "PM Modi Begins Four-Nation Visit in Czech Republic",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18137127073706848",
+      "timestamp": "2026-12-10T15:38:53.412053+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Says US and China Will Extend Trade Truce Ahead of Meeting With Xi Jinping Next Week",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/trump-says-us-and-china-will-extend-trade-truce-ahead-of-meeting-with-xi-jinping-next-week-2026-12-10-142991",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Trade negotiations between the US and China are a major geopolitical event with significant global economic implications."
+      },
+      "classified_at": "2026-12-10T15:38:29.317001+00:00"
+    },
+    {
+      "title": "Karnataka's Caste Census Returns: Why Congress MLC Has Questions Over Delay In Survey's Release",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/politics/karnatakas-caste-census-returns-to-haunt-congress-and-this-time-its-own-legislator-has-questions-ws-l-10461496.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "This is a regional political story regarding a census release and political questioning, which is of national interest but not of broad international consequence."
+      },
+      "classified_at": "2026-12-10T15:38:29.317005+00:00"
+    },
+    {
+      "title": "Trump Backs Gadi Eisenkot As Israel PM, Says 'He Will Do A Great Job' Ahead Of Knesset Vote",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-backs-gadi-eisenkot-as-israel-pm-says-he-will-do-a-great-job-ahead-of-knesset-vote-2026-12-10-142994",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The selection of a new Prime Minister in Israel is a major geopolitical event involving national security and leadership transition."
+      },
+      "classified_at": "2026-12-10T15:38:29.317008+00:00"
+    },
+    {
+      "title": "Escaped Vandalur Tiger Search Enters Sixth Day Amid Dense Forest Tracking Hurdles",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/vandalur-man-eater-tiger-search-enters-sixth-day-as-dense-forest-hampers-tracking-of-escaped-big-cat-near-chennai-2026-12-10-142990",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "This is a local wildlife rescue operation, which is a public interest story but does not rise to the level of a major international event."
+      },
+      "classified_at": "2026-12-10T15:38:29.317011+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
