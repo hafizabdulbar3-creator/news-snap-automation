@@ -4602,7 +4602,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Putin Says Russia Will Decide Next Steps on Ukraine War After Taking Full Control of Donbas Region",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/putin-says-russia-will-decide-next-steps-on-ukraine-war-after-taking-full-control-of-donbas-region-2026-12-10-142985",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Statement from the Russian President regarding military actions in Ukraine, a major ongoing geopolitical conflict."
+      },
+      "classified_at": "2026-12-10T13:37:35.425179+00:00"
+    },
+    {
+      "title": "SpiceJet Left With Just 3 Operational Aircraft, No Charter Flights Since December 5",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/exclusive-spicejet-left-with-just-3-operational-aircraft-dgca-steps-up-scrutiny-amid-flight-suspension-2026-12-10-142986",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Significant operational and financial issue affecting a major airline, relevant to the aviation sector."
+      },
+      "classified_at": "2026-12-10T13:37:35.425198+00:00"
+    },
+    {
+      "title": "Are Delhi's Private Play Schools Finally Set For Regulation? Education Minister Ashish Sood Explains",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/delhi-govt-moves-to-bring-private-play-schools-under-education-act-registration-mandatory-ws-kl-10461399.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Discussion of national education policy and regulation affecting the private sector."
+      },
+      "classified_at": "2026-12-10T13:37:35.425203+00:00"
+    },
+    {
+      "title": "'Politically Dynamic Abbreviation': How Akhilesh Yadav Keeps Expanding SP's 'PDA' Playbook",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/politically-dynamic-abbreviation-how-akhilesh-yadav-keeps-expanding-sps-pda-playbook-ws-lrt-10461521.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Analysis of political strategy and party expansion within a specific national context."
+      },
+      "classified_at": "2026-12-10T13:37:35.425206+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
