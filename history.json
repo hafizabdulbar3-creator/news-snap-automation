@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/viral/family-lays-out-an-elaborate-feast-on-bengaluru-airport-benches-viral-video-sparks-civic-sense-debate-ws-l-10457191.html?comscorekw=jionews",
-      "title": "Family Lays Out An Elaborate Feast On Bengaluru Airport Benches, Viral Video Sparks Civic Sense Debate",
-      "domain": "news18.com",
-      "timestamp": "2026-12-08T05:31:34.126206+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cricket/2-debutants-hazlewood-out-australia-reveal-playing-xi-for-1st-test-vs-new-zealand-ws-klrt-10457676.html?comscorekw=jionews",
       "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
       "domain": "news18.com",
@@ -4600,9 +4591,63 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/mother-of-all-deals-with-eu-100-bn-canada-investment-all-in-pm-modis-trade-bazooka-trip-ws-l-10460870.html?comscorekw=jionews",
+      "title": "'Mother Of All Deals' With EU, $100 Bn Canada Investment: All In PM Modi's Trade Bazooka Trip",
+      "domain": "news18.com",
+      "timestamp": "2026-12-10T07:10:04.140473+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Delhi Entrepreneur Warns Assagao In Goa Is Rapidly Turning Into Another Gurgaon",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/assagao-turning-into-new-gurgaon-delhi-entrepreneur-on-growing-ncr-buyers-in-goa-video-gets-internet-talking-ws-l-10460827.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "This is a commentary on urbanization trends in a specific region, which is a regional economic topic of moderate interest."
+      },
+      "classified_at": "2026-12-10T07:09:59.582647+00:00"
+    },
+    {
+      "title": "Delhi Bans Complete Construction Till January 20 As AQI Remains 'Poor': Check What's Allowed, What's Not",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/new-delhi-news/delhi-bans-complete-construction-till-january-20-as-aqi-remains-poor-check-whats-allowed-whats-not-ws-l-10460818.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "This is a local environmental policy regarding air quality in a specific city, which is a regional public interest story."
+      },
+      "classified_at": "2026-12-10T07:09:59.582651+00:00"
+    },
+    {
+      "title": "BSE Suspends Trading In SpiceJet Shares Over Delay In Financial Results Filing; Airline Moves SAT",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/bse-suspends-trading-in-spicejet-shares-over-delay-in-financial-results-filing-airline-moves-sat-2026-12-10-142960",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "This involves a regulatory action against a specific company, which is a standard corporate news item."
+      },
+      "classified_at": "2026-12-10T07:09:59.582654+00:00"
+    },
+    {
+      "title": "Vande Bharat Passengers Won't Have To Pay For Food They Don't Want: Railways Restores Opt-Out Option",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/lifestyle/travel/vande-bharat-passengers-wont-have-to-pay-for-food-they-dont-want-railways-restores-opt-out-option-ws-l-10460759.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Transport",
+        "reason": "This is a policy update regarding passenger services on a specific train route, which is a minor public interest story."
+      },
+      "classified_at": "2026-12-10T07:09:59.582657+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
