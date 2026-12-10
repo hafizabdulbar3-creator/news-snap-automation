@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/india-us-trade-deal-nears-finalisation-says-piyush-goyal-amid-fresh-us-tariff-threat-of-up-to-25-on-indian-goods-2026-11-27-141954",
-      "title": "India-US Trade Deal Nears Finalization Amidst New US Tariff Threats",
-      "headline": "India-US Trade Deal Nears Finalization Amid New US Tariff Threats",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17925158757462922",
-      "timestamp": "2026-11-27T07:07:11.053654+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/lucknow-news/ayodhya-janakpur-saryu-kamala-express-6-things-train-passengers-must-know-before-booking-ws-l-10442898.html?comscorekw=jionews",
       "title": "Ayodhya-Janakpur Saryu-Kamala Express: 6 Things Train Passengers Must Know Before Booking",
       "headline": "Ayodhya-Janakpur Express: 6 Key Facts for Passengers",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18109838315003331",
       "timestamp": "2026-12-10T05:26:00.633965+00:00"
+    },
+    {
+      "url": "https://news.abplive.com/news/india/punjab-former-jail-aap-minister-laljit-bhullar-dies-by-sucide-in-amritsar-jail-1879637/amp",
+      "title": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
+      "headline": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
+      "domain": "abplive.com",
+      "published": true,
+      "media_id": "17924579436244337",
+      "timestamp": "2026-12-10T05:52:13.871665+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
-      "domain": "abplive.com",
-      "url": "https://news.abplive.com/news/india/punjab-former-jail-aap-minister-laljit-bhullar-dies-by-sucide-in-amritsar-jail-1879637/amp",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Politics",
-        "reason": "The death of a former minister by suicide is a notable political event within the region, though it lacks the broad international consequence required for MAJOR status."
-      },
-      "classified_at": "2026-12-10T04:59:32.175237+00:00"
-    },
     {
       "title": "Allahabad HC Questions UP Over Denying PSOs To Judges",
       "domain": "news18.com",
