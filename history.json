@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/no-interim-relief-for-tata-trusts-as-bombay-hc-clears-way-for-tata-sons-board-meeting-on-november-30-2026-11-27-142003",
-      "title": "Bombay HC Refuses Relief To Tata Trusts, Clears Way for Tata Sons Board Meeting on November 30",
-      "headline": "Bombay HC Refuses Relief To Tata Trusts, Allows Tata Sons Board Meeting",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18114178037575328",
-      "timestamp": "2026-11-27T15:15:38.019418+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/celebrities/iffi-2026-neena-gupta-calls-out-hierarchy-between-film-ott-tv-says-we-do-the-same-work-2026-11-27-142007",
       "title": "IFFI 2026: Neena Gupta Calls Out Hierarchy Between Film, OTT, TV, Says 'We Do the Same Work'",
       "headline": "IFFI 2026: Neena Gupta Calls Out Hierarchy Between Film, OTT, TV",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18213618187370093",
       "timestamp": "2026-12-10T13:43:21.476928+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/delhi-govt-moves-to-bring-private-play-schools-under-education-act-registration-mandatory-ws-kl-10461399.html?comscorekw=jionews",
+      "title": "Are Delhi's Private Play Schools Finally Set For Regulation? Education Minister Ashish Sood Explains",
+      "headline": "Delhi Govt Moves To Regulate Private Play Schools",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18318422518303210",
+      "timestamp": "2026-12-10T14:09:13.247034+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "Significant operational and financial issue affecting a major airline, relevant to the aviation sector."
       },
       "classified_at": "2026-12-10T13:37:35.425198+00:00"
-    },
-    {
-      "title": "Are Delhi's Private Play Schools Finally Set For Regulation? Education Minister Ashish Sood Explains",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/delhi-govt-moves-to-bring-private-play-schools-under-education-act-registration-mandatory-ws-kl-10461399.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Discussion of national education policy and regulation affecting the private sector."
-      },
-      "classified_at": "2026-12-10T13:37:35.425203+00:00"
     },
     {
       "title": "'Politically Dynamic Abbreviation': How Akhilesh Yadav Keeps Expanding SP's 'PDA' Playbook",
