@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/economy/swiggy-to-lay-off-340-employees-from-instamart-amid-restructuring-rising-losses-ws-l-10443603.html?comscorekw=jionews",
-      "title": "Swiggy To Lay Off 340 Employees From Instamart Amid Restructuring, Rising Losses",
-      "headline": "Swiggy To Lay Off 340 Employees From Instamart Amid Restructuring",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18154097236555369",
-      "timestamp": "2026-11-27T13:52:27.232555+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/cant-sit-in-silos-iron-hand-top-quotes-from-scs-deepathoon-order-ws-l-10443581.html?comscorekw=jionews",
       "title": "'Can't Sit In Silos', 'Iron Hand': Top Quotes From SC's Deepathoon Order",
       "headline": "CRPF Takes Over Temple Security Amid SC Order",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18026755499929952",
       "timestamp": "2026-12-10T12:17:46.874648+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/guwahati-joins-indias-hub-and-spoke-network-what-it-means-and-how-it-makes-global-travel-easier-cx-amz-ws-l-10461073.html?comscorekw=jionews",
+      "title": "Guwahati Joins India's Hub-And-Spoke Network: What It Means And How It Makes Global Travel Easier",
+      "headline": "Guwahati Joins India's Hub-And-Spoke Network",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18103622009437762",
+      "timestamp": "2026-12-10T12:44:14.896383+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Guwahati Joins India's Hub-And-Spoke Network: What It Means And How It Makes Global Travel Easier",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/guwahati/guwahati-joins-indias-hub-and-spoke-network-what-it-means-and-how-it-makes-global-travel-easier-cx-amz-ws-l-10461073.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Infrastructure development improving connectivity is a regional economic story."
-      },
-      "classified_at": "2026-12-10T09:57:01.252638+00:00"
-    },
     {
       "title": "Five-Year Jail Term Proposed For Doping Suppliers, Athletes Exempt From Criminal Provisions",
       "domain": "news18.com",
