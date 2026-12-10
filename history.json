@@ -4591,9 +4591,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/delhi-records-aqi-of-244-amid-cold-wave-imd-predicts-temperature-drop-to-8c-2026-12-10-142946",
+      "title": "Delhi Records AQI of 244 Amid Cold Wave; IMD Predicts Temperature Drop to 8°C",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-10T03:57:10.489784+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Chennai's Water Supply To Be Restricted From December 10: What Residents Need To Know",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/chennai-news/chennais-water-supply-to-be-restricted-from-december-10-what-residents-need-to-know-ws-l-10460516.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A localized administrative announcement regarding water supply restrictions affecting a specific city."
+      },
+      "classified_at": "2026-12-10T03:57:06.803431+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
