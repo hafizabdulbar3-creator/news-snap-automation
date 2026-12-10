@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/celebrities/iffi-2026-neena-gupta-calls-out-hierarchy-between-film-ott-tv-says-we-do-the-same-work-2026-11-27-142007",
-      "title": "IFFI 2026: Neena Gupta Calls Out Hierarchy Between Film, OTT, TV, Says 'We Do the Same Work'",
-      "headline": "IFFI 2026: Neena Gupta Calls Out Hierarchy Between Film, OTT, TV",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18115094201521139",
-      "timestamp": "2026-11-27T15:46:52.773400+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pakistan-funding-row-cjp-s-ashutosh-ranka-sends-rs-3-crore-defamation-notice-to-jitendra-singh-2026-11-27-142008",
       "title": "Pakistan Funding Row: CJP's Ashutosh Ranka Sends Rs 3 Crore Defamation Notice To Jitendra Singh",
       "headline": "CJP Ashutosh Ranka Sends Rs 3 Crore Defamation Notice to Jitendra Singh",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18318422518303210",
       "timestamp": "2026-12-10T14:09:13.247034+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/exclusive-spicejet-left-with-just-3-operational-aircraft-dgca-steps-up-scrutiny-amid-flight-suspension-2026-12-10-142986",
+      "title": "SpiceJet Left With Just 3 Operational Aircraft, No Charter Flights Since December 5",
+      "headline": "SpiceJet Left With Just 3 Operational Aircraft",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18152989888561001",
+      "timestamp": "2026-12-10T14:40:26.032490+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "SpiceJet Left With Just 3 Operational Aircraft, No Charter Flights Since December 5",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/exclusive-spicejet-left-with-just-3-operational-aircraft-dgca-steps-up-scrutiny-amid-flight-suspension-2026-12-10-142986",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Significant operational and financial issue affecting a major airline, relevant to the aviation sector."
-      },
-      "classified_at": "2026-12-10T13:37:35.425198+00:00"
-    },
     {
       "title": "'Politically Dynamic Abbreviation': How Akhilesh Yadav Keeps Expanding SP's 'PDA' Playbook",
       "domain": "news18.com",
