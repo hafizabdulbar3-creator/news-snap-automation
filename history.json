@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/india-to-work-closely-with-partners-in-strengthening-peace-and-security-in-ior-pm-modi-2026-11-27-142004",
-      "title": "India to Work Closely with Partners in Strengthening Peace and Security in IOR: PM Modi",
-      "headline": "India to Collaborate with Partners for IOR Peace and Security",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18109189727137318",
-      "timestamp": "2026-11-27T14:44:29.575596+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/no-interim-relief-for-tata-trusts-as-bombay-hc-clears-way-for-tata-sons-board-meeting-on-november-30-2026-11-27-142003",
       "title": "Bombay HC Refuses Relief To Tata Trusts, Clears Way for Tata Sons Board Meeting on November 30",
       "headline": "Bombay HC Refuses Relief To Tata Trusts, Allows Tata Sons Board Meeting",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118244306612529",
       "timestamp": "2026-12-10T13:11:48.014163+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/putin-says-russia-will-decide-next-steps-on-ukraine-war-after-taking-full-control-of-donbas-region-2026-12-10-142985",
+      "title": "Putin Says Russia Will Decide Next Steps on Ukraine War After Taking Full Control of Donbas Region",
+      "headline": "Putin Says Russia Will Decide Next Steps on Ukraine War After Taking Full Control",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18213618187370093",
+      "timestamp": "2026-12-10T13:43:21.476928+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Putin Says Russia Will Decide Next Steps on Ukraine War After Taking Full Control of Donbas Region",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/putin-says-russia-will-decide-next-steps-on-ukraine-war-after-taking-full-control-of-donbas-region-2026-12-10-142985",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Statement from the Russian President regarding military actions in Ukraine, a major ongoing geopolitical conflict."
-      },
-      "classified_at": "2026-12-10T13:37:35.425179+00:00"
-    },
     {
       "title": "SpiceJet Left With Just 3 Operational Aircraft, No Charter Flights Since December 5",
       "domain": "republicworld.com",
