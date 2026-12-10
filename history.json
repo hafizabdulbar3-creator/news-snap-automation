@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/new-delimitation-bill-may-propose-50-seat-increase-for-all-states-specify-state-wise-allocation-sources-2026-11-27-141951",
-      "title": "New Delimitation Bill: Lok Sabha Seats May Increase by 50% for All States",
-      "headline": "Delimitation Bill Proposes 50% Increase in Lok Sabha Seats",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18120925456818174",
-      "timestamp": "2026-11-27T05:23:04.919546+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/chennai-news/tamil-nadu-weather-today-imd-warns-of-heavy-rain-in-4-districts-thunderstorms-in-chennai-ws-l-10442899.html?comscorekw=jionews",
       "title": "Tamil Nadu Weather Today: IMD Warns Of Heavy Rain In 4 Districts, Thunderstorms In Chennai",
       "headline": "IMD Issues Heavy Rain Alert For 4 Tamil Nadu Districts",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18124123331515937",
       "timestamp": "2026-12-10T03:31:25.645492+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/chennai-news/chennais-water-supply-to-be-restricted-from-december-10-what-residents-need-to-know-ws-l-10460516.html?comscorekw=jionews",
+      "title": "Chennai's Water Supply To Be Restricted From December 10: What Residents Need To Know",
+      "headline": "Chennai Water Supply To Be Restricted From December 10",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18109334114455745",
+      "timestamp": "2026-12-10T04:02:40.815649+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Chennai's Water Supply To Be Restricted From December 10: What Residents Need To Know",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/chennai-news/chennais-water-supply-to-be-restricted-from-december-10-what-residents-need-to-know-ws-l-10460516.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A localized administrative announcement regarding water supply restrictions affecting a specific city."
-      },
-      "classified_at": "2026-12-10T03:57:06.803431+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
