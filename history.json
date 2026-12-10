@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/deepam-row-supreme-court-order-lighting-lamp-thirupparankundram-hills-madurai-temple-board-ws-l-10443586.html?comscorekw=jionews",
-      "title": "From 'Defied' Supreme Court Order To Fresh 'Light The Lamp' Directions: A Timeline Of The Deepam Row",
-      "headline": "Timeline of Deepam Row: From Court Defiance to New Lighting Orders",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17898700164614461",
-      "timestamp": "2026-11-27T12:34:41.419970+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/setback-for-rebel-tmc-camp-calcutta-hc-quashes-ritabrata-banerjee-s-appointment-as-bengal-lop-2026-11-27-141981",
       "title": "Setback For Rebel TMC Camp: Calcutta HC Quashes Ritabrata Banerjee's Appointment As Bengal LoP",
       "headline": "Calcutta HC Quashes Ritabrata Banerjee's Appointment As Bengal LoP",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18149574037595881",
       "timestamp": "2026-12-10T10:49:19.932134+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/tortured-my-husband-ex-punjab-minister-bhullars-wife-accuses-bhagwant-mann-after-post-mortem-ws-klrt-10461168.html?comscorekw=jionews",
+      "title": "'Tortured My Husband': Ex-Punjab Minister Bhullar's Wife Accuses Bhagwant Mann After Post-Mortem",
+      "headline": "Ex-Punjab Minister Bhullar's Wife Accuses Mann of Torture",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18147419275522169",
+      "timestamp": "2026-12-10T11:20:47.313268+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Tortured My Husband': Ex-Punjab Minister Bhullar's Wife Accuses Bhagwant Mann After Post-Mortem",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/tortured-my-husband-ex-punjab-minister-bhullars-wife-accuses-bhagwant-mann-after-post-mortem-ws-klrt-10461168.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Accusations against a former minister regarding alleged abuse are a matter of public interest and legal proceedings."
-      },
-      "classified_at": "2026-12-10T09:57:01.252631+00:00"
-    },
     {
       "title": "'We Don't Sell Our Souls For Money': At CWC, Rahul Gandhi's Self-Reliance Pitch Puts Allies On Notice",
       "domain": "news18.com",
