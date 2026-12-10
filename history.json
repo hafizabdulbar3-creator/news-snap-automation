@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/beyond-cricket-and-curry-how-australia-is-using-gday-namaste-to-deepen-india-ties-ws-l-10443379.html?comscorekw=jionews",
-      "title": "Beyond Cricket And Curry: How Australia Is Using G'Day Namaste To Deepen India Ties",
-      "headline": "Australia's 'G'Day Namaste' Festival To Deepen India Ties",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18025927907955473",
-      "timestamp": "2026-11-27T10:45:08.673224+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/2026-edelstam-prize-winner-dr-mahrang-baloch-accuses-pakistan-of-systematic-rights-abuses-in-balochistan-2026-11-27-141979",
       "title": "2026 Edelstam Prize Winner Dr Mahrang Baloch Accuses Pakistan of Systematic Rights Abuses in Balochistan",
       "headline": "2026 Edelstam Prize Winner Accuses Pakistan of Systematic Rights Abuses",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18182697346448320",
       "timestamp": "2026-12-10T09:04:59.909365+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/one-shot-every-year-of-influenza-vaccine-matters-dr-manisha-mendiratta-2026-12-10-142965",
+      "title": "One Shot Every Year of Influenza Vaccine Matters: Dr Manisha Mendiratta",
+      "headline": "Why Annual Flu Vaccination Matters, According to Experts",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18342961690302689",
+      "timestamp": "2026-12-10T09:31:16.646946+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "One Shot Every Year of Influenza Vaccine Matters: Dr Manisha Mendiratta",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/one-shot-every-year-of-influenza-vaccine-matters-dr-manisha-mendiratta-2026-12-10-142965",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "Health advice regarding influenza vaccination."
-      },
-      "classified_at": "2026-12-10T09:04:36.937370+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
