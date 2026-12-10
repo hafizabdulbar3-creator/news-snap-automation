@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/pakistani-forces-target-residential-homes-in-balochistan-drone-strike-elderly-civilian-wounded-as-military-operations-spread-2026-11-27-141960",
-      "title": "Pakistani Forces Target Balochistan Homes in Drone Strike, Civilian Wounded",
-      "headline": "Pakistani Forces Target Balochistan Homes in Drone Strike",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17961476034275780",
-      "timestamp": "2026-11-27T09:23:54.045078+00:00"
-    },
-    {
       "url": "https://www.news18.com/studio18/the-5-trillion-question-why-the-worlds-biggest-investors-are-heading-to-miami-for-i20-summit-ws-l-10443366.html?comscorekw=jionews",
       "title": "The $5 Trillion Question: Why The World's Biggest Investors Are Heading To Miami For I20 Summit",
       "headline": "World's Largest Investors Head to Miami for Inaugural I20 Summit",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18098441807679567",
       "timestamp": "2026-12-10T07:41:42.974643+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/delhi-bans-complete-construction-till-january-20-as-aqi-remains-poor-check-whats-allowed-whats-not-ws-l-10460818.html?comscorekw=jionews",
+      "title": "Delhi Bans Complete Construction Till January 20 As AQI Remains 'Poor': Check What's Allowed, What's Not",
+      "headline": "Delhi Bans All Construction Till Jan 20 As AQI Remains Poor",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18195522658370588",
+      "timestamp": "2026-12-10T08:07:46.830420+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Delhi Bans Complete Construction Till January 20 As AQI Remains 'Poor': Check What's Allowed, What's Not",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-bans-complete-construction-till-january-20-as-aqi-remains-poor-check-whats-allowed-whats-not-ws-l-10460818.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "This is a local environmental policy regarding air quality in a specific city, which is a regional public interest story."
-      },
-      "classified_at": "2026-12-10T07:09:59.582651+00:00"
-    },
     {
       "title": "Vande Bharat Passengers Won't Have To Pay For Food They Don't Want: Railways Restores Opt-Out Option",
       "domain": "news18.com",
