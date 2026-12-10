@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/ysrcp-signals-support-for-delimitation-bill-says-regional-balance-must-be-protected-10442879.html?comscorekw=jionews",
-      "title": "A Southern Opening For BJP? YSRCP Backs Delimitation, DMK Weighs Support With Conditions",
-      "headline": "YSRCP Signals Support For Delimitation Bill",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18118777256595184",
-      "timestamp": "2026-11-27T06:41:06.223808+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/india-us-trade-deal-nears-finalisation-says-piyush-goyal-amid-fresh-us-tariff-threat-of-up-to-25-on-indian-goods-2026-11-27-141954",
       "title": "India-US Trade Deal Nears Finalization Amidst New US Tariff Threats",
       "headline": "India-US Trade Deal Nears Finalization Amid New US Tariff Threats",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122068718087132",
       "timestamp": "2026-12-10T05:00:01.201848+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/canada-raises-unacceptable-practices-with-pakistan-flags-harassment-of-citizens-families-exclusive-ws-kl-10460666.html?comscorekw=jionews",
+      "title": "Canada Raises 'Unacceptable Practices' With Pakistan, Flags Harassment Of Citizens' Families | Exclusive",
+      "headline": "Canada Raises 'Unacceptable Practices' With Pakistan Over Citizen Harassment",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18109838315003331",
+      "timestamp": "2026-12-10T05:26:00.633965+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "The death of a former minister by suicide is a notable political event within the region, though it lacks the broad international consequence required for MAJOR status."
       },
       "classified_at": "2026-12-10T04:59:32.175237+00:00"
-    },
-    {
-      "title": "Canada Raises 'Unacceptable Practices' With Pakistan, Flags Harassment Of Citizens' Families | Exclusive",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/canada-raises-unacceptable-practices-with-pakistan-flags-harassment-of-citizens-families-exclusive-ws-kl-10460666.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Tensions between Canada and Pakistan regarding the treatment of citizens constitute a significant diplomatic dispute with international implications."
-      },
-      "classified_at": "2026-12-10T04:59:32.175241+00:00"
     },
     {
       "title": "Allahabad HC Questions UP Over Denying PSOs To Judges",
