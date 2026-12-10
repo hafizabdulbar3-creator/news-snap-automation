@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/markets/sensex-falls-340-points-nifty-opens-below-25850-it-stocks-drag-mid-smallcaps-gain-ws-l-10442826.html?comscorekw=jionews",
-      "title": "Market Update: Sensex Sinks 650 Points, Nifty Slips Below 25,750; IT, Banking Stocks Drag Markets",
-      "headline": "Sensex Drops 650 Points, Nifty Falls Below 25,750",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17943342537401170",
-      "timestamp": "2026-11-27T08:55:57.224425+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/pakistani-forces-target-residential-homes-in-balochistan-drone-strike-elderly-civilian-wounded-as-military-operations-spread-2026-11-27-141960",
       "title": "Pakistani Forces Target Balochistan Homes in Drone Strike, Civilian Wounded",
       "headline": "Pakistani Forces Target Balochistan Homes in Drone Strike",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18023407397976403",
       "timestamp": "2026-12-10T07:15:35.147317+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/assagao-turning-into-new-gurgaon-delhi-entrepreneur-on-growing-ncr-buyers-in-goa-video-gets-internet-talking-ws-l-10460827.html?comscorekw=jionews",
+      "title": "Delhi Entrepreneur Warns Assagao In Goa Is Rapidly Turning Into Another Gurgaon",
+      "headline": "Delhi Entrepreneur Warns Assagao Is Rapidly Turning Into Another Gurgaon",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18098441807679567",
+      "timestamp": "2026-12-10T07:41:42.974643+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Delhi Entrepreneur Warns Assagao In Goa Is Rapidly Turning Into Another Gurgaon",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/assagao-turning-into-new-gurgaon-delhi-entrepreneur-on-growing-ncr-buyers-in-goa-video-gets-internet-talking-ws-l-10460827.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "This is a commentary on urbanization trends in a specific region, which is a regional economic topic of moderate interest."
-      },
-      "classified_at": "2026-12-10T07:09:59.582647+00:00"
-    },
     {
       "title": "Delhi Bans Complete Construction Till January 20 As AQI Remains 'Poor': Check What's Allowed, What's Not",
       "domain": "news18.com",
