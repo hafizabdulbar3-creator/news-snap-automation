@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/motogp-champion-marc-marquez-announces-retirement-days-after-winning-record-equalling-eighth-world-title-2026-11-27-141983",
-      "title": "MotoGP Champion Marc Marquez Announces Retirement Days After Winning Record-Equalling Eighth World Title",
-      "headline": "MotoGP Champion Marc Marquez Announces Retirement After Record-Equalling Title",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18024773201931568",
-      "timestamp": "2026-11-27T12:08:32.271308+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/deepam-row-supreme-court-order-lighting-lamp-thirupparankundram-hills-madurai-temple-board-ws-l-10443586.html?comscorekw=jionews",
       "title": "From 'Defied' Supreme Court Order To Fresh 'Light The Lamp' Directions: A Timeline Of The Deepam Row",
       "headline": "Timeline of Deepam Row: From Court Defiance to New Lighting Orders",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17927248809225706",
       "timestamp": "2026-12-10T10:23:21.542481+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/who-gets-up-punjab-and-manipur-bjp-unveils-five-state-poll-strategy-names-bhupender-yadav-c-r-patil-as-election-in-charges-2026-12-10-142969",
+      "title": "BJP Unveils Five-State Poll Strategy And Names Election In-Charges For 2027",
+      "headline": "BJP Names Election In-Charges For Upcoming 2027 Assembly Polls",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18149574037595881",
+      "timestamp": "2026-12-10T10:49:19.932134+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BJP Unveils Five-State Poll Strategy And Names Election In-Charges For 2027",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/who-gets-up-punjab-and-manipur-bjp-unveils-five-state-poll-strategy-names-bhupender-yadav-c-r-patil-as-election-in-charges-2026-12-10-142969",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Strategic planning for state elections is a standard political activity."
-      },
-      "classified_at": "2026-12-10T09:57:01.252627+00:00"
-    },
     {
       "title": "'Tortured My Husband': Ex-Punjab Minister Bhullar's Wife Accuses Bhagwant Mann After Post-Mortem",
       "domain": "news18.com",
