@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/lucknow-news/ayodhya-janakpur-saryu-kamala-express-6-things-train-passengers-must-know-before-booking-ws-l-10442898.html?comscorekw=jionews",
-      "title": "Ayodhya-Janakpur Saryu-Kamala Express: 6 Things Train Passengers Must Know Before Booking",
-      "headline": "Ayodhya-Janakpur Express: 6 Key Facts for Passengers",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18147835825514805",
-      "timestamp": "2026-11-27T07:33:05.412639+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/delhi-police-writes-to-home-ministry-says-wants-to-keep-22000-capf-jawans-in-capital-till-dec-31-ws-l-10443038.html?comscorekw=jionews",
       "title": "Delhi Police Writes To Home Ministry, Says Wants To Keep 22,000 CAPF Jawans In Capital Till Dec 31",
       "headline": "Delhi Police Requests Extension For 22,000 CAPF Jawans In Capital",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17924579436244337",
       "timestamp": "2026-12-10T05:52:13.871665+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/withdraw-psos-from-politicians-without-posts-allahabad-hc-questions-up-government-over-security-for-judges-ws-kl-10460596.html?comscorekw=jionews",
+      "title": "Allahabad HC Questions UP Over Denying PSOs To Judges",
+      "headline": "Allahabad HC Questions UP Govt Over Denying PSOs To Judges",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18104692805415742",
+      "timestamp": "2026-12-10T06:18:42.239878+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Allahabad HC Questions UP Over Denying PSOs To Judges",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/withdraw-psos-from-politicians-without-posts-allahabad-hc-questions-up-government-over-security-for-judges-ws-kl-10460596.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Politics",
-        "reason": "A legal dispute regarding police protection for judges is a significant legal and administrative matter, but it is a regional/national issue rather than a global event."
-      },
-      "classified_at": "2026-12-10T04:59:32.175244+00:00"
-    },
     {
       "title": "Weaving Deceit? Why Karnataka's Iconic Mysore Silk Has Become A Happy Hunting Ground For Fraudsters",
       "domain": "news18.com",
