@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/kochi/kerala-weather-today-6-districts-under-yellow-alert-as-90-minutes-of-rain-flood-thiruvananthapuram-ws-l-10442933.html?comscorekw=jionews",
-      "title": "Kerala Weather Today: 6 Districts Under Yellow Alert As 90 Minutes Of Rain Flood Thiruvananthapuram",
-      "headline": "Kerala Weather Today: 6 Districts Under Yellow Alert",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17992209233875115",
-      "timestamp": "2026-11-27T08:30:00.579870+00:00"
-    },
-    {
       "url": "https://www.news18.com/business/markets/sensex-falls-340-points-nifty-opens-below-25850-it-stocks-drag-mid-smallcaps-gain-ws-l-10442826.html?comscorekw=jionews",
       "title": "Market Update: Sensex Sinks 650 Points, Nifty Slips Below 25,750; IT, Banking Stocks Drag Markets",
       "headline": "Sensex Drops 650 Points, Nifty Falls Below 25,750",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17999852469078661",
       "timestamp": "2026-12-10T06:44:31.601261+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/bse-suspends-trading-in-spicejet-shares-over-delay-in-financial-results-filing-airline-moves-sat-2026-12-10-142960",
+      "title": "BSE Suspends Trading In SpiceJet Shares Over Delay In Financial Results Filing; Airline Moves SAT",
+      "headline": "BSE Suspends SpiceJet Trading Over Delayed Filing",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18023407397976403",
+      "timestamp": "2026-12-10T07:15:35.147317+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "This is a local environmental policy regarding air quality in a specific city, which is a regional public interest story."
       },
       "classified_at": "2026-12-10T07:09:59.582651+00:00"
-    },
-    {
-      "title": "BSE Suspends Trading In SpiceJet Shares Over Delay In Financial Results Filing; Airline Moves SAT",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/bse-suspends-trading-in-spicejet-shares-over-delay-in-financial-results-filing-airline-moves-sat-2026-12-10-142960",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "This involves a regulatory action against a specific company, which is a standard corporate news item."
-      },
-      "classified_at": "2026-12-10T07:09:59.582654+00:00"
     },
     {
       "title": "Vande Bharat Passengers Won't Have To Pay For Food They Don't Want: Railways Restores Opt-Out Option",
