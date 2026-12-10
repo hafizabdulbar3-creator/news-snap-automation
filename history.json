@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/guwahati/who-is-sanjukta-parashar-the-iron-lady-of-assam-leading-crpfs-elite-cobra-force-ws-l-10443395.html?comscorekw=jionews",
-      "title": "Who Is Sanjukta Parashar? The 'Iron Lady Of Assam' Leading CRPF's Elite CoBRA Force",
-      "headline": "Who Is Sanjukta Parashar? The 'Iron Lady Of Assam' Leading CRPF's Elite CoBRA Force",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18167333842433781",
-      "timestamp": "2026-11-27T10:19:22.994888+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/beyond-cricket-and-curry-how-australia-is-using-gday-namaste-to-deepen-india-ties-ws-l-10443379.html?comscorekw=jionews",
       "title": "Beyond Cricket And Curry: How Australia Is Using G'Day Namaste To Deepen India Ties",
       "headline": "Australia's 'G'Day Namaste' Festival To Deepen India Ties",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18041416766906903",
       "timestamp": "2026-12-10T08:39:10.960166+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/i-m-not-giving-up-netanyahu-asked-to-vacate-pm-s-office-as-eisenkot-closes-in-on-ousting-israel-s-longest-serving-pm-2026-12-10-142966",
+      "title": "Netanyahu Defiant as Eisenkot Nears Ousting Israel Leader",
+      "headline": "Netanyahu Defiant as Eisenkot Nears Ousting Israel Leader",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18182697346448320",
+      "timestamp": "2026-12-10T09:04:59.909365+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "One Shot Every Year of Influenza Vaccine Matters: Dr Manisha Mendiratta",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/one-shot-every-year-of-influenza-vaccine-matters-dr-manisha-mendiratta-2026-12-10-142965",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "Health advice regarding influenza vaccination."
+      },
+      "classified_at": "2026-12-10T09:04:36.937370+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
