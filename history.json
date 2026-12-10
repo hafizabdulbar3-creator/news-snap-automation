@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/setback-for-rebel-tmc-camp-calcutta-hc-quashes-ritabrata-banerjee-s-appointment-as-bengal-lop-2026-11-27-141981",
-      "title": "Setback For Rebel TMC Camp: Calcutta HC Quashes Ritabrata Banerjee's Appointment As Bengal LoP",
-      "headline": "Calcutta HC Quashes Ritabrata Banerjee's Appointment As Bengal LoP",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18108787769371110",
-      "timestamp": "2026-11-27T13:00:27.682136+00:00"
-    },
-    {
       "url": "https://www.news18.com/business/markets/sensex-tanks-nearly-1000-points-nifty-below-25650-it-auto-banking-stocks-lead-selloff-ws-l-10443614.html?comscorekw=jionews",
       "title": "Sensex Tanks Nearly 1,000 Points, Nifty Below 25,650; IT, Auto, Banking Stocks Lead Selloff",
       "headline": "Sensex Plunges Nearly 1,000 Points Amid Selloff",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18147419275522169",
       "timestamp": "2026-12-10T11:20:47.313268+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/we-dont-sell-our-souls-for-money-at-cwc-rahul-gandhis-self-reliance-pitch-puts-allies-on-notice-ws-kl-10461156.html?comscorekw=jionews",
+      "title": "'We Don't Sell Our Souls For Money': At CWC, Rahul Gandhi's Self-Reliance Pitch Puts Allies On Notice",
+      "headline": "Rahul Gandhi Tells Allies: We Don't Sell Our Souls For Money",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18035809316915030",
+      "timestamp": "2026-12-10T11:46:41.494366+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'We Don't Sell Our Souls For Money': At CWC, Rahul Gandhi's Self-Reliance Pitch Puts Allies On Notice",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/we-dont-sell-our-souls-for-money-at-cwc-rahul-gandhis-self-reliance-pitch-puts-allies-on-notice-ws-kl-10461156.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political leader addressing a party meeting is a standard political update."
-      },
-      "classified_at": "2026-12-10T09:57:01.252634+00:00"
-    },
     {
       "title": "SpiceJet Crisis Deepens: Airline Extends Flight Cancellations Till December 17",
       "domain": "news18.com",
