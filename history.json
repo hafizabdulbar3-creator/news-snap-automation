@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/football/ousmane-dembele-scores-to-script-psgs-9th-straight-win-in-ligue-1-france-ws-l-10445129.html?comscorekw=jionews",
-      "title": "Ousmane Dembele Scores To Script PSG's 9th Straight Win In Ligue 1",
-      "headline": "Dembele Scores As PSG Extend Winning Streak To Nine",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18129945661904095",
-      "timestamp": "2026-11-28T23:12:57.621473+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/eisenkot-gives-netanyahu-24-hours-to-prove-unity-after-netanyahu-offers-to-let-rival-lead-first-in-historic-rotation-u-turn-2026-11-28-142094",
       "title": "Eisenkot Demands Unity Proof from Netanyahu Amid Rotation Offer U-Turn",
       "headline": "Eisenkot Demands Unity Proof from Netanyahu After Rotation U-Turn",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17921473671308025",
       "timestamp": "2026-12-11T23:33:49.757130+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/balasore-hooch-tragedy-death-toll-climbs-to-39-27-still-fighting-for-life-2026-12-11-143081",
+      "title": "Death Toll Climbs To 39 In Balasore Hooch Tragedy, 27 Still Fighting For Life",
+      "headline": "Death Toll Climbs To 39 In Odisha Hooch Tragedy",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18112706690252411",
+      "timestamp": "2026-12-11T23:59:55.276915+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,41 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['3'] not substantiated in source headline or retrieved evidence."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "No New Nipah Cases In Telangana, But 447 In Home Quarantine, 252 In Isolation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/no-new-nipah-cases-in-telangana-but-447-in-home-quarantine-252-in-isolation-2026-12-11-143080",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A significant public health crisis involving a highly infectious virus with high fatality rates."
+      },
+      "classified_at": "2026-12-11T23:59:31.596401+00:00"
+    },
+    {
+      "title": "BRO Clears Pir Ki Gali Snow, Mughal Road Reopens After 2 Days",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bro-clears-pir-ki-gali-snow-mughal-road-reopens-after-2-days-2026-12-11-143079",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A regional infrastructure update regarding road clearance and accessibility."
+      },
+      "classified_at": "2026-12-11T23:59:31.596404+00:00"
+    },
+    {
+      "title": "Gita Shlokas, Maha-Mantra And A Grand Welcome: How Toronto Greeted PM Modi",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/gita-shlokas-maha-mantra-and-a-grand-welcome-how-toronto-greeted-pm-modi-2026-12-11-143078",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A regional diplomatic event involving a head of state visiting a foreign nation."
+      },
+      "classified_at": "2026-12-11T23:59:31.596407+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
