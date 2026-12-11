@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/neet-ug-paper-leak-case-dhananjay-lokhande-seeks-bail-rouse-avenue-court-seeks-cbi-s-response-2026-11-27-142010",
-      "title": "NEET UG Paper Leak Case: Dhananjay Lokhande Seeks Bail, Rouse Avenue Court Seeks CBI's Response",
-      "headline": "NEET UG Paper Leak: Dhananjay Lokhande Seeks Bail, Court Asks CBI to Respond",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18038597324913555",
-      "timestamp": "2026-11-27T17:56:39.162753+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/swiggy-to-lay-off-340-instamart-employees-amid-restructuring-ai-push-and-rising-quick-commerce-competition-2026-11-27-142009",
       "title": "Swiggy to Lay Off 340 Instamart Staff Amid AI Push, Competition",
       "headline": "Swiggy to Lay Off 340 Instamart Staff Amid AI Push",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113385770303858",
       "timestamp": "2026-12-11T01:40:48.921535+00:00"
+    },
+    {
+      "url": "https://www.news18.com/politics/karnatakas-caste-census-returns-to-haunt-congress-and-this-time-its-own-legislator-has-questions-ws-l-10461496.html?comscorekw=jionews",
+      "title": "Karnataka's Caste Census Returns: Why Congress MLC Has Questions Over Delay In Survey's Release",
+      "headline": "Congress MLC Questions Delay In Karnataka Caste Census Release",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17942055981126671",
+      "timestamp": "2026-12-11T02:17:09.531596+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Karnataka's Caste Census Returns: Why Congress MLC Has Questions Over Delay In Survey's Release",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/politics/karnatakas-caste-census-returns-to-haunt-congress-and-this-time-its-own-legislator-has-questions-ws-l-10461496.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "This is a regional political story regarding a census release and political questioning, which is of national interest but not of broad international consequence."
-      },
-      "classified_at": "2026-12-10T15:38:29.317005+00:00"
-    },
     {
       "title": "Escaped Vandalur Tiger Search Enters Sixth Day Amid Dense Forest Tracking Hurdles",
       "domain": "republicworld.com",
