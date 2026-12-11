@@ -4503,42 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/delhis-biggest-mdma-haul-513-kg-of-ecstasy-seized-4-arrested-in-international-cartel-bust-ws-l-10458862.html?comscorekw=jionews",
-      "title": "Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust",
-      "domain": "news18.com",
-      "timestamp": "2026-12-09T04:39:59.177139+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/all-30-under-quarantine-test-negative-for-nipah-virus-no-new-cases-reported-telangana-health-minister-2026-12-09-142884",
-      "title": "All 30 Under Quarantine Test Negative for Nipah Virus; No New Cases Reported: Telangana Health Minister",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-09T07:21:09.955251+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.news18.com/india/woman-mastermind-drone-drops-and-pakistani-link-mumbai-arms-network-probe-deepens-ws-klrt-10459326.html?comscorekw=jionews",
-      "title": "Woman Mastermind, Drone Drops And Pakistani Link: Mumbai Arms Network Probe Deepens",
-      "domain": "news18.com",
-      "timestamp": "2026-12-09T10:28:48.260080+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/business/swiggy-to-scale-back-instamart-operations-in-tier-ii-tier-iii-cities-amid-network-review-2026-12-09-142915",
-      "title": "Swiggy To Scale Back Instamart Operations In Tier-II, Tier-III Cities Amid Network Review",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-09T13:09:58.459030+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 18."
-    },
-    {
       "url": "https://www.news18.com/india/nipah-alert-karnataka-issues-advisory-after-cases-reported-in-telangana-ws-l-10460096.html?comscorekw=jionews",
       "title": "Nipah Alert: Karnataka Issues Advisory After Cases Reported In Telangana",
       "domain": "news18.com",
@@ -4627,9 +4591,85 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/ukraine-brigadier-general-serhii-sirchenko-two-other-officers-killed-in-kyiv-car-blast-report-2026-12-11-143065",
+      "title": "Ukraine Brigadier General Serhii Sirchenko, Two Other Officers Killed in Kyiv Car Blast: Report",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-11T14:10:11.380101+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Israel's New PM Eisenkot Appoints Ben Yosef as Cabinet Secretary, Koby Haber as PMO Director General",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/israel-s-new-pm-eisenkot-appoints-ben-yosef-as-cabinet-secretary-koby-haber-as-pmo-director-general-2026-12-11-143064",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "The appointment of cabinet secretaries is a standard administrative update for a new government."
+      },
+      "classified_at": "2026-12-11T14:09:55.051287+00:00"
+    },
+    {
+      "title": "Op Octopus 4.0: Hyderabad Cyber Crime Police Arrest 61 Across 9 States, Uncover ₹80-Crore Fraud Network",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/op-octopus-4-0-hyderabad-cyber-crime-police-arrest-61-across-9-states-uncover-80-crore-fraud-network-ws-klrt-10463077.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The arrest of 61 individuals in a cyber fraud network is a notable law enforcement achievement."
+      },
+      "classified_at": "2026-12-11T14:09:55.051291+00:00"
+    },
+    {
+      "title": "Ebola Outbreak in Congo Crosses 13,000 Confirmed Cases as Violence Hampers Containment Efforts",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/ebola-outbreak-in-congo-crosses-13000-confirmed-cases-as-violence-hampers-containment-efforts-2026-12-11-143063",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Health",
+        "reason": "The Ebola outbreak in Congo crossing 13,000 cases is a major humanitarian crisis with international health implications."
+      },
+      "classified_at": "2026-12-11T14:09:55.051293+00:00"
+    },
+    {
+      "title": "Air India Flight Hit By Fog? Flyers Can Now Get Full Refund Or Complimentary Rescheduling",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/air-india-flight-hit-by-fog-flyers-can-now-get-full-refund-or-complimentary-rescheduling-ws-klrt-10463075.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Air India's refund policy update is a standard corporate policy adjustment affecting consumer rights."
+      },
+      "classified_at": "2026-12-11T14:09:55.051296+00:00"
+    },
+    {
+      "title": "Iran Threats Could Force Ex-Trump Adviser John Bolton to Serve 6-Month Prison Term Under Tight Security",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/iran-threats-could-force-ex-trump-adviser-john-bolton-to-serve-6-month-prison-term-under-tight-security-2026-12-11-143060",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Legal proceedings regarding a former political adviser are of public interest but do not constitute a major geopolitical event."
+      },
+      "classified_at": "2026-12-11T14:09:55.051298+00:00"
+    },
+    {
+      "title": "NEET-UG Paper Leak Case: Rouse Avenue Court Denies Bail to Dhananjay Lokhande, Manoj Shirure",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/neet-ug-paper-leak-case-rouse-avenue-court-denies-bail-to-dhananjay-lokhande-manoj-shirure-2026-12-11-143061",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The denial of bail in a high-profile paper leak case is a significant legal development."
+      },
+      "classified_at": "2026-12-11T14:09:55.051301+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
