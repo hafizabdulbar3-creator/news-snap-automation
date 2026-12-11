@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/women-s-quota-ahead-of-2029-how-centre-s-50-seat-hike-2011-census-formula-2051-freeze-aim-to-fast-track-reservation-2026-11-28-142080",
-      "title": "India's Women's Quota Push: 50% Seat Hike, 2011 Census to Fast-Track 2029",
-      "headline": "India's Women's Quota Push: 50% Seat Hike, 2011 Census to Fast-Track 2029",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18089611481709043",
-      "timestamp": "2026-11-28T15:51:50.744835+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/viral/90-rupees-for-a-roti-pakistan-busy-weighing-rotis-as-bread-crisis-brews-officials-gaffe-sparks-meme-fest-2026-09-28-137827",
       "title": "Pakistan's Roti Crisis: Rs 90 Bread Sparks Outrage, Official's Gaffe Goes Viral",
       "headline": "Pakistan's Roti Crisis: Rs 90 Bread Sparks Outrage",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18655883323038754",
       "timestamp": "2026-12-11T16:10:04.956186+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/neet-ug-paper-leak-case-rouse-avenue-court-denies-bail-to-dhananjay-lokhande-manoj-shirure-2026-12-11-143061",
+      "title": "NEET-UG Paper Leak Case: Rouse Avenue Court Denies Bail to Dhananjay Lokhande, Manoj Shirure",
+      "headline": "Court Denies Bail to Dhananjay Lokhande, Manoj Shirure in NEET-UG Case",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17970198087229473",
+      "timestamp": "2026-12-11T16:36:27.353464+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "NEET-UG Paper Leak Case: Rouse Avenue Court Denies Bail to Dhananjay Lokhande, Manoj Shirure",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/neet-ug-paper-leak-case-rouse-avenue-court-denies-bail-to-dhananjay-lokhande-manoj-shirure-2026-12-11-143061",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The denial of bail in a high-profile paper leak case is a significant legal development."
-      },
-      "classified_at": "2026-12-11T14:09:55.051301+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
