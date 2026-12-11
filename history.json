@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/we-made-a-promise-to-our-nari-shakti-and-remain-committed-to-it-pm-modi-on-womens-reservation-bill-10444552.html?comscorekw=jionews",
-      "title": "'Committed to fulfil our promise to nari shakti': PM Modi on women's quota bill",
-      "headline": "PM Modi reiterates commitment to women's reservation bill",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18108508880550156",
-      "timestamp": "2026-11-28T08:56:27.032593+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/from-telegram-channels-to-stolen-otps-inside-delhi-polices-cybercrime-network-bust-ws-l-10444500.html?comscorekw=jionews",
       "title": "From Telegram Channels To Stolen OTPs: Inside Delhi Police's Cybercrime Network Bust",
       "headline": "Telegram Channels & Stolen OTPs Expose Cybercrime Network",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18150165163582468",
       "timestamp": "2026-12-11T09:50:01.068918+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/from-ai-to-energy-security-trump-s-3-big-priorities-for-2026-g20-summit-as-pm-modi-heads-to-miami-2026-12-11-143025",
+      "title": "From AI to Energy Security: Trump's 3 Big Priorities for 2026 G20 Summit as PM Modi Heads to Miami",
+      "headline": "Trump Outlines AI, Energy Security, Growth as 2026 G20 Priorities",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17908331799606991",
+      "timestamp": "2026-12-11T10:15:52.352494+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "From AI to Energy Security: Trump's 3 Big Priorities for 2026 G20 Summit as PM Modi Heads to Miami",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/from-ai-to-energy-security-trump-s-3-big-priorities-for-2026-g20-summit-as-pm-modi-heads-to-miami-2026-12-11-143025",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The article covers a major geopolitical event involving the G20 Summit, high-profile leaders (Trump and Modi), and critical global issues like AI and energy security."
-      },
-      "classified_at": "2026-12-11T07:08:14.154529+00:00"
-    },
     {
       "title": "Rainy Welcome for PM Modi! Czech PM Andrej Babis Holds Umbrella for Indian PM, Video Goes Viral | WATCH",
       "domain": "republicworld.com",
