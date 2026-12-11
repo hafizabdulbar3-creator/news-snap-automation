@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/from-rivals-to-co-pms-netanyahu-offers-rival-gadi-eisenkot-first-shot-at-israel-pm-post-in-rotational-deal-2026-11-28-142063",
-      "title": "Can Rivals Unite? Netanyahu Offers Eisenkot Rotational PM Post in Israel",
-      "headline": "Netanyahu Offers Rotational PM Post to Rival Eisenkot",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17948578470392075",
-      "timestamp": "2026-11-28T10:51:03.014823+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/opinion/the-man-who-never-wanted-to-be-a-milkman-how-an-unwanted-posting-changed-the-destiny-of-a-nation-2026-11-28-142064",
       "title": "The Man Who Never Wanted to Be a Milkman: How an Unwanted Posting Changed the Destiny of a Nation",
       "headline": "The Man Who Never Wanted to Be a Milkman",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18029360435955094",
       "timestamp": "2026-12-11T11:33:48.199019+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/karnataka-passes-new-cow-protection-bill-amid-bjp-protests-repeat-offenders-face-7-years-in-jail-10-lakh-fine-ws-klt-10462954.html?comscorekw=jionews",
+      "title": "'7 Years In Jail, ₹10 Lakh Fine': Karnataka Passes New Cow Protection Bill Amid BJP Protests",
+      "headline": "Karnataka Passes New Cow Protection Bill Amid BJP Protests",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18402190189161432",
+      "timestamp": "2026-12-11T11:59:48.480285+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BBL Ready to Make Historic India Debut as Renegades Take on Defending Champions Scorchers in Chennai",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/cricket/bbl-ready-to-make-historic-india-debut-as-renegades-take-on-defending-champions-scorchers-in-chennai-2026-12-11-143055",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "This is a sports match preview for the Big Bash League, a domestic cricket tournament, which falls under the category of sports-only or entertainment trivia."
+      },
+      "classified_at": "2026-12-11T11:59:23.798998+00:00"
+    },
+    {
+      "title": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/tamil-nadu-tiger-hunt-day-7-sees-high-drama-as-t-37-flees-after-being-hit-by-tranquiliser-dart-timeline-ws-klt-10462932.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "This is a localized wildlife incident involving an escaped animal, which is a minor public safety issue rather than a major disaster or geopolitical event."
+      },
+      "classified_at": "2026-12-11T11:59:23.799019+00:00"
+    },
+    {
+      "title": "Security Forces Seize 16 Weapons and Explosives in Manipur District",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/guwahati/16-weapons-explosives-seized-in-chandel-how-security-forces-are-tackling-insurgency-and-drug-networks-in-manipur-ws-l-10462882.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "This describes a law enforcement action in a specific district (Manipur), which is a regional security matter rather than a major geopolitical conflict."
+      },
+      "classified_at": "2026-12-11T11:59:23.799021+00:00"
+    },
+    {
+      "title": "Reliance Industries to Pay Rs 16371 Crore to Settle KG-D6 Gas Dispute",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/reliance-industries-to-pay-govt-rs-16371-crore-to-settle-decade-old-kg-d6-gas-migration-dispute-2026-12-11-143049",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "This is a corporate settlement regarding a gas dispute, which is an economic trend or corporate milestone, not a central bank action or major scientific breakthrough."
+      },
+      "classified_at": "2026-12-11T11:59:23.799023+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
