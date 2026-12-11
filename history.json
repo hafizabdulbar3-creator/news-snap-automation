@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/karthigai-deepam-lit-at-deepathoon-on-thirupparankundram-hill-amid-tight-security-2026-11-28-142070",
-      "title": "Deepam Lit on Disputed Hill: Supreme Court Intervenes, Tight Security Ensures Peace.",
-      "headline": "Deepam Lit on Disputed Hill Amid Supreme Court Intervention",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18660882349018653",
-      "timestamp": "2026-11-28T12:09:01.725419+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/denmark-backs-india-s-permanent-unsc-seat-bid-pushes-for-early-signing-of-india-eu-free-trade-agreement-2026-11-28-142071",
       "title": "Denmark Backs India's Permanent UNSC Seat Bid, Pushes For Early Signing Of India-EU Free Trade Agreement",
       "headline": "Denmark Backs India's Permanent UNSC Seat Bid, Pushes For Early India-EU FTA Signing",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17907129543377243",
       "timestamp": "2026-12-11T12:25:55.558548+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/tamil-nadu-tiger-hunt-day-7-sees-high-drama-as-t-37-flees-after-being-hit-by-tranquiliser-dart-timeline-ws-klt-10462932.html?comscorekw=jionews",
+      "title": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
+      "headline": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18033388649869508",
+      "timestamp": "2026-12-11T12:51:57.656153+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/tamil-nadu-tiger-hunt-day-7-sees-high-drama-as-t-37-flees-after-being-hit-by-tranquiliser-dart-timeline-ws-klt-10462932.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "This is a localized wildlife incident involving an escaped animal, which is a minor public safety issue rather than a major disaster or geopolitical event."
-      },
-      "classified_at": "2026-12-11T11:59:23.799019+00:00"
-    },
     {
       "title": "Security Forces Seize 16 Weapons and Explosives in Manipur District",
       "domain": "news18.com",
