@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/2-debutants-hazlewood-out-australia-reveal-playing-xi-for-1st-test-vs-new-zealand-ws-klrt-10457676.html?comscorekw=jionews",
-      "title": "2 Debutants In, Hazlewood Out: Australia Reveal Playing XI For 1st Test Vs New Zealand",
-      "domain": "news18.com",
-      "timestamp": "2026-12-08T11:15:39.841992+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.republicworld.com/india/targeting-women-children-unacceptable-india-hits-out-at-pakistan-over-deadly-afghanistan-airstrikes-2026-12-08-142842",
-      "title": "'Targeting Women, Children Unacceptable': India Hits Out At Pakistan Over Deadly Afghanistan Airstrikes",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-08T16:07:54.597589+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 18."
-    },
-    {
-      "url": "https://www.news18.com/india/ncp-sp-hasnt-left-progressive-ideology-jayant-patil-backs-delimitation-resolution-puts-maharashtras-case-ws-lrt-10458720.html?comscorekw=jionews",
-      "title": "NCP(SP) Leader Jayant Patil Backs Delimitation Resolution, Defends Progressive Stance",
-      "domain": "news18.com",
-      "timestamp": "2026-12-08T19:58:08.832029+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/delhis-biggest-mdma-haul-513-kg-of-ecstasy-seized-4-arrested-in-international-cartel-bust-ws-l-10458862.html?comscorekw=jionews",
       "title": "Delhi's Biggest MDMA Haul? 513 Kg Of Ecstasy Seized, 4 Arrested In International Cartel Bust",
       "domain": "news18.com",
@@ -4600,6 +4573,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-backs-gadi-eisenkot-as-israel-pm-says-he-will-do-a-great-job-ahead-of-knesset-vote-2026-12-10-142994",
+      "title": "Trump Backs Gadi Eisenkot As Israel PM, Says 'He Will Do A Great Job' Ahead Of Knesset Vote",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-11T02:06:18.618231+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4613,17 +4595,6 @@
         "reason": "This is a regional political story regarding a census release and political questioning, which is of national interest but not of broad international consequence."
       },
       "classified_at": "2026-12-10T15:38:29.317005+00:00"
-    },
-    {
-      "title": "Trump Backs Gadi Eisenkot As Israel PM, Says 'He Will Do A Great Job' Ahead Of Knesset Vote",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-backs-gadi-eisenkot-as-israel-pm-says-he-will-do-a-great-job-ahead-of-knesset-vote-2026-12-10-142994",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The selection of a new Prime Minister in Israel is a major geopolitical event involving national security and leadership transition."
-      },
-      "classified_at": "2026-12-10T15:38:29.317008+00:00"
     },
     {
       "title": "Escaped Vandalur Tiger Search Enters Sixth Day Amid Dense Forest Tracking Hurdles",
