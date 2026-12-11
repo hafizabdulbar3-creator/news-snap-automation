@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/lifestyle/health-and-fitness/rss-affiliate-pharma-body-oppose-instant-drug-licence-suspension-over-single-nsq-report-ws-blrt-10444170.html?comscorekw=jionews",
-      "title": "RSS Affiliate, Pharma Body Oppose Instant Drug Licence Suspension Over Single NSQ Report",
-      "headline": "RSS Affiliate, Pharma Body Oppose Instant Drug Licence Suspension Over Single NSQ Report",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18126043438944358",
-      "timestamp": "2026-11-27T23:09:00.796188+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz-irgc-navy-2026-11-28-142043",
       "title": "Tanker Struck by Naval Mine at Khasab Port, Another Explodes near Strait of Hormuz: IRGC Navy",
       "headline": "IRGC Navy Reports Tanker Struck by Mine at Khasab Port",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18440525317194392",
       "timestamp": "2026-12-11T05:24:35.651315+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/hyderabad-news/traffic-curbs-today-for-khelo-india-youth-games-check-affected-roads-and-diversions-ws-l-10462282.html?comscorekw=jionews",
+      "title": "Traffic Curbs Today For Khelo India Youth Games: Check Affected Roads And Diversions",
+      "headline": "Traffic Curbs Today For Khelo India Youth Games",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18436668877147590",
+      "timestamp": "2026-12-11T05:50:19.962419+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Indian Diaspora Welcomes PM Modi With Cultural Performances",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/canada-welcomes-modi-indian-diaspora-rolls-out-multilingual-welcome-kuchipudi-performance-ahead-of-pm-s-visit-2026-12-11-143017",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A cultural reception for a national leader is a standard political event, though not a major geopolitical crisis."
+      },
+      "classified_at": "2026-12-11T05:49:56.866798+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
