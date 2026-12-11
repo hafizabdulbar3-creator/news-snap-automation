@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/nipah-alert-karnataka-issues-advisory-after-cases-reported-in-telangana-ws-l-10460096.html?comscorekw=jionews",
-      "title": "Nipah Alert: Karnataka Issues Advisory After Cases Reported In Telangana",
-      "domain": "news18.com",
-      "timestamp": "2026-12-09T14:12:35.224882+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/india/nipah-virus-in-telangana-5-deaths-reported-2-suspected-deaths-under-probe-2026-12-10-142941",
       "title": "Nipah Virus In Telangana: 5 Deaths Reported, 2 Suspected Deaths Under Probe",
       "domain": "republicworld.com",
@@ -4597,6 +4588,15 @@
       "title": "Ukraine Brigadier General Serhii Sirchenko, Two Other Officers Killed in Kyiv Car Blast: Report",
       "domain": "republicworld.com",
       "timestamp": "2026-12-11T14:10:11.380101+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/i-am-not-muslim-dia-mirza-opens-up-about-her-faith-after-backlash-over-diwali-anti-cracker-campaign-ws-klt-10463246.html?comscorekw=jionews",
+      "title": "'I Am Not Muslim': Dia Mirza Opens Up About Her Faith After Backlash Over Diwali Anti-Cracker Campaign",
+      "domain": "news18.com",
+      "timestamp": "2026-12-11T17:02:19.365306+00:00",
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
