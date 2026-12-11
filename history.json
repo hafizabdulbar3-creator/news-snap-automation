@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/afghanistan-horror-6-students-killed-97-hurt-as-dynamite-explodes-in-house-next-to-school-2026-11-28-142059",
-      "title": "Afghanistan Horror: 6 Students Killed, 97 Injured As Dynamite Explodes In House Next To School",
-      "headline": "6 Students Killed, 97 Injured in Afghanistan School Explosion",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18105950930169069",
-      "timestamp": "2026-11-28T09:54:00.525860+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/openai-countersues-apple-for-stealing-trade-secrets-2026-11-28-142061",
       "title": "OpenAI Countersues Apple for Stealing Trade Secrets",
       "headline": "OpenAI Countersues Apple Over Trade Secrets",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17879995503586507",
       "timestamp": "2026-12-11T10:41:46.205515+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/cricket/bcci-warns-gautam-gambhir-over-nri-remark-apologises-to-former-cricketers-amid-growing-controversy-2026-12-11-143052",
+      "title": "BCCI Warns Gautam Gambhir Over NRI Remark, Apologises to Former Cricketers Amid Growing Controversy",
+      "headline": "BCCI Warns Gambhir Over NRI Remark, Apologises to Former Cricketers",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18090447503707761",
+      "timestamp": "2026-12-11T11:07:55.101009+00:00"
     }
   ],
   "processed": [
