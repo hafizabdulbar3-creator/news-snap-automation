@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/guwahati/tripura-drug-bust-44000-bottles-of-codeine-cough-syrup-worth-rs-4-4-crore-seized-in-joint-bsf-police-operation-ws-l-10444408.html?comscorekw=jionews",
-      "title": "Major Drug Bust: Rs 4.4 Crore Cough Syrup Seized in Tripura Operation",
-      "headline": "Rs 4.4 Crore Cough Syrup Seized in Tripura Operation",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18509386516103741",
-      "timestamp": "2026-11-28T06:10:28.464747+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/big-blow-to-opposition-dmk-backs-centre-s-delimitation-bill-after-key-demands-accepted-by-modi-government-2026-11-28-142047",
       "title": "DMK Backs Centre's Delimitation Bill After Key Demands Met",
       "headline": "DMK Backs Centre's Delimitation Bill After Key Demands Met",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18170552551494723",
       "timestamp": "2026-12-11T07:08:40.393852+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/man-says-entire-team-was-laid-off-but-company-forgot-to-fire-him-no-idea-why-im-still-here-ws-l-10462429.html?comscorekw=jionews",
+      "title": "Man Says Entire Team Was Laid Off, But Company 'Forgot' To Fire Him: 'No Idea Why I'm Still Here'",
+      "headline": "Employee Claims Entire Team Laid Off, But Company 'Forgot' To Fire Him",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17955474747084169",
+      "timestamp": "2026-12-11T07:34:39.364504+00:00"
     }
   ],
   "processed": [
@@ -4651,17 +4651,6 @@
         "reason": "While involving political leaders, the story focuses on a viral video of a gesture (holding an umbrella), which is a minor diplomatic anecdote rather than a major geopolitical event."
       },
       "classified_at": "2026-12-11T07:08:14.154552+00:00"
-    },
-    {
-      "title": "Man Says Entire Team Was Laid Off, But Company 'Forgot' To Fire Him: 'No Idea Why I'm Still Here'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/man-says-entire-team-was-laid-off-but-company-forgot-to-fire-him-no-idea-why-im-still-here-ws-l-10462429.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "This is a workplace anecdote or human interest story regarding a layoff error, which is a notable public interest story but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-11T07:08:14.154554+00:00"
     }
   ],
   "quota_cooldown": {
