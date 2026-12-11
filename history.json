@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/sukesh-chandrashekhar-documentary-row-ib-ministry-gives-netflix-7-days-to-respond-to-release-objection-ws-kl-10444056.html?comscorekw=jionews",
-      "title": "Sukesh Chandrashekhar Documentary Row: I&B Ministry Gives Netflix 7 Days To Respond To Release Objection",
-      "headline": "I&B Ministry Orders Netflix to Respond to Sukesh Chandrashekhar Documentary Objections",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18188460700372131",
-      "timestamp": "2026-11-27T17:30:36.451236+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/neet-ug-paper-leak-case-dhananjay-lokhande-seeks-bail-rouse-avenue-court-seeks-cbi-s-response-2026-11-27-142010",
       "title": "NEET UG Paper Leak Case: Dhananjay Lokhande Seeks Bail, Rouse Avenue Court Seeks CBI's Response",
       "headline": "NEET UG Paper Leak: Dhananjay Lokhande Seeks Bail, Court Asks CBI to Respond",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137127073706848",
       "timestamp": "2026-12-10T15:38:53.412053+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/trump-says-us-and-china-will-extend-trade-truce-ahead-of-meeting-with-xi-jinping-next-week-2026-12-10-142991",
+      "title": "Trump Says US and China Will Extend Trade Truce Ahead of Meeting With Xi Jinping Next Week",
+      "headline": "Trump Announces Extension of US-China Trade Truce",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18113385770303858",
+      "timestamp": "2026-12-11T01:40:48.921535+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Trump Says US and China Will Extend Trade Truce Ahead of Meeting With Xi Jinping Next Week",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/trump-says-us-and-china-will-extend-trade-truce-ahead-of-meeting-with-xi-jinping-next-week-2026-12-10-142991",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Trade negotiations between the US and China are a major geopolitical event with significant global economic implications."
-      },
-      "classified_at": "2026-12-10T15:38:29.317001+00:00"
-    },
     {
       "title": "Karnataka's Caste Census Returns: Why Congress MLC Has Questions Over Delay In Survey's Release",
       "domain": "news18.com",
