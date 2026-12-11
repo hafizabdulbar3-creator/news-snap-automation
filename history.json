@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/neet-ug-2026-cjp-writes-to-centre-over-suicide-victims-compensation-policy-ahead-of-november-30-sc-deadline-2026-11-28-142079",
-      "title": "NEET-UG 2026: CJP Writes To Centre Over Suicide Victims' Compensation Policy Ahead Of Nov 30 SC Deadline",
-      "headline": "CJP Urges Centre To Notify Suicide Compensation Policy Before SC Deadline",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18421670263087832",
-      "timestamp": "2026-11-28T17:09:56.836877+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/power-in-chennai-price-in-delhi-how-rahul-gandhis-tamil-nadu-tvk-gambit-triggered-dmk-delimitation-twist-ws-lrt-10445046.html?comscorekw=jionews",
       "title": "Gandhi's Tamil Nadu Alliance: DMK's Delimitation Twist Isolates Congress Nationally",
       "headline": "Congress Isolated Nationally After DMK's Delimitation Twist",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116469236184453",
       "timestamp": "2026-12-11T17:39:05.139944+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-announces-two-holiday-ceasefires-between-russia-and-ukraine-says-3404-prisoner-swap-finalised-2026-12-11-143072",
+      "title": "Trump Announces Two Holiday Ceasefires Between Russia and Ukraine, Says 3,404-Prisoner Swap Finalised",
+      "headline": "Trump Announces Two Holiday Ceasefires Between Russia and Ukraine",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17921473671308025",
+      "timestamp": "2026-12-11T18:05:09.386074+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Wonderful Gift': Trump Says Putin Agreed To Two Holiday Ceasefires In Ukraine, Prisoner Swap",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/trump-says-putin-agreed-to-two-holiday-ceasefires-in-ukraine-prisoner-swap-ws-l-10463326.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Involves a major geopolitical conflict (Russia-Ukraine), a high-profile international summit, and a significant prisoner exchange."
+      },
+      "classified_at": "2026-12-11T18:04:42.709704+00:00"
+    },
+    {
+      "title": "Sankofa Square Dazzles With Billboards Welcoming PM Modi",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/stronger-together-toronto-s-sankofa-square-dazzles-with-billboards-welcoming-pm-modi-ahead-of-mega-rally-2026-12-11-143071",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional political event regarding a foreign leader's visit and a local infrastructure project."
+      },
+      "classified_at": "2026-12-11T18:04:42.709708+00:00"
+    },
+    {
+      "title": "Goodbye 'WB', Hello 'PB-G'? How West Bengal's Renaming As Paschimbanga May Change Vehicle Number Plates",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/auto/goodbye-wb-hello-pb-g-how-west-bengals-renaming-as-paschimbanga-may-change-vehicle-number-plates-ws-lrt-10463312.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional administrative change regarding state renaming and vehicle registration."
+      },
+      "classified_at": "2026-12-11T18:04:42.709711+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
