@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/97-dmk-mps-get-new-lok-sabha-seats-to-sit-apart-from-indi-bloc-as-party-backs-centre-s-delimitation-bill-2026-11-28-142088",
-      "title": "97 DMK MPs Get New Lok Sabha Seats, To Sit Apart from INDI Bloc As Party Backs Centre's Delimitation Bill",
-      "headline": "97 DMK MPs Get New Seats, Sit Apart from INDI Bloc",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18014929223987596",
-      "timestamp": "2026-11-28T18:01:45.460698+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted-2026-11-28-142091",
       "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
       "headline": "Hackers Breach US Air Force Cloud System",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18147239065622009",
       "timestamp": "2026-12-11T18:31:10.059336+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/stronger-together-toronto-s-sankofa-square-dazzles-with-billboards-welcoming-pm-modi-ahead-of-mega-rally-2026-12-11-143071",
+      "title": "Sankofa Square Dazzles With Billboards Welcoming PM Modi",
+      "headline": "Giant Billboards Welcome PM Modi at Toronto's Sankofa Square",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122131676109773",
+      "timestamp": "2026-12-11T18:57:14.354673+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "Involves a major geopolitical conflict (Russia-Ukraine), a high-profile international summit, and a significant prisoner exchange."
       },
       "classified_at": "2026-12-11T18:04:42.709704+00:00"
-    },
-    {
-      "title": "Sankofa Square Dazzles With Billboards Welcoming PM Modi",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/stronger-together-toronto-s-sankofa-square-dazzles-with-billboards-welcoming-pm-modi-ahead-of-mega-rally-2026-12-11-143071",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political event regarding a foreign leader's visit and a local infrastructure project."
-      },
-      "classified_at": "2026-12-11T18:04:42.709708+00:00"
     }
   ],
   "quota_cooldown": {
