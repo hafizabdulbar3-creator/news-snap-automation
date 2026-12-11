@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/preserving-business-value-through-law-inside-legal-eagles-approach-to-corporate-legal-practice-2026-11-27-142020",
-      "title": "Preserving Business Value Through Law: Inside LEGAL EAGLES' Approach to Corporate Legal Practice",
-      "headline": "Preserving Business Value Through Law: LEGAL EAGLES' Corporate Strategy",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17982152250238910",
-      "timestamp": "2026-11-27T19:14:44.827556+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/why-indian-car-owners-are-reassessing-vehicle-protection-amid-increasing-weather-uncertainty-2026-11-27-142019",
       "title": "Why Indian Car Owners Are Reassessing Vehicle Protection Amid Increasing Weather Uncertainty?",
       "headline": "Why Indian Car Owners Are Reassessing Vehicle Protection Amid Increasing Weather Uncertainty?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18117505121138549",
       "timestamp": "2026-12-11T03:30:03.031976+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/myanmars-opium-nightmare-war-hunger-fuel-21-year-high-in-poppy-cultivation-reveals-un-report-ws-kl-10462138.html?comscorekw=jionews",
+      "title": "Myanmar's Opium Nightmare: War, Hunger Fuel 21-Year High In Poppy Cultivation, Reveals UN Report",
+      "headline": "Myanmar's Opium Cultivation Hits 21-Year High Due to War and Hunger",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17963723694016500",
+      "timestamp": "2026-12-11T03:56:02.975661+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Netanyahu Out, Eisenkot In: What Israel's New PM Means For India's Strategic Interests",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/netanyahu-out-eisenkot-in-what-israels-new-pm-means-for-indias-strategic-interests-ws-kl-10462184.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major geopolitical shift in the Middle East involving a leadership transition that impacts regional and international strategic interests."
+      },
+      "classified_at": "2026-12-11T03:55:34.972948+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
