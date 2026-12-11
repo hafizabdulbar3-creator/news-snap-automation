@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/power-in-chennai-price-in-delhi-how-rahul-gandhis-tamil-nadu-tvk-gambit-triggered-dmk-delimitation-twist-ws-lrt-10445046.html?comscorekw=jionews",
-      "title": "Gandhi's Tamil Nadu Alliance: DMK's Delimitation Twist Isolates Congress Nationally",
-      "headline": "Congress Isolated Nationally After DMK's Delimitation Twist",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18138305107673338",
-      "timestamp": "2026-11-28T17:36:00.810767+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/97-dmk-mps-get-new-lok-sabha-seats-to-sit-apart-from-indi-bloc-as-party-backs-centre-s-delimitation-bill-2026-11-28-142088",
       "title": "97 DMK MPs Get New Lok Sabha Seats, To Sit Apart from INDI Bloc As Party Backs Centre's Delimitation Bill",
       "headline": "97 DMK MPs Get New Seats, Sit Apart from INDI Bloc",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17921473671308025",
       "timestamp": "2026-12-11T18:05:09.386074+00:00"
+    },
+    {
+      "url": "https://www.news18.com/auto/goodbye-wb-hello-pb-g-how-west-bengals-renaming-as-paschimbanga-may-change-vehicle-number-plates-ws-lrt-10463312.html?comscorekw=jionews",
+      "title": "Goodbye 'WB', Hello 'PB-G'? How West Bengal's Renaming As Paschimbanga May Change Vehicle Number Plates",
+      "headline": "West Bengal Vehicle Plates: Will Code Shift From 'WB' To 'PB-G'?",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18147239065622009",
+      "timestamp": "2026-12-11T18:31:10.059336+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "A regional political event regarding a foreign leader's visit and a local infrastructure project."
       },
       "classified_at": "2026-12-11T18:04:42.709708+00:00"
-    },
-    {
-      "title": "Goodbye 'WB', Hello 'PB-G'? How West Bengal's Renaming As Paschimbanga May Change Vehicle Number Plates",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/auto/goodbye-wb-hello-pb-g-how-west-bengals-renaming-as-paschimbanga-may-change-vehicle-number-plates-ws-lrt-10463312.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional administrative change regarding state renaming and vehicle registration."
-      },
-      "classified_at": "2026-12-11T18:04:42.709711+00:00"
     }
   ],
   "quota_cooldown": {
