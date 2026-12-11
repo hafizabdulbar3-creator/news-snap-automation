@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/opinion/the-man-who-never-wanted-to-be-a-milkman-how-an-unwanted-posting-changed-the-destiny-of-a-nation-2026-11-28-142064",
-      "title": "The Man Who Never Wanted to Be a Milkman: How an Unwanted Posting Changed the Destiny of a Nation",
-      "headline": "The Man Who Never Wanted to Be a Milkman",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18020860898978340",
-      "timestamp": "2026-11-28T11:38:03.733873+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/karthigai-deepam-lit-at-deepathoon-on-thirupparankundram-hill-amid-tight-security-2026-11-28-142070",
       "title": "Deepam Lit on Disputed Hill: Supreme Court Intervenes, Tight Security Ensures Peace.",
       "headline": "Deepam Lit on Disputed Hill Amid Supreme Court Intervention",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18402190189161432",
       "timestamp": "2026-12-11T11:59:48.480285+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/cricket/bbl-ready-to-make-historic-india-debut-as-renegades-take-on-defending-champions-scorchers-in-chennai-2026-12-11-143055",
+      "title": "BBL Ready to Make Historic India Debut as Renegades Take on Defending Champions Scorchers in Chennai",
+      "headline": "BBL Makes Historic India Debut in Chennai",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17907129543377243",
+      "timestamp": "2026-12-11T12:25:55.558548+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BBL Ready to Make Historic India Debut as Renegades Take on Defending Champions Scorchers in Chennai",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/cricket/bbl-ready-to-make-historic-india-debut-as-renegades-take-on-defending-champions-scorchers-in-chennai-2026-12-11-143055",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "This is a sports match preview for the Big Bash League, a domestic cricket tournament, which falls under the category of sports-only or entertainment trivia."
-      },
-      "classified_at": "2026-12-11T11:59:23.798998+00:00"
-    },
     {
       "title": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
       "domain": "news18.com",
