@@ -4600,6 +4600,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/ent-top-news-gauri-khans-torii-to-remain-shut-for-3-days-dia-mirza-on-her-faith-after-diwali-campaign-backlash-ws-l-10463344.html?comscorekw=jionews",
+      "title": "Gauri Khan Restaurant Shutdown and Dia Mirza Backlash Updates",
+      "domain": "news18.com",
+      "timestamp": "2026-12-11T19:23:08.049568+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['3'] not substantiated in source headline or retrieved evidence."
     }
   ],
   "classified_pool": [
