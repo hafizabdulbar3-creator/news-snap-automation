@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/info/rao-inderjeet-singh-yadav-from-a-haryana-village-to-dubais-business-and-luxury-lifestyle-2026-11-28-142074",
-      "title": "Rao Inderjeet Singh Yadav: From a Haryana Village to Dubai's Business and Luxury Lifestyle",
-      "headline": "Haryana Man's Rise to Dubai's Luxury Business Landscape",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18123272368760801",
-      "timestamp": "2026-11-28T14:30:11.534989+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pm-modi-announces-rs-2-lakh-ex-gratia-for-families-of-7-killed-in-uttarakhand-gorge-accident-rs-50000-for-injured-2026-11-28-142077",
       "title": "PM Modi announces Rs 2 lakh aid after deadly Uttarakhand gorge accident.",
       "headline": "PM Modi announces Rs 2 lakh aid for Uttarakhand accident victims",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17977221723195050",
       "timestamp": "2026-12-11T14:41:28.616729+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/israel-s-new-pm-eisenkot-appoints-ben-yosef-as-cabinet-secretary-koby-haber-as-pmo-director-general-2026-12-11-143064",
+      "title": "Israel's New PM Eisenkot Appoints Ben Yosef as Cabinet Secretary, Koby Haber as PMO Director General",
+      "headline": "Israel's New PM Eisenkot Appoints Key Cabinet Secretaries",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17938194843421293",
+      "timestamp": "2026-12-11T15:12:53.390940+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Israel's New PM Eisenkot Appoints Ben Yosef as Cabinet Secretary, Koby Haber as PMO Director General",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/israel-s-new-pm-eisenkot-appoints-ben-yosef-as-cabinet-secretary-koby-haber-as-pmo-director-general-2026-12-11-143064",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "The appointment of cabinet secretaries is a standard administrative update for a new government."
-      },
-      "classified_at": "2026-12-11T14:09:55.051287+00:00"
-    },
     {
       "title": "Air India Flight Hit By Fog? Flyers Can Now Get Full Refund Or Complimentary Rescheduling",
       "domain": "news18.com",
