@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/before-indian-citizenship-on-voter-list-delhi-police-files-atr-in-sonia-gandhi-voter-row-2026-11-28-142081",
-      "title": "Before Indian Citizenship, On Voter List? Sonia Gandhi's 1980 Entry Back In Court As Police Seek Records",
-      "headline": "Sonia Gandhi's 1980 Voter List Entry Back In Court As Delhi Police Seek Records",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18141034246734693",
-      "timestamp": "2026-11-28T15:25:53.786184+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/women-s-quota-ahead-of-2029-how-centre-s-50-seat-hike-2011-census-formula-2051-freeze-aim-to-fast-track-reservation-2026-11-28-142080",
       "title": "India's Women's Quota Push: 50% Seat Hike, 2011 Census to Fast-Track 2029",
       "headline": "India's Women's Quota Push: 50% Seat Hike, 2011 Census to Fast-Track 2029",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18111713063204035",
       "timestamp": "2026-12-11T15:39:32.610602+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/iran-threats-could-force-ex-trump-adviser-john-bolton-to-serve-6-month-prison-term-under-tight-security-2026-12-11-143060",
+      "title": "Iran Threats Could Force Ex-Trump Adviser John Bolton to Serve 6-Month Prison Term Under Tight Security",
+      "headline": "Iran Threats Could Force Ex-Trump Adviser John Bolton to Serve 6-Month Prison Term",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18655883323038754",
+      "timestamp": "2026-12-11T16:10:04.956186+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Iran Threats Could Force Ex-Trump Adviser John Bolton to Serve 6-Month Prison Term Under Tight Security",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/iran-threats-could-force-ex-trump-adviser-john-bolton-to-serve-6-month-prison-term-under-tight-security-2026-12-11-143060",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Legal proceedings regarding a former political adviser are of public interest but do not constitute a major geopolitical event."
-      },
-      "classified_at": "2026-12-11T14:09:55.051298+00:00"
-    },
     {
       "title": "NEET-UG Paper Leak Case: Rouse Avenue Court Denies Bail to Dhananjay Lokhande, Manoj Shirure",
       "domain": "republicworld.com",
