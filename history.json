@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/8-killed-4-injured-as-overcrowded-car-plunges-into-gorge-in-uttarakhand-s-pauri-pm-modi-announces-aid-2026-11-28-142075",
-      "title": "8 Killed, 4 Injured As Overcrowded Car Plunges Into Gorge In Uttarakhand's Pauri; PM Modi Announces Aid",
-      "headline": "8 Killed, 4 Injured As Overcrowded Car Plunges Into Gorge",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17902185453393080",
-      "timestamp": "2026-11-28T13:53:31.300858+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/info/rao-inderjeet-singh-yadav-from-a-haryana-village-to-dubais-business-and-luxury-lifestyle-2026-11-28-142074",
       "title": "Rao Inderjeet Singh Yadav: From a Haryana Village to Dubai's Business and Luxury Lifestyle",
       "headline": "Haryana Man's Rise to Dubai's Luxury Business Landscape",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18133828156829433",
       "timestamp": "2026-12-11T14:15:43.009994+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/op-octopus-4-0-hyderabad-cyber-crime-police-arrest-61-across-9-states-uncover-80-crore-fraud-network-ws-klrt-10463077.html?comscorekw=jionews",
+      "title": "Op Octopus 4.0: Hyderabad Cyber Crime Police Arrest 61 Across 9 States, Uncover ₹80-Crore Fraud Network",
+      "headline": "Hyderabad Police Arrest 61 in ₹80-Crore 'Octopus 4.0' Fraud Network",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17977221723195050",
+      "timestamp": "2026-12-11T14:41:28.616729+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "The appointment of cabinet secretaries is a standard administrative update for a new government."
       },
       "classified_at": "2026-12-11T14:09:55.051287+00:00"
-    },
-    {
-      "title": "Op Octopus 4.0: Hyderabad Cyber Crime Police Arrest 61 Across 9 States, Uncover ₹80-Crore Fraud Network",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/op-octopus-4-0-hyderabad-cyber-crime-police-arrest-61-across-9-states-uncover-80-crore-fraud-network-ws-klrt-10463077.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The arrest of 61 individuals in a cyber fraud network is a notable law enforcement achievement."
-      },
-      "classified_at": "2026-12-11T14:09:55.051291+00:00"
     },
     {
       "title": "Air India Flight Hit By Fog? Flyers Can Now Get Full Refund Or Complimentary Rescheduling",
