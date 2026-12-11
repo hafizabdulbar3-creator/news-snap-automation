@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/afghan-taliban-delivers-blunt-warning-to-pakistan-stop-blaming-kabul-for-your-security-failures-exclusive-details-ws-lrt-10444896.html?comscorekw=jionews",
-      "title": "Taliban Delivers Blunt Warning: Pakistan Must Own Its Security Failures",
-      "headline": "Taliban Issues Blunt Warning to Pakistan Over Security Failures",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18102655514395187",
-      "timestamp": "2026-11-28T13:26:52.111117+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/8-killed-4-injured-as-overcrowded-car-plunges-into-gorge-in-uttarakhand-s-pauri-pm-modi-announces-aid-2026-11-28-142075",
       "title": "8 Killed, 4 Injured As Overcrowded Car Plunges Into Gorge In Uttarakhand's Pauri; PM Modi Announces Aid",
       "headline": "8 Killed, 4 Injured As Overcrowded Car Plunges Into Gorge",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18153247972561005",
       "timestamp": "2026-12-11T13:44:15.495602+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/ebola-outbreak-in-congo-crosses-13000-confirmed-cases-as-violence-hampers-containment-efforts-2026-12-11-143063",
+      "title": "Ebola Outbreak in Congo Crosses 13,000 Confirmed Cases as Violence Hampers Containment Efforts",
+      "headline": "Congo Ebola Cases Top 13,000 Amid Ongoing Violence",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18133828156829433",
+      "timestamp": "2026-12-11T14:15:43.009994+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "The arrest of 61 individuals in a cyber fraud network is a notable law enforcement achievement."
       },
       "classified_at": "2026-12-11T14:09:55.051291+00:00"
-    },
-    {
-      "title": "Ebola Outbreak in Congo Crosses 13,000 Confirmed Cases as Violence Hampers Containment Efforts",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/ebola-outbreak-in-congo-crosses-13000-confirmed-cases-as-violence-hampers-containment-efforts-2026-12-11-143063",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Health",
-        "reason": "The Ebola outbreak in Congo crossing 13,000 cases is a major humanitarian crisis with international health implications."
-      },
-      "classified_at": "2026-12-11T14:09:55.051293+00:00"
     },
     {
       "title": "Air India Flight Hit By Fog? Flyers Can Now Get Full Refund Or Complimentary Rescheduling",
