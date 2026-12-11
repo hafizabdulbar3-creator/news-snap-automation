@@ -4618,9 +4618,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/vandalur-man-eater-hunt-500-cops-70-cameras-fail-to-track-tiger-even-after-tranquilliser-shot-2026-12-11-143015",
+      "title": "Vandalur Man-Eater Hunt: 500 Cops, 70 Cameras Fail To Track Tiger Even After Tranquilliser Shot",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-11T04:27:03.625046+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Rat's Head Complaint, Rodent Droppings, Cockroaches: Maharashtra FDA's Alarming Food Safety Findings",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/rats-head-complaint-rodent-droppings-cockroaches-maharashtra-fdas-alarming-food-safety-findings-ws-l-10462097.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "A report on food safety violations by a regional authority (Maharashtra FDA). It falls under public health and consumer safety but is not a major geopolitical event."
+      },
+      "classified_at": "2026-12-11T04:26:45.553634+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
