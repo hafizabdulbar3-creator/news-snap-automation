@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/viral/90-rupees-for-a-roti-pakistan-busy-weighing-rotis-as-bread-crisis-brews-officials-gaffe-sparks-meme-fest-2026-09-28-137827",
-      "title": "Pakistan's Roti Crisis: Rs 90 Bread Sparks Outrage, Official's Gaffe Goes Viral",
-      "headline": "Pakistan's Roti Crisis: Rs 90 Bread Sparks Outrage",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18123554165049953",
-      "timestamp": "2026-11-28T16:17:57.767431+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/flat-50-seat-hike-2051-freeze-womens-quota-how-bjps-delimitation-blueprint-seeks-to-protect-states-2026-11-28-142078",
       "title": "Flat 50% Seat Hike, 2051 Freeze & Women's Quota: How BJP's Delimitation Blueprint Seeks to Protect States",
       "headline": "BJP's Delimitation Blueprint: 50% Seat Hike, 2051 Freeze & Women's Quota",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17970198087229473",
       "timestamp": "2026-12-11T16:36:27.353464+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/not-in-interest-of-national-security-nia-court-rejects-gangster-lawrence-bishnois-bail-plea-for-fathers-funeral-ws-lrt-10463291.html?comscorekw=jionews",
+      "title": "NIA Court Denies Lawrence Bishnoi Bail For Funeral",
+      "headline": "NIA Court Rejects Lawrence Bishnoi Bail For Father's Funeral",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18151198633583387",
+      "timestamp": "2026-12-11T17:08:10.309536+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Smriti Irani Back In UP BJP's Core Committee Ahead Of Polls; CM Yogi, Pankaj Chaudhary Also Named",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/smriti-irani-back-in-up-bjps-core-committee-ahead-of-polls-cm-yogi-pankaj-chaudhary-also-named-ws-l-10463275.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political reshuffle within a regional party's core committee ahead of upcoming elections, representing standard political activity."
+      },
+      "classified_at": "2026-12-11T17:07:16.644711+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
