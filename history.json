@@ -4591,9 +4591,52 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/american-pie-singer-don-mclean-dies-at-81-fans-mourn-legendary-musician-2026-12-11-143013",
+      "title": "'American Pie' Singer Don McLean Dies At 81, Fans Mourn Legendary Musician",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-11T02:47:55.456881+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Hasina's Shadow, Tarique's Test: Expiry Tonight, 5 Reasons Why Ganga Water Treaty Is In Choppy Waters",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/hasinas-shadow-tariques-test-expiry-tonight-5-reasons-why-ganga-water-treaty-is-in-choppy-waters-ws-l-10462060.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Discusses a bilateral treaty and political figures, which is a standard regional/regional policy and diplomatic story."
+      },
+      "classified_at": "2026-12-11T02:47:52.828439+00:00"
+    },
+    {
+      "title": "New US H-1B Rule Raises Minimum Wage Benchmarks Up to 30 Percent",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/planning-to-work-in-us-trump-s-new-h-1b-rule-raises-minimum-wage-benchmarks-indian-tech-workers-in-focus-2026-12-11-143012",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Reports on a new US immigration policy affecting the tech industry, a significant economic and policy development."
+      },
+      "classified_at": "2026-12-11T02:47:52.828457+00:00"
+    },
+    {
+      "title": "GIFT Nifty Crashes 380 Points, Signals Weak Opening For Indian Stock Market Today",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/gift-nifty-crashes-380-points-signals-weak-opening-for-indian-stock-market-today-ws-l-10462033.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Reports on a market trend affecting the Indian stock market, a standard economic news story."
+      },
+      "classified_at": "2026-12-11T02:47:52.828460+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
