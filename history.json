@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/denmark-backs-india-s-permanent-unsc-seat-bid-pushes-for-early-signing-of-india-eu-free-trade-agreement-2026-11-28-142071",
-      "title": "Denmark Backs India's Permanent UNSC Seat Bid, Pushes For Early Signing Of India-EU Free Trade Agreement",
-      "headline": "Denmark Backs India's Permanent UNSC Seat Bid, Pushes For Early India-EU FTA Signing",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18117601561862874",
-      "timestamp": "2026-11-28T12:35:06.459769+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/china-using-ai-generated-social-media-personas-to-influence-taiwan-elections-us-research-report-finds-2026-11-28-142072",
       "title": "China Using AI-Generated Social Media Personas To Influence Taiwan Elections, US Research Report Finds",
       "headline": "China Allegedly Uses AI Personas to Influence Taiwan Elections",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18033388649869508",
       "timestamp": "2026-12-11T12:51:57.656153+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/reliance-industries-to-pay-govt-rs-16371-crore-to-settle-decade-old-kg-d6-gas-migration-dispute-2026-12-11-143049",
+      "title": "Reliance Industries to Pay Rs 16371 Crore to Settle KG-D6 Gas Dispute",
+      "headline": "Reliance Industries to Pay Rs 16,371 Crore to Settle KG-D6 Dispute",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18134482645870253",
+      "timestamp": "2026-12-11T13:18:13.298845+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "This describes a law enforcement action in a specific district (Manipur), which is a regional security matter rather than a major geopolitical conflict."
       },
       "classified_at": "2026-12-11T11:59:23.799021+00:00"
-    },
-    {
-      "title": "Reliance Industries to Pay Rs 16371 Crore to Settle KG-D6 Gas Dispute",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/reliance-industries-to-pay-govt-rs-16371-crore-to-settle-decade-old-kg-d6-gas-migration-dispute-2026-12-11-143049",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "This is a corporate settlement regarding a gas dispute, which is an economic trend or corporate milestone, not a central bank action or major scientific breakthrough."
-      },
-      "classified_at": "2026-12-11T11:59:23.799023+00:00"
     }
   ],
   "quota_cooldown": {
