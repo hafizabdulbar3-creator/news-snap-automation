@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/swiggy-to-lay-off-340-instamart-employees-amid-restructuring-ai-push-and-rising-quick-commerce-competition-2026-11-27-142009",
-      "title": "Swiggy to Lay Off 340 Instamart Staff Amid AI Push, Competition",
-      "headline": "Swiggy to Lay Off 340 Instamart Staff Amid AI Push",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17998601283053144",
-      "timestamp": "2026-11-27T18:22:42.977433+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/us-military-disables-another-ship-attempting-to-breach-naval-blockade-on-iranian-ports-in-gulf-of-oman-2026-11-27-142018",
       "title": "US Military Disables Another Ship Attempting To Breach Naval Blockade On Iranian Ports In Gulf Of Oman",
       "headline": "US Forces Disable Ship Attempting To Breach Naval Blockade On Iranian Ports",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17942055981126671",
       "timestamp": "2026-12-11T02:17:09.531596+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/planning-to-work-in-us-trump-s-new-h-1b-rule-raises-minimum-wage-benchmarks-indian-tech-workers-in-focus-2026-12-11-143012",
+      "title": "New US H-1B Rule Raises Minimum Wage Benchmarks Up to 30 Percent",
+      "headline": "Trump Administration Finalizes New H-1B Wage Rule Raising Benchmarks Up to 30%",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18151961233601982",
+      "timestamp": "2026-12-11T02:58:54.997949+00:00"
     }
   ],
   "processed": [
@@ -4613,17 +4613,6 @@
         "reason": "Discusses a bilateral treaty and political figures, which is a standard regional/regional policy and diplomatic story."
       },
       "classified_at": "2026-12-11T02:47:52.828439+00:00"
-    },
-    {
-      "title": "New US H-1B Rule Raises Minimum Wage Benchmarks Up to 30 Percent",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/planning-to-work-in-us-trump-s-new-h-1b-rule-raises-minimum-wage-benchmarks-indian-tech-workers-in-focus-2026-12-11-143012",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Reports on a new US immigration policy affecting the tech industry, a significant economic and policy development."
-      },
-      "classified_at": "2026-12-11T02:47:52.828457+00:00"
     },
     {
       "title": "GIFT Nifty Crashes 380 Points, Signals Weak Opening For Indian Stock Market Today",
