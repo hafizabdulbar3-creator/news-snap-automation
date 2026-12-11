@@ -4600,20 +4600,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/hasinas-shadow-tariques-test-expiry-tonight-5-reasons-why-ganga-water-treaty-is-in-choppy-waters-ws-l-10462060.html?comscorekw=jionews",
+      "title": "Hasina's Shadow, Tarique's Test: Expiry Tonight, 5 Reasons Why Ganga Water Treaty Is In Choppy Waters",
+      "domain": "news18.com",
+      "timestamp": "2026-12-11T03:24:40.433492+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Hasina's Shadow, Tarique's Test: Expiry Tonight, 5 Reasons Why Ganga Water Treaty Is In Choppy Waters",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/hasinas-shadow-tariques-test-expiry-tonight-5-reasons-why-ganga-water-treaty-is-in-choppy-waters-ws-l-10462060.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Discusses a bilateral treaty and political figures, which is a standard regional/regional policy and diplomatic story."
-      },
-      "classified_at": "2026-12-11T02:47:52.828439+00:00"
-    },
     {
       "title": "GIFT Nifty Crashes 380 Points, Signals Weak Opening For Indian Stock Market Today",
       "domain": "news18.com",
