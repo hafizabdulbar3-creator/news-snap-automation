@@ -4627,6 +4627,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.republicworld.com/sports/barcelona-goal-machine-crushes-malaga-6-0-psg-teenager-ndjantou-stars-in-derby-win-2026-12-12-143155",
+      "title": "Barcelona Goal Machine Crushes Malaga 6-0, PSG Teenager Ndjantou Stars In Derby Win",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-12T23:45:22.114203+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
