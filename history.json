@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/eye-watering-stuff-iran-war-shuts-norwegian-airline-forces-half-a-dozen-others-to-cut-routes-slash-jobs-ws-lt-10445316.html?comscorekw=jionews",
-      "title": "Iran War's Fuel Shock: Airlines Grounded, Bankruptcies Mount Globally",
-      "headline": "Iran War's Fuel Shock: Airlines Grounded, Bankruptcies Mount Globally",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18180318973456896",
-      "timestamp": "2026-11-29T06:24:19.349452+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz-iran-navy-2026-11-29-142113",
       "title": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone East of Strait of Hormuz: Iran Navy",
       "headline": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116744327227762",
       "timestamp": "2026-12-12T07:33:23.252985+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/rahul-gandhi-s-underlying-sentiments-pro-pakistan-bjp-attacks-congress-over-rajendra-pal-gautam-s-jinnah-remark-2026-12-12-143113",
+      "title": "BJP Slams Congress Over Jinnah Remark",
+      "headline": "BJP Slams Congress Over Jinnah Remark",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18204252205384845",
+      "timestamp": "2026-12-12T08:04:48.515928+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,52 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "UP CM Yogi Adityanath Moves Resolution in Assembly to Ratify Constitution (132nd Amendment) Bill, 2026",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/up-cm-yogi-adityanath-moves-resolution-in-assembly-to-ratify-constitution-132nd-amendment-bill-2026-2026-12-12-143112",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A legislative action by a state chief minister regarding a constitutional amendment bill."
+      },
+      "classified_at": "2026-12-12T08:04:21.877145+00:00"
+    },
+    {
+      "title": "Eggs, Bricks And Stones Hurled At TMC Leader Abhishek Banerjee's Convoy In Kolkata's Joka Area",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/eggs-bricks-and-stones-hurled-at-abhishek-banerjee-s-convoy-in-kolkata-tmc-leader-attacked-during-visit-2026-12-12-143109",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political protest involving the hurling of objects at a convoy, indicative of regional political tension."
+      },
+      "classified_at": "2026-12-12T08:04:21.877149+00:00"
+    },
+    {
+      "title": "'Sunte Ho Na Vinod, Kaam Bolta Hai': Kiren Rijiju Takes Jibe at Rahul Gandhi Over Mathura Rally Remarks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/sunte-ho-na-vinod-kaam-bolta-hai-kiren-rijiju-takes-jibe-at-rahul-gandhi-over-mathura-rally-remarks-2026-12-12-143111",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political comment or jibe exchanged between party leaders regarding a rally."
+      },
+      "classified_at": "2026-12-12T08:04:21.877151+00:00"
+    },
+    {
+      "title": "Arnab Holds History Mirror, Calls Out Rahul Gandhi's Selfgoal As Cong Rains Praise On 'Jinnah Ji'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/arnab-holds-history-mirror-calls-out-rahul-gandhis-selfgoal-as-cong-rains-praise-on-jinnah-ji-2026-12-12-143108",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political commentary criticizing a rival party leader's remarks."
+      },
+      "classified_at": "2026-12-12T08:04:21.877154+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
