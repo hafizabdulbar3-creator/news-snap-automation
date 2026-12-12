@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/nation-comes-first-family-caste-state-language-beliefs-sect-community-political-party-come-later-rss-chief-mohan-bhagwat-2026-11-29-142141",
-      "title": "RSS Chief's Call for Unity: Nation Above Family, Caste, Party",
-      "headline": "RSS Chief Calls for Unity: Nation Above Family, Caste, Party",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17961657162288980",
-      "timestamp": "2026-11-29T14:58:03.394194+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/israel-unity-government-talks-collapse-netanyahu-s-likud-attacks-eisenkot-as-coalition-negotiations-hit-roadblock-2026-11-29-142157",
       "title": "Israel Unity Government Talks Collapse Amid Netanyahu-Eisenkot Rift",
       "headline": "Israel Unity Government Talks Collapse Amid Netanyahu-Eisenkot Rift",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17916315897483180",
       "timestamp": "2026-12-12T15:53:01.104904+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/carney-sees-predecessors-diplomacy-as-preachy-ex-adviser-says-as-canada-india-trade-deal-nears-2026-12-12-143138",
+      "title": "'Preachy' Trudeau-Era Diplomacy Out, Trade First: Carney Pushes Canada-India Deal Amid Trump Trade War",
+      "headline": "Carney Pushes Canada-India Trade Deal Amid Trump Trade War",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18089459642359558",
+      "timestamp": "2026-12-12T16:18:44.456541+00:00"
     }
   ],
   "processed": [
@@ -4629,19 +4629,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'Preachy' Trudeau-Era Diplomacy Out, Trade First: Carney Pushes Canada-India Deal Amid Trump Trade War",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/carney-sees-predecessors-diplomacy-as-preachy-ex-adviser-says-as-canada-india-trade-deal-nears-2026-12-12-143138",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Discusses a major geopolitical shift in Canadian foreign policy and trade relations amidst a significant trade war."
-      },
-      "classified_at": "2026-12-12T13:37:04.125177+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
