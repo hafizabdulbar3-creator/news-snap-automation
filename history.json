@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/13-devotees-on-way-to-rajrappa-temple-jharkhand-killed-in-deadly-ranchi-patna-highway-crash-2026-11-29-142095",
-      "title": "13 Devotees On Way To Rajrappa Temple Killed In Deadly Ranchi-Patna Highway Crash",
-      "headline": "13 Devotees Killed on Way to Rajrappa Temple in Deadly Highway Crash",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18132086785882976",
-      "timestamp": "2026-11-29T00:41:25.573466+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/massive-fire-in-delhi-vishwas-nagar-4-people-charred-to-death-6-seriously-injured-panic-grips-area-2026-11-29-142097",
       "title": "Massive Fire In Delhi's Vishwas Nagar, 4 People Charred To Death, 6 Seriously Injured, Panic Grips Area",
       "headline": "Massive Fire In Delhi's Vishwas Nagar Kills 4, Injures 6",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18138675331782229",
       "timestamp": "2026-12-12T00:25:45.487660+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bro-clears-pir-ki-gali-snow-mughal-road-reopens-after-2-days-2026-12-11-143079",
+      "title": "BRO Clears Pir Ki Gali Snow, Mughal Road Reopens After 2 Days",
+      "headline": "BRO Clears Snow, Mughal Road Reopens After 2 Days",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18148023445720832",
+      "timestamp": "2026-12-12T00:52:09.127807+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BRO Clears Pir Ki Gali Snow, Mughal Road Reopens After 2 Days",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/bro-clears-pir-ki-gali-snow-mughal-road-reopens-after-2-days-2026-12-11-143079",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A regional infrastructure update regarding road clearance and accessibility."
-      },
-      "classified_at": "2026-12-11T23:59:31.596404+00:00"
-    },
     {
       "title": "Gita Shlokas, Maha-Mantra And A Grand Welcome: How Toronto Greeted PM Modi",
       "domain": "republicworld.com",
