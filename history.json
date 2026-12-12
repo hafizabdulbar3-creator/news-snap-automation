@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/netflix-subscribers-in-uk-to-pay-180-licence-fee-to-save-bbc-heres-what-it-means-ws-l-10445580.html?comscorekw=jionews",
-      "title": "Netflix Subscribers In UK To Pay £180 Licence Fee To 'Save' BBC? Here's What It Means",
-      "headline": "UK Labour Proposes Netflix Subscription Fee To Save BBC",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18114099365183323",
-      "timestamp": "2026-11-29T14:02:16.347142+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/parliament-special-session-aap-issues-three-line-whip-for-rajya-sabha-mps-from-december-2-to-4-2026-11-29-142139",
       "title": "Parliament Special Session: AAP Issues Three-Line Whip For Rajya Sabha MPs From December 2 To 4",
       "headline": "AAP Issues Three-Line Whip For Rajya Sabha MPs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920376595509179",
       "timestamp": "2026-12-12T14:55:21.482606+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/g20-summit-in-miami-trump-hosts-world-leaders-amid-global-divisions-ukraine-war-and-questions-over-relevance-2026-12-12-143144",
+      "title": "Global Leaders Gather In Florida For G20 Summit Amid Deep Divisions",
+      "headline": "Trump Hosts G20 Summit in Miami Amid Global Divisions",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18120943361100185",
+      "timestamp": "2026-12-12T15:26:38.806096+00:00"
     }
   ],
   "processed": [
