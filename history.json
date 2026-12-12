@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/still-intact-but-congress-chidambaram-admits-differences-emerged-within-india-bloc-ws-l-10445464.html?comscorekw=jionews",
-      "title": "'Still Intact But...': Congress' Chidambaram Admits Differences Emerged Within INDIA Bloc",
-      "headline": "Congress' Chidambaram Admits Differences Within INDIA Bloc",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18507504283103157",
-      "timestamp": "2026-11-29T09:36:32.101783+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/tata-sons-board-to-meet-amid-chandrasekaran-reappointment-row-bombay-hc-refuses-to-defer-meeting-2026-11-29-142128",
       "title": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row, Bombay HC Refuses To Defer Meeting",
       "headline": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17981097878934399",
       "timestamp": "2026-12-12T10:45:48.606680+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/we-dream-we-deliver-pm-modi-hails-carney-sets-cad-70b-trade-target-in-toronto-2026-12-12-143123",
+      "title": "'We Dream, We Deliver': PM Modi Hails Carney & Sets CAD 70B Trade Target In Toronto",
+      "headline": "PM Modi Hails Carney & Sets CAD 70B Trade Target In Toronto",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17952923538068315",
+      "timestamp": "2026-12-12T11:11:49.104331+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,74 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Oura Ring 5 Review: A Smarter Way To Track Your Health Without Looking Like A Gadget",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/tech/oura-ring-5-review-a-smarter-way-to-track-your-health-without-looking-like-a-gadget-2026-12-12-143127",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "Product review of consumer electronics (Oura Ring 5), a standard consumer interest story."
+      },
+      "classified_at": "2026-12-12T11:11:24.368107+00:00"
+    },
+    {
+      "title": "Melbourne Renegades Vs Perth Scorchers BBL 2026 LIVE Score: Bairstow-Bracewell Steady MLR's Innings",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/perth-scorchers-vs-melbourne-renegades-live-bbl-opener-in-india-scorecard-match-action-from-chennai-liveblog-ws-l-10463953.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Live score update for a domestic cricket league (BBL), a specific sporting event."
+      },
+      "classified_at": "2026-12-12T11:11:24.368109+00:00"
+    },
+    {
+      "title": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/hes-only-five-get-real-parents-refuse-to-pay-150000-after-son-destroys-artists-lego-masterpiece-post-goes-viral-ws-l-10464009.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "A localized dispute involving a child and parents over a toy, a minor public interest story."
+      },
+      "classified_at": "2026-12-12T11:11:24.368111+00:00"
+    },
+    {
+      "title": "AUS Vs NZ 1st Test Day 4 Highlights: Record-Setting Clayton Leads AUS' Fightback",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/australia-vs-new-zealand-live-cricket-score-1st-test-day-4-aus-vs-nz-latest-scorecard-perth-match-updates-liveblog-ws-l-10463437.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Highlights from a specific cricket match (AUS vs NZ), a standard sports update."
+      },
+      "classified_at": "2026-12-12T11:11:24.368113+00:00"
+    },
+    {
+      "title": "Massive Explosion At Serbia Explosives Factory Kills Firefighter, Injures 700; Town Evacuated",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/massive-explosion-at-serbia-explosives-factory-kills-firefighter-injures-700-town-evacuated-2026-12-12-143125",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major industrial disaster involving a massive explosion, casualties, and a town evacuation."
+      },
+      "classified_at": "2026-12-12T11:11:24.368115+00:00"
+    },
+    {
+      "title": "'Carney Is Fixing What His Predecessor Messed Up!': Amb. Deepak Vohra On India-Canada Reset",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/carney-is-fixing-what-his-predecessor-messed-up-amb-deepak-vohra-on-india-canada-reset-2026-12-12-143124",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Analysis of a significant diplomatic shift (India-Canada relations) involving a high-profile figure."
+      },
+      "classified_at": "2026-12-12T11:11:24.368116+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
