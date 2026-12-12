@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/tamil-nadu-comes-first-rahul-sonia-fail-to-change-stalins-stand-on-delimitation-dmk-backs-modi-govts-bill-2026-11-29-142150",
-      "title": "DMK Backs Modi Government on Delimitation, Defying Congress's Persuasion Efforts",
-      "headline": "DMK Stands Firm, Backs Modi Government on Delimitation Bill",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18020419454953473",
-      "timestamp": "2026-11-29T16:47:31.991236+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research-2026-11-29-142149",
       "title": "RBI Likely to Hike Repo Rate by 50 Bps in December, Followed by Extended Pause: SBI Research",
       "headline": "SBI Research: RBI Likely to Hike Repo Rate by 50 Bps in December",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18476010226191886",
       "timestamp": "2026-12-12T17:41:49.546895+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/us-sees-good-chance-of-announcing-substantial-completion-of-india-trade-deal-at-g20-summit-2026-12-12-143149",
+      "title": "US Sees 'Good Chance' of Announcing Substantial Completion of India Trade Deal at G20 Summit",
+      "headline": "US Sees Good Chance of Announcing India Trade Deal at G20 Summit",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17917112511296138",
+      "timestamp": "2026-12-12T18:07:54.772399+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,30 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Abhishek Banerjee's Driver, Aide Arrested After Woman Injured by TMC MP's Convoy in Kolkata",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/abhishek-banerjee-s-driver-aide-arrested-after-woman-hit-by-tmc-mp-s-convoy-in-kolkata-2026-12-12-143151",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "While involving a political figure, this is a local incident regarding a traffic accident and arrests, fitting the criteria for a regional/national policy or public interest story rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-12T18:07:30.984336+00:00"
+    },
+    {
+      "title": "PM Modi Arrives in Ottawa for High-Stakes Meeting With Carney; CEPA to Take Centre Stage During Talks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/indian-diaspora-in-canada-welcomes-pm-modis-visit-to-ottawa-expresses-optimism-over-renewed-india-canada-ties-2026-12-12-143150",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The visit of the Indian Prime Minister to Canada for high-stakes meetings constitutes a major diplomatic event."
+      },
+      "classified_at": "2026-12-12T18:07:30.984340+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
