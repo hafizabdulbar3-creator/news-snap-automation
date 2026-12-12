@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/ukraine-restricts-media-coverage-of-russian-attack-damage-repair-timelines-at-energy-sites-ahead-of-winter-2026-11-29-142110",
-      "title": "Ukraine Restricts Media on Energy Damage, Repairs Ahead of Winter Attacks",
-      "headline": "Ukraine Restricts Media Coverage of Energy Damage Ahead of Winter",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18037471787903426",
-      "timestamp": "2026-11-29T05:06:24.030028+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/centre-rejects-rahul-gandhis-delimitation-charge-says-independent-commission-to-decide-boundaries-ws-l-10445287.html?comscorekw=jionews",
       "title": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
       "headline": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18455291101131463",
       "timestamp": "2026-12-12T06:09:57.232852+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/maharashtra-factory-horror-nitric-acid-gas-leak-kills-5-workers-11-injured-at-sambhajinagar-chemical-plant-2026-12-12-143104",
+      "title": "Nitric Acid Gas Leak at Chemical Plant Kills Five Workers and Injures Eleven",
+      "headline": "Nitric Acid Gas Leak Kills Five Workers at Chemical Plant",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18124789843966253",
+      "timestamp": "2026-12-12T06:36:01.484620+00:00"
     }
   ],
   "processed": [
