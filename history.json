@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research-2026-11-29-142149",
-      "title": "RBI Likely to Hike Repo Rate by 50 Bps in December, Followed by Extended Pause: SBI Research",
-      "headline": "SBI Research: RBI Likely to Hike Repo Rate by 50 Bps in December",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18045458678832770",
-      "timestamp": "2026-11-29T17:18:33.531208+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/iran-sets-condition-for-iaea-nuclear-inspections-says-un-watchdog-must-condemn-us-israeli-strikes-first-2026-11-29-142159",
       "title": "Iran Sets Condition For IAEA Nuclear Inspections, Says UN Watchdog Must Condemn US-Israeli Strikes First",
       "headline": "Iran Sets Condition For IAEA Nuclear Inspections",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17917112511296138",
       "timestamp": "2026-12-12T18:07:54.772399+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/indian-diaspora-in-canada-welcomes-pm-modis-visit-to-ottawa-expresses-optimism-over-renewed-india-canada-ties-2026-12-12-143150",
+      "title": "PM Modi Arrives in Ottawa for High-Stakes Meeting With Carney; CEPA to Take Centre Stage During Talks",
+      "headline": "PM Modi Arrives in Ottawa for High-Stakes Meeting With Carney",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18141297214793231",
+      "timestamp": "2026-12-12T18:34:00.323270+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "While involving a political figure, this is a local incident regarding a traffic accident and arrests, fitting the criteria for a regional/national policy or public interest story rather than a major geopolitical event."
       },
       "classified_at": "2026-12-12T18:07:30.984336+00:00"
-    },
-    {
-      "title": "PM Modi Arrives in Ottawa for High-Stakes Meeting With Carney; CEPA to Take Centre Stage During Talks",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/indian-diaspora-in-canada-welcomes-pm-modis-visit-to-ottawa-expresses-optimism-over-renewed-india-canada-ties-2026-12-12-143150",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The visit of the Indian Prime Minister to Canada for high-stakes meetings constitutes a major diplomatic event."
-      },
-      "classified_at": "2026-12-12T18:07:30.984340+00:00"
     }
   ],
   "quota_cooldown": {
