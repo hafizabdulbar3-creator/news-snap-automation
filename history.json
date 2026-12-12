@@ -4609,6 +4609,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/cricket/perth-scorchers-vs-melbourne-renegades-live-bbl-opener-in-india-scorecard-match-action-from-chennai-liveblog-ws-l-10463953.html?comscorekw=jionews",
+      "title": "Melbourne Renegades Vs Perth Scorchers BBL 2026 LIVE Score: Bairstow-Bracewell Steady MLR's Innings",
+      "domain": "news18.com",
+      "timestamp": "2026-12-12T12:29:21.980751+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4622,17 +4631,6 @@
         "reason": "Product review of consumer electronics (Oura Ring 5), a standard consumer interest story."
       },
       "classified_at": "2026-12-12T11:11:24.368107+00:00"
-    },
-    {
-      "title": "Melbourne Renegades Vs Perth Scorchers BBL 2026 LIVE Score: Bairstow-Bracewell Steady MLR's Innings",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/perth-scorchers-vs-melbourne-renegades-live-bbl-opener-in-india-scorecard-match-action-from-chennai-liveblog-ws-l-10463953.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "Live score update for a domestic cricket league (BBL), a specific sporting event."
-      },
-      "classified_at": "2026-12-12T11:11:24.368109+00:00"
     },
     {
       "title": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
