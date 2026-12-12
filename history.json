@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/centre-rejects-rahul-gandhis-delimitation-charge-says-independent-commission-to-decide-boundaries-ws-l-10445287.html?comscorekw=jionews",
-      "title": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
-      "headline": "Centre Rejects Rahul Gandhi's Delimitation Charge, Says Independent Commission To Decide Boundaries",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17918294223472469",
-      "timestamp": "2026-11-29T05:32:22.197979+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-to-break-ground-on-tsmcs-arizona-expansion-expected-to-generate-21000-jobs-2026-11-29-142111",
       "title": "Trump to Break Ground on TSMC's Arizona Expansion, Expected to Generate 21,000 Jobs",
       "headline": "Trump to Break Ground on TSMC's Arizona Expansion",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18124789843966253",
       "timestamp": "2026-12-12T06:36:01.484620+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/abhishek-banerjees-car-surrounded-by-protesters-in-joka-eggs-hurled-at-vehicle-ws-l-10463803.html?comscorekw=jionews",
+      "title": "Mob attacks Abhishek Banerjee's convoy with sticks, raises 'chor chor' slogan",
+      "headline": "Mob attacks Abhishek Banerjee's convoy with sticks",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120557774611334",
+      "timestamp": "2026-12-12T07:07:53.754904+00:00"
     }
   ],
   "processed": [
