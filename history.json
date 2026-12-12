@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/iran-allegedly-used-elon-musk-s-starlink-for-drone-attacks-on-us-forces-musk-furious-report-2026-11-29-142098",
-      "title": "Iran Allegedly Used Elon Musk's Starlink For Drone Attacks On US Forces, Musk Furious: Report",
-      "headline": "Iran Allegedly Used Starlink For Drone Attacks, Report Claims",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18205415881384542",
-      "timestamp": "2026-11-29T01:38:40.840833+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/lifestyle/measles-crisis-46-million-cases-16800-deaths-in-south-east-asia-in-2025-who-calls-for-urgent-action-2026-11-29-142102",
       "title": "Measles Crisis: 4.6 Million Cases, 16,800 Deaths In South-East Asia In 2025, WHO Calls For Urgent Action",
       "headline": "WHO Calls For Urgent Action On Measles Crisis In South-East Asia",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18085140083438560",
       "timestamp": "2026-12-12T01:18:20.983372+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/delhi-ncr-weather-alert-more-rain-today-imd-warns-of-3-4c-temperature-drop-ws-l-10463485.html?comscorekw=jionews",
+      "title": "Delhi-NCR Weather Alert: More Rain Today, IMD Warns Of 3-4°C Temperature Drop",
+      "headline": "IMD Issues Delhi-NCR Weather Alert: Heavy Rain And 3-4°C Drop Expected",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120909230031298",
+      "timestamp": "2026-12-12T03:33:28.255119+00:00"
     }
   ],
   "processed": [
