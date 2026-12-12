@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/after-srk-and-ajay-devgn-salman-khan-gets-notice-over-allegedly-misleading-pan-masala-ad-ws-l-10445595.html?comscorekw=jionews",
-      "title": "After SRK And Ajay Devgn, Salman Khan Gets Notice Over Allegedly Misleading Pan Masala Ad",
-      "headline": "Salman Khan Gets Notice Over Allegedly Misleading Pan Masala Ad",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18130250669316109",
-      "timestamp": "2026-11-29T11:40:59.464876+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/go-back-congress-posters-greets-indi-bloc-leaders-as-sonia-rahul-meet-mk-stalin-to-secure-support-against-delimitation-2026-11-29-142135",
       "title": "'Go Back Congress' Posters Greet INDI Bloc Leaders Amid Delimitation Row.",
       "headline": "Protesters Greet INDI Bloc Leaders With 'Go Back Congress' Posters",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113556116578142",
       "timestamp": "2026-12-12T12:35:00.329928+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/tech/oura-ring-5-review-a-smarter-way-to-track-your-health-without-looking-like-a-gadget-2026-12-12-143127",
+      "title": "Oura Ring 5 Review: A Smarter Way To Track Your Health Without Looking Like A Gadget",
+      "headline": "Oura Ring 5 Review: Smaller, Lighter, And Better Looking",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18111500639569394",
+      "timestamp": "2026-12-12T13:01:42.388710+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Oura Ring 5 Review: A Smarter Way To Track Your Health Without Looking Like A Gadget",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/tech/oura-ring-5-review-a-smarter-way-to-track-your-health-without-looking-like-a-gadget-2026-12-12-143127",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "Product review of consumer electronics (Oura Ring 5), a standard consumer interest story."
-      },
-      "classified_at": "2026-12-12T11:11:24.368107+00:00"
-    },
     {
       "title": "AUS Vs NZ 1st Test Day 4 Highlights: Record-Setting Clayton Leads AUS' Fightback",
       "domain": "news18.com",
