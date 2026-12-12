@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/nipah-virus-in-telangana-5-deaths-reported-2-suspected-deaths-under-probe-2026-12-10-142941",
-      "title": "Nipah Virus In Telangana: 5 Deaths Reported, 2 Suspected Deaths Under Probe",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-10T03:25:53.708889+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/delhi-records-aqi-of-244-amid-cold-wave-imd-predicts-temperature-drop-to-8c-2026-12-10-142946",
-      "title": "Delhi Records AQI of 244 Amid Cold Wave; IMD Predicts Temperature Drop to 8°C",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-10T03:57:10.489784+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/mother-of-all-deals-with-eu-100-bn-canada-investment-all-in-pm-modis-trade-bazooka-trip-ws-l-10460870.html?comscorekw=jionews",
       "title": "'Mother Of All Deals' With EU, $100 Bn Canada Investment: All In PM Modi's Trade Bazooka Trip",
       "domain": "news18.com",
@@ -4609,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['3'] not substantiated in source headline or retrieved evidence."
+    },
+    {
+      "url": "https://www.news18.com/cricket/india-women-vs-south-africa-live-cricket-score-test-day-4-ind-w-vs-sa-w-latest-scorecard-gqeberha-match-updates-liveblog-ws-l-10463663.html?comscorekw=jionews",
+      "title": "IND-W Vs SA-W One-Off Test Day 4: South Africa Trail By 22 Runs",
+      "domain": "news18.com",
+      "timestamp": "2026-12-12T07:01:53.921941+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
