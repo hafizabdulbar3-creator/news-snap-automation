@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/israel-unity-government-talks-collapse-netanyahu-s-likud-attacks-eisenkot-as-coalition-negotiations-hit-roadblock-2026-11-29-142157",
-      "title": "Israel Unity Government Talks Collapse Amid Netanyahu-Eisenkot Rift",
-      "headline": "Israel Unity Government Talks Collapse Amid Netanyahu-Eisenkot Rift",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17890602486491903",
-      "timestamp": "2026-11-29T15:24:13.348313+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/two-awami-league-activists-killed-in-bangladesh-clashes-as-hasina-s-48-hour-lockdown-begins-2026-11-29-142156",
       "title": "Two Awami League Activists Killed in Bangladesh Clashes as Hasina's 48-Hour Lockdown Begins",
       "headline": "Two Awami League Activists Killed in Bangladesh Clashes",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18089459642359558",
       "timestamp": "2026-12-12T16:18:44.456541+00:00"
+    },
+    {
+      "url": "https://www.news18.com/politics/his-decisions-carry-social-message-beyond-politics-ncpsps-jayant-patil-on-sharad-pawars-87th-birthday-ws-l-10464370.html?comscorekw=jionews",
+      "title": "Sharad Pawar Decisions Carry Broad Social Messages Beyond Politics, Says NCP Leader",
+      "headline": "NCP Leader Jayant Patil: Pawar's Decisions Carry Broad Social Messages",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18124079672097129",
+      "timestamp": "2026-12-12T16:49:56.832128+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sharad Pawar Decisions Carry Broad Social Messages Beyond Politics, Says NCP Leader",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/politics/his-decisions-carry-social-message-beyond-politics-ncpsps-jayant-patil-on-sharad-pawars-87th-birthday-ws-l-10464370.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A statement regarding a political figure's decisions, which is a standard political news item but lacks the scale of a major geopolitical event."
-      },
-      "classified_at": "2026-12-12T16:44:17.337657+00:00"
-    },
     {
       "title": "India, Canada Sign Four Pacts on Mobility, Customs and Food Safety; Free Trade Agreement Remains Pending",
       "domain": "republicworld.com",
