@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/lifestyle/measles-crisis-46-million-cases-16800-deaths-in-south-east-asia-in-2025-who-calls-for-urgent-action-2026-11-29-142102",
-      "title": "Measles Crisis: 4.6 Million Cases, 16,800 Deaths In South-East Asia In 2025, WHO Calls For Urgent Action",
-      "headline": "WHO Calls For Urgent Action On Measles Crisis In South-East Asia",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18122075717064580",
-      "timestamp": "2026-11-29T02:15:44.624933+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/world-chess-championship-gukesh-held-to-draw-by-sindarov-in-game-4-score-level-at-2-2-2026-11-29-142101",
       "title": "World Chess Championship: Gukesh Held To Draw By Sindarov In Game 4, Score Level At 2-2",
       "headline": "Gukesh Held To Draw By Sindarov In Game 4, Score Level At 2-2",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120909230031298",
       "timestamp": "2026-12-12T03:33:28.255119+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/we-dream-we-deliver-pm-modis-powerful-message-to-the-world-from-toronto-2026-12-12-143087",
+      "title": "'We Dream, We Deliver': PM Modi's Powerful Message To The World From Toronto",
+      "headline": "PM Modi Addresses 30,000 Diaspora Members In Toronto",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18000348153025504",
+      "timestamp": "2026-12-12T03:59:17.551356+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'We Dream, We Deliver': PM Modi's Powerful Message To The World From Toronto",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/we-dream-we-deliver-pm-modis-powerful-message-to-the-world-from-toronto-2026-12-12-143087",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A political speech by a Prime Minister to the diaspora is a notable public interest story, but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-12T01:43:54.975904+00:00"
-    },
     {
       "title": "Around 40,000 Diaspora Pack Rogers Centre To Welcome PM Modi In Toronto",
       "domain": "republicworld.com",
