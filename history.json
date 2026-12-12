@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/working-hard-on-sunday-bjp-mocks-rahul-as-he-jets-to-chennai-to-get-dmk-to-change-delimitation-stance-ws-lrt-10445394.html?comscorekw=jionews",
-      "title": "'Working Hard On Sunday': BJP Mocks Rahul As He Jets To Chennai To Get DMK To Change Delimitation Stance",
-      "headline": "BJP Mocks Rahul Gandhi's Sunday Trip To Chennai",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18185582203429045",
-      "timestamp": "2026-11-29T08:07:44.395769+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/employee-accidentally-sends-ai-prompt-along-with-sick-leave-email-internet-reacts-dont-think-theres-anything-wrong-ws-l-10445337.html?comscorekw=jionews",
       "title": "Employee's AI-Generated Sick Leave Email Goes Viral, Reveals Unexpected Truth",
       "headline": "Employee Accidentally Sends AI Prompt With Sick Leave Email",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17921849037542240",
       "timestamp": "2026-12-12T09:22:42.954531+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/kochi/kerala-priest-booked-after-former-student-alleges-sexual-assault-on-pretext-of-marriage-ws-l-10463921.html?comscorekw=jionews",
+      "title": "Kerala Priest Booked After Former Student Alleges Sexual Assault On Pretext Of Marriage",
+      "headline": "Kerala Priest Booked After Former Student Alleges Sexual Assault On Pretext Of Marriage",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18030637238943879",
+      "timestamp": "2026-12-12T09:53:41.172392+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,30 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Elderly Couple Blocks Passenger From Using Flight Washroom, Air Hostess Intervenes",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/beta-wait-until-landing-elderly-couple-refuses-to-let-passenger-use-washroom-during-flight-air-hostess-steps-in-ws-l-10463991.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Travel",
+        "reason": "A localized incident involving a dispute over a flight washroom that was resolved by airline staff."
+      },
+      "classified_at": "2026-12-12T09:53:17.714334+00:00"
+    },
+    {
+      "title": "'Canada & India Working On Talent & Innovation Strategy!': FM Anita Anand At AI Hackathon In Toronto",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A minister attending an event to discuss a bilateral strategy, though the specific event is a hackathon."
+      },
+      "classified_at": "2026-12-12T09:53:17.714338+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
