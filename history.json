@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/kharge-rahul-sonia-and-other-indi-bloc-leaders-arrive-in-chennai-to-woo-stalin-on-delimitation-2026-11-29-142129",
-      "title": "Kharge, Rahul, Sonia and Other INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
-      "headline": "INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18185582203429045",
-      "timestamp": "2026-11-29T10:49:34.933581+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/netanyahu-eisenkot-hold-coalition-talks-at-idf-hq-as-yashar-and-bennett-s-b-yachad-meet-separately-2026-11-29-142130",
       "title": "Netanyahu, Eisenkot Hold Coalition Talks at IDF HQ as Yashar and Bennett's B'Yachad Meet Separately",
       "headline": "Netanyahu and Eisenkot Hold Coalition Talks at IDF HQ",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116849102138605",
       "timestamp": "2026-12-12T11:38:13.477701+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/carney-is-fixing-what-his-predecessor-messed-up-amb-deepak-vohra-on-india-canada-reset-2026-12-12-143124",
+      "title": "'Carney Is Fixing What His Predecessor Messed Up!': Amb. Deepak Vohra On India-Canada Reset",
+      "headline": "Amb. Deepak Vohra: Carney Is Fixing What His Predecessor Messed Up",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17987819078900318",
+      "timestamp": "2026-12-12T12:03:59.761810+00:00"
     }
   ],
   "processed": [
@@ -4655,17 +4655,6 @@
         "reason": "Highlights from a specific cricket match (AUS vs NZ), a standard sports update."
       },
       "classified_at": "2026-12-12T11:11:24.368113+00:00"
-    },
-    {
-      "title": "'Carney Is Fixing What His Predecessor Messed Up!': Amb. Deepak Vohra On India-Canada Reset",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/carney-is-fixing-what-his-predecessor-messed-up-amb-deepak-vohra-on-india-canada-reset-2026-12-12-143124",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Analysis of a significant diplomatic shift (India-Canada relations) involving a high-profile figure."
-      },
-      "classified_at": "2026-12-12T11:11:24.368116+00:00"
     }
   ],
   "quota_cooldown": {
