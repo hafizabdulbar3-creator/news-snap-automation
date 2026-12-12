@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz-iran-navy-2026-11-29-142113",
-      "title": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone East of Strait of Hormuz: Iran Navy",
-      "headline": "Oil Tanker Caught Fire After Hitting Naval Mine in Restricted Zone",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18086574071380822",
-      "timestamp": "2026-11-29T06:50:00.331527+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/drugs-and-substance-abuse-a-major-challenge-pm-modi-in-140th-mann-ki-baat-2026-11-29-142114",
       "title": "'Drugs and Substance Abuse, A Major Challenge': PM Modi in 140th Mann Ki Baat",
       "headline": "PM Modi Labels Drugs and Substance Abuse a Major Challenge",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18204252205384845",
       "timestamp": "2026-12-12T08:04:48.515928+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/up-cm-yogi-adityanath-moves-resolution-in-assembly-to-ratify-constitution-132nd-amendment-bill-2026-2026-12-12-143112",
+      "title": "UP CM Yogi Adityanath Moves Resolution in Assembly to Ratify Constitution (132nd Amendment) Bill, 2026",
+      "headline": "UP CM Yogi Adityanath Moves Resolution to Ratify Constitution (132nd Amendment) Bill",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18113062742628564",
+      "timestamp": "2026-12-12T08:30:38.378424+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "UP CM Yogi Adityanath Moves Resolution in Assembly to Ratify Constitution (132nd Amendment) Bill, 2026",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/up-cm-yogi-adityanath-moves-resolution-in-assembly-to-ratify-constitution-132nd-amendment-bill-2026-2026-12-12-143112",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A legislative action by a state chief minister regarding a constitutional amendment bill."
-      },
-      "classified_at": "2026-12-12T08:04:21.877145+00:00"
-    },
     {
       "title": "Eggs, Bricks And Stones Hurled At TMC Leader Abhishek Banerjee's Convoy In Kolkata's Joka Area",
       "domain": "republicworld.com",
