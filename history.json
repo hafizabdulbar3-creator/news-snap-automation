@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/jeddah-port-will-be-targeted-yemen-s-houthis-threaten-saudi-red-sea-ports-after-alleged-ras-isa-attack-2026-11-29-142136",
-      "title": "'Jeddah Port Will Be Targeted': Yemen's Houthis Threaten Saudi Red Sea Ports After Alleged Ras Isa Attack",
-      "headline": "Houthis Threaten Jeddah Port Over Alleged Ras Isa Attack",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18224178844348985",
-      "timestamp": "2026-11-29T12:32:54.703436+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pm-modi-holds-bjp-parliamentary-party-meet-at-7-lkm-ahead-of-special-parliament-session-party-issues-three-line-whip-to-mps-2026-11-29-142143",
       "title": "PM Modi Meets BJP MPs, Issues Whip for Crucial Parliament Session",
       "headline": "PM Modi Holds Parliamentary Meet, Issues Three-Line Whip",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17949889374367625",
       "timestamp": "2026-12-12T13:37:30.483758+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/data-breach-hits-ryanair-jet2-and-wizz-air-over-575-lakh-passengers-information-compromised-2026-12-12-143141",
+      "title": "Data Breach Hits Ryanair, Jet2 and Wizz Air; Over 5.75 Lakh Passengers' Information Compromised",
+      "headline": "Data Breach Hits Ryanair, Jet2 and Wizz Air",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18426846643087906",
+      "timestamp": "2026-12-12T14:03:21.004178+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "Discusses a major geopolitical shift in Canadian foreign policy and trade relations amidst a significant trade war."
       },
       "classified_at": "2026-12-12T13:37:04.125177+00:00"
-    },
-    {
-      "title": "Data Breach Hits Ryanair, Jet2 and Wizz Air; Over 5.75 Lakh Passengers' Information Compromised",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/data-breach-hits-ryanair-jet2-and-wizz-air-over-575-lakh-passengers-information-compromised-2026-12-12-143141",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Reports a significant data breach affecting multiple major international airlines, impacting thousands of passengers."
-      },
-      "classified_at": "2026-12-12T13:37:04.125199+00:00"
     },
     {
       "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
