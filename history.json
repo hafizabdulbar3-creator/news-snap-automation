@@ -4629,7 +4629,41 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Sharad Pawar Decisions Carry Broad Social Messages Beyond Politics, Says NCP Leader",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/politics/his-decisions-carry-social-message-beyond-politics-ncpsps-jayant-patil-on-sharad-pawars-87th-birthday-ws-l-10464370.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A statement regarding a political figure's decisions, which is a standard political news item but lacks the scale of a major geopolitical event."
+      },
+      "classified_at": "2026-12-12T16:44:17.337657+00:00"
+    },
+    {
+      "title": "India, Canada Sign Four Pacts on Mobility, Customs and Food Safety; Free Trade Agreement Remains Pending",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/india-canada-sign-four-pacts-on-mobility-customs-and-food-safety-free-trade-agreement-remains-pending-2026-12-12-143147",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "International Relations",
+        "reason": "The signing of bilateral agreements between India and Canada is a standard diplomatic development, though the pending FTA adds some weight."
+      },
+      "classified_at": "2026-12-12T16:44:17.337675+00:00"
+    },
+    {
+      "title": "Telangana Reports Fresh Nipah Virus Case, State's Tally Rises to 7; 299 Under Home Quarantine",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/telangana-reports-fresh-nipah-virus-case-state-s-tally-rises-to-7-299-under-home-quarantine-2026-12-12-143148",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "A regional health outbreak of Nipah virus is a significant public health concern but is classified as a regional/national event rather than a major global geopolitical crisis."
+      },
+      "classified_at": "2026-12-12T16:44:17.337679+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
