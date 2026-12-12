@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/drugs-and-substance-abuse-a-major-challenge-pm-modi-in-140th-mann-ki-baat-2026-11-29-142114",
-      "title": "'Drugs and Substance Abuse, A Major Challenge': PM Modi in 140th Mann Ki Baat",
-      "headline": "PM Modi Labels Drugs and Substance Abuse a Major Challenge",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18136527418684979",
-      "timestamp": "2026-11-29T07:15:56.925579+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/10-killed-110-injured-in-afghanistan-s-kunar-blast-local-authorities-launch-investigation-2026-11-29-142120",
       "title": "10 Killed, 110 Injured in Afghanistan's Kunar Blast; Local Authorities Launch Investigation",
       "headline": "10 Killed, 110 Injured in Afghanistan's Kunar Blast",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113062742628564",
       "timestamp": "2026-12-12T08:30:38.378424+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/eggs-bricks-and-stones-hurled-at-abhishek-banerjee-s-convoy-in-kolkata-tmc-leader-attacked-during-visit-2026-12-12-143109",
+      "title": "Eggs, Bricks And Stones Hurled At TMC Leader Abhishek Banerjee's Convoy In Kolkata's Joka Area",
+      "headline": "Eggs, Bricks, And Stones Hurled At TMC Leader Abhishek Banerjee",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18092183993298343",
+      "timestamp": "2026-12-12T08:56:41.934757+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Eggs, Bricks And Stones Hurled At TMC Leader Abhishek Banerjee's Convoy In Kolkata's Joka Area",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/eggs-bricks-and-stones-hurled-at-abhishek-banerjee-s-convoy-in-kolkata-tmc-leader-attacked-during-visit-2026-12-12-143109",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political protest involving the hurling of objects at a convoy, indicative of regional political tension."
-      },
-      "classified_at": "2026-12-12T08:04:21.877149+00:00"
-    },
     {
       "title": "'Sunte Ho Na Vinod, Kaam Bolta Hai': Kiren Rijiju Takes Jibe at Rahul Gandhi Over Mathura Rally Remarks",
       "domain": "republicworld.com",
