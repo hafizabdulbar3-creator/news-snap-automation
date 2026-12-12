@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/team-sonia-made-to-wait-for-hours-stalin-remained-firm-on-supporting-bjp-what-does-it-say-about-congresss-stature-ws-klrt-10445773.html?comscorekw=jionews",
-      "title": "'Team Sonia Made To Wait For Hours, Stalin Refused To Budge': What Does It Say About Congress's Stature?",
-      "headline": "Team Sonia Made To Wait For Hours, Stalin Refused To Budge",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18423421618152819",
-      "timestamp": "2026-11-29T16:16:49.593498+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/tamil-nadu-comes-first-rahul-sonia-fail-to-change-stalins-stand-on-delimitation-dmk-backs-modi-govts-bill-2026-11-29-142150",
       "title": "DMK Backs Modi Government on Delimitation, Defying Congress's Persuasion Efforts",
       "headline": "DMK Stands Firm, Backs Modi Government on Delimitation Bill",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18127904591291888",
       "timestamp": "2026-12-12T17:15:54.413398+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/telangana-reports-fresh-nipah-virus-case-state-s-tally-rises-to-7-299-under-home-quarantine-2026-12-12-143148",
+      "title": "Telangana Reports Fresh Nipah Virus Case, State's Tally Rises to 7; 299 Under Home Quarantine",
+      "headline": "Telangana Reports Fresh Nipah Virus Case, Tally Rises to 7",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18476010226191886",
+      "timestamp": "2026-12-12T17:41:49.546895+00:00"
     }
   ],
   "processed": [
@@ -4629,19 +4629,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Telangana Reports Fresh Nipah Virus Case, State's Tally Rises to 7; 299 Under Home Quarantine",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/telangana-reports-fresh-nipah-virus-case-state-s-tally-rises-to-7-299-under-home-quarantine-2026-12-12-143148",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "A regional health outbreak of Nipah virus is a significant public health concern but is classified as a regional/national event rather than a major global geopolitical crisis."
-      },
-      "classified_at": "2026-12-12T16:44:17.337679+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
