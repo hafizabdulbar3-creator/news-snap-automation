@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/go-back-congress-posters-greets-indi-bloc-leaders-as-sonia-rahul-meet-mk-stalin-to-secure-support-against-delimitation-2026-11-29-142135",
-      "title": "'Go Back Congress' Posters Greet INDI Bloc Leaders Amid Delimitation Row.",
-      "headline": "Protesters Greet INDI Bloc Leaders With 'Go Back Congress' Posters",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17961899121334908",
-      "timestamp": "2026-11-29T12:06:55.428707+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/jeddah-port-will-be-targeted-yemen-s-houthis-threaten-saudi-red-sea-ports-after-alleged-ras-isa-attack-2026-11-29-142136",
       "title": "'Jeddah Port Will Be Targeted': Yemen's Houthis Threaten Saudi Red Sea Ports After Alleged Ras Isa Attack",
       "headline": "Houthis Threaten Jeddah Port Over Alleged Ras Isa Attack",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18111500639569394",
       "timestamp": "2026-12-12T13:01:42.388710+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/president-murmu-gives-assent-to-3-bills-for-33-women-s-reservation-in-lok-sabha-state-assemblies-2026-12-12-143139",
+      "title": "President Murmu Gives Assent to 3 Bills for 33% Women's Reservation in Lok Sabha, State Assemblies",
+      "headline": "President Murmu Gives Assent to Bills for 33% Women's Reservation",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17949889374367625",
+      "timestamp": "2026-12-12T13:37:30.483758+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,41 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Preachy' Trudeau-Era Diplomacy Out, Trade First: Carney Pushes Canada-India Deal Amid Trump Trade War",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/carney-sees-predecessors-diplomacy-as-preachy-ex-adviser-says-as-canada-india-trade-deal-nears-2026-12-12-143138",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Discusses a major geopolitical shift in Canadian foreign policy and trade relations amidst a significant trade war."
+      },
+      "classified_at": "2026-12-12T13:37:04.125177+00:00"
+    },
+    {
+      "title": "Data Breach Hits Ryanair, Jet2 and Wizz Air; Over 5.75 Lakh Passengers' Information Compromised",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/data-breach-hits-ryanair-jet2-and-wizz-air-over-575-lakh-passengers-information-compromised-2026-12-12-143141",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Reports a significant data breach affecting multiple major international airlines, impacting thousands of passengers."
+      },
+      "classified_at": "2026-12-12T13:37:04.125199+00:00"
+    },
+    {
+      "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/hyderabad-police-arrest-cameroonian-national-in-black-money-fraud-begin-deportation-of-3-others-2026-12-12-143140",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Details a local law enforcement action regarding a specific fraud case and deportation, which is a standard crime report."
+      },
+      "classified_at": "2026-12-12T13:37:04.125200+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
