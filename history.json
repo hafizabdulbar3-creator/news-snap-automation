@@ -4611,7 +4611,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['3'] not substantiated in source headline or retrieved evidence."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'We Dream, We Deliver': PM Modi's Powerful Message To The World From Toronto",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/we-dream-we-deliver-pm-modis-powerful-message-to-the-world-from-toronto-2026-12-12-143087",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A political speech by a Prime Minister to the diaspora is a notable public interest story, but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-12T01:43:54.975904+00:00"
+    },
+    {
+      "title": "Around 40,000 Diaspora Pack Rogers Centre To Welcome PM Modi In Toronto",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/around-40000-diaspora-pack-rogers-centre-to-welcome-pm-modi-in-toronto-2026-12-12-143086",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Crowd attendance at a political event is a regional public interest story, not a major geopolitical event."
+      },
+      "classified_at": "2026-12-12T01:43:54.975920+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
