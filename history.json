@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/eisenkot-gives-netanyahu-24-hours-to-prove-unity-after-netanyahu-offers-to-let-rival-lead-first-in-historic-rotation-u-turn-2026-11-28-142094",
-      "title": "Eisenkot Demands Unity Proof from Netanyahu Amid Rotation Offer U-Turn",
-      "headline": "Eisenkot Demands Unity Proof from Netanyahu After Rotation U-Turn",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17966115558253257",
-      "timestamp": "2026-11-29T00:15:36.855616+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/13-devotees-on-way-to-rajrappa-temple-jharkhand-killed-in-deadly-ranchi-patna-highway-crash-2026-11-29-142095",
       "title": "13 Devotees On Way To Rajrappa Temple Killed In Deadly Ranchi-Patna Highway Crash",
       "headline": "13 Devotees Killed on Way to Rajrappa Temple in Deadly Highway Crash",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18112706690252411",
       "timestamp": "2026-12-11T23:59:55.276915+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/no-new-nipah-cases-in-telangana-but-447-in-home-quarantine-252-in-isolation-2026-12-11-143080",
+      "title": "No New Nipah Cases In Telangana, But 447 In Home Quarantine, 252 In Isolation",
+      "headline": "Telangana Reports Zero New Nipah Cases, 699 Under Monitoring",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18138675331782229",
+      "timestamp": "2026-12-12T00:25:45.487660+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "No New Nipah Cases In Telangana, But 447 In Home Quarantine, 252 In Isolation",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/no-new-nipah-cases-in-telangana-but-447-in-home-quarantine-252-in-isolation-2026-12-11-143080",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A significant public health crisis involving a highly infectious virus with high fatality rates."
-      },
-      "classified_at": "2026-12-11T23:59:31.596401+00:00"
-    },
     {
       "title": "BRO Clears Pir Ki Gali Snow, Mughal Road Reopens After 2 Days",
       "domain": "republicworld.com",
