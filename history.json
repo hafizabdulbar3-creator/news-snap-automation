@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/trump-aide-downplays-nvidia-chip-leak-to-china-says-us-can-still-win-ai-race-2026-11-29-142162",
-      "title": "Trump Aide Downplays Nvidia Chip Leak To China, Says US Can Still Win AI Race",
-      "headline": "Trump Aide Downplays Nvidia Chip Leak To China",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17962522125015362",
-      "timestamp": "2026-11-29T21:53:58.804168+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/yamal-stars-again-as-barcelona-crush-deportivo-5-1-arsenal-survive-var-storm-against-man-city-2026-11-29-142163",
       "title": "Yamal Stars Again As Barcelona Crush Deportivo 5-1, Arsenal Survive VAR Storm Against Man City",
       "headline": "Yamal Stars As Barcelona Thrash Deportivo 5-1",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18130361512842699",
       "timestamp": "2026-12-12T22:53:38.339806+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/trade-deal-going-fine-trump-confirms-miami-meeting-with-pm-modi-hints-at-progress-on-india-us-pact-ws-lrt-10464458.html?comscorekw=jionews",
+      "title": "'Trade Deal Going Fine': Trump Confirms Miami Meeting With PM Modi, Hints At Progress On India-US Pact",
+      "headline": "Trump Confirms Miami Meeting With PM Modi Amid Trade Talks",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18223930189351060",
+      "timestamp": "2026-12-12T23:19:24.972106+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Trade Deal Going Fine': Trump Confirms Miami Meeting With PM Modi, Hints At Progress On India-US Pact",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/trade-deal-going-fine-trump-confirms-miami-meeting-with-pm-modi-hints-at-progress-on-india-us-pact-ws-lrt-10464458.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A diplomatic update regarding trade negotiations between two major nations, which is a standard topic in international relations."
-      },
-      "classified_at": "2026-12-12T19:25:48.556636+00:00"
-    },
     {
       "title": "Trump Says India Trade Deal 'Going Fine', Hints at Progress Ahead of PM Modi's Miami G20 Visit",
       "domain": "republicworld.com",
