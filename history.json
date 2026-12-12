@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/tata-sons-board-to-meet-amid-chandrasekaran-reappointment-row-bombay-hc-refuses-to-defer-meeting-2026-11-29-142128",
-      "title": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row, Bombay HC Refuses To Defer Meeting",
-      "headline": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18125504813314989",
-      "timestamp": "2026-11-29T10:20:27.700215+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/kharge-rahul-sonia-and-other-indi-bloc-leaders-arrive-in-chennai-to-woo-stalin-on-delimitation-2026-11-29-142129",
       "title": "Kharge, Rahul, Sonia and Other INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
       "headline": "INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17952923538068315",
       "timestamp": "2026-12-12T11:11:49.104331+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/massive-explosion-at-serbia-explosives-factory-kills-firefighter-injures-700-town-evacuated-2026-12-12-143125",
+      "title": "Massive Explosion At Serbia Explosives Factory Kills Firefighter, Injures 700; Town Evacuated",
+      "headline": "Massive Explosion At Serbia Explosives Factory Kills Firefighter",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18116849102138605",
+      "timestamp": "2026-12-12T11:38:13.477701+00:00"
     }
   ],
   "processed": [
@@ -4655,17 +4655,6 @@
         "reason": "Highlights from a specific cricket match (AUS vs NZ), a standard sports update."
       },
       "classified_at": "2026-12-12T11:11:24.368113+00:00"
-    },
-    {
-      "title": "Massive Explosion At Serbia Explosives Factory Kills Firefighter, Injures 700; Town Evacuated",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/massive-explosion-at-serbia-explosives-factory-kills-firefighter-injures-700-town-evacuated-2026-12-12-143125",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major industrial disaster involving a massive explosion, casualties, and a town evacuation."
-      },
-      "classified_at": "2026-12-12T11:11:24.368115+00:00"
     },
     {
       "title": "'Carney Is Fixing What His Predecessor Messed Up!': Amb. Deepak Vohra On India-Canada Reset",
