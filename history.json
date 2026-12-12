@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/nlu-notification-pdp-says-two-versions-of-omar-abdullahs-decision-bjp-demands-2-law-universities-ws-l-10445844.html?comscorekw=jionews",
-      "title": "NLU Notification: PDP Says 'Two Versions' Of Omar Abdullah's Decision, BJP Demands 2 Law Universities",
-      "headline": "Govt Notifies J&K National Law University, BJP Demands 2 Law Universities",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18070297211513081",
-      "timestamp": "2026-11-29T18:10:41.031068+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/its-done-bro-bjp-mocks-rahul-after-no-breakthrough-in-stalin-meet-as-congress-woos-allies-over-delimitation-2026-11-29-142160",
       "title": "\"It's Done, Bro!\": BJP Taunts Rahul as Allies Split on Delimitation Bill.",
       "headline": "BJP Mocks Rahul Gandhi with 'It's Done, Bro' After DMK Chief Backs Delimitation Bill",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18359827582168856",
       "timestamp": "2026-12-12T19:00:01.891735+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/lakshya-sen-crashes-out-in-bwf-world-tour-finals-semifinals-as-india-s-campaign-ends-without-a-title-2026-12-12-143153",
+      "title": "Lakshya Sen Crashes Out in BWF World Tour Finals Semifinals as India's Campaign Ends Without a Title",
+      "headline": "Lakshya Sen Crashes Out in BWF Semis, India's Campaign Ends Without a Title",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18111918506574624",
+      "timestamp": "2026-12-12T19:26:22.449015+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,30 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Trade Deal Going Fine': Trump Confirms Miami Meeting With PM Modi, Hints At Progress On India-US Pact",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/trade-deal-going-fine-trump-confirms-miami-meeting-with-pm-modi-hints-at-progress-on-india-us-pact-ws-lrt-10464458.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A diplomatic update regarding trade negotiations between two major nations, which is a standard topic in international relations."
+      },
+      "classified_at": "2026-12-12T19:25:48.556636+00:00"
+    },
+    {
+      "title": "Trump Says India Trade Deal 'Going Fine', Hints at Progress Ahead of PM Modi's Miami G20 Visit",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-says-india-trade-deal-going-fine-hints-at-progress-ahead-of-pm-modi-s-miami-g20-visit-2026-12-12-143152",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A diplomatic update regarding trade negotiations between two major nations, which is a standard topic in international relations."
+      },
+      "classified_at": "2026-12-12T19:25:48.556656+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
