@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/pm-modi-holds-bjp-parliamentary-party-meet-at-7-lkm-ahead-of-special-parliament-session-party-issues-three-line-whip-to-mps-2026-11-29-142143",
-      "title": "PM Modi Meets BJP MPs, Issues Whip for Crucial Parliament Session",
-      "headline": "PM Modi Holds Parliamentary Meet, Issues Three-Line Whip",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18138833650666604",
-      "timestamp": "2026-11-29T12:59:01.792349+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/air-india-extends-flight-suspension-to-jeddah-riyadh-and-dammam-till-december-31-amid-west-asia-tensions-2026-11-29-142142",
       "title": "Air India Extends Flight Suspension to Jeddah, Riyadh and Dammam Till December 31 Amid West Asia Tensions",
       "headline": "Air India Extends West Asia Flight Suspension to Dec 31 Amid Tensions",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18426846643087906",
       "timestamp": "2026-12-12T14:03:21.004178+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/hyderabad-police-arrest-cameroonian-national-in-black-money-fraud-begin-deportation-of-3-others-2026-12-12-143140",
+      "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
+      "headline": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17929488228442721",
+      "timestamp": "2026-12-12T14:29:24.674637+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "Discusses a major geopolitical shift in Canadian foreign policy and trade relations amidst a significant trade war."
       },
       "classified_at": "2026-12-12T13:37:04.125177+00:00"
-    },
-    {
-      "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/hyderabad-police-arrest-cameroonian-national-in-black-money-fraud-begin-deportation-of-3-others-2026-12-12-143140",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Details a local law enforcement action regarding a specific fraud case and deportation, which is a standard crime report."
-      },
-      "classified_at": "2026-12-12T13:37:04.125200+00:00"
     }
   ],
   "quota_cooldown": {
