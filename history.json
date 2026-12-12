@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/netanyahu-eisenkot-hold-coalition-talks-at-idf-hq-as-yashar-and-bennett-s-b-yachad-meet-separately-2026-11-29-142130",
-      "title": "Netanyahu, Eisenkot Hold Coalition Talks at IDF HQ as Yashar and Bennett's B'Yachad Meet Separately",
-      "headline": "Netanyahu and Eisenkot Hold Coalition Talks at IDF HQ",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17884001418545308",
-      "timestamp": "2026-11-29T11:15:25.709076+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/after-srk-and-ajay-devgn-salman-khan-gets-notice-over-allegedly-misleading-pan-masala-ad-ws-l-10445595.html?comscorekw=jionews",
       "title": "After SRK And Ajay Devgn, Salman Khan Gets Notice Over Allegedly Misleading Pan Masala Ad",
       "headline": "Salman Khan Gets Notice Over Allegedly Misleading Pan Masala Ad",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17987819078900318",
       "timestamp": "2026-12-12T12:03:59.761810+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/hes-only-five-get-real-parents-refuse-to-pay-150000-after-son-destroys-artists-lego-masterpiece-post-goes-viral-ws-l-10464009.html?comscorekw=jionews",
+      "title": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
+      "headline": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18113556116578142",
+      "timestamp": "2026-12-12T12:35:00.329928+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "Product review of consumer electronics (Oura Ring 5), a standard consumer interest story."
       },
       "classified_at": "2026-12-12T11:11:24.368107+00:00"
-    },
-    {
-      "title": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/hes-only-five-get-real-parents-refuse-to-pay-150000-after-son-destroys-artists-lego-masterpiece-post-goes-viral-ws-l-10464009.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Lifestyle",
-        "reason": "A localized dispute involving a child and parents over a toy, a minor public interest story."
-      },
-      "classified_at": "2026-12-12T11:11:24.368111+00:00"
     },
     {
       "title": "AUS Vs NZ 1st Test Day 4 Highlights: Record-Setting Clayton Leads AUS' Fightback",
