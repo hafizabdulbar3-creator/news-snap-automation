@@ -4684,12 +4684,12 @@
   },
   "token_metadata": {
     "token_type": "bearer",
-    "expires_in": 5101881,
-    "refreshed_at": "2026-12-12T18:50:17.178154+00:00",
-    "expires_at": "2027-02-09T20:01:38.178154+00:00",
+    "expires_in": 5184000,
+    "refreshed_at": "2026-12-13T18:19:56.544719+00:00",
+    "expires_at": "2027-02-11T18:19:56.544719+00:00",
     "secret_updated": true,
     "secret_status": "UPDATED_SUCCESSFULLY",
     "status": "HEALTHY",
-    "updated_at": "2026-12-12T18:50:18.518151+00:00"
+    "updated_at": "2026-12-13T18:19:58.327746+00:00"
   }
 }
