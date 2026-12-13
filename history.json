@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/15-killed-several-critically-injured-as-bus-collides-with-dumper-truck-on-nh-39-in-mp-s-satna-2026-11-30-142203",
-      "title": "15 Killed, Several Critically Injured as Bus Collides with Dumper Truck on NH-39 in MP's Satna",
-      "headline": "15 Killed, Several Critically Injured as Bus Collides with Dumper Truck on NH-39",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18151123291571915",
-      "timestamp": "2026-11-30T09:30:54.929661+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/japanese-man-praises-clean-trains-app-based-booking-in-india-says-no-ones-riding-on-roof-ws-l-10446478.html?comscorekw=jionews",
       "title": "Japanese Man Praises Clean Trains, App-Based Booking In India, Says 'No One's Riding On Roof'",
       "headline": "Japanese Man Praises Clean Trains, App-Based Booking In India",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18206993278383206",
       "timestamp": "2026-12-13T10:56:11.892515+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/why-nitish-kumar-picked-sanjay-jha-as-jdus-new-chief-4-reasons-explained-ws-klrt-10465011.html?comscorekw=jionews",
+      "title": "Why Nitish Kumar Picked Sanjay Jha As JDU's New Chief: 4 Reasons Explained",
+      "headline": "Why Nitish Kumar Picked Sanjay Jha As JDU's New Chief",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18123820192758266",
+      "timestamp": "2026-12-13T11:27:25.689233+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Why Nitish Kumar Picked Sanjay Jha As JDU's New Chief: 4 Reasons Explained",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/why-nitish-kumar-picked-sanjay-jha-as-jdus-new-chief-4-reasons-explained-ws-klrt-10465011.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Analysis of a political leadership change, relevant to national/regional policy and political dynamics."
-      },
-      "classified_at": "2026-12-13T11:21:53.020895+00:00"
-    },
     {
       "title": "Dia Mirza Recalls Terrifying Pregnancy Complications And Son's Premature Birth",
       "domain": "news18.com",
