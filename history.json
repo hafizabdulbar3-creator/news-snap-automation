@@ -4503,60 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-backs-gadi-eisenkot-as-israel-pm-says-he-will-do-a-great-job-ahead-of-knesset-vote-2026-12-10-142994",
-      "title": "Trump Backs Gadi Eisenkot As Israel PM, Says 'He Will Do A Great Job' Ahead Of Knesset Vote",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-11T02:06:18.618231+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/vandalur-man-eater-tiger-search-enters-sixth-day-as-dense-forest-hampers-tracking-of-escaped-big-cat-near-chennai-2026-12-10-142990",
-      "title": "Escaped Vandalur Tiger Search Enters Sixth Day Amid Dense Forest Tracking Hurdles",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-11T02:42:36.902700+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/entertainment/american-pie-singer-don-mclean-dies-at-81-fans-mourn-legendary-musician-2026-12-11-143013",
-      "title": "'American Pie' Singer Don McLean Dies At 81, Fans Mourn Legendary Musician",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-11T02:47:55.456881+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/india/hasinas-shadow-tariques-test-expiry-tonight-5-reasons-why-ganga-water-treaty-is-in-choppy-waters-ws-l-10462060.html?comscorekw=jionews",
-      "title": "Hasina's Shadow, Tarique's Test: Expiry Tonight, 5 Reasons Why Ganga Water Treaty Is In Choppy Waters",
-      "domain": "news18.com",
-      "timestamp": "2026-12-11T03:24:40.433492+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.news18.com/india/netanyahu-out-eisenkot-in-what-israels-new-pm-means-for-indias-strategic-interests-ws-kl-10462184.html?comscorekw=jionews",
-      "title": "Netanyahu Out, Eisenkot In: What Israel's New PM Means For India's Strategic Interests",
-      "domain": "news18.com",
-      "timestamp": "2026-12-11T04:21:42.916450+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/vandalur-man-eater-hunt-500-cops-70-cameras-fail-to-track-tiger-even-after-tranquilliser-shot-2026-12-11-143015",
-      "title": "Vandalur Man-Eater Hunt: 500 Cops, 70 Cameras Fail To Track Tiger Even After Tranquilliser Shot",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-11T04:27:03.625046+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/world-news/ukraine-brigadier-general-serhii-sirchenko-two-other-officers-killed-in-kyiv-car-blast-report-2026-12-11-143065",
       "title": "Ukraine Brigadier General Serhii Sirchenko, Two Other Officers Killed in Kyiv Car Blast: Report",
       "domain": "republicworld.com",
@@ -4663,21 +4609,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
-    }
-  ],
-  "classified_pool": [
+    },
     {
+      "url": "https://www.republicworld.com/india/mercury-crashes-to-103c-shimla-temperature-dips-below-normal-how-cold-is-himachal-as-winter-intensifies-2026-12-13-143189",
       "title": "Himachal Freezes As Temperatures Plunge Below Normal With Sub-Zero Cold",
       "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/mercury-crashes-to-103c-shimla-temperature-dips-below-normal-how-cold-is-himachal-as-winter-intensifies-2026-12-13-143189",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "A regional weather report describing a cold snap."
-      },
-      "classified_at": "2026-12-13T07:48:29.383090+00:00"
+      "timestamp": "2026-12-13T09:32:32.752679+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
