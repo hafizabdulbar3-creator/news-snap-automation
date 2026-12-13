@@ -4636,6 +4636,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/world/india-and-canada-conclude-landmark-cepa-trade-deal-zero-duty-for-indian-exports-dairy-stays-out-ws-lrt-10464481.html?comscorekw=jionews",
+      "title": "India And Canada Conclude Landmark CEPA Trade Deal: Zero Duty For Indian Exports, Dairy Stays Out",
+      "domain": "news18.com",
+      "timestamp": "2026-12-13T01:03:13.034516+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
