@@ -4618,9 +4618,52 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/sanjay-kumar-jha-takes-over-as-jdu-national-president-as-nitish-kumar-steps-down-10465035.html?comscorekw=jionews",
+      "title": "Sanjay Jha unanimously elected JD(U) national president, succeeds Nitish Kumar",
+      "domain": "news18.com",
+      "timestamp": "2026-12-13T11:21:59.754486+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Why Nitish Kumar Picked Sanjay Jha As JDU's New Chief: 4 Reasons Explained",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/why-nitish-kumar-picked-sanjay-jha-as-jdus-new-chief-4-reasons-explained-ws-klrt-10465011.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Analysis of a political leadership change, relevant to national/regional policy and political dynamics."
+      },
+      "classified_at": "2026-12-13T11:21:53.020895+00:00"
+    },
+    {
+      "title": "Dia Mirza Recalls Terrifying Pregnancy Complications And Son's Premature Birth",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/dia-mirza-recalls-pregnancy-complications-son-avyaans-premature-birth-we-were-both-fighting-for-our-lives-ws-kl-10465058.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A celebrity news story about personal health and family, falling under public interest but not major news."
+      },
+      "classified_at": "2026-12-13T11:21:53.020899+00:00"
+    },
+    {
+      "title": "'Free Roads Tomorrow': Why Are Chennai Auto Drivers Protesting Against Uber, Ola and Rapido?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/viral/free-roads-tomorrow-why-are-chennai-auto-drivers-protesting-against-uber-ola-and-rapido-2026-12-13-143194",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A story regarding labor disputes and regulatory issues in the gig economy, which has economic and social implications."
+      },
+      "classified_at": "2026-12-13T11:21:53.020902+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
