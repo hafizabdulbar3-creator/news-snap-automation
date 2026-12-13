@@ -4636,9 +4636,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry (''Free Roads Tomorrow': Why Are Chennai Auto Drivers Protesting Against Uber, Ola and Rapido?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/india/traitor-letter-hanging-effigies-what-triggered-udhayanidhi-stalin-row-in-chennai-2026-12-13-143196",
+      "title": "'Traitor' Letter, Hanging Effigies: What Triggered Udhayanidhi Stalin Row in Chennai?",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-13T12:24:02.937729+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry (''Traitor' Letter, Hanging Effigies: What Triggered Udhayanidhi Stalin Row in Chennai?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "From Losing Father at 2 to Khelo India Gold at 15: How Titli Maji Is Lifting Her Family's Dreams",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/from-losing-father-at-2-to-khelo-india-gold-at-15-how-titli-maji-is-lifting-her-family-s-dreams-2026-12-13-143195",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "This is a profile of a young athlete winning a gold medal at Khelo India. While inspiring, it is a regional sports achievement rather than a major international sporting event."
+      },
+      "classified_at": "2026-12-13T12:23:59.181667+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
