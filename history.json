@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/clock-trouble-costs-gukesh-sindarov-wins-game-5-to-stun-world-champion-2026-11-29-142166",
-      "title": "Clock Trouble Costs Gukesh: Sindarov Wins Game 5 To Stun World Champion",
-      "headline": "Clock Trouble Costs Gukesh: Sindarov Wins Game 5",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18135600538805816",
-      "timestamp": "2026-11-30T01:11:47.578599+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/massive-fire-breaks-out-at-chemical-factory-in-hapurs-upsidc-area-brought-under-control-2026-11-30-142168",
       "title": "Massive Fire Breaks Out At Chemical Factory In Hapur's UPSIDC Area, Brought Under Control",
       "headline": "Massive Fire Breaks Out At Chemical Factory In Hapur",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18207774238385828",
       "timestamp": "2026-12-13T02:36:54.904975+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/we-dreamed-and-today-we-are-delivering-mark-carney-hails-historic-india-canada-cepa-breakthrough-2026-12-13-143174",
+      "title": "'We Dreamed, and Today We Are Delivering': Mark Carney Hails Historic India-Canada CEPA Breakthrough",
+      "headline": "Mark Carney Hails Historic India-Canada CEPA Breakthrough",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18018209369798703",
+      "timestamp": "2026-12-13T03:03:00.430344+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "Analysis of a specific trade agreement's economic impact."
       },
       "classified_at": "2026-12-13T02:36:32.142857+00:00"
-    },
-    {
-      "title": "'We Dreamed, and Today We Are Delivering': Mark Carney Hails Historic India-Canada CEPA Breakthrough",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/we-dreamed-and-today-we-are-delivering-mark-carney-hails-historic-india-canada-cepa-breakthrough-2026-12-13-143174",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Official announcement of a historic trade agreement between two G20 nations."
-      },
-      "classified_at": "2026-12-13T02:36:32.142879+00:00"
     },
     {
       "title": "From Kananaskis To Ottawa: How PM Modi And Carney Rebuilt India-Canada Ties In 18 Months",
