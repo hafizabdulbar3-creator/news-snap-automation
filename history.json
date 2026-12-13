@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/markets/d-street-roars-sensex-surges-nearly-1700-points-nifty-closes-above-26000-for-first-time-in-11-months-ws-l-10446633.html?comscorekw=jionews",
-      "title": "D-Street Roars: Sensex Surges Nearly 1,700 Points, Nifty Closes Above 26,000 For First Time In 11 Months",
-      "headline": "Sensex Surges Nearly 1,700 Points, Nifty Crosses 26,000 Mark",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18014016170776987",
-      "timestamp": "2026-11-30T12:01:47.093795+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/gayatri-mantra-to-be-recited-in-all-uttarakhand-schools-cm-pushkar-singh-dhami-2026-11-30-142217",
       "title": "Gayatri Mantra to Be Recited in All Uttarakhand Schools: CM Pushkar Singh Dhami",
       "headline": "Uttarakhand Schools to Recite Gayatri Mantra Daily",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18002334675112883",
       "timestamp": "2026-12-13T13:21:45.439320+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/japan-pm-sanae-takaichi-heads-to-us-for-g20-summit-set-to-meet-pm-modi-in-miami-2026-12-13-143204",
+      "title": "Japan PM Sanae Takaichi Heads to US for G20 Summit, Set to Meet PM Modi in Miami",
+      "headline": "Japan PM Takaichi Heads to US for G20 Summit in Miami",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18152494858604506",
+      "timestamp": "2026-12-13T13:53:02.392260+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,74 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Trump Is Destroying This Country!': Robert De Niro Takes Another Dig at US President on SNL",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/trump-is-destroying-this-country-robert-de-niro-takes-another-dig-at-us-president-on-snl-2026-12-13-143205",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "Celebrity commentary on a political figure during a comedy show."
+      },
+      "classified_at": "2026-12-13T13:52:40.509181+00:00"
+    },
+    {
+      "title": "'Gaddars Want to Divide India': Kiren Rijiju Targets Those Opposing Women's Representation in Parliament",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gaddars-want-to-divide-india-kiren-rijiju-targets-those-opposing-women-s-representation-in-parliament-2026-12-13-143200",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic political rhetoric regarding parliamentary representation."
+      },
+      "classified_at": "2026-12-13T13:52:40.509202+00:00"
+    },
+    {
+      "title": "BCCI Tightens Media Rules for Gambhir, Team India After Coach's Fiery Remarks on Former Cricketers",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/bcci-tightens-media-rules-for-gambhir-team-india-after-coach-s-fiery-remarks-on-former-cricketers-2026-12-13-143206",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Administrative changes and policy updates within a sports governing body."
+      },
+      "classified_at": "2026-12-13T13:52:40.509205+00:00"
+    },
+    {
+      "title": "After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/after-8-day-hunt-what-lies-ahead-for-vandalur-s-man-eating-tiger-2026-12-13-143203",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A wildlife management story involving a dangerous animal."
+      },
+      "classified_at": "2026-12-13T13:52:40.509208+00:00"
+    },
+    {
+      "title": "Two Fugitive Drug Traffickers Deported From Thailand",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/amit-shah-announces-deportation-of-2-fugitive-drug-traffickers-from-thailand-over-11672-kg-weed-smuggling-2026-12-13-143201",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Law enforcement action regarding international crime."
+      },
+      "classified_at": "2026-12-13T13:52:40.509210+00:00"
+    },
+    {
+      "title": "'His Work, His Legacy': Sanjay Jha's First Message After Replacing Nitish Kumar as JD(U) Chief",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/his-work-his-legacy-sanjay-jha-s-first-message-after-replacing-nitish-kumar-as-jdu-chief-2026-12-13-143202",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Internal leadership transition within a political party."
+      },
+      "classified_at": "2026-12-13T13:52:40.509212+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
