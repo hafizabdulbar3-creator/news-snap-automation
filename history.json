@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/gayatri-mantra-to-be-recited-in-all-uttarakhand-schools-cm-pushkar-singh-dhami-2026-11-30-142217",
-      "title": "Gayatri Mantra to Be Recited in All Uttarakhand Schools: CM Pushkar Singh Dhami",
-      "headline": "Uttarakhand Schools to Recite Gayatri Mantra Daily",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17930652546430933",
-      "timestamp": "2026-11-30T12:27:42.147620+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/iran-foreign-ministry-spox-dodges-question-on-tehrans-military-use-of-starlink-says-recipient-of-spoils-to-decide-use-2026-11-30-142227",
       "title": "Iran's Starlink Silence: Military Use Allegations Spark Debate.",
       "headline": "Iran's Starlink Silence: Military Use Allegations Spark Debate",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18152494858604506",
       "timestamp": "2026-12-13T13:53:02.392260+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/trump-is-destroying-this-country-robert-de-niro-takes-another-dig-at-us-president-on-snl-2026-12-13-143205",
+      "title": "'Trump Is Destroying This Country!': Robert De Niro Takes Another Dig at US President on SNL",
+      "headline": "De Niro Slams Trump on SNL: 'Destroying This Country",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18033809024692605",
+      "timestamp": "2026-12-13T14:18:45.166144+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Trump Is Destroying This Country!': Robert De Niro Takes Another Dig at US President on SNL",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/trump-is-destroying-this-country-robert-de-niro-takes-another-dig-at-us-president-on-snl-2026-12-13-143205",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "Celebrity commentary on a political figure during a comedy show."
-      },
-      "classified_at": "2026-12-13T13:52:40.509181+00:00"
-    },
     {
       "title": "'Gaddars Want to Divide India': Kiren Rijiju Targets Those Opposing Women's Representation in Parliament",
       "domain": "republicworld.com",
