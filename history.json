@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/ukraine-brigadier-general-serhii-sirchenko-two-other-officers-killed-in-kyiv-car-blast-report-2026-12-11-143065",
-      "title": "Ukraine Brigadier General Serhii Sirchenko, Two Other Officers Killed in Kyiv Car Blast: Report",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-11T14:10:11.380101+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/i-am-not-muslim-dia-mirza-opens-up-about-her-faith-after-backlash-over-diwali-anti-cracker-campaign-ws-klt-10463246.html?comscorekw=jionews",
       "title": "'I Am Not Muslim': Dia Mirza Opens Up About Her Faith After Backlash Over Diwali Anti-Cracker Campaign",
       "domain": "news18.com",
@@ -4654,20 +4645,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/after-8-day-hunt-what-lies-ahead-for-vandalur-s-man-eating-tiger-2026-12-13-143203",
+      "title": "After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-13T15:36:20.930194+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
   "classified_pool": [
-    {
-      "title": "After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/after-8-day-hunt-what-lies-ahead-for-vandalur-s-man-eating-tiger-2026-12-13-143203",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A wildlife management story involving a dangerous animal."
-      },
-      "classified_at": "2026-12-13T13:52:40.509208+00:00"
-    },
     {
       "title": "Two Fugitive Drug Traffickers Deported From Thailand",
       "domain": "republicworld.com",
