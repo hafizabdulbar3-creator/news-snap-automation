@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/certain-things-team-management-wont-india-coach-gives-cryptic-reply-amid-mohammed-siraj-criticism-ws-lrt-10446386.html?comscorekw=jionews",
-      "title": "'Certain Things Team Management Won't...': India Coach Gives Cryptic Reply Amid Mohammed Siraj Criticism",
-      "headline": "India Coach Defends Siraj Omission Amid Criticism",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18113377520225315",
-      "timestamp": "2026-11-30T09:04:32.293510+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/15-killed-several-critically-injured-as-bus-collides-with-dumper-truck-on-nh-39-in-mp-s-satna-2026-11-30-142203",
       "title": "15 Killed, Several Critically Injured as Bus Collides with Dumper Truck on NH-39 in MP's Satna",
       "headline": "15 Killed, Several Critically Injured as Bus Collides with Dumper Truck on NH-39",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120086351035801",
       "timestamp": "2026-12-13T10:30:00.558862+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/how-asmita-prodigy-14-year-old-manipur-fencer-piyanganbi-won-maiden-khelo-india-youth-games-medal-2026-12-13-143192",
+      "title": "How ASMITA Prodigy 14-Year-Old Manipur Fencer Piyanganbi Won Maiden Khelo India Youth Games Medal",
+      "headline": "14-Year-Old Manipur Fencer Piyanganbi Wins Maiden Khelo India Youth Games Medal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18206993278383206",
+      "timestamp": "2026-12-13T10:56:11.892515+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "How ASMITA Prodigy 14-Year-Old Manipur Fencer Piyanganbi Won Maiden Khelo India Youth Games Medal",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/how-asmita-prodigy-14-year-old-manipur-fencer-piyanganbi-won-maiden-khelo-india-youth-games-medal-2026-12-13-143192",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A profile of a young athlete winning a national sports competition."
-      },
-      "classified_at": "2026-12-13T09:37:50.031033+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
