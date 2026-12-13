@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/massive-fire-breaks-out-at-chemical-factory-in-hapurs-upsidc-area-brought-under-control-2026-11-30-142168",
-      "title": "Massive Fire Breaks Out At Chemical Factory In Hapur's UPSIDC Area, Brought Under Control",
-      "headline": "Massive Fire Breaks Out At Chemical Factory In Hapur",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18123426289955366",
-      "timestamp": "2026-11-30T01:37:50.521569+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/centre-to-introduce-constitution-132nd-amendment-bill-on-delimitation-and-womens-quota-in-lok-sabha-2026-11-30-142171",
       "title": "Centre to Introduce Constitution (132nd Amendment) Bill on Delimitation and Women's Quota in Lok Sabha",
       "headline": "Centre to Introduce Constitution (132nd Amendment) Bill on Delimitation and Women's Quota",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18018209369798703",
       "timestamp": "2026-12-13T03:03:00.430344+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/india-canada-trade-deal-which-products-may-become-cheaper-and-who-benefits-most-2026-12-13-143177",
+      "title": "India-Canada Trade Deal: Which Products May Become Cheaper And Who Benefits Most?",
+      "headline": "India-Canada Trade Deal: Which Products May Become Cheaper?",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18149627158582388",
+      "timestamp": "2026-12-13T03:28:52.348663+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "India-Canada Trade Deal: Which Products May Become Cheaper And Who Benefits Most?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/india-canada-trade-deal-which-products-may-become-cheaper-and-who-benefits-most-2026-12-13-143177",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "Analysis of a specific trade agreement's economic impact."
-      },
-      "classified_at": "2026-12-13T02:36:32.142857+00:00"
-    },
     {
       "title": "From Kananaskis To Ottawa: How PM Modi And Carney Rebuilt India-Canada Ties In 18 Months",
       "domain": "republicworld.com",
