@@ -4654,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/eetha-actor-mohammed-zeeshan-ayyub-calls-out-bollywoods-portrayal-of-women-we-told-shallow-stories-ws-kl-10465295.html?comscorekw=jionews",
+      "title": "Eetha Actor Mohammed Zeeshan Ayyub Calls Out Bollywood's Portrayal Of Women: 'We Told Shallow Stories'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-13T16:33:38.917838+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 17."
     }
   ],
   "classified_pool": [],
