@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/modi-shahs-delimitation-coup-india-bloc-cracks-rahul-gandhi-caught-off-guard-ws-l-10446368.html?comscorekw=jionews",
-      "title": "Modi-Shah's Delimitation Coup? INDIA Bloc Cracks, Rahul Gandhi Caught Off Guard",
-      "headline": "INDIA Bloc Cracks Amid Delimitation Bill Push",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18009426704794119",
-      "timestamp": "2026-11-30T07:20:32.600137+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/kiren-rijiju-s-big-message-to-rahul-gandhi-ahead-of-delimitation-showdown-2026-11-30-142200",
       "title": "Kiren Rijiju's Big Message To Rahul Gandhi Ahead Of Delimitation Showdown!",
       "headline": "Rijiju Issues Big Message To Rahul Gandhi Ahead Of Delimitation Showdown",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17939416545141581",
       "timestamp": "2026-12-13T08:40:48.231086+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/young-americans-first-why-jd-vance-is-praising-indian-american-ibm-ceo-arvind-krishna-over-h-1b-visa-move-2026-12-13-143187",
+      "title": "Why JD Vance Praised IBM CEO Arvind Krishna Over H-1B Visa Restrictions",
+      "headline": "JD Vance Praises IBM CEO Arvind Krishna Over H-1B Visa Move",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18121318760026054",
+      "timestamp": "2026-12-13T09:06:55.497816+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Why JD Vance Praised IBM CEO Arvind Krishna Over H-1B Visa Restrictions",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/young-americans-first-why-jd-vance-is-praising-indian-american-ibm-ceo-arvind-krishna-over-h-1b-visa-move-2026-12-13-143187",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A commentary on a political figure's stance regarding immigration policy."
-      },
-      "classified_at": "2026-12-13T07:48:29.383086+00:00"
-    },
     {
       "title": "Himachal Freezes As Temperatures Plunge Below Normal With Sub-Zero Cold",
       "domain": "republicworld.com",
