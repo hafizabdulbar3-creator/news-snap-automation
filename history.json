@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/kiren-rijiju-s-big-message-to-rahul-gandhi-ahead-of-delimitation-showdown-2026-11-30-142200",
-      "title": "Kiren Rijiju's Big Message To Rahul Gandhi Ahead Of Delimitation Showdown!",
-      "headline": "Rijiju Issues Big Message To Rahul Gandhi Ahead Of Delimitation Showdown",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18108126917196738",
-      "timestamp": "2026-11-30T07:46:32.879924+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/marco-jansen-announces-shock-retirement-from-ipl-with-immediate-effect-ws-klr-10446436.html?comscorekw=jionews",
       "title": "Marco Jansen Announces Shock Retirement From IPL With Immediate Effect",
       "headline": "Marco Jansen Announces Immediate Retirement From IPL",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18121318760026054",
       "timestamp": "2026-12-13T09:06:55.497816+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/gujarat-gurdwara-demolition-row-punjab-cm-mann-targets-centre-meets-governor-ws-klrt-10464911.html?comscorekw=jionews",
+      "title": "Gujarat Gurdwara Demolition Row: Punjab CM Mann Targets Centre, Meets Governor",
+      "headline": "Punjab CM Mann Targets Centre Over Gurdwara Demolition Row",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17916973962574562",
+      "timestamp": "2026-12-13T09:38:24.999985+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/up-assembly-polls-2027-sp-s-imran-masood-takes-dig-at-congress-warns-party-may-not-win-even-2-seats-if-it-goes-solo-2026-12-13-143191",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political advisory regarding seat allocation in a specific legislative body."
+      },
+      "classified_at": "2026-12-13T09:37:50.031011+00:00"
+    },
+    {
+      "title": "How ASMITA Prodigy 14-Year-Old Manipur Fencer Piyanganbi Won Maiden Khelo India Youth Games Medal",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/how-asmita-prodigy-14-year-old-manipur-fencer-piyanganbi-won-maiden-khelo-india-youth-games-medal-2026-12-13-143192",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A profile of a young athlete winning a national sports competition."
+      },
+      "classified_at": "2026-12-13T09:37:50.031033+00:00"
+    },
+    {
+      "title": "'Shouldn't Talk About Interest Rates': How PM Modi Made Officials Laugh At Dinner After India-Canada Pact",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/shouldnt-talk-about-interest-rates-how-pm-modi-made-officials-laugh-at-dinner-after-india-canada-pact-ws-l-10464862.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A domestic diplomatic event involving a Prime Minister and international officials."
+      },
+      "classified_at": "2026-12-13T09:37:50.031035+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
