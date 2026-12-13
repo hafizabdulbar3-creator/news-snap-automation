@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/russian-strikes-hit-energy-facilities-in-6-ukrainian-regions-9-injured-in-zaporizhzhia-pm-sergii-koretskyi-2026-11-30-142226",
-      "title": "Russian Strikes Hit Ukraine Energy, Nine Injured in Zaporizhzhia",
-      "headline": "Russian Strikes Hit Energy Facilities Across Six Ukrainian Regions",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18004104963033030",
-      "timestamp": "2026-11-30T13:35:26.622149+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/aap-releases-list-of-39-candidates-for-punjab-assembly-elections-2027-2026-11-30-142225",
       "title": "AAP Releases List of 39 Candidates for Punjab Assembly Elections 2027",
       "headline": "AAP Releases List of 39 Candidates for Punjab Assembly Elections 2027",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18185260795435516",
       "timestamp": "2026-12-13T14:44:47.892862+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/bcci-tightens-media-rules-for-gambhir-team-india-after-coach-s-fiery-remarks-on-former-cricketers-2026-12-13-143206",
+      "title": "BCCI Tightens Media Rules for Gambhir, Team India After Coach's Fiery Remarks on Former Cricketers",
+      "headline": "BCCI Tightens Media Rules for Gambhir, Team India After Coach's Fiery Remarks",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18348736822258878",
+      "timestamp": "2026-12-13T15:11:06.267343+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BCCI Tightens Media Rules for Gambhir, Team India After Coach's Fiery Remarks on Former Cricketers",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/bcci-tightens-media-rules-for-gambhir-team-india-after-coach-s-fiery-remarks-on-former-cricketers-2026-12-13-143206",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "Administrative changes and policy updates within a sports governing body."
-      },
-      "classified_at": "2026-12-13T13:52:40.509205+00:00"
-    },
     {
       "title": "After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?",
       "domain": "republicworld.com",
