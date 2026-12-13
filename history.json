@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/race-against-time-can-india-redraw-its-electoral-map-and-unlock-the-women-s-quota-by-2029-2026-11-30-142175",
-      "title": "Race Against Time: Can India Redraw Its Electoral Map and Unlock Women's Reservation by 2029?",
-      "headline": "India's Census 2027: Can It Unlock Women's Reservation by 2029?",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17970117639218792",
-      "timestamp": "2026-11-30T06:28:24.590724+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/historic-step-amit-shah-welcomes-dmk-support-for-delimitation-women-s-reservation-bill-2026-11-30-142184",
       "title": "'Historic Step': Amit Shah Welcomes DMK Support for Delimitation, Women's Reservation Bill",
       "headline": "Amit Shah Calls DMK Support for Women's Reservation Bill 'Historic",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18195763015405850",
       "timestamp": "2026-12-13T07:48:53.948905+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations-2026-12-13-143188",
+      "title": "Trump and XI Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
+      "headline": "Trump and Xi Prepare for Intimate Dinner Amid Nvidia Fallout",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18006809285808308",
+      "timestamp": "2026-12-13T08:14:44.035945+00:00"
     }
   ],
   "processed": [
@@ -4698,17 +4698,6 @@
         "reason": "A regional weather report describing a cold snap."
       },
       "classified_at": "2026-12-13T07:48:29.383090+00:00"
-    },
-    {
-      "title": "Trump and XI Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations-2026-12-13-143188",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A high-stakes summit between global superpowers with significant economic and geopolitical implications."
-      },
-      "classified_at": "2026-12-13T07:48:29.383093+00:00"
     }
   ],
   "quota_cooldown": {
