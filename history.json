@@ -4654,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/hollywood-legend-al-leong-die-hards-iconic-villain-dies-at-74-2026-12-13-143165",
+      "title": "Hollywood Legend Al Leong, Die Hard's Iconic Villain, Dies At 74",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-13T01:39:34.621082+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
