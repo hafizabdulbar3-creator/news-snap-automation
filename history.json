@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/movies/bollywood/i-am-not-muslim-dia-mirza-opens-up-about-her-faith-after-backlash-over-diwali-anti-cracker-campaign-ws-klt-10463246.html?comscorekw=jionews",
-      "title": "'I Am Not Muslim': Dia Mirza Opens Up About Her Faith After Backlash Over Diwali Anti-Cracker Campaign",
-      "domain": "news18.com",
-      "timestamp": "2026-12-11T17:02:19.365306+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/ent-top-news-gauri-khans-torii-to-remain-shut-for-3-days-dia-mirza-on-her-faith-after-diwali-campaign-backlash-ws-l-10463344.html?comscorekw=jionews",
       "title": "Gauri Khan Restaurant Shutdown and Dia Mirza Backlash Updates",
       "domain": "news18.com",
@@ -4663,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 17."
+    },
+    {
+      "url": "https://www.republicworld.com/sports/sri-lanka-stunned-india-in-vizag-mendis-and-rathnayake-steal-the-show-after-kohli-rohit-masterclass-2026-12-13-143209",
+      "title": "Sri Lanka Stunned India In Vizag ODI: Mendis And Rathnayake Steal The Show After Kohli-Rohit Masterclass",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-13T18:23:19.131356+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
