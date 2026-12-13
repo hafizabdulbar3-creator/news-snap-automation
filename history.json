@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/you-are-tearing-the-constitution-kiren-rijiju-hits-back-at-opposition-for-disrupting-parliament-2026-11-30-142202",
-      "title": "'You Are Tearing The Constitution,' Kiren Rijiju Hits Back At Opposition For Disrupting Parliament",
-      "headline": "Rijiju Hits Back At Opposition For Disrupting Parliament",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18221785144356813",
-      "timestamp": "2026-11-30T08:38:37.829073+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/certain-things-team-management-wont-india-coach-gives-cryptic-reply-amid-mohammed-siraj-criticism-ws-lrt-10446386.html?comscorekw=jionews",
       "title": "'Certain Things Team Management Won't...': India Coach Gives Cryptic Reply Amid Mohammed Siraj Criticism",
       "headline": "India Coach Defends Siraj Omission Amid Criticism",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17901336399416096",
       "timestamp": "2026-12-13T10:04:07.904837+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/shouldnt-talk-about-interest-rates-how-pm-modi-made-officials-laugh-at-dinner-after-india-canada-pact-ws-l-10464862.html?comscorekw=jionews",
+      "title": "'Shouldn't Talk About Interest Rates': How PM Modi Made Officials Laugh At Dinner After India-Canada Pact",
+      "headline": "PM Modi Jokes About Interest Rates After India-Canada Pact",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120086351035801",
+      "timestamp": "2026-12-13T10:30:00.558862+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A profile of a young athlete winning a national sports competition."
       },
       "classified_at": "2026-12-13T09:37:50.031033+00:00"
-    },
-    {
-      "title": "'Shouldn't Talk About Interest Rates': How PM Modi Made Officials Laugh At Dinner After India-Canada Pact",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/shouldnt-talk-about-interest-rates-how-pm-modi-made-officials-laugh-at-dinner-after-india-canada-pact-ws-l-10464862.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A domestic diplomatic event involving a Prime Minister and international officials."
-      },
-      "classified_at": "2026-12-13T09:37:50.031035+00:00"
     }
   ],
   "quota_cooldown": {
