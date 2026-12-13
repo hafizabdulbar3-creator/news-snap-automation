@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/marco-jansen-announces-shock-retirement-from-ipl-with-immediate-effect-ws-klr-10446436.html?comscorekw=jionews",
-      "title": "Marco Jansen Announces Shock Retirement From IPL With Immediate Effect",
-      "headline": "Marco Jansen Announces Immediate Retirement From IPL",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18137748109742507",
-      "timestamp": "2026-11-30T08:12:40.958095+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/you-are-tearing-the-constitution-kiren-rijiju-hits-back-at-opposition-for-disrupting-parliament-2026-11-30-142202",
       "title": "'You Are Tearing The Constitution,' Kiren Rijiju Hits Back At Opposition For Disrupting Parliament",
       "headline": "Rijiju Hits Back At Opposition For Disrupting Parliament",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17916973962574562",
       "timestamp": "2026-12-13T09:38:24.999985+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/up-assembly-polls-2027-sp-s-imran-masood-takes-dig-at-congress-warns-party-may-not-win-even-2-seats-if-it-goes-solo-2026-12-13-143191",
+      "title": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
+      "headline": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17901336399416096",
+      "timestamp": "2026-12-13T10:04:07.904837+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/up-assembly-polls-2027-sp-s-imran-masood-takes-dig-at-congress-warns-party-may-not-win-even-2-seats-if-it-goes-solo-2026-12-13-143191",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political advisory regarding seat allocation in a specific legislative body."
-      },
-      "classified_at": "2026-12-13T09:37:50.031011+00:00"
-    },
     {
       "title": "How ASMITA Prodigy 14-Year-Old Manipur Fencer Piyanganbi Won Maiden Khelo India Youth Games Medal",
       "domain": "republicworld.com",
