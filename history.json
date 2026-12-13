@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/iran-foreign-ministry-spox-dodges-question-on-tehrans-military-use-of-starlink-says-recipient-of-spoils-to-decide-use-2026-11-30-142227",
-      "title": "Iran's Starlink Silence: Military Use Allegations Spark Debate.",
-      "headline": "Iran's Starlink Silence: Military Use Allegations Spark Debate",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17973741491965168",
-      "timestamp": "2026-11-30T13:04:20.375209+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/russian-strikes-hit-energy-facilities-in-6-ukrainian-regions-9-injured-in-zaporizhzhia-pm-sergii-koretskyi-2026-11-30-142226",
       "title": "Russian Strikes Hit Ukraine Energy, Nine Injured in Zaporizhzhia",
       "headline": "Russian Strikes Hit Energy Facilities Across Six Ukrainian Regions",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18033809024692605",
       "timestamp": "2026-12-13T14:18:45.166144+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/gaddars-want-to-divide-india-kiren-rijiju-targets-those-opposing-women-s-representation-in-parliament-2026-12-13-143200",
+      "title": "'Gaddars Want to Divide India': Kiren Rijiju Targets Those Opposing Women's Representation in Parliament",
+      "headline": "Rijiju Labels Opponents of Women's Representation as 'Gaddars",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18185260795435516",
+      "timestamp": "2026-12-13T14:44:47.892862+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Gaddars Want to Divide India': Kiren Rijiju Targets Those Opposing Women's Representation in Parliament",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/gaddars-want-to-divide-india-kiren-rijiju-targets-those-opposing-women-s-representation-in-parliament-2026-12-13-143200",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political rhetoric regarding parliamentary representation."
-      },
-      "classified_at": "2026-12-13T13:52:40.509202+00:00"
-    },
     {
       "title": "BCCI Tightens Media Rules for Gambhir, Team India After Coach's Fiery Remarks on Former Cricketers",
       "domain": "republicworld.com",
