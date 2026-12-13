@@ -4645,6 +4645,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/pawan-singhs-surprise-entry-steals-the-show-at-guru-randhawas-delhi-concert-2026-12-13-143164",
+      "title": "Pawan Singh's Surprise Entry Steals The Show At Guru Randhawa's Delhi Concert",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-13T01:34:21.639567+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
