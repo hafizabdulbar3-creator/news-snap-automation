@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/prashant-kishor-marks-day-1-in-bihar-assembly-says-delimitation-will-reduce-states-seats-value-of-voters-ws-klrt-10446682.html?comscorekw=jionews",
-      "title": "Kishor's Fiery Debut: Delimitation Bill Threatens Bihar's Voter Power, Seat Share",
-      "headline": "Kishor's Fiery Debut: Delimitation Bill Threatens Bihar's Voter Power",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18260284561308350",
-      "timestamp": "2026-11-30T11:04:48.221944+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/congress-doesnt-know-how-to-maintain-friendships-akhilesh-yadavs-sharp-jibe-at-rahul-gandhi-as-dmk-ties-sour-2026-11-30-142216",
       "title": "'Congress Doesn't Know How To Maintain Friendships': Akhilesh Yadav's Cryptic Dig At Ally Amid DMK Rift",
       "headline": "Akhilesh Yadav Questions Congress' Ability to Maintain Friendships Amid DMK Rift",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17927407389224088",
       "timestamp": "2026-12-13T12:29:32.394453+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/no-issue-with-seat-sharing-akhilesh-assures-congress-tells-mlas-to-not-join-bjp-ws-klrt-10465156.html?comscorekw=jionews",
+      "title": "'No Issue With Seat-Sharing': Akhilesh Assures Congress, Tells MLAs To Not Join BJP",
+      "headline": "Akhilesh Assures Congress No Issue With Seat-Sharing",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18127191790927757",
+      "timestamp": "2026-12-13T12:55:32.395062+00:00"
     }
   ],
   "processed": [
@@ -4647,7 +4647,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry (''Traitor' Letter, Hanging Effigies: What Triggered Udhayanidhi Stalin Row in Chennai?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Sanjay Kumar Jha Succeeds Nitish Kumar as JD(U) National President",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/sanjay-kumar-jha-replaces-nitish-kumar-as-jdu-national-president-who-is-he-and-why-him-2026-12-13-143197",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A routine leadership transition within a national political party."
+      },
+      "classified_at": "2026-12-13T12:55:10.202011+00:00"
+    },
+    {
+      "title": "IND Vs SL 1st ODI: Rohit, Kohli Hit Centuries But India Get All-Out For 340",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/india-vs-sri-lanka-live-cricket-score-1st-odi-ind-vs-sl-latest-scorecard-visakhapatnam-match-updates-liveblog-ws-l-10464640.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A specific match result in a bilateral cricket series. While popular, it does not meet the threshold for 'Major' geopolitical or international consequence."
+      },
+      "classified_at": "2026-12-13T12:55:10.202014+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
