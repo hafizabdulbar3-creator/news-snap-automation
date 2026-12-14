@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/videos/india/arnab-holds-history-mirror-calls-out-rahul-gandhis-selfgoal-as-cong-rains-praise-on-jinnah-ji-2026-12-12-143108",
-      "title": "Arnab Holds History Mirror, Calls Out Rahul Gandhi's Selfgoal As Cong Rains Praise On 'Jinnah Ji'",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-12T09:48:13.306835+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/cricket/perth-scorchers-vs-melbourne-renegades-live-bbl-opener-in-india-scorecard-match-action-from-chennai-liveblog-ws-l-10463953.html?comscorekw=jionews",
-      "title": "Melbourne Renegades Vs Perth Scorchers BBL 2026 LIVE Score: Bairstow-Bracewell Steady MLR's Innings",
-      "domain": "news18.com",
-      "timestamp": "2026-12-12T12:29:21.980751+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/cricket/australia-vs-new-zealand-live-cricket-score-1st-test-day-4-aus-vs-nz-latest-scorecard-perth-match-updates-liveblog-ws-l-10463437.html?comscorekw=jionews",
       "title": "AUS Vs NZ 1st Test Day 4 Highlights: Record-Setting Clayton Leads AUS' Fightback",
       "domain": "news18.com",
@@ -4663,20 +4645,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/election-time-hindus-cm-yogi-takes-dig-at-rahul-gandhi-akhilesh-yadav-over-temple-visits-ws-kl-10466409.html?comscorekw=jionews",
+      "title": "'Election-Time Hindus': CM Yogi Takes Dig At Rahul Gandhi, Akhilesh Yadav Over Temple Visits",
+      "domain": "news18.com",
+      "timestamp": "2026-12-14T13:08:10.628874+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Election-Time Hindus': CM Yogi Takes Dig At Rahul Gandhi, Akhilesh Yadav Over Temple Visits",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/election-time-hindus-cm-yogi-takes-dig-at-rahul-gandhi-akhilesh-yadav-over-temple-visits-ws-kl-10466409.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary on campaign visits, though less significant than the initial rally."
-      },
-      "classified_at": "2026-12-14T11:24:14.287121+00:00"
-    },
     {
       "title": "KFC US President Shares Unique Ways She Escapes Demanding Corporate Life",
       "domain": "news18.com",
