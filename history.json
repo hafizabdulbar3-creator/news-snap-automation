@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/indian-man-calls-indias-customer-service-a-privilege-says-earn-money-go-abroad-then-you-will-understand-ws-l-10448391.html?comscorekw=jionews",
-      "title": "Global MD: India's Customer Service Unmatched, a True Privilege",
-      "headline": "Global MD Calls India's Customer Service Unmatched",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18122690374953987",
-      "timestamp": "2026-12-01T13:41:34.290645+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/bjp-holds-meeting-with-up-rajya-sabha-mps-in-delhi-to-discuss-preparations-for-2027-assembly-polls-2026-12-01-142304",
       "title": "BJP Holds Meeting with UP Rajya Sabha MPs in Delhi to Discuss Preparations for 2027 Assembly Polls",
       "headline": "BJP Holds Meeting with UP Rajya Sabha MPs to Plan 2027 Assembly Polls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18098130104495256",
       "timestamp": "2026-12-14T17:40:21.154236+00:00"
+    },
+    {
+      "url": "https://www.news18.com/tech/microsoft-365-reports-fresh-outage-hours-after-azure-disruption-hits-airline-check-in-systems-ws-l-10466939.html?comscorekw=jionews",
+      "title": "Microsoft hit by 2nd outage in less than 24 hours",
+      "headline": "Microsoft hit by 2nd outage in less than 24 hours",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18406351327202168",
+      "timestamp": "2026-12-14T18:06:28.605409+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Microsoft hit by 2nd outage in less than 24 hours",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/tech/microsoft-365-reports-fresh-outage-hours-after-azure-disruption-hits-airline-check-in-systems-ws-l-10466939.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A significant technical issue affecting a major corporation, relevant to the tech sector."
-      },
-      "classified_at": "2026-12-14T16:47:53.093690+00:00"
-    },
     {
       "title": "Food Safety Actions Are Independent of Status, Says FDA Chief",
       "domain": "republicworld.com",
