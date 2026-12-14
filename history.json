@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/tech/i-love-technology-but-i-love-people-more-openai-ceo-sam-altman-calls-for-limits-on-superintelligence-2026-12-01-142279",
-      "title": "'I Love Technology but I Love People More': OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
-      "headline": "OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18140011099642562",
-      "timestamp": "2026-12-01T06:33:15.153086+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/ahmedabad/gujarat-drug-crackdown-378-cannabis-plants-worth-rs-2-30-crore-seized-in-dahod-2nd-case-in-mahisagar-ws-l-10447590.html?comscorekw=jionews",
       "title": "Gujarat Drug Crackdown: 378 Cannabis Plants Worth Rs 2.30 Crore Seized In Dahod, 2nd Case In Mahisagar",
       "headline": "Gujarat Drug Crackdown: 378 Cannabis Plants Seized in Dahod",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17973121248077621",
       "timestamp": "2026-12-14T10:32:12.865117+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/after-ipl-retirement-mitchell-marsh-signs-lucrative-4-4-million-deal-with-psl-franchise-ws-klrt-10466031.html?comscorekw=jionews",
+      "title": "After IPL Retirement, Mitchell Marsh Signs Lucrative $4.4 Million Deal With PSL Franchise",
+      "headline": "Mitchell Marsh Signs $4.4 Million Deal With PSL Franchise",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18110707634376394",
+      "timestamp": "2026-12-14T10:58:16.847219+00:00"
     }
   ],
   "processed": [
@@ -4665,19 +4665,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "After IPL Retirement, Mitchell Marsh Signs Lucrative $4.4 Million Deal With PSL Franchise",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/after-ipl-retirement-mitchell-marsh-signs-lucrative-4-4-million-deal-with-psl-franchise-ws-klrt-10466031.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A notable update regarding a professional athlete's career move."
-      },
-      "classified_at": "2026-12-14T09:39:41.772651+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
