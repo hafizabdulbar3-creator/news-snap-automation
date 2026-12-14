@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/congress-mp-prashant-padole-stuck-on-delimitation-day-no-provision-to-delay-defer-voting-says-ex-secy-general-ws-cklt-10448442.html?comscorekw=jionews",
-      "title": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
-      "headline": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18025667990945233",
-      "timestamp": "2026-12-01T12:49:33.985729+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/israel-opposition-parties-reach-coalition-deal-step-up-bid-to-replace-netanyahu-government-2026-12-01-142305",
       "title": "Israel's Eisenkot Reaches Coalition Deal With Centre-Right Party In Bid To Replace Netanyahu",
       "headline": "Israel Opposition Leaders Reach Coalition Deal To Replace Netanyahu",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18665079400039813",
       "timestamp": "2026-12-14T16:48:16.184658+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/g20-summit-live-pm-modi-arrives-at-trump-s-doral-resort-in-miami-india-us-trade-deal-in-focus-live-news-2026-12-14-143301",
+      "title": "G20 Summit LIVE: PM Modi, Trump, Xi Walk Side by Side as World Leaders Gather for G20 Family Photograph",
+      "headline": "PM Modi, Trump, Xi Walk Side by Side for G20 Family Photograph",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18098130104495256",
+      "timestamp": "2026-12-14T17:14:24.179456+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "G20 Summit LIVE: PM Modi, Trump, Xi Walk Side by Side as World Leaders Gather for G20 Family Photograph",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/g20-summit-live-pm-modi-arrives-at-trump-s-doral-resort-in-miami-india-us-trade-deal-in-focus-live-news-2026-12-14-143301",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Coverage of the G20 Summit, a major geopolitical event involving world leaders."
-      },
-      "classified_at": "2026-12-14T16:47:53.093670+00:00"
-    },
     {
       "title": "PM Modi, Meloni, Macron Among World Leaders Arriving In Miami For Trump-Hosted G20 Summit",
       "domain": "republicworld.com",
