@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/congress-expelled-my-father-supriya-sules-sharp-dig-at-congress-amid-delimitation-debate-ws-l-10448163.html?comscorekw=jionews",
-      "title": "'Congress Expelled My Father': Supriya Sule Counters 'Traitor' Barb Amid Delimitation Debate",
-      "headline": "Congress Expelled My Father': Supriya Sule Counters 'Traitor' Barb Amid Delimitation Debate",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18422205322086542",
-      "timestamp": "2026-12-01T10:13:00.780819+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/don-t-obstruct-him-supreme-court-clears-congress-mp-prashant-padole-s-flight-to-delhi-2026-12-01-142296",
       "title": "Supreme Court Clears Injured MP's Flight for Crucial Delimitation Vote",
       "headline": "Supreme Court Clears Congress MP's Flight for Delimitation Vote",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18117971732144970",
       "timestamp": "2026-12-14T14:11:24.479856+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/100-hopeful-of-getting-tmc-symbol-ritabrata-banerjee-after-eci-hearing-on-party-dispute-2026-12-14-143285",
+      "title": "'100% Hopeful of Getting TMC Symbol': Ritabrata Banerjee After ECI Hearing on Party Dispute",
+      "headline": "Ritabrata Banerjee: 100% Hopeful of Getting TMC Symbol",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18656097943047127",
+      "timestamp": "2026-12-14T14:37:25.899449+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'100% Hopeful of Getting TMC Symbol': Ritabrata Banerjee After ECI Hearing on Party Dispute",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/100-hopeful-of-getting-tmc-symbol-ritabrata-banerjee-after-eci-hearing-on-party-dispute-2026-12-14-143285",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Update on a political party dispute and legal hearing."
-      },
-      "classified_at": "2026-12-14T13:44:36.174546+00:00"
-    },
     {
       "title": "Improved Infra, Massive Talent Pool Puts India in a Good Position to Host 2036 Olympics: Nisha Millet",
       "domain": "republicworld.com",
