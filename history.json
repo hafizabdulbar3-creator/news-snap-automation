@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/bsf-raising-day-2026-from-1965-origins-to-operation-sindoor-why-indias-border-force-matters-ws-l-10447714.html?comscorekw=jionews",
-      "title": "BSF Raising Day 2026: From 1965 Origins To Operation Sindoor, Why India's Border Force Matters",
-      "headline": "BSF Raising Day 2026: From 1965 Origins To Operation Sindoor",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17923161657467732",
-      "timestamp": "2026-12-01T08:28:24.766987+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/eisenkot-trump-hold-first-ever-direct-call-as-israeli-unity-government-talks-with-likud-hit-dead-end-2026-12-01-142293",
       "title": "Eisenkot-Trump Hold First-Ever Direct Call as Israeli Unity Government Talks With Likud Hit 'Dead End'",
       "headline": "Eisenkot-Trump Hold First-Ever Direct Call as Unity Government Talks Hit Dead End",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122017037278643",
       "timestamp": "2026-12-14T12:16:41.016413+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/two-indian-seafarers-missing-after-dubai-registered-vessel-attacked-near-oman-nine-crew-members-rescued-2026-12-14-143276",
+      "title": "Two Indian Seafarers Missing After Dubai-Registered Vessel Attacked Near Oman, Nine Crew Members Rescued",
+      "headline": "Two Indian Seafarers Missing After Dubai-Registered Vessel Attacked Near Oman",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18611800528066101",
+      "timestamp": "2026-12-14T12:42:48.953431+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "Corporate profile piece focusing on lifestyle and work-life balance."
       },
       "classified_at": "2026-12-14T11:24:14.287164+00:00"
-    },
-    {
-      "title": "Two Indian Seafarers Missing After Dubai-Registered Vessel Attacked Near Oman, Nine Crew Members Rescued",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/two-indian-seafarers-missing-after-dubai-registered-vessel-attacked-near-oman-nine-crew-members-rescued-2026-12-14-143276",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Report on a maritime security incident involving Indian nationals."
-      },
-      "classified_at": "2026-12-14T11:24:14.287173+00:00"
     }
   ],
   "quota_cooldown": {
