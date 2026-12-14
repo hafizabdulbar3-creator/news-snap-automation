@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/ahmedabad/gujarat-drug-crackdown-378-cannabis-plants-worth-rs-2-30-crore-seized-in-dahod-2nd-case-in-mahisagar-ws-l-10447590.html?comscorekw=jionews",
-      "title": "Gujarat Drug Crackdown: 378 Cannabis Plants Worth Rs 2.30 Crore Seized In Dahod, 2nd Case In Mahisagar",
-      "headline": "Gujarat Drug Crackdown: 378 Cannabis Plants Seized in Dahod",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18124340131992653",
-      "timestamp": "2026-12-01T06:59:36.256072+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/dont-teach-me-ed-dmks-kanimozhi-lashes-out-at-congress-mps-in-lok-sabha-supriya-sule-joins-in-watch-ws-klrt-10447818.html?comscorekw=jionews",
       "title": "Kanimozhi, Sule Fiercely Confront Congress Over 'ED' Taunts in Lok Sabha",
       "headline": "DMK MP Kanimozhi, NCP's Sule Hit Back at Congress Over ED Taunts",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18110707634376394",
       "timestamp": "2026-12-14T10:58:16.847219+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/they-are-election-time-hindus-yogi-adityanath-targets-congress-sp-in-agra-ahead-of-up-polls-subheadline-2026-12-14-143274",
+      "title": "'They Are Election-Time Hindus': CM Yogi Adityanath Targets Congress, SP in Agra Ahead of UP Polls",
+      "headline": "Yogi Adityanath Labels Congress, SP as 'Election-Time Hindus",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18070190861518584",
+      "timestamp": "2026-12-14T11:24:37.371514+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,63 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Election-Time Hindus': CM Yogi Takes Dig At Rahul Gandhi, Akhilesh Yadav Over Temple Visits",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/election-time-hindus-cm-yogi-takes-dig-at-rahul-gandhi-akhilesh-yadav-over-temple-visits-ws-kl-10466409.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary on campaign visits, though less significant than the initial rally."
+      },
+      "classified_at": "2026-12-14T11:24:14.287121+00:00"
+    },
+    {
+      "title": "KFC US President Shares Unique Ways She Escapes Demanding Corporate Life",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/kfc-us-president-who-runs-3400-restaurants-reveals-how-she-escapes-corporate-life-letting-my-mind-roam-free-ws-l-10466407.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Corporate profile piece focusing on lifestyle and work-life balance."
+      },
+      "classified_at": "2026-12-14T11:24:14.287164+00:00"
+    },
+    {
+      "title": "CPI Inflation Rises To 6.17% In November, Highest Since October 2024; 13th Straight Monthly Rise",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/economy/cpi-inflation-rises-to-6-17-in-november-highest-since-october-2024-13th-straight-monthly-rise-10466411.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Economy",
+        "reason": "Significant economic indicator showing rising inflation, a major concern for the public."
+      },
+      "classified_at": "2026-12-14T11:24:14.287168+00:00"
+    },
+    {
+      "title": "'In 2027, Opposition Will Be Completely Wiped Out': Amit Shah Sounds Poll Bugle for UP Assembly Polls",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/in-2027-opposition-will-be-completely-wiped-out-amit-shah-sounds-poll-bugle-for-up-assembly-polls-2026-12-14-143275",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Politics",
+        "reason": "High-level political statement regarding the outcome of upcoming state assembly elections."
+      },
+      "classified_at": "2026-12-14T11:24:14.287171+00:00"
+    },
+    {
+      "title": "Two Indian Seafarers Missing After Dubai-Registered Vessel Attacked Near Oman, Nine Crew Members Rescued",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/two-indian-seafarers-missing-after-dubai-registered-vessel-attacked-near-oman-nine-crew-members-rescued-2026-12-14-143276",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Report on a maritime security incident involving Indian nationals."
+      },
+      "classified_at": "2026-12-14T11:24:14.287173+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
