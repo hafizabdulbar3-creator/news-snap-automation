@@ -4654,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 17."
+    },
+    {
+      "url": "https://www.republicworld.com/india/tell-that-young-man-to-control-himself-suvendu-adhikari-hits-back-at-abhishek-banerjee-2026-12-14-143265",
+      "title": "'Tell That Young Man to Control Himself': Suvendu Adhikari Hits Back at Abhishek Banerjee",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-14T08:42:11.832298+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
