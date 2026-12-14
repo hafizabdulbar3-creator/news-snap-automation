@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/i-dont-bite-the-hand-that-feeds-me-sule-backs-delimitation-reminds-congress-of-fathers-loyalty-ws-l-10448135.html?comscorekw=jionews",
-      "title": "Sule: \"I Don't Bite The Hand That Feeds Me,\" Backs Delimitation, Recalls Pawar's Loyalty",
-      "headline": "Sule Backs Delimitation, Recalls Pawar's Loyalty",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17952467931066901",
-      "timestamp": "2026-12-01T11:05:17.108955+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/viral/rs-500-notes-everywhere-mangaluru-highway-turns-into-cash-hunt-as-motorists-rush-to-grab-scattered-bundles-2026-12-01-142295",
       "title": "Highway Cash Frenzy: Rs 500 Notes Scatter, Motorists Grab, Councillor Returns Lakhs",
       "headline": "Rs 500 Notes Scatter on Mangaluru Highway, Motorists Rush to Grab",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18112764965190956",
       "timestamp": "2026-12-14T15:03:38.589078+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/russia-announces-christmas-ceasefire-with-ukraine-from-december-24-26-report-2026-12-14-143296",
+      "title": "Russia Announces Three-Day Christmas Ceasefire With Ukraine From Dec 24-26 Amid US-Led Peace Efforts",
+      "headline": "Russia Announces Three-Day Christmas Ceasefire With Ukraine",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17910130857601338",
+      "timestamp": "2026-12-14T15:30:23.934093+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,30 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Legal Scrubbing of India-US Trade Deal May Take 2-3 Months After Announcement, Says Commerce Secretary",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/legal-scrubbing-of-india-us-trade-deal-may-take-2-3-months-after-announcement-says-commerce-secretary-2026-12-14-143298",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business & Economy",
+        "reason": "This is a standard update regarding the timeline for a trade agreement negotiation, which falls under routine economic policy and bilateral relations."
+      },
+      "classified_at": "2026-12-14T15:29:51.094704+00:00"
+    },
+    {
+      "title": "India Projected To Lead G20 With 7% GDP Growth, Outpacing China And US",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/india-s-7-gdp-growth-leaves-g20-peers-behind-china-at-45-us-at-23-govt-data-2026-12-14-143294",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business & Economy",
+        "reason": "Economic growth projections for a specific nation (India) are standard economic reporting and do not meet the threshold for a major geopolitical event."
+      },
+      "classified_at": "2026-12-14T15:29:51.094758+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
