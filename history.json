@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/dont-teach-me-ed-dmks-kanimozhi-lashes-out-at-congress-mps-in-lok-sabha-supriya-sule-joins-in-watch-ws-klrt-10447818.html?comscorekw=jionews",
-      "title": "Kanimozhi, Sule Fiercely Confront Congress Over 'ED' Taunts in Lok Sabha",
-      "headline": "DMK MP Kanimozhi, NCP's Sule Hit Back at Congress Over ED Taunts",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17875104873646632",
-      "timestamp": "2026-12-01T07:36:09.603742+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/not-ashamed-kanimozhi-says-dmk-backs-delimitation-bill-takes-friendship-jibe-at-congress-in-lok-sabha-ws-l-10447782.html?comscorekw=jionews",
       "title": "'Not Ashamed': Kanimozhi Says DMK Backs Delimitation Bill, Takes 'Friendship' Jibe At Congress",
       "headline": "DMK Backs Delimitation Bill, Kanimozhi Hits Out At Congress",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18070190861518584",
       "timestamp": "2026-12-14T11:24:37.371514+00:00"
+    },
+    {
+      "url": "https://www.news18.com/business/economy/cpi-inflation-rises-to-6-17-in-november-highest-since-october-2024-13th-straight-monthly-rise-10466411.html?comscorekw=jionews",
+      "title": "CPI Inflation Rises To 6.17% In November, Highest Since October 2024; 13th Straight Monthly Rise",
+      "headline": "CPI Inflation Rises To 6.17% In November",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18113437577251625",
+      "timestamp": "2026-12-14T11:50:41.512707+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "Corporate profile piece focusing on lifestyle and work-life balance."
       },
       "classified_at": "2026-12-14T11:24:14.287164+00:00"
-    },
-    {
-      "title": "CPI Inflation Rises To 6.17% In November, Highest Since October 2024; 13th Straight Monthly Rise",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/business/economy/cpi-inflation-rises-to-6-17-in-november-highest-since-october-2024-13th-straight-monthly-rise-10466411.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Economy",
-        "reason": "Significant economic indicator showing rising inflation, a major concern for the public."
-      },
-      "classified_at": "2026-12-14T11:24:14.287168+00:00"
     },
     {
       "title": "'In 2027, Opposition Will Be Completely Wiped Out': Amit Shah Sounds Poll Bugle for UP Assembly Polls",
