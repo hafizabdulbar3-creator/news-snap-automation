@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/6-killed-as-us-military-strikes-suspected-narco-trafficking-vessel-in-caribbean-2026-12-01-142253",
-      "title": "6 Killed as US Military Strikes Suspected 'Narco-Trafficking' Vessel in Caribbean",
-      "headline": "US Military Strikes Suspected 'Narco-Trafficking' Vessel in Caribbean",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18141288457645495",
-      "timestamp": "2026-12-01T01:41:36.528923+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/nvidia-tightens-ai-chip-export-controls-a-day-before-huang-s-congress-testimony-2026-12-01-142259",
       "title": "Nvidia Tightens AI Chip Export Controls a Day Before Huang's Congress Testimony",
       "headline": "Nvidia Tightens AI Chip Export Controls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18102347687123327",
       "timestamp": "2026-12-14T03:45:09.657819+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/meta-down-whatsapp-instagram-and-facebook-users-report-outages-hilarious-memes-take-over-x-ws-l-10465784.html?comscorekw=jionews",
+      "title": "Meta Down: WhatsApp, Instagram And Facebook Users Report Outages; Hilarious Memes Take Over X",
+      "headline": "Meta Down: WhatsApp, Instagram And Facebook Users Report Outages",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18129486436911688",
+      "timestamp": "2026-12-14T06:26:51.216442+00:00"
     }
   ],
   "processed": [
