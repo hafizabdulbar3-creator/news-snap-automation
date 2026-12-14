@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/not-ashamed-kanimozhi-says-dmk-backs-delimitation-bill-takes-friendship-jibe-at-congress-in-lok-sabha-ws-l-10447782.html?comscorekw=jionews",
-      "title": "'Not Ashamed': Kanimozhi Says DMK Backs Delimitation Bill, Takes 'Friendship' Jibe At Congress",
-      "headline": "DMK Backs Delimitation Bill, Kanimozhi Hits Out At Congress",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18143467150715142",
-      "timestamp": "2026-12-01T08:02:08.463119+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/bsf-raising-day-2026-from-1965-origins-to-operation-sindoor-why-indias-border-force-matters-ws-l-10447714.html?comscorekw=jionews",
       "title": "BSF Raising Day 2026: From 1965 Origins To Operation Sindoor, Why India's Border Force Matters",
       "headline": "BSF Raising Day 2026: From 1965 Origins To Operation Sindoor",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113437577251625",
       "timestamp": "2026-12-14T11:50:41.512707+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/in-2027-opposition-will-be-completely-wiped-out-amit-shah-sounds-poll-bugle-for-up-assembly-polls-2026-12-14-143275",
+      "title": "'In 2027, Opposition Will Be Completely Wiped Out': Amit Shah Sounds Poll Bugle for UP Assembly Polls",
+      "headline": "Amit Shah Predicts Opposition Wipeout in 2027 UP Assembly Polls",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122017037278643",
+      "timestamp": "2026-12-14T12:16:41.016413+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "Corporate profile piece focusing on lifestyle and work-life balance."
       },
       "classified_at": "2026-12-14T11:24:14.287164+00:00"
-    },
-    {
-      "title": "'In 2027, Opposition Will Be Completely Wiped Out': Amit Shah Sounds Poll Bugle for UP Assembly Polls",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/in-2027-opposition-will-be-completely-wiped-out-amit-shah-sounds-poll-bugle-for-up-assembly-polls-2026-12-14-143275",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Politics",
-        "reason": "High-level political statement regarding the outcome of upcoming state assembly elections."
-      },
-      "classified_at": "2026-12-14T11:24:14.287171+00:00"
     },
     {
       "title": "Two Indian Seafarers Missing After Dubai-Registered Vessel Attacked Near Oman, Nine Crew Members Rescued",
