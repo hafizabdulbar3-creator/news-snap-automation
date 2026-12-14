@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/amit-shah-says-centre-ready-for-sir-debate-in-parliament-submit-a-request-ws-l-10448030.html?comscorekw=jionews",
-      "title": "Amit Shah Says Centre Ready For SIR Debate In Parliament: 'Submit A Request'",
-      "headline": "Amit Shah Accuses Rahul Gandhi of Avoiding Parliamentary Discussions",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18197875801397271",
-      "timestamp": "2026-12-01T09:20:45.685054+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/liquor-gets-costlier-in-delhi-govt-weighs-big-excise-duty-hike-100-outlets-likely-to-shut-down-2026-12-01-142290",
       "title": "Liquor Gets Costlier In Delhi? Govt Weighs Big Excise Duty Hike, 100 Outlets Likely to Shut Down",
       "headline": "Delhi Liquor Prices Set to Rise as Govt Considers Excise Duty Hike",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18095512184221993",
       "timestamp": "2026-12-14T13:18:45.380731+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/air-india-unveils-india-s-first-airbus-a350-1000-358-seats-luxury-suites-delhi-san-francisco-flights-2026-12-14-143286",
+      "title": "Air India Unveils India's First Airbus A350-1000: 358 Seats, Luxury Suites, Delhi-San Francisco Flights",
+      "headline": "Air India Unveils India's First Airbus A350-1000",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18140689165680497",
+      "timestamp": "2026-12-14T13:45:03.701173+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,41 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "The Great Indian Scale Up: The Leaders, Ideas and Businesses Taking India to the Next Level",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/republic-summit/the-great-indian-scale-up-the-leaders-ideas-and-businesses-taking-india-to-the-next-level-2026-12-14-143284",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Feature story on economic trends and business growth."
+      },
+      "classified_at": "2026-12-14T13:44:36.174543+00:00"
+    },
+    {
+      "title": "'100% Hopeful of Getting TMC Symbol': Ritabrata Banerjee After ECI Hearing on Party Dispute",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/100-hopeful-of-getting-tmc-symbol-ritabrata-banerjee-after-eci-hearing-on-party-dispute-2026-12-14-143285",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Update on a political party dispute and legal hearing."
+      },
+      "classified_at": "2026-12-14T13:44:36.174546+00:00"
+    },
+    {
+      "title": "Improved Infra, Massive Talent Pool Puts India in a Good Position to Host 2036 Olympics: Nisha Millet",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/improved-infra-massive-talent-pool-puts-india-in-a-good-position-to-host-2036-olympics-nisha-millet-2026-12-14-143283",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Discussion regarding India's bid to host the Olympics."
+      },
+      "classified_at": "2026-12-14T13:44:36.174549+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
