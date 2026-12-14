@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/tata-sons-approves-rs-23000-cr-funding-lifeline-for-air-india-amid-mounting-losses-2026-12-01-142303",
-      "title": "Tata Sons Approves Rs 23,000-Crore Funding Lifeline For Air India Amid Mounting Losses",
-      "headline": "Tata Sons Approves Rs 23,000-Crore Lifeline For Air India",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17982157967928000",
-      "timestamp": "2026-12-01T12:23:13.392396+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/congress-mp-prashant-padole-stuck-on-delimitation-day-no-provision-to-delay-defer-voting-says-ex-secy-general-ws-cklt-10448442.html?comscorekw=jionews",
       "title": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
       "headline": "Can Opposition Delay Delimitation Vote? No Such Provision In Rules, Says Ex-Lok Sabha Secretary-General",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18117971732144970",
       "timestamp": "2026-12-14T16:21:57.362516+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/another-russian-worker-dies-at-bangladesh-nuclear-plant-project-death-toll-rises-to-9-ws-klrt-10466865.html?comscorekw=jionews",
+      "title": "Another Russian Worker Dies At Bangladesh Nuclear Plant Project, Death Toll Rises To 9",
+      "headline": "Another Russian Worker Dies At Bangladesh Nuclear Plant, Death Toll Rises To 9",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18665079400039813",
+      "timestamp": "2026-12-14T16:48:16.184658+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "G20 Summit LIVE: PM Modi, Trump, Xi Walk Side by Side as World Leaders Gather for G20 Family Photograph",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/g20-summit-live-pm-modi-arrives-at-trump-s-doral-resort-in-miami-india-us-trade-deal-in-focus-live-news-2026-12-14-143301",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Coverage of the G20 Summit, a major geopolitical event involving world leaders."
+      },
+      "classified_at": "2026-12-14T16:47:53.093670+00:00"
+    },
+    {
+      "title": "PM Modi, Meloni, Macron Among World Leaders Arriving In Miami For Trump-Hosted G20 Summit",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/modi-meloni-macron-among-world-leaders-arriving-in-miami-for-trump-hosted-g20-summit-2026-12-14-143302",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Coverage of the G20 Summit, a major geopolitical event involving world leaders."
+      },
+      "classified_at": "2026-12-14T16:47:53.093685+00:00"
+    },
+    {
+      "title": "Microsoft hit by 2nd outage in less than 24 hours",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/tech/microsoft-365-reports-fresh-outage-hours-after-azure-disruption-hits-airline-check-in-systems-ws-l-10466939.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A significant technical issue affecting a major corporation, relevant to the tech sector."
+      },
+      "classified_at": "2026-12-14T16:47:53.093690+00:00"
+    },
+    {
+      "title": "Food Safety Actions Are Independent of Status, Says FDA Chief",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/we-do-not-take-action-by-looking-at-anyone-s-name-status-or-brand-maharashtra-fda-chief-tukaram-mundhe-2026-12-14-143300",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "A statement from a regulatory body regarding public health standards."
+      },
+      "classified_at": "2026-12-14T16:47:53.093694+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
