@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/liquor-gets-costlier-in-delhi-govt-weighs-big-excise-duty-hike-100-outlets-likely-to-shut-down-2026-12-01-142290",
-      "title": "Liquor Gets Costlier In Delhi? Govt Weighs Big Excise Duty Hike, 100 Outlets Likely to Shut Down",
-      "headline": "Delhi Liquor Prices Set to Rise as Govt Considers Excise Duty Hike",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17978260035174194",
-      "timestamp": "2026-12-01T09:46:54.530585+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/congress-expelled-my-father-supriya-sules-sharp-dig-at-congress-amid-delimitation-debate-ws-l-10448163.html?comscorekw=jionews",
       "title": "'Congress Expelled My Father': Supriya Sule Counters 'Traitor' Barb Amid Delimitation Debate",
       "headline": "Congress Expelled My Father': Supriya Sule Counters 'Traitor' Barb Amid Delimitation Debate",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18140689165680497",
       "timestamp": "2026-12-14T13:45:03.701173+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/republic-summit/the-great-indian-scale-up-the-leaders-ideas-and-businesses-taking-india-to-the-next-level-2026-12-14-143284",
+      "title": "The Great Indian Scale Up: The Leaders, Ideas and Businesses Taking India to the Next Level",
+      "headline": "India's Next Level: Leaders Discuss Growth, Innovation, and Manufacturing",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18117971732144970",
+      "timestamp": "2026-12-14T14:11:24.479856+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "The Great Indian Scale Up: The Leaders, Ideas and Businesses Taking India to the Next Level",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/republic-summit/the-great-indian-scale-up-the-leaders-ideas-and-businesses-taking-india-to-the-next-level-2026-12-14-143284",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Feature story on economic trends and business growth."
-      },
-      "classified_at": "2026-12-14T13:44:36.174543+00:00"
-    },
     {
       "title": "'100% Hopeful of Getting TMC Symbol': Ritabrata Banerjee After ECI Hearing on Party Dispute",
       "domain": "republicworld.com",
