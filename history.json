@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/viral/rs-500-notes-everywhere-mangaluru-highway-turns-into-cash-hunt-as-motorists-rush-to-grab-scattered-bundles-2026-12-01-142295",
-      "title": "Highway Cash Frenzy: Rs 500 Notes Scatter, Motorists Grab, Councillor Returns Lakhs",
-      "headline": "Rs 500 Notes Scatter on Mangaluru Highway, Motorists Rush to Grab",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18004787061033967",
-      "timestamp": "2026-12-01T11:31:06.613683+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/srinagar/from-failed-perfume-business-to-synthetic-drugs-ncb-uncovers-secret-manufacturing-lab-in-srinagar-ws-l-10448199.html?comscorekw=jionews",
       "title": "From Failed Perfume Business To Synthetic Drugs? NCB Uncovers Secret Manufacturing Lab In Srinagar",
       "headline": "NCB Uncovers Secret Synthetic Drug Lab In Srinagar",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17910130857601338",
       "timestamp": "2026-12-14T15:30:23.934093+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/legal-scrubbing-of-india-us-trade-deal-may-take-2-3-months-after-announcement-says-commerce-secretary-2026-12-14-143298",
+      "title": "Legal Scrubbing of India-US Trade Deal May Take 2-3 Months After Announcement, Says Commerce Secretary",
+      "headline": "Legal Scrubbing of India-US Trade Deal May Take 2-3 Months",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17971500942212172",
+      "timestamp": "2026-12-14T15:56:08.955146+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Legal Scrubbing of India-US Trade Deal May Take 2-3 Months After Announcement, Says Commerce Secretary",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/legal-scrubbing-of-india-us-trade-deal-may-take-2-3-months-after-announcement-says-commerce-secretary-2026-12-14-143298",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business & Economy",
-        "reason": "This is a standard update regarding the timeline for a trade agreement negotiation, which falls under routine economic policy and bilateral relations."
-      },
-      "classified_at": "2026-12-14T15:29:51.094704+00:00"
-    },
     {
       "title": "India Projected To Lead G20 With 7% GDP Growth, Outpacing China And US",
       "domain": "republicworld.com",
