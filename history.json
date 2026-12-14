@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/india-women-vs-south-africa-live-cricket-score-test-day-4-ind-w-vs-sa-w-latest-scorecard-gqeberha-match-updates-liveblog-ws-l-10463663.html?comscorekw=jionews",
-      "title": "IND-W Vs SA-W One-Off Test Day 4: South Africa Trail By 22 Runs",
-      "domain": "news18.com",
-      "timestamp": "2026-12-12T07:01:53.921941+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.republicworld.com/global-news/around-40000-diaspora-pack-rogers-centre-to-welcome-pm-modi-in-toronto-2026-12-12-143086",
-      "title": "Around 40,000 Diaspora Pack Rogers Centre To Welcome PM Modi In Toronto",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-12T07:59:06.141141+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/arnab-holds-history-mirror-calls-out-rahul-gandhis-selfgoal-as-cong-rains-praise-on-jinnah-ji-2026-12-12-143108",
       "title": "Arnab Holds History Mirror, Calls Out Rahul Gandhi's Selfgoal As Cong Rains Praise On 'Jinnah Ji'",
       "domain": "republicworld.com",
@@ -4663,6 +4645,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 19."
+    },
+    {
+      "url": "https://www.news18.com/india/india-canada-trade-deals-must-deliver-not-just-promise-the-claw-back-clause-giving-india-leverage-ws-lt-10465819.html?comscorekw=jionews",
+      "title": "Trade Deals Must Deliver, Not Just Promise: The 'Claw Back' Clause Giving India Leverage",
+      "domain": "news18.com",
+      "timestamp": "2026-12-14T08:10:53.434367+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 17."
     }
   ],
   "classified_pool": [
