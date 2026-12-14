@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/bjp-holds-meeting-with-up-rajya-sabha-mps-in-delhi-to-discuss-preparations-for-2027-assembly-polls-2026-12-01-142304",
-      "title": "BJP Holds Meeting with UP Rajya Sabha MPs in Delhi to Discuss Preparations for 2027 Assembly Polls",
-      "headline": "BJP Holds Meeting with UP Rajya Sabha MPs to Plan 2027 Assembly Polls",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18143743018657006",
-      "timestamp": "2026-12-01T14:07:56.284296+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/delimitation-bill-voting-in-lok-sabha-begins-what-is-the-magic-number-that-bjp-needs-ws-klrt-10448559.html?comscorekw=jionews",
       "title": "Lok Sabha Votes On Delimitation Bill: What Is The Magic Number That BJP Needs?",
       "headline": "Lok Sabha Votes On Delimitation Bill: What Is The Magic Number That BJP Needs?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18406351327202168",
       "timestamp": "2026-12-14T18:06:28.605409+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/we-do-not-take-action-by-looking-at-anyone-s-name-status-or-brand-maharashtra-fda-chief-tukaram-mundhe-2026-12-14-143300",
+      "title": "Food Safety Actions Are Independent of Status, Says FDA Chief",
+      "headline": "FDA Chief: Food Safety Actions Are Independent of Status",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17910706353672725",
+      "timestamp": "2026-12-14T18:32:35.819930+00:00"
     }
   ],
   "processed": [
@@ -4656,19 +4656,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Food Safety Actions Are Independent of Status, Says FDA Chief",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/we-do-not-take-action-by-looking-at-anyone-s-name-status-or-brand-maharashtra-fda-chief-tukaram-mundhe-2026-12-14-143300",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "A statement from a regulatory body regarding public health standards."
-      },
-      "classified_at": "2026-12-14T16:47:53.093694+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
