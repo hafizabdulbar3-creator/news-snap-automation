@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/israel-opposition-parties-reach-coalition-deal-step-up-bid-to-replace-netanyahu-government-2026-12-01-142305",
-      "title": "Israel's Eisenkot Reaches Coalition Deal With Centre-Right Party In Bid To Replace Netanyahu",
-      "headline": "Israel Opposition Leaders Reach Coalition Deal To Replace Netanyahu",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18154439722570117",
-      "timestamp": "2026-12-01T13:15:25.204144+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/indian-man-calls-indias-customer-service-a-privilege-says-earn-money-go-abroad-then-you-will-understand-ws-l-10448391.html?comscorekw=jionews",
       "title": "Global MD: India's Customer Service Unmatched, a True Privilege",
       "headline": "Global MD Calls India's Customer Service Unmatched",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18098130104495256",
       "timestamp": "2026-12-14T17:14:24.179456+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/modi-meloni-macron-among-world-leaders-arriving-in-miami-for-trump-hosted-g20-summit-2026-12-14-143302",
+      "title": "PM Modi, Meloni, Macron Among World Leaders Arriving In Miami For Trump-Hosted G20 Summit",
+      "headline": "World Leaders Arrive in Miami for Trump-Hosted G20 Summit",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18098130104495256",
+      "timestamp": "2026-12-14T17:40:21.154236+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "PM Modi, Meloni, Macron Among World Leaders Arriving In Miami For Trump-Hosted G20 Summit",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/modi-meloni-macron-among-world-leaders-arriving-in-miami-for-trump-hosted-g20-summit-2026-12-14-143302",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Coverage of the G20 Summit, a major geopolitical event involving world leaders."
-      },
-      "classified_at": "2026-12-14T16:47:53.093685+00:00"
-    },
     {
       "title": "Microsoft hit by 2nd outage in less than 24 hours",
       "domain": "news18.com",
