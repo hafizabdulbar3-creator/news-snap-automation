@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/did-your-own-neighbours-stop-voting-for-you-assam-cm-sarma-takes-dig-at-gaurav-gogoi-amid-delimitation-row-2026-12-01-142278",
-      "title": "Assam CM Sarma Challenges Gaurav Gogoi Amid Delimitation Row",
-      "headline": "Assam CM Sarma Challenges Gaurav Gogoi Amid Delimitation Row",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18110586686290186",
-      "timestamp": "2026-12-01T05:41:29.932799+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/parliament-special-session-live-will-women-s-reservation-get-a-green-signal-lok-sabha-to-vote-on-3-bills-today-live-news-2026-12-01-142280",
       "title": "Women's Reservation Bill: Lok Sabha to Vote on Key Legislation Today",
       "headline": "Lok Sabha to Vote on Women's Reservation Bill Today",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18362939914173811",
       "timestamp": "2026-12-14T09:40:06.582250+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/12-of-indigo-flights-cancelled-due-to-worldwide-microsoft-azure-outage-systems-back-online-civil-aviation-ministry-2026-12-14-143255",
+      "title": "IndiGo Cancels Flights After Global Azure Outage",
+      "headline": "Indigo Cancels Flights After Global Azure Outage",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18098635463284347",
+      "timestamp": "2026-12-14T10:06:27.891891+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "A significant corporate news story regarding employment offers and HR practices affecting students."
       },
       "classified_at": "2026-12-14T09:39:41.772644+00:00"
-    },
-    {
-      "title": "IndiGo Cancels Flights After Global Azure Outage",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/12-of-indigo-flights-cancelled-due-to-worldwide-microsoft-azure-outage-systems-back-online-civil-aviation-ministry-2026-12-14-143255",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "An economic impact story resulting from a global tech outage affecting a major airline."
-      },
-      "classified_at": "2026-12-14T09:39:41.772648+00:00"
     },
     {
       "title": "After IPL Retirement, Mitchell Marsh Signs Lucrative $4.4 Million Deal With PSL Franchise",
