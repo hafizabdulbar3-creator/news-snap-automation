@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/parliament-special-session-live-will-women-s-reservation-get-a-green-signal-lok-sabha-to-vote-on-3-bills-today-live-news-2026-12-01-142280",
-      "title": "Women's Reservation Bill: Lok Sabha to Vote on Key Legislation Today",
-      "headline": "Lok Sabha to Vote on Women's Reservation Bill Today",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18113720825572201",
-      "timestamp": "2026-12-01T06:07:51.286096+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/i-love-technology-but-i-love-people-more-openai-ceo-sam-altman-calls-for-limits-on-superintelligence-2026-12-01-142279",
       "title": "'I Love Technology but I Love People More': OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
       "headline": "OpenAI CEO Sam Altman Calls for Limits on Superintelligence",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18098635463284347",
       "timestamp": "2026-12-14T10:06:27.891891+00:00"
+    },
+    {
+      "url": "https://www.news18.com/explainers/why-accenture-revoked-80-job-offers-across-10-iits-the-designations-pay-packages-and-suspected-malpractices-ws-klrt-10466022.html?comscorekw=jionews",
+      "title": "Accenture Revokes 80 Job Offers Across 10 IITs: The Designations, Pay Packages And Suspected Malpractices",
+      "headline": "Accenture Revokes 80 Job Offers Across 10 IITs",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17973121248077621",
+      "timestamp": "2026-12-14T10:32:12.865117+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Accenture Revokes 80 Job Offers Across 10 IITs: The Designations, Pay Packages And Suspected Malpractices",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/explainers/why-accenture-revoked-80-job-offers-across-10-iits-the-designations-pay-packages-and-suspected-malpractices-ws-klrt-10466022.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A significant corporate news story regarding employment offers and HR practices affecting students."
-      },
-      "classified_at": "2026-12-14T09:39:41.772644+00:00"
-    },
     {
       "title": "After IPL Retirement, Mitchell Marsh Signs Lucrative $4.4 Million Deal With PSL Franchise",
       "domain": "news18.com",
