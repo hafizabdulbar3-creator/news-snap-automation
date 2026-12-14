@@ -4656,7 +4656,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Signing A Deal With PM Modi, A Good Man': Trump Confirms India-US Trade Agreement At G20 Summit",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/donald-trump-says-signing-trade-deal-with-india-g20-summit-india-us-trade-deal-10467089.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Involves a high-profile geopolitical summit (G20), a major national election (India), and a significant bilateral trade agreement between two global superpowers."
+      },
+      "classified_at": "2026-12-14T21:29:15.018163+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
