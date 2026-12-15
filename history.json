@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/powerful-democratic-expression-pm-modi-hails-passage-of-women-s-reservation-bills-in-lok-sabha-2026-12-02-142335",
-      "title": "'Powerful Democratic Expression': PM Modi Hails Passage of Women's Reservation Bills in Lok Sabha",
-      "headline": "PM Modi Calls Women's Reservation Bill Passage a 'Powerful Democratic Expression",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18223511575351706",
-      "timestamp": "2026-12-02T06:55:00.582871+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-281-aqi-19-stations-hit-very-poor-levels-2026-12-02-142337",
       "title": "Delhi Air Quality Remains 'Poor' at 281 AQI; 19 Stations Hit 'Very Poor' Levels",
       "headline": "Delhi Air Quality Remains 'Poor' at 281 AQI",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17873406753659942",
       "timestamp": "2026-12-15T10:57:38.425585+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/akhilesh-listen-carefully-jungle-raj-will-return-if-jinnah-devotees-win-hm-amit-shah-s-2027-up-polls-warning-2026-12-15-143360",
+      "title": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP Elections",
+      "headline": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18085571075768785",
+      "timestamp": "2026-12-15T11:23:38.682223+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP Elections",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/akhilesh-listen-carefully-jungle-raj-will-return-if-jinnah-devotees-win-hm-amit-shah-s-2027-up-polls-warning-2026-12-15-143360",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This is a standard political campaign warning regarding a state-level election (Uttar Pradesh). While important domestically, it does not meet the threshold of a major geopolitical event or central bank action."
-      },
-      "classified_at": "2026-12-15T10:04:35.395401+00:00"
-    },
     {
       "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
       "domain": "news18.com",
