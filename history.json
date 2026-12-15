@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/unforgettable-day-for-nari-shakti-pm-modi-s-first-reaction-after-lok-sabha-passes-delimitation-and-women-s-reservation-bill-2026-12-01-142326",
-      "title": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
-      "headline": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18123867125049646",
-      "timestamp": "2026-12-01T19:32:29.222557+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/lok-sabha-passes-delimitation-second-bill-2026-amid-heated-exchanges-and-high-drama-2026-12-01-142309",
       "title": "Lok Sabha Passes Delimitation Bill Amidst High Drama and Heated Debate",
       "headline": "Lok Sabha Passes Delimitation Bill Amidst High Drama and Heated Debate",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18033297566919496",
       "timestamp": "2026-12-15T03:55:03.937698+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/biggest-win-for-farmers-piyush-goyal-says-all-agri-dairy-sector-goods-protected-under-india-us-trade-agreement-10467236.html?comscorekw=jionews",
+      "title": "Piyush Goyal Affirms Agricultural And Dairy Goods Protected Under India-US Agreement",
+      "headline": "Goyal Affirms Agri & Dairy Goods Protected Under India-US Trade Deal",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18140618086595682",
+      "timestamp": "2026-12-15T04:26:24.943706+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A reaction from a former head of state regarding a trade deal, which is a notable public interest story but not a major geopolitical event itself."
       },
       "classified_at": "2026-12-15T03:03:00.340587+00:00"
-    },
-    {
-      "title": "Piyush Goyal Affirms Agricultural And Dairy Goods Protected Under India-US Agreement",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/biggest-win-for-farmers-piyush-goyal-says-all-agri-dairy-sector-goods-protected-under-india-us-trade-agreement-10467236.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "A clarification regarding agricultural protections within a trade agreement, a specific economic detail."
-      },
-      "classified_at": "2026-12-15T03:03:00.340591+00:00"
     }
   ],
   "quota_cooldown": {
