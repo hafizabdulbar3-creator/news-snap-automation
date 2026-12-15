@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/rajya-sabha-mp-sudha-murty-hails-womens-reservation-bill-as-historic-decision-congratulates-pm-modi-2026-12-02-142351",
-      "title": "Rajya Sabha MP Sudha Murty Hails Women's Reservation Bill as Historic Decision, Congratulates PM Modi",
-      "headline": "Sudha Murty Hails Women's Reservation Bill as Historic Decision",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17897477079437509",
-      "timestamp": "2026-12-02T10:23:56.015517+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/celebrities/raza-murad-condemns-cintaa-office-ruckus-over-deepak-qazir-row-calls-it-very-shameful-2026-12-02-142365",
       "title": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row, Calls It 'Very Shameful'",
       "headline": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18082423952447766",
       "timestamp": "2026-12-15T14:21:17.027335+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/india-keeps-dairy-poultry-gm-foods-out-of-us-trade-deal-limits-auto-sector-concessions-through-quotas-2026-12-15-143380",
+      "title": "India Keeps Dairy, Poultry, GM Foods Out Of US Trade Deal; Limits Auto Sector Concessions Through Quotas",
+      "headline": "India Excludes Dairy, Poultry, GM Foods From US Trade Deal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18079182224784529",
+      "timestamp": "2026-12-15T14:47:07.513819+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "India Keeps Dairy, Poultry, GM Foods Out Of US Trade Deal; Limits Auto Sector Concessions Through Quotas",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/india-keeps-dairy-poultry-gm-foods-out-of-us-trade-deal-limits-auto-sector-concessions-through-quotas-2026-12-15-143380",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "Details regarding trade negotiations and policy concessions."
-      },
-      "classified_at": "2026-12-15T14:15:37.107981+00:00"
-    },
     {
       "title": "'Melodi' Moment at G20: Meloni Shares Selfie With PM Modi, Describes India-Italy Ties as 'Strong Bond'",
       "domain": "republicworld.com",
