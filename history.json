@@ -4503,51 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/australia-vs-new-zealand-live-cricket-score-1st-test-day-4-aus-vs-nz-latest-scorecard-perth-match-updates-liveblog-ws-l-10463437.html?comscorekw=jionews",
-      "title": "AUS Vs NZ 1st Test Day 4 Highlights: Record-Setting Clayton Leads AUS' Fightback",
-      "domain": "news18.com",
-      "timestamp": "2026-12-12T13:31:51.500623+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.republicworld.com/sports/barcelona-goal-machine-crushes-malaga-6-0-psg-teenager-ndjantou-stars-in-derby-win-2026-12-12-143155",
-      "title": "Barcelona Goal Machine Crushes Malaga 6-0, PSG Teenager Ndjantou Stars In Derby Win",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-12T23:45:22.114203+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/world/india-and-canada-conclude-landmark-cepa-trade-deal-zero-duty-for-indian-exports-dairy-stays-out-ws-lrt-10464481.html?comscorekw=jionews",
-      "title": "India And Canada Conclude Landmark CEPA Trade Deal: Zero Duty For Indian Exports, Dairy Stays Out",
-      "domain": "news18.com",
-      "timestamp": "2026-12-13T01:03:13.034516+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/entertainment/pawan-singhs-surprise-entry-steals-the-show-at-guru-randhawas-delhi-concert-2026-12-13-143164",
-      "title": "Pawan Singh's Surprise Entry Steals The Show At Guru Randhawa's Delhi Concert",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-13T01:34:21.639567+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/entertainment/hollywood-legend-al-leong-die-hards-iconic-villain-dies-at-74-2026-12-13-143165",
-      "title": "Hollywood Legend Al Leong, Die Hard's Iconic Villain, Dies At 74",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-13T01:39:34.621082+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/india/mercury-crashes-to-103c-shimla-temperature-dips-below-normal-how-cold-is-himachal-as-winter-intensifies-2026-12-13-143189",
       "title": "Himachal Freezes As Temperatures Plunge Below Normal With Sub-Zero Cold",
       "domain": "republicworld.com",
@@ -4654,20 +4609,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/india/end-of-the-road-for-rjd-alliance-bihar-congress-to-reconsider-30-year-tie-up-at-key-meet-today-ws-kl-10467214.html?comscorekw=jionews",
+      "title": "End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today",
+      "domain": "news18.com",
+      "timestamp": "2026-12-15T04:21:14.594023+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
   "classified_pool": [
-    {
-      "title": "End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/end-of-the-road-for-rjd-alliance-bihar-congress-to-reconsider-30-year-tie-up-at-key-meet-today-ws-kl-10467214.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A report on a political alliance reconsideration in a specific state (Bihar), which is a regional political matter."
-      },
-      "classified_at": "2026-12-15T03:03:00.340584+00:00"
-    },
     {
       "title": "'If He Runs Again, I Endorse Him': Trump Singles Out PM Modi for Praise After Historic Trade Deal",
       "domain": "republicworld.com",
