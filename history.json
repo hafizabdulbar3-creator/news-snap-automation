@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/tamil-nadu-knows-who-the-real-traitors-are-dmk-mp-kanimozhi-hits-back-at-congress-2026-12-02-142372",
-      "title": "'Tamil Nadu Knows Who the Real Traitors are': DMK MP Kanimozhi Hits Back at Congress",
-      "headline": "DMK MP Kanimozhi Hits Back at Congress Over 'Traitors' Label",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17968779171217878",
-      "timestamp": "2026-12-02T13:36:44.848569+00:00"
-    },
-    {
       "url": "https://www.news18.com/lifestyle/health-and-fitness/kuwait-announces-new-hajj-2027-health-rules-who-may-not-be-allowed-to-travel-ws-l-10450027.html?comscorekw=jionews",
       "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
       "headline": "Kuwait Announces New Hajj 2027 Health Rules",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17938998813144725",
       "timestamp": "2026-12-15T16:47:27.287645+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/cji-surya-kant-flags-4-barriers-to-justice-says-constitutional-rights-must-reach-every-citizen-2026-12-15-143383",
+      "title": "CJI Surya Kant Flags 4 Barriers To Justice, Says Constitutional Rights Must Reach Every Citizen",
+      "headline": "CJI Surya Kant Flags 4 Major Barriers To Justice",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18083326997755718",
+      "timestamp": "2026-12-15T17:13:43.315274+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
         "reason": "A sports achievement by an individual is a notable human interest story but lacks broad geopolitical significance."
       },
       "classified_at": "2026-12-15T16:11:25.828469+00:00"
-    },
-    {
-      "title": "CJI Surya Kant Flags 4 Barriers To Justice, Says Constitutional Rights Must Reach Every Citizen",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/cji-surya-kant-flags-4-barriers-to-justice-says-constitutional-rights-must-reach-every-citizen-2026-12-15-143383",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The Chief Justice of India addressing systemic barriers to justice is a matter of constitutional and legal significance."
-      },
-      "classified_at": "2026-12-15T16:11:25.828473+00:00"
     }
   ],
   "quota_cooldown": {
