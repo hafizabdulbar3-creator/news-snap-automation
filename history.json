@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/lok-sabha-passes-delimitation-second-bill-2026-amid-heated-exchanges-and-high-drama-2026-12-01-142309",
-      "title": "Lok Sabha Passes Delimitation Bill Amidst High Drama and Heated Debate",
-      "headline": "Lok Sabha Passes Delimitation Bill Amidst High Drama and Heated Debate",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18084503753711283",
-      "timestamp": "2026-12-01T19:59:06.747918+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/vajpayee-then-modi-now-what-brought-dmk-back-to-bjp-led-camp-after-22-years-ws-lr-10448948.html?comscorekw=jionews",
       "title": "Vajpayee Then, Modi Now: What Brought DMK Back To BJP-Led Camp After 22 Years?",
       "headline": "DMK's Kanimozhi Insists Issue-Based Support Does Not Mean Rejoining NDA",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18140618086595682",
       "timestamp": "2026-12-15T04:26:24.943706+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/if-he-runs-again-i-endorse-him-trump-singles-out-pm-modi-for-praise-after-historic-trade-deal-2026-12-15-143319",
+      "title": "'If He Runs Again, I Endorse Him': Trump Singles Out PM Modi for Praise After Historic Trade Deal",
+      "headline": "Trump Endorses PM Modi for 2028 Run After Historic Trade Deal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18137118302504034",
+      "timestamp": "2026-12-15T04:52:30.881892+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'If He Runs Again, I Endorse Him': Trump Singles Out PM Modi for Praise After Historic Trade Deal",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/if-he-runs-again-i-endorse-him-trump-singles-out-pm-modi-for-praise-after-historic-trade-deal-2026-12-15-143319",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A reaction from a former head of state regarding a trade deal, which is a notable public interest story but not a major geopolitical event itself."
-      },
-      "classified_at": "2026-12-15T03:03:00.340587+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
