@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/photogallery/movies/hollywood/michael-caine-dies-at-93-revisiting-10-of-his-most-unforgettable-performances-ws-kl-10448995.html?comscorekw=jionews",
-      "title": "Michael Caine Dies At 93: Revisiting 10 Of His Most Unforgettable Performances",
-      "headline": "Michael Caine Dies At 93: A Look Back At His Career",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18126632552472990",
-      "timestamp": "2026-12-02T02:03:01.531232+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/i-dont-care-gautam-gambhirs-strong-message-to-critics-over-misunderstanding-him-ws-klrt-10449001.html?comscorekw=jionews",
       "title": "'I Don't Care': Gautam Gambhir's Strong Message To Critics Over Misunderstanding Him",
       "headline": "Gambhir Tells Critics: 'I Don't Care' About Misunderstanding",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18244490545321321",
       "timestamp": "2026-12-15T06:10:51.577796+00:00"
+    },
+    {
+      "url": "https://www.news18.com/sports/other-sports/wfi-accused-of-deliberately-torturing-wrestler-vinesh-phogat-ws-klrt-10467487.html?comscorekw=jionews",
+      "title": "WFI Accused Of 'Deliberately Torturing' Wrestler Vinesh Phogat",
+      "headline": "WFI Accused Of 'Deliberately Torturing' Vinesh Phogat",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18150529012609318",
+      "timestamp": "2026-12-15T06:36:43.817266+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,41 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Arnab's Take: Indo-US Trade Deal In Sight As Modi-Trump Meet On Sidelines Of G20",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/arnabs-take-indo-us-trade-deal-in-sight-as-modi-trump-meet-on-sidelines-of-g20-2026-12-15-143337",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Major geopolitical event involving a summit (Modi-Trump) and a significant trade agreement (Indo-US)."
+      },
+      "classified_at": "2026-12-15T06:36:19.104101+00:00"
+    },
+    {
+      "title": "Debate With Arnab: All Eyes on The Big Indo-US Trade Deal When Modi-Trump Meet",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-all-eyes-on-the-big-indo-us-trade-deal-when-modi-trump-meet-2026-12-15-143335",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Major geopolitical event involving a summit (Modi-Trump) and a significant trade agreement (Indo-US)."
+      },
+      "classified_at": "2026-12-15T06:36:19.104122+00:00"
+    },
+    {
+      "title": "Sonia Gandhi Citizenship Row: Police Say False Documents May Have Secured Voter Roll Entry",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/sonia-gandhi-citizenship-row-police-say-false-documents-may-have-secured-voter-roll-entry-ws-kl-10467501.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political controversy regarding citizenship and voter roll entry."
+      },
+      "classified_at": "2026-12-15T06:36:19.104128+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
