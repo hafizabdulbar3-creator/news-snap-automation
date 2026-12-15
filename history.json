@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/john-wayne-airport-to-be-renamed-orange-county-airport-amid-controversy-over-actor-s-1971-remarks-2026-12-02-142331",
-      "title": "John Wayne Airport to Be Renamed Orange County Airport Amid Controversy Over Actor's 1971 Remarks",
-      "headline": "John Wayne Airport to Be Renamed Orange County Amid Controversy",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18075698858495861",
-      "timestamp": "2026-12-02T07:52:22.614335+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/from-obama-to-bill-gates-world-leaders-billionaires-remember-warren-buffett-s-legacy-at-96-2026-12-02-142349",
       "title": "From Obama to Bill Gates: World Leaders, Billionaires Remember Warren Buffett's Legacy at 96",
       "headline": "World Leaders and Billionaires Pay Tribute to Warren Buffett at 96",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18140993851629189",
       "timestamp": "2026-12-15T11:49:41.380324+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/terror-strikes-pakistans-sindh-kills-at-least-1-third-attack-this-month-after-balochistan-khyber-pakhtunkhwa-exclusive-ws-klrt-10468258.html?comscorekw=jionews",
+      "title": "Pakistan Hit By Fresh Terror Attack As Blast Destroys Sindh Police Station",
+      "headline": "Pakistan Hit By Fresh Terror Attack As Blast Destroys Sindh Police Station",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18388005553240595",
+      "timestamp": "2026-12-15T12:15:45.879451+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,41 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Union Minister Piyush Goyal's Response To Rahul Gandhi's Criticism On India-US Trade Deal",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/videos/india/union-minister-piyush-goyal-s-response-to-rahul-gandhi-s-criticism-on-india-us-trade-deal-2026-12-15-143356",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary and response to criticism regarding a trade deal."
+      },
+      "classified_at": "2026-12-15T12:15:20.360131+00:00"
+    },
+    {
+      "title": "With Five State Polls Ahead, How India-US Trade Deal Could Aid BJP's Campaign Narrative",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/with-five-state-polls-ahead-how-india-us-trade-deal-could-aid-bjps-campaign-narrative-ws-lt-10468019.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Analysis of how a trade deal impacts the political campaign narrative of a major party."
+      },
+      "classified_at": "2026-12-15T12:15:20.360147+00:00"
+    },
+    {
+      "title": "SpiceJet Extends Flight Cancellations Until December 31 Amid Financial Crisis",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/spicejet-extends-flight-cancellations-till-december-31-amid-financial-crisis-unpaid-salaries-and-sat-setback-2026-12-15-143369",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Corporate news regarding financial crisis and operational disruptions."
+      },
+      "classified_at": "2026-12-15T12:15:20.360155+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
