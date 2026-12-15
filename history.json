@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/check-your-own-mps-rjds-misa-bharti-shares-secret-ballot-slip-snap-denies-cross-voting-on-delimitation-bill-ws-lrt-10448951.html?comscorekw=jionews",
-      "title": "RJD's Misa Bharti: 'Check Your Own MPs!' Denies Cross-Voting on Delimitation Bill",
-      "headline": "RJD's Misa Bharti Denies Cross-Voting on Delimitation Bill",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17993802135070410",
-      "timestamp": "2026-12-01T23:11:50.228920+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/hollywood/much-more-than-batmans-butler-from-alfie-to-alfred-remembering-michael-caines-legendary-roles-on-his-passing-ws-lr-10448954.html?comscorekw=jionews",
       "title": "Remembering Michael Caine: Beyond Batman's Butler, A Legendary Career Ends at 93",
       "headline": "Michael Caine Passes Away at 93: A Career Beyond Alfred Pennyworth",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18212704243372349",
       "timestamp": "2026-12-15T05:18:41.845327+00:00"
+    },
+    {
+      "url": "https://www.news18.com/business/markets/market-erases-early-gains-sensex-falls-over-620-points-from-days-high-nifty-trades-below-25900-ws-l-10467364.html?comscorekw=jionews",
+      "title": "Market Erases Early Gains: Sensex Falls Over 620 Points From Day's High, Nifty Trades Below 25,900",
+      "headline": "Market Erases Early Gains: Sensex Falls Over 620 Points",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17998469049117650",
+      "timestamp": "2026-12-15T05:45:02.618011+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Market Erases Early Gains: Sensex Falls Over 620 Points From Day's High, Nifty Trades Below 25,900",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/business/markets/market-erases-early-gains-sensex-falls-over-620-points-from-days-high-nifty-trades-below-25900-ws-l-10467364.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A standard market fluctuation report regarding stock indices."
-      },
-      "classified_at": "2026-12-15T05:18:16.915537+00:00"
-    },
     {
       "title": "Why Solapur's Tulshi Declared Itself 'For Sale' – And How A Rs 4.5 Crore Pipeline Could Change Things",
       "domain": "news18.com",
