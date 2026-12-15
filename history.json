@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/rahul-gandhi-is-100-mad-himanta-sarma-takes-dig-at-lop-after-supriya-sule-denies-threat-claim-in-lok-sabha-2026-12-01-142310",
-      "title": "Sarma Calls Rahul '100% Mad' After Sule Denies Lok Sabha Threat Claim",
-      "headline": "Sarma Calls Rahul Gandhi '100% Mad' Over Sule Threat Claim",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17958687228291881",
-      "timestamp": "2026-12-01T18:03:30.664847+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/donald-trump-signals-readiness-to-work-with-potential-israeli-pm-eisenkot-says-both-on-same-wavelength-regarding-iran-2026-12-01-142328",
       "title": "Trump Ready to Work with Israel's Eisenkot, 'Same Wavelength' on Iran",
       "headline": "Trump Signals Readiness to Work with Potential Israeli PM Eisenkot",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18098130104495256",
       "timestamp": "2026-12-15T02:36:56.108495+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/naysayers-had-their-doubts-piyush-goyal-takes-dig-at-opposition-after-india-us-trade-deal-calls-it-moment-to-remember-2026-12-15-143323",
+      "title": "Piyush Goyal Slams Opposition After Landmark India US Trade Deal",
+      "headline": "Piyush Goyal Slams Opposition After Landmark India US Trade Deal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17924486715536587",
+      "timestamp": "2026-12-15T03:03:25.240490+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,63 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/economy/india-us-trade-deal-is-about-jobs-exports-investment-innovation-says-commerce-minister-piyush-goyal-ws-l-10467234.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "A statement by a Commerce Minister regarding a trade agreement, which is a significant economic development but falls under national/regional policy and economic trends."
+      },
+      "classified_at": "2026-12-15T03:03:00.340562+00:00"
+    },
+    {
+      "title": "End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/end-of-the-road-for-rjd-alliance-bihar-congress-to-reconsider-30-year-tie-up-at-key-meet-today-ws-kl-10467214.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A report on a political alliance reconsideration in a specific state (Bihar), which is a regional political matter."
+      },
+      "classified_at": "2026-12-15T03:03:00.340584+00:00"
+    },
+    {
+      "title": "'If He Runs Again, I Endorse Him': Trump Singles Out PM Modi for Praise After Historic Trade Deal",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/if-he-runs-again-i-endorse-him-trump-singles-out-pm-modi-for-praise-after-historic-trade-deal-2026-12-15-143319",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A reaction from a former head of state regarding a trade deal, which is a notable public interest story but not a major geopolitical event itself."
+      },
+      "classified_at": "2026-12-15T03:03:00.340587+00:00"
+    },
+    {
+      "title": "Piyush Goyal Affirms Agricultural And Dairy Goods Protected Under India-US Agreement",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/biggest-win-for-farmers-piyush-goyal-says-all-agri-dairy-sector-goods-protected-under-india-us-trade-agreement-10467236.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "A clarification regarding agricultural protections within a trade agreement, a specific economic detail."
+      },
+      "classified_at": "2026-12-15T03:03:00.340591+00:00"
+    },
+    {
+      "title": "IEM–UEM Installs Scanning Electron Microscope, Opens Facility To Research Collaboration",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/iemuem-installs-scanning-electron-microscope-opens-facility-to-research-collaboration-2026-12-15-143316",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A report on the installation of scientific equipment (Scanning Electron Microscope) for research collaboration, a notable public interest story."
+      },
+      "classified_at": "2026-12-15T03:03:00.340595+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
