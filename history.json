@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/lifestyle/health-and-fitness/kuwait-announces-new-hajj-2027-health-rules-who-may-not-be-allowed-to-travel-ws-l-10450027.html?comscorekw=jionews",
-      "title": "Kuwait Announces New Hajj 2027 Health Rules: Who May Not Be Allowed To Travel?",
-      "headline": "Kuwait Announces New Hajj 2027 Health Rules",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17959339977336664",
-      "timestamp": "2026-12-02T14:03:05.349986+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/pm-modi-delimitation-bills-april-failure-was-my-first-loss-in-12-years-top-quotes-ws-kl-10450146.html?comscorekw=jionews",
       "title": "PM Modi: Delimitation Bill's April Failure Was My First Loss In 12 Years | Top Quotes",
       "headline": "PM Modi: Delimitation Bill's April Failure Was My First Loss In 12 Years",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18083326997755718",
       "timestamp": "2026-12-15T17:13:43.315274+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/bangladesh-army-chief-sparks-buzz-with-12-day-singapore-trip-as-hasinas-december-31-return-deadline-nears-ws-lrt-10468665.html?comscorekw=jionews",
+      "title": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip Amid Hasina Return Deadline",
+      "headline": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18222582493362038",
+      "timestamp": "2026-12-15T17:44:38.657559+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip Amid Hasina Return Deadline",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/bangladesh-army-chief-sparks-buzz-with-12-day-singapore-trip-as-hasinas-december-31-return-deadline-nears-ws-lrt-10468665.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "A visit by a military chief is a notable political development, though currently classified as regional interest."
-      },
-      "classified_at": "2026-12-15T16:11:25.828459+00:00"
-    },
     {
       "title": "Mumbai Police Summons CJP Founder Abhijeet Dipke In October Shivaji Park Protest Case",
       "domain": "republicworld.com",
