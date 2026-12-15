@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/amazon-layoffs-company-cuts-white-collar-jobs-across-multiple-divisions-after-16000-layoffs-earlier-this-year-ws-l-10449526.html?comscorekw=jionews",
-      "title": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Workforce Reductions",
-      "headline": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Layoffs",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18033713096857891",
-      "timestamp": "2026-12-02T09:00:19.488932+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/part-of-india-bloc-from-my-side-let-s-see-what-happens-in-future-supriya-sule-defends-delimitation-support-2026-12-02-142350",
       "title": "Supriya Sule Defends Delimitation Support Amid INDIA Bloc Tension",
       "headline": "Supriya Sule Defends Delimitation Support Amid INDIA Bloc Tension",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18108237272562506",
       "timestamp": "2026-12-15T12:41:37.516950+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/with-five-state-polls-ahead-how-india-us-trade-deal-could-aid-bjps-campaign-narrative-ws-lt-10468019.html?comscorekw=jionews",
+      "title": "With Five State Polls Ahead, How India-US Trade Deal Could Aid BJP's Campaign Narrative",
+      "headline": "India-US Trade Deal: How It Could Aid BJP's Campaign Narrative",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18276950962306968",
+      "timestamp": "2026-12-15T13:08:05.533732+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "With Five State Polls Ahead, How India-US Trade Deal Could Aid BJP's Campaign Narrative",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/with-five-state-polls-ahead-how-india-us-trade-deal-could-aid-bjps-campaign-narrative-ws-lt-10468019.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Analysis of how a trade deal impacts the political campaign narrative of a major party."
-      },
-      "classified_at": "2026-12-15T12:15:20.360147+00:00"
-    },
     {
       "title": "SpiceJet Extends Flight Cancellations Until December 31 Amid Financial Crisis",
       "domain": "republicworld.com",
