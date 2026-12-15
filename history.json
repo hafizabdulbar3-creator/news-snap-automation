@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/from-obama-to-bill-gates-world-leaders-billionaires-remember-warren-buffett-s-legacy-at-96-2026-12-02-142349",
-      "title": "From Obama to Bill Gates: World Leaders, Billionaires Remember Warren Buffett's Legacy at 96",
-      "headline": "World Leaders and Billionaires Pay Tribute to Warren Buffett at 96",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18205530109377544",
-      "timestamp": "2026-12-02T08:18:29.390812+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/amazon-layoffs-company-cuts-white-collar-jobs-across-multiple-divisions-after-16000-layoffs-earlier-this-year-ws-l-10449526.html?comscorekw=jionews",
       "title": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Workforce Reductions",
       "headline": "Amazon Cuts Corporate Jobs Across Divisions Following Earlier Layoffs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18388005553240595",
       "timestamp": "2026-12-15T12:15:45.879451+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/union-minister-piyush-goyal-s-response-to-rahul-gandhi-s-criticism-on-india-us-trade-deal-2026-12-15-143356",
+      "title": "Union Minister Piyush Goyal's Response To Rahul Gandhi's Criticism On India-US Trade Deal",
+      "headline": "Goyal Hits Back At Rahul Gandhi Over India-US Trade Deal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18108237272562506",
+      "timestamp": "2026-12-15T12:41:37.516950+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Union Minister Piyush Goyal's Response To Rahul Gandhi's Criticism On India-US Trade Deal",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/union-minister-piyush-goyal-s-response-to-rahul-gandhi-s-criticism-on-india-us-trade-deal-2026-12-15-143356",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Political commentary and response to criticism regarding a trade deal."
-      },
-      "classified_at": "2026-12-15T12:15:20.360131+00:00"
-    },
     {
       "title": "With Five State Polls Ahead, How India-US Trade Deal Could Aid BJP's Campaign Narrative",
       "domain": "news18.com",
