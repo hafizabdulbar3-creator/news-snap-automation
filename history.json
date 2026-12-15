@@ -4582,6 +4582,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Will Sheikh Hasina Return To Bangladesh? BGB Erects Bamboo Poles, Sandbag Walls To Stop Her'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/lifestyle/travel/thailand-holiday-to-get-costlier-country-approves-1200-entry-fee-for-foreign-tourists-ws-l-10468466.html?comscorekw=jionews",
+      "title": "Thailand Holiday To Get Costlier? Country Approves ₹1,200 Entry Fee For Foreign Tourists",
+      "domain": "news18.com",
+      "timestamp": "2026-12-15T15:12:54.503421+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
   "classified_pool": [
@@ -4595,17 +4604,6 @@
         "reason": "Diplomatic engagement at the G20 summit."
       },
       "classified_at": "2026-12-15T14:15:37.108005+00:00"
-    },
-    {
-      "title": "Thailand Holiday To Get Costlier? Country Approves ₹1,200 Entry Fee For Foreign Tourists",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/lifestyle/travel/thailand-holiday-to-get-costlier-country-approves-1200-entry-fee-for-foreign-tourists-ws-l-10468466.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "Policy change regarding tourism fees."
-      },
-      "classified_at": "2026-12-15T14:15:37.108007+00:00"
     },
     {
       "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
