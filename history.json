@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/donald-trump-signals-readiness-to-work-with-potential-israeli-pm-eisenkot-says-both-on-same-wavelength-regarding-iran-2026-12-01-142328",
-      "title": "Trump Ready to Work with Israel's Eisenkot, 'Same Wavelength' on Iran",
-      "headline": "Trump Signals Readiness to Work with Potential Israeli PM Eisenkot",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18103377701557562",
-      "timestamp": "2026-12-01T18:34:38.295837+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/oscar-winning-actor-michael-caine-passes-away-at-93-2026-12-01-142327",
       "title": "Oscar-winning Actor Michael Caine Passes Away at 93",
       "headline": "Oscar-Winning Actor Michael Caine Passes Away at 93",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17924486715536587",
       "timestamp": "2026-12-15T03:03:25.240490+00:00"
+    },
+    {
+      "url": "https://www.news18.com/business/economy/india-us-trade-deal-is-about-jobs-exports-investment-innovation-says-commerce-minister-piyush-goyal-ws-l-10467234.html?comscorekw=jionews",
+      "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
+      "headline": "India-US Trade Deal Focus: Jobs, Exports, Investment, Innovation",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18123521047778093",
+      "timestamp": "2026-12-15T03:29:05.949448+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/business/economy/india-us-trade-deal-is-about-jobs-exports-investment-innovation-says-commerce-minister-piyush-goyal-ws-l-10467234.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "A statement by a Commerce Minister regarding a trade agreement, which is a significant economic development but falls under national/regional policy and economic trends."
-      },
-      "classified_at": "2026-12-15T03:03:00.340562+00:00"
-    },
     {
       "title": "End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today",
       "domain": "news18.com",
