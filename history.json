@@ -4600,6 +4600,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 16."
+    },
+    {
+      "url": "https://www.news18.com/india/distasteful-not-hate-speech-delhi-court-rejects-plea-against-mallikarjun-kharge-over-poisonous-snake-jibe-at-pm-modi-bjp-ws-lrt-10468896.html?comscorekw=jionews",
+      "title": "Delhi Court Rejects Plea Against Mallikarjun Kharge Over Poisonous Snake Remark",
+      "domain": "news18.com",
+      "timestamp": "2026-12-15T21:54:37.421792+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
