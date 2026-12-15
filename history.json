@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/chinese/top-5-chinese-dramas-to-binge-watch-on-netflix-india-this-week-judge-dees-mystery-perfect-match-and-more-ws-kl-10449099.html?comscorekw=jionews",
-      "title": "Top 5 Chinese Dramas To Binge Watch On Netflix India",
-      "headline": "Top 5 Chinese Dramas Now Streaming on Netflix India",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18118622335857667",
-      "timestamp": "2026-12-02T05:05:35.039742+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/jensen-huang-revealed-us-vp-vance-called-nvidia-board-to-push-for-his-reinstatement-as-ceo-ro-khanna-2026-12-02-142333",
       "title": "Jensen Huang Revealed US VP Vance Called Nvidia Board to Push for His Reinstatement as CEO: RO Khanna",
       "headline": "Jensen Huang Reveals VP Vance Called Nvidia Board to Push for His Reinstatement",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17983985826139336",
       "timestamp": "2026-12-15T09:12:49.950944+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-all-eyes-on-the-big-indo-us-trade-deal-when-modi-trump-meet-2026-12-15-143335",
+      "title": "Debate With Arnab: All Eyes on The Big Indo-US Trade Deal When Modi-Trump Meet",
+      "headline": "All Eyes on Indo-US Trade Deal During Modi-Trump Meet",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18030442676926751",
+      "timestamp": "2026-12-15T09:38:55.452598+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Debate With Arnab: All Eyes on The Big Indo-US Trade Deal When Modi-Trump Meet",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-all-eyes-on-the-big-indo-us-trade-deal-when-modi-trump-meet-2026-12-15-143335",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Major geopolitical event involving a summit (Modi-Trump) and a significant trade agreement (Indo-US)."
-      },
-      "classified_at": "2026-12-15T06:36:19.104122+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
