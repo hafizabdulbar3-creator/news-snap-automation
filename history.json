@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/tripura-civic-body-polls-bjp-sweeps-all-16-urban-local-bodies-batters-cpim-congress-ws-lr-10450022.html?comscorekw=jionews",
-      "title": "Tripura Civic Body Polls: BJP Sweeps All 16 Urban Local Bodies, Batters CPI(M), Congress",
-      "headline": "BJP Sweeps All 16 Urban Local Bodies in Tripura",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18158670796530749",
-      "timestamp": "2026-12-02T13:10:30.258968+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/tamil-nadu-knows-who-the-real-traitors-are-dmk-mp-kanimozhi-hits-back-at-congress-2026-12-02-142372",
       "title": "'Tamil Nadu Knows Who the Real Traitors are': DMK MP Kanimozhi Hits Back at Congress",
       "headline": "DMK MP Kanimozhi Hits Back at Congress Over 'Traitors' Label",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18028346480931169",
       "timestamp": "2026-12-15T16:16:07.673062+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/russia-ukraine-exchange-1000-pows-in-first-phase-of-major-swap-3404-to-return-home-2026-12-15-143390",
+      "title": "Russia, Ukraine Exchange 1,000 POWs In First Phase Of Major Swap; 3,404 To Return Home",
+      "headline": "Russia, Ukraine Exchange 1,000 POWs In Major Swap",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17938998813144725",
+      "timestamp": "2026-12-15T16:47:27.287645+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Russia, Ukraine Exchange 1,000 POWs In First Phase Of Major Swap; 3,404 To Return Home",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/russia-ukraine-exchange-1000-pows-in-first-phase-of-major-swap-3404-to-return-home-2026-12-15-143390",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major prisoner exchange between Russia and Ukraine is a significant development in the ongoing conflict."
-      },
-      "classified_at": "2026-12-15T16:11:25.828449+00:00"
-    },
     {
       "title": "Kerala Police Use Artificial Traffic Jam To Nab Notorious Criminal 'Veerappan Santhosh'",
       "domain": "news18.com",
