@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/jensen-huang-revealed-us-vp-vance-called-nvidia-board-to-push-for-his-reinstatement-as-ceo-ro-khanna-2026-12-02-142333",
-      "title": "Jensen Huang Revealed US VP Vance Called Nvidia Board to Push for His Reinstatement as CEO: RO Khanna",
-      "headline": "Jensen Huang Reveals VP Vance Called Nvidia Board to Push for His Reinstatement",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18128153186293597",
-      "timestamp": "2026-12-02T05:31:57.308464+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/huang-admitted-chip-diversion-to-china-under-oath-flags-white-house-intervention-us-ranking-member-2026-12-02-142332",
       "title": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention: US Ranking Member",
       "headline": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18030442676926751",
       "timestamp": "2026-12-15T09:38:55.452598+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/eu-parliament-likely-to-vote-on-india-eu-fta-in-april-may-2027-eu-official-says-agreement-may-come-into-force-on-june-1-2026-12-15-143362",
+      "title": "EU Parliament Likely to Vote on India FTA Soon",
+      "headline": "EU Parliament Likely to Vote on India FTA Soon",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18220948555360949",
+      "timestamp": "2026-12-15T10:04:57.726756+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,52 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post Against Chief Justice",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/top-court-warns-kerala-congress-of-iron-fist-over-post-against-chief-justice-ws-kl-10468002.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Legal & Judiciary",
+        "reason": "A warning from a High Court regarding a political post is a significant legal matter but is specific to a regional political party and a single court, falling under national/regional policy rather than broad international consequence."
+      },
+      "classified_at": "2026-12-15T10:04:35.395377+00:00"
+    },
+    {
+      "title": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP Elections",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/akhilesh-listen-carefully-jungle-raj-will-return-if-jinnah-devotees-win-hm-amit-shah-s-2027-up-polls-warning-2026-12-15-143360",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This is a standard political campaign warning regarding a state-level election (Uttar Pradesh). While important domestically, it does not meet the threshold of a major geopolitical event or central bank action."
+      },
+      "classified_at": "2026-12-15T10:04:35.395401+00:00"
+    },
+    {
+      "title": "Air India AI171 Crash Probe Report To Be Submitted In Sealed Cover, Supreme Court Seeks Centre's Response",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/air-india-ai171-crash-probe-report-to-be-submitted-in-sealed-cover-supreme-court-seeks-centre-s-response-2026-12-15-143363",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Aviation Safety",
+        "reason": "The investigation into the Air India AI171 crash is a major disaster with international implications, involving the Supreme Court and the central government, warranting high importance."
+      },
+      "classified_at": "2026-12-15T10:04:35.395406+00:00"
+    },
+    {
+      "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/who-is-monica-crowley-us-official-who-welcomed-macron-xi-jinping-and-other-g20-leaders-ws-kl-10467827.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This is a profile piece about a US official's role in welcoming G20 leaders. While related to diplomacy, it is a biographical profile rather than a major geopolitical event or policy shift."
+      },
+      "classified_at": "2026-12-15T10:04:35.395408+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
