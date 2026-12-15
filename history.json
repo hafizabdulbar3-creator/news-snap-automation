@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/nvidia-s-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated-2026-12-02-142336",
-      "title": "Nvidia's Jensen Huang Wraps Marathon 12-Hour Interview, but Leaves Lawmakers Frustrated",
-      "headline": "Nvidia CEO's 12-Hour Grilling Leaves Lawmakers Frustrated",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18122163650054308",
-      "timestamp": "2026-12-02T06:28:51.422751+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/powerful-democratic-expression-pm-modi-hails-passage-of-women-s-reservation-bills-in-lok-sabha-2026-12-02-142335",
       "title": "'Powerful Democratic Expression': PM Modi Hails Passage of Women's Reservation Bills in Lok Sabha",
       "headline": "PM Modi Calls Women's Reservation Bill Passage a 'Powerful Democratic Expression",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18138934165672796",
       "timestamp": "2026-12-15T10:31:28.921189+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/top-court-warns-kerala-congress-of-iron-fist-over-post-against-chief-justice-ws-kl-10468002.html?comscorekw=jionews",
+      "title": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post Against Chief Justice",
+      "headline": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17873406753659942",
+      "timestamp": "2026-12-15T10:57:38.425585+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post Against Chief Justice",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/top-court-warns-kerala-congress-of-iron-fist-over-post-against-chief-justice-ws-kl-10468002.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Legal & Judiciary",
-        "reason": "A warning from a High Court regarding a political post is a significant legal matter but is specific to a regional political party and a single court, falling under national/regional policy rather than broad international consequence."
-      },
-      "classified_at": "2026-12-15T10:04:35.395377+00:00"
-    },
     {
       "title": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP Elections",
       "domain": "republicworld.com",
