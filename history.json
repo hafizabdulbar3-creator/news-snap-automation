@@ -4593,7 +4593,96 @@
       "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Two Mega Trade Deals In 48 Hours: India Set To Seal 'Mother Of All Deals' With EU In Brussels Tomorrow",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/india-s-mega-trade-push-eu-set-to-sign-mother-of-all-trade-deals-in-brussels-tomorrow-2026-12-15-143388",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Major trade negotiations involving India and the EU represent significant geopolitical and economic shifts."
+      },
+      "classified_at": "2026-12-15T16:11:25.828431+00:00"
+    },
+    {
+      "title": "Russia, Ukraine Exchange 1,000 POWs In First Phase Of Major Swap; 3,404 To Return Home",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/russia-ukraine-exchange-1000-pows-in-first-phase-of-major-swap-3404-to-return-home-2026-12-15-143390",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major prisoner exchange between Russia and Ukraine is a significant development in the ongoing conflict."
+      },
+      "classified_at": "2026-12-15T16:11:25.828449+00:00"
+    },
+    {
+      "title": "Kerala Police Use Artificial Traffic Jam To Nab Notorious Criminal 'Veerappan Santhosh'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/kerala-police-use-artificial-traffic-jam-to-nab-notorious-criminal-veerappan-santhosh-ws-lt-10468666.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A local law enforcement operation to capture a criminal is a notable regional event."
+      },
+      "classified_at": "2026-12-15T16:11:25.828454+00:00"
+    },
+    {
+      "title": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip Amid Hasina Return Deadline",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/bangladesh-army-chief-sparks-buzz-with-12-day-singapore-trip-as-hasinas-december-31-return-deadline-nears-ws-lrt-10468665.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A visit by a military chief is a notable political development, though currently classified as regional interest."
+      },
+      "classified_at": "2026-12-15T16:11:25.828459+00:00"
+    },
+    {
+      "title": "Mumbai Police Summons CJP Founder Abhijeet Dipke In October Shivaji Park Protest Case",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/mumbai-police-summons-cjp-founder-abhijeet-dipke-in-october-shivaji-park-protest-case-2026-12-15-143387",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A summons regarding a protest case is a standard legal/political development."
+      },
+      "classified_at": "2026-12-15T16:11:25.828462+00:00"
+    },
+    {
+      "title": "Dipa Karmakar Debuts As Coach Winning Gold And Striving For Olympic Champions",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/dipa-karmakar-makes-winning-debut-as-coach-at-khelo-india-youth-games-2026-dreams-of-producing-10-olympic-champions-2026-12-15-143385",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A sports coach's debut and achievements are of interest to the sporting community but not of broad international consequence."
+      },
+      "classified_at": "2026-12-15T16:11:25.828466+00:00"
+    },
+    {
+      "title": "Railway TTE Son Wins Three Gold Medals",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/railway-tte-father-s-unfulfilled-cycling-dream-finds-new-hope-as-son-lokesh-wins-3-gold-at-khelo-india-games-2026-12-15-143384",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A sports achievement by an individual is a notable human interest story but lacks broad geopolitical significance."
+      },
+      "classified_at": "2026-12-15T16:11:25.828469+00:00"
+    },
+    {
+      "title": "CJI Surya Kant Flags 4 Barriers To Justice, Says Constitutional Rights Must Reach Every Citizen",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/cji-surya-kant-flags-4-barriers-to-justice-says-constitutional-rights-must-reach-every-citizen-2026-12-15-143383",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The Chief Justice of India addressing systemic barriers to justice is a matter of constitutional and legal significance."
+      },
+      "classified_at": "2026-12-15T16:11:25.828473+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
