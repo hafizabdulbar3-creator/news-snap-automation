@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/gaddar-posters-traitor-graffiti-kanimozhi-targeted-after-dmk-s-lok-sabha-vote-amid-delimitation-bill-row-2026-12-02-142363",
-      "title": "Kanimozhi Targeted With Traitor Graffiti Following Controversial Lok Sabha Vote",
-      "headline": "DMK MP Kanimozhi Targeted With Traitor Graffiti After Vote",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18123838949098461",
-      "timestamp": "2026-12-02T12:35:44.715073+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/tripura-civic-body-polls-bjp-sweeps-all-16-urban-local-bodies-batters-cpim-congress-ws-lr-10450022.html?comscorekw=jionews",
       "title": "Tripura Civic Body Polls: BJP Sweeps All 16 Urban Local Bodies, Batters CPI(M), Congress",
       "headline": "BJP Sweeps All 16 Urban Local Bodies in Tripura",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18005799227812605",
       "timestamp": "2026-12-15T15:44:46.050344+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/india-s-mega-trade-push-eu-set-to-sign-mother-of-all-trade-deals-in-brussels-tomorrow-2026-12-15-143388",
+      "title": "Two Mega Trade Deals In 48 Hours: India Set To Seal 'Mother Of All Deals' With EU In Brussels Tomorrow",
+      "headline": "India Set To Seal 'Mother Of All Deals' With EU In Brussels Tomorrow",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18028346480931169",
+      "timestamp": "2026-12-15T16:16:07.673062+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Two Mega Trade Deals In 48 Hours: India Set To Seal 'Mother Of All Deals' With EU In Brussels Tomorrow",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/india-s-mega-trade-push-eu-set-to-sign-mother-of-all-trade-deals-in-brussels-tomorrow-2026-12-15-143388",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Major trade negotiations involving India and the EU represent significant geopolitical and economic shifts."
-      },
-      "classified_at": "2026-12-15T16:11:25.828431+00:00"
-    },
     {
       "title": "Russia, Ukraine Exchange 1,000 POWs In First Phase Of Major Swap; 3,404 To Return Home",
       "domain": "republicworld.com",
