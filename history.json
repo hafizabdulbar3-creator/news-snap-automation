@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/trump-says-commerce-secretary-ready-to-testify-to-congress-in-nvidia-scandal-ws-l-10450378.html?comscorekw=jionews",
-      "title": "Trump Says Commerce Secretary Ready To Testify To Congress In Nvidia Scandal",
-      "headline": "Trump Says Commerce Secretary Ready To Testify In Nvidia Scandal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18119627351123412",
-      "timestamp": "2026-12-02T17:19:00.499927+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/need-15-trillion-military-budget-to-match-china-trump-2026-12-03-142407",
       "title": "Need $1.5 Trillion Military Budget to Match China: Trump",
       "headline": "Trump Calls for $1.5 Trillion Defense Budget to Match China",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126821423006253",
       "timestamp": "2026-12-15T19:13:22.312827+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/pm-modi-pushes-energy-autonomy-at-g20-proposes-3-global-initiatives-on-clean-cooking-grid-supply-chains-2026-12-15-143402",
+      "title": "PM Modi Pushes Energy Autonomy At G20, Proposes 3 Global Initiatives On Clean Cooking, Grid Supply Chains",
+      "headline": "PM Modi Proposes 3 Global Initiatives On Clean Cooking & Grid Supply Chains",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17925957891234263",
+      "timestamp": "2026-12-15T19:39:24.799225+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BCCI Mulls Lifetime Ban For Players Who Withdraw From IPL 2027 To Join Pakistan Super League",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/cricket/bcci-mulls-lifetime-ban-for-players-who-withdraw-from-ipl-2027-to-join-pakistan-super-league-2026-12-15-143400",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "The BCCI's potential policy regarding player contracts for the IPL is a notable development in the sports industry and cricket administration, but it does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-15T19:38:58.785973+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
