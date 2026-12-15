@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/ranbir-kapoor-animal-clocks-3-years-anil-kapoor-lauds-sandeep-reddy-vanga-unforgettable-vision-ws-l-10449033.html?comscorekw=jionews",
-      "title": "Ranbir Kapoor's Animal Clocks 3 Years, Anil Kapoor Lauds Sandeep Reddy Vanga's 'Unforgettable Vision'",
-      "headline": "Animal Clocks 3 Years: Anil Kapoor Lauds Sandeep Reddy Vanga",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17869933074675638",
-      "timestamp": "2026-12-02T02:55:15.138387+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/manchester-united-director-of-football-jason-wilcox-leaves-club-after-winless-run-ws-klrt-10449076.html?comscorekw=jionews",
       "title": "Manchester United Director Of Football Jason Wilcox Leaves Club Amid Crisis",
       "headline": "Manchester United Director Jason Wilcox Leaves Amid Club Crisis",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113551385353265",
       "timestamp": "2026-12-15T07:02:54.405077+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/india/arnabs-take-indo-us-trade-deal-in-sight-as-modi-trump-meet-on-sidelines-of-g20-2026-12-15-143337",
+      "title": "Arnab's Take: Indo-US Trade Deal In Sight As Modi-Trump Meet On Sidelines Of G20",
+      "headline": "Modi-Trump Meet On G20 Sidelines Sparks Trade Deal Speculation",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17938277403422857",
+      "timestamp": "2026-12-15T07:28:41.936660+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Arnab's Take: Indo-US Trade Deal In Sight As Modi-Trump Meet On Sidelines Of G20",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/india/arnabs-take-indo-us-trade-deal-in-sight-as-modi-trump-meet-on-sidelines-of-g20-2026-12-15-143337",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Major geopolitical event involving a summit (Modi-Trump) and a significant trade agreement (Indo-US)."
-      },
-      "classified_at": "2026-12-15T06:36:19.104101+00:00"
-    },
     {
       "title": "Debate With Arnab: All Eyes on The Big Indo-US Trade Deal When Modi-Trump Meet",
       "domain": "republicworld.com",
