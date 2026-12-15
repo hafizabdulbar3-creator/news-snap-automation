@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/hollywood/much-more-than-batmans-butler-from-alfie-to-alfred-remembering-michael-caines-legendary-roles-on-his-passing-ws-lr-10448954.html?comscorekw=jionews",
-      "title": "Remembering Michael Caine: Beyond Batman's Butler, A Legendary Career Ends at 93",
-      "headline": "Michael Caine Passes Away at 93: A Career Beyond Alfred Pennyworth",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17998767720024783",
-      "timestamp": "2026-12-01T23:53:06.375765+00:00"
-    },
-    {
       "url": "https://www.news18.com/photogallery/movies/hollywood/michael-caine-dies-at-93-revisiting-10-of-his-most-unforgettable-performances-ws-kl-10448995.html?comscorekw=jionews",
       "title": "Michael Caine Dies At 93: Revisiting 10 Of His Most Unforgettable Performances",
       "headline": "Michael Caine Dies At 93: A Look Back At His Career",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17998469049117650",
       "timestamp": "2026-12-15T05:45:02.618011+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/pune/why-solapurs-tulshi-declared-itself-for-sale-and-how-a-rs-4-5-crore-pipeline-could-change-things-ws-l-10467309.html?comscorekw=jionews",
+      "title": "Why Solapur's Tulshi Declared Itself 'For Sale' – And How A Rs 4.5 Crore Pipeline Could Change Things",
+      "headline": "Tulshi Declares Village 'For Sale' Over Water Scarcity",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18244490545321321",
+      "timestamp": "2026-12-15T06:10:51.577796+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Why Solapur's Tulshi Declared Itself 'For Sale' – And How A Rs 4.5 Crore Pipeline Could Change Things",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/pune/why-solapurs-tulshi-declared-itself-for-sale-and-how-a-rs-4-5-crore-pipeline-could-change-things-ws-l-10467309.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A regional infrastructure and policy story with specific local impact."
-      },
-      "classified_at": "2026-12-15T05:18:16.915559+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
