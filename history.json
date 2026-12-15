@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-air-quality-remains-poor-at-281-aqi-19-stations-hit-very-poor-levels-2026-12-02-142337",
-      "title": "Delhi Air Quality Remains 'Poor' at 281 AQI; 19 Stations Hit 'Very Poor' Levels",
-      "headline": "Delhi Air Quality Remains 'Poor' at 281 AQI",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18120659159098630",
-      "timestamp": "2026-12-02T07:26:17.099434+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/john-wayne-airport-to-be-renamed-orange-county-airport-amid-controversy-over-actor-s-1971-remarks-2026-12-02-142331",
       "title": "John Wayne Airport to Be Renamed Orange County Airport Amid Controversy Over Actor's 1971 Remarks",
       "headline": "John Wayne Airport to Be Renamed Orange County Amid Controversy",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18085571075768785",
       "timestamp": "2026-12-15T11:23:38.682223+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/who-is-monica-crowley-us-official-who-welcomed-macron-xi-jinping-and-other-g20-leaders-ws-kl-10467827.html?comscorekw=jionews",
+      "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
+      "headline": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18140993851629189",
+      "timestamp": "2026-12-15T11:49:41.380324+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/who-is-monica-crowley-us-official-who-welcomed-macron-xi-jinping-and-other-g20-leaders-ws-kl-10467827.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This is a profile piece about a US official's role in welcoming G20 leaders. While related to diplomacy, it is a biographical profile rather than a major geopolitical event or policy shift."
-      },
-      "classified_at": "2026-12-15T10:04:35.395408+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
