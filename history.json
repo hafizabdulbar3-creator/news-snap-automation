@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/celebrities/raza-murad-condemns-cintaa-office-ruckus-over-deepak-qazir-row-calls-it-very-shameful-2026-12-02-142365",
-      "title": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row, Calls It 'Very Shameful'",
-      "headline": "Raza Murad Condemns CINTAA Office Ruckus Over Deepak Qazir Row",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17952138366067811",
-      "timestamp": "2026-12-02T11:36:52.009715+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/bollywood/the-dirty-picture-2-the-movie-celebrates-zeenat-aman-who-redefined-the-leading-lady-2026-12-02-142364",
       "title": "The Dirty Picture 2: The Movie Celebrates Zeenat Aman, Who Redefined The Leading Lady",
       "headline": "The Dirty Picture 2 To Focus On Zeenat Aman's Career",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18079182224784529",
       "timestamp": "2026-12-15T14:47:07.513819+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-57757-crore-drought-relief-cm-fadnavis-announces-2000-monthly-aid-for-farmers-from-january-ws-klrt-10468514.html?comscorekw=jionews",
+      "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
+      "headline": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17998332998862276",
+      "timestamp": "2026-12-15T15:18:29.534366+00:00"
     }
   ],
   "processed": [
@@ -4604,17 +4604,6 @@
         "reason": "Diplomatic engagement at the G20 summit."
       },
       "classified_at": "2026-12-15T14:15:37.108005+00:00"
-    },
-    {
-      "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-57757-crore-drought-relief-cm-fadnavis-announces-2000-monthly-aid-for-farmers-from-january-ws-klrt-10468514.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic policy announcement regarding financial aid."
-      },
-      "classified_at": "2026-12-15T14:15:37.108012+00:00"
     }
   ],
   "quota_cooldown": {
