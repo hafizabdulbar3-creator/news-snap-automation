@@ -4503,51 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/mercury-crashes-to-103c-shimla-temperature-dips-below-normal-how-cold-is-himachal-as-winter-intensifies-2026-12-13-143189",
-      "title": "Himachal Freezes As Temperatures Plunge Below Normal With Sub-Zero Cold",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-13T09:32:32.752679+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/india/sanjay-kumar-jha-takes-over-as-jdu-national-president-as-nitish-kumar-steps-down-10465035.html?comscorekw=jionews",
-      "title": "Sanjay Jha unanimously elected JD(U) national president, succeeds Nitish Kumar",
-      "domain": "news18.com",
-      "timestamp": "2026-12-13T11:21:59.754486+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/viral/free-roads-tomorrow-why-are-chennai-auto-drivers-protesting-against-uber-ola-and-rapido-2026-12-13-143194",
-      "title": "'Free Roads Tomorrow': Why Are Chennai Auto Drivers Protesting Against Uber, Ola and Rapido?",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-13T11:52:58.190236+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry (''Free Roads Tomorrow': Why Are Chennai Auto Drivers Protesting Against Uber, Ola and Rapido?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/traitor-letter-hanging-effigies-what-triggered-udhayanidhi-stalin-row-in-chennai-2026-12-13-143196",
-      "title": "'Traitor' Letter, Hanging Effigies: What Triggered Udhayanidhi Stalin Row in Chennai?",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-13T12:24:02.937729+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry (''Traitor' Letter, Hanging Effigies: What Triggered Udhayanidhi Stalin Row in Chennai?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/cricket/india-vs-sri-lanka-live-cricket-score-1st-odi-ind-vs-sl-latest-scorecard-visakhapatnam-match-updates-liveblog-ws-l-10464640.html?comscorekw=jionews",
-      "title": "IND Vs SL 1st ODI: Rohit, Kohli Hit Centuries But India Get All-Out For 340",
-      "domain": "news18.com",
-      "timestamp": "2026-12-13T13:47:24.578828+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/india/after-8-day-hunt-what-lies-ahead-for-vandalur-s-man-eating-tiger-2026-12-13-143203",
       "title": "After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?",
       "domain": "republicworld.com",
@@ -4618,9 +4573,74 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/world/will-sheikh-hasina-return-to-bangladesh-bgb-erects-bamboo-poles-sandbag-walls-to-stop-her-ws-klrt-10468469.html?comscorekw=jionews",
+      "title": "Will Sheikh Hasina Return To Bangladesh? BGB Erects Bamboo Poles, Sandbag Walls To Stop Her",
+      "domain": "news18.com",
+      "timestamp": "2026-12-15T14:15:42.069078+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Will Sheikh Hasina Return To Bangladesh? BGB Erects Bamboo Poles, Sandbag Walls To Stop Her'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "India Keeps Dairy, Poultry, GM Foods Out Of US Trade Deal; Limits Auto Sector Concessions Through Quotas",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/india-keeps-dairy-poultry-gm-foods-out-of-us-trade-deal-limits-auto-sector-concessions-through-quotas-2026-12-15-143380",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "Details regarding trade negotiations and policy concessions."
+      },
+      "classified_at": "2026-12-15T14:15:37.107981+00:00"
+    },
+    {
+      "title": "'Melodi' Moment at G20: Meloni Shares Selfie With PM Modi, Describes India-Italy Ties as 'Strong Bond'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/melodi-moment-at-g20-meloni-shares-selfie-with-pm-modi-describes-india-italy-ties-as-strong-bond-2026-12-15-143378",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Diplomatic engagement at the G20 summit."
+      },
+      "classified_at": "2026-12-15T14:15:37.108005+00:00"
+    },
+    {
+      "title": "Thailand Holiday To Get Costlier? Country Approves ₹1,200 Entry Fee For Foreign Tourists",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/lifestyle/travel/thailand-holiday-to-get-costlier-country-approves-1200-entry-fee-for-foreign-tourists-ws-l-10468466.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "Policy change regarding tourism fees."
+      },
+      "classified_at": "2026-12-15T14:15:37.108007+00:00"
+    },
+    {
+      "title": "Six Pakistan Coast Guard Personnel Killed In BLF Operation Almas Assault",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Military conflict resulting in casualties in Pakistan."
+      },
+      "classified_at": "2026-12-15T14:15:37.108010+00:00"
+    },
+    {
+      "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-57757-crore-drought-relief-cm-fadnavis-announces-2000-monthly-aid-for-farmers-from-january-ws-klrt-10468514.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic policy announcement regarding financial aid."
+      },
+      "classified_at": "2026-12-15T14:15:37.108012+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
