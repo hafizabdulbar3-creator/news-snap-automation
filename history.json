@@ -4631,11 +4631,11 @@
   "token_metadata": {
     "token_type": "bearer",
     "expires_in": 5184000,
-    "refreshed_at": "2026-12-14T19:56:35.793714+00:00",
-    "expires_at": "2027-02-12T19:56:35.793714+00:00",
+    "refreshed_at": "2026-12-15T23:43:39.702348+00:00",
+    "expires_at": "2027-02-13T23:43:39.702348+00:00",
     "secret_updated": true,
     "secret_status": "UPDATED_SUCCESSFULLY",
     "status": "HEALTHY",
-    "updated_at": "2026-12-14T19:56:37.572696+00:00"
+    "updated_at": "2026-12-15T23:43:40.987350+00:00"
   }
 }
