@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/huang-admitted-chip-diversion-to-china-under-oath-flags-white-house-intervention-us-ranking-member-2026-12-02-142332",
-      "title": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention: US Ranking Member",
-      "headline": "Huang Admitted Chip Diversion to China Under Oath, Flags White House Intervention",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18116925884272342",
-      "timestamp": "2026-12-02T05:57:37.804807+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/nvidia-s-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated-2026-12-02-142336",
       "title": "Nvidia's Jensen Huang Wraps Marathon 12-Hour Interview, but Leaves Lawmakers Frustrated",
       "headline": "Nvidia CEO's 12-Hour Grilling Leaves Lawmakers Frustrated",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18220948555360949",
       "timestamp": "2026-12-15T10:04:57.726756+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/air-india-ai171-crash-probe-report-to-be-submitted-in-sealed-cover-supreme-court-seeks-centre-s-response-2026-12-15-143363",
+      "title": "Air India AI171 Crash Probe Report To Be Submitted In Sealed Cover, Supreme Court Seeks Centre's Response",
+      "headline": "Supreme Court Orders Air India Crash Report In Sealed Cover",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18138934165672796",
+      "timestamp": "2026-12-15T10:31:28.921189+00:00"
     }
   ],
   "processed": [
@@ -4642,17 +4642,6 @@
         "reason": "This is a standard political campaign warning regarding a state-level election (Uttar Pradesh). While important domestically, it does not meet the threshold of a major geopolitical event or central bank action."
       },
       "classified_at": "2026-12-15T10:04:35.395401+00:00"
-    },
-    {
-      "title": "Air India AI171 Crash Probe Report To Be Submitted In Sealed Cover, Supreme Court Seeks Centre's Response",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/air-india-ai171-crash-probe-report-to-be-submitted-in-sealed-cover-supreme-court-seeks-centre-s-response-2026-12-15-143363",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Aviation Safety",
-        "reason": "The investigation into the Air India AI171 crash is a major disaster with international implications, involving the Supreme Court and the central government, warranting high importance."
-      },
-      "classified_at": "2026-12-15T10:04:35.395406+00:00"
     },
     {
       "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
