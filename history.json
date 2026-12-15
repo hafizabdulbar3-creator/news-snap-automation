@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/i-dont-care-gautam-gambhirs-strong-message-to-critics-over-misunderstanding-him-ws-klrt-10449001.html?comscorekw=jionews",
-      "title": "'I Don't Care': Gautam Gambhir's Strong Message To Critics Over Misunderstanding Him",
-      "headline": "Gambhir Tells Critics: 'I Don't Care' About Misunderstanding",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18085694567549879",
-      "timestamp": "2026-12-02T02:29:11.526890+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/ranbir-kapoor-animal-clocks-3-years-anil-kapoor-lauds-sandeep-reddy-vanga-unforgettable-vision-ws-l-10449033.html?comscorekw=jionews",
       "title": "Ranbir Kapoor's Animal Clocks 3 Years, Anil Kapoor Lauds Sandeep Reddy Vanga's 'Unforgettable Vision'",
       "headline": "Animal Clocks 3 Years: Anil Kapoor Lauds Sandeep Reddy Vanga",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18150529012609318",
       "timestamp": "2026-12-15T06:36:43.817266+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/sonia-gandhi-citizenship-row-police-say-false-documents-may-have-secured-voter-roll-entry-ws-kl-10467501.html?comscorekw=jionews",
+      "title": "Sonia Gandhi Citizenship Row: Police Say False Documents May Have Secured Voter Roll Entry",
+      "headline": "Sonia Gandhi Citizenship Row: False Documents May Have Secured Voter Roll Entry",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18113551385353265",
+      "timestamp": "2026-12-15T07:02:54.405077+00:00"
     }
   ],
   "processed": [
@@ -4642,17 +4642,6 @@
         "reason": "Major geopolitical event involving a summit (Modi-Trump) and a significant trade agreement (Indo-US)."
       },
       "classified_at": "2026-12-15T06:36:19.104122+00:00"
-    },
-    {
-      "title": "Sonia Gandhi Citizenship Row: Police Say False Documents May Have Secured Voter Roll Entry",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/sonia-gandhi-citizenship-row-police-say-false-documents-may-have-secured-voter-roll-entry-ws-kl-10467501.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political controversy regarding citizenship and voter roll entry."
-      },
-      "classified_at": "2026-12-15T06:36:19.104128+00:00"
     }
   ],
   "quota_cooldown": {
