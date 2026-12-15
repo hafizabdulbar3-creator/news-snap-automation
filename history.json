@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/pune/maharashtra-water-crisis-nanded-to-get-supply-once-in-3-days-state-imposes-new-restrictions-ws-l-10449518.html?comscorekw=jionews",
-      "title": "Maharashtra Water Crisis: Nanded To Get Supply Once In 3 Days, State Imposes New Restrictions",
-      "headline": "Maharashtra Water Crisis: Nanded Gets Water Once In 3 Days",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18029420045867037",
-      "timestamp": "2026-12-02T09:53:26.463913+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/rajya-sabha-mp-sudha-murty-hails-womens-reservation-bill-as-historic-decision-congratulates-pm-modi-2026-12-02-142351",
       "title": "Rajya Sabha MP Sudha Murty Hails Women's Reservation Bill as Historic Decision, Congratulates PM Modi",
       "headline": "Sudha Murty Hails Women's Reservation Bill as Historic Decision",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17908688412673389",
       "timestamp": "2026-12-15T13:44:52.439890+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html?comscorekw=jionews",
+      "title": "Six Pakistan Coast Guard Personnel Killed In BLF Operation Almas Assault",
+      "headline": "BLF Launches Phase II of Operation Almas in Pasni",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18082423952447766",
+      "timestamp": "2026-12-15T14:21:17.027335+00:00"
     }
   ],
   "processed": [
@@ -4617,17 +4617,6 @@
         "reason": "Policy change regarding tourism fees."
       },
       "classified_at": "2026-12-15T14:15:37.108007+00:00"
-    },
-    {
-      "title": "Six Pakistan Coast Guard Personnel Killed In BLF Operation Almas Assault",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Military conflict resulting in casualties in Pakistan."
-      },
-      "classified_at": "2026-12-15T14:15:37.108010+00:00"
     },
     {
       "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
