@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/vajpayee-then-modi-now-what-brought-dmk-back-to-bjp-led-camp-after-22-years-ws-lr-10448948.html?comscorekw=jionews",
-      "title": "Vajpayee Then, Modi Now: What Brought DMK Back To BJP-Led Camp After 22 Years?",
-      "headline": "DMK's Kanimozhi Insists Issue-Based Support Does Not Mean Rejoining NDA",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18196511842366838",
-      "timestamp": "2026-12-01T22:45:45.386119+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/check-your-own-mps-rjds-misa-bharti-shares-secret-ballot-slip-snap-denies-cross-voting-on-delimitation-bill-ws-lrt-10448951.html?comscorekw=jionews",
       "title": "RJD's Misa Bharti: 'Check Your Own MPs!' Denies Cross-Voting on Delimitation Bill",
       "headline": "RJD's Misa Bharti Denies Cross-Voting on Delimitation Bill",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137118302504034",
       "timestamp": "2026-12-15T04:52:30.881892+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/they-left-for-a-shift-and-never-returned-families-agonising-wait-after-asansol-blast-ws-kl-10467427.html?comscorekw=jionews",
+      "title": "They Left For A Shift And Never Returned: Families' Agonising Wait After Asansol Mine Blast",
+      "headline": "They Left For A Shift And Never Returned: Families' Agonising Wait After Asansol Mine",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18212704243372349",
+      "timestamp": "2026-12-15T05:18:41.845327+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Market Erases Early Gains: Sensex Falls Over 620 Points From Day's High, Nifty Trades Below 25,900",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/market-erases-early-gains-sensex-falls-over-620-points-from-days-high-nifty-trades-below-25900-ws-l-10467364.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A standard market fluctuation report regarding stock indices."
+      },
+      "classified_at": "2026-12-15T05:18:16.915537+00:00"
+    },
+    {
+      "title": "Why Solapur's Tulshi Declared Itself 'For Sale' – And How A Rs 4.5 Crore Pipeline Could Change Things",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/pune/why-solapurs-tulshi-declared-itself-for-sale-and-how-a-rs-4-5-crore-pipeline-could-change-things-ws-l-10467309.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A regional infrastructure and policy story with specific local impact."
+      },
+      "classified_at": "2026-12-15T05:18:16.915559+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
