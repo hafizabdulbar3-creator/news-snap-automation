@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/oscar-winning-actor-michael-caine-passes-away-at-93-2026-12-01-142327",
-      "title": "Oscar-winning Actor Michael Caine Passes Away at 93",
-      "headline": "Oscar-Winning Actor Michael Caine Passes Away at 93",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18198674410353710",
-      "timestamp": "2026-12-01T19:06:42.365967+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/unforgettable-day-for-nari-shakti-pm-modi-s-first-reaction-after-lok-sabha-passes-delimitation-and-women-s-reservation-bill-2026-12-01-142326",
       "title": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
       "headline": "PM Modi Hails 'Unforgettable Day' as Women's Reservation Bill Passes Lok Sabha",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123521047778093",
       "timestamp": "2026-12-15T03:29:05.949448+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/iemuem-installs-scanning-electron-microscope-opens-facility-to-research-collaboration-2026-12-15-143316",
+      "title": "IEM–UEM Installs Scanning Electron Microscope, Opens Facility To Research Collaboration",
+      "headline": "IEM–UEM Installs Scanning Electron Microscope",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18033297566919496",
+      "timestamp": "2026-12-15T03:55:03.937698+00:00"
     }
   ],
   "processed": [
@@ -4689,17 +4689,6 @@
         "reason": "A clarification regarding agricultural protections within a trade agreement, a specific economic detail."
       },
       "classified_at": "2026-12-15T03:03:00.340591+00:00"
-    },
-    {
-      "title": "IEM–UEM Installs Scanning Electron Microscope, Opens Facility To Research Collaboration",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/iemuem-installs-scanning-electron-microscope-opens-facility-to-research-collaboration-2026-12-15-143316",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A report on the installation of scientific equipment (Scanning Electron Microscope) for research collaboration, a notable public interest story."
-      },
-      "classified_at": "2026-12-15T03:03:00.340595+00:00"
     }
   ],
   "quota_cooldown": {
