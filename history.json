@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/after-8-day-hunt-what-lies-ahead-for-vandalur-s-man-eating-tiger-2026-12-13-143203",
-      "title": "After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-13T15:36:20.930194+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('After 8-Day Hunt, What Lies Ahead for Vandalur's 'Man-Eating' Tiger?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/eetha-actor-mohammed-zeeshan-ayyub-calls-out-bollywoods-portrayal-of-women-we-told-shallow-stories-ws-kl-10465295.html?comscorekw=jionews",
-      "title": "Eetha Actor Mohammed Zeeshan Ayyub Calls Out Bollywood's Portrayal Of Women: 'We Told Shallow Stories'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-13T16:33:38.917838+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 17."
-    },
-    {
       "url": "https://www.republicworld.com/sports/sri-lanka-stunned-india-in-vizag-mendis-and-rathnayake-steal-the-show-after-kohli-rohit-masterclass-2026-12-13-143209",
       "title": "Sri Lanka Stunned India In Vizag ODI: Mendis And Rathnayake Steal The Show After Kohli-Rohit Masterclass",
       "domain": "republicworld.com",
@@ -4591,20 +4573,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 19."
+    },
+    {
+      "url": "https://www.news18.com/india/kerala-police-use-artificial-traffic-jam-to-nab-notorious-criminal-veerappan-santhosh-ws-lt-10468666.html?comscorekw=jionews",
+      "title": "Kerala Police Use Artificial Traffic Jam To Nab Notorious Criminal 'Veerappan Santhosh'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-15T17:39:11.082609+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Kerala Police Use Artificial Traffic Jam To Nab Notorious Criminal 'Veerappan Santhosh'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/kerala-police-use-artificial-traffic-jam-to-nab-notorious-criminal-veerappan-santhosh-ws-lt-10468666.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "A local law enforcement operation to capture a criminal is a notable regional event."
-      },
-      "classified_at": "2026-12-15T16:11:25.828454+00:00"
-    },
     {
       "title": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip Amid Hasina Return Deadline",
       "domain": "news18.com",
