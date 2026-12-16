@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/delimitation-cross-voting-lalu-prasad-yadav-issues-show-cause-notices-to-daughter-misa-bharti-2-other-rjd-mps-ws-lrt-10451999.html?comscorekw=jionews",
-      "title": "Lalu Prasad Yadav Issues Show-Cause Notices To Misa Bharti And Two Other RJD MPs",
-      "headline": "Lalu Prasad Yadav Issues Show-Cause Notices To Misa Bharti And Two Other RJD MPs",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18166992745533040",
-      "timestamp": "2026-12-03T23:36:20.069194+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/ancient-wisdom-modern-tech-online-vaidya-ji-brings-ayush-doctors-to-your-home-2026-12-03-142477",
       "title": "Ancient Wisdom, Modern Tech: Online Vaidya Ji Brings AYUSH Doctors To Your Home",
       "headline": "AI-Powered Platform Connects Users With AYUSH Doctors Online",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18022289543957988",
       "timestamp": "2026-12-16T05:01:36.919089+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/indigo-back-to-normal-after-microsoft-azure-outage-grounds-280-flights-what-caused-the-disruption-2026-12-16-143425",
+      "title": "IndiGo Back To Normal After Microsoft Azure Outage Grounds 280 Flights; What Caused The Disruption?",
+      "headline": "IndiGo Back To Normal After Azure Outage Grounds 280 Flights",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18062914985803647",
+      "timestamp": "2026-12-16T05:38:05.642966+00:00"
     }
   ],
   "processed": [
@@ -4651,17 +4651,6 @@
         "reason": "Standard financial market report regarding index movements."
       },
       "classified_at": "2026-12-16T04:56:11.551849+00:00"
-    },
-    {
-      "title": "IndiGo Back To Normal After Microsoft Azure Outage Grounds 280 Flights; What Caused The Disruption?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/indigo-back-to-normal-after-microsoft-azure-outage-grounds-280-flights-what-caused-the-disruption-2026-12-16-143425",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "Disruption caused by a technical outage affecting a major airline."
-      },
-      "classified_at": "2026-12-16T04:56:11.551852+00:00"
     },
     {
       "title": "Three Students Killed, Four Injured as Autorickshaw Overturns in Telangana's Sangareddy",
