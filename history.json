@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/if-rebel-tmc-mps-are-disqualified-from-june-14-will-delimitation-bills-survive-what-constitution-says-ws-lt-10452644.html?comscorekw=jionews",
-      "title": "If Rebel TMC MPs Are Disqualified From June 14, Will Delimitation Bills Survive? What Constitution Says",
-      "headline": "If Rebel TMC MPs Are Disqualified From June 14, Will Delimitation Bills Survive?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18124268621098948",
-      "timestamp": "2026-12-04T09:49:00.858950+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/amit-shahs-mission-up-temple-visits-across-six-regions-to-be-key-focus-of-bjps-2027-campaign-ws-lt-10452806.html?comscorekw=jionews",
       "title": "Amit Shah's Mission UP: Temple Visits Across Six Regions To Be Key Focus Of BJP's 2027 Campaign",
       "headline": "Amit Shah's Mission UP: Temple Visits Key To BJP's 2027 Campaign",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18081957983761788",
       "timestamp": "2026-12-16T15:06:13.281751+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/sunjay-kapur-will-row-delhi-hc-directs-airtel-to-preserve-cdrs-of-sunjay-priya-sachdev-2026-12-16-143486",
+      "title": "Sunjay Kapur Will Row: Delhi HC Directs Airtel To Preserve CDRs Of Sunjay, Priya Sachdev",
+      "headline": "Delhi HC Orders Airtel To Preserve Sunjay Kapur's Call Records",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18025939319731278",
+      "timestamp": "2026-12-16T15:37:25.849079+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sunjay Kapur Will Row: Delhi HC Directs Airtel To Preserve CDRs Of Sunjay, Priya Sachdev",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/sunjay-kapur-will-row-delhi-hc-directs-airtel-to-preserve-cdrs-of-sunjay-priya-sachdev-2026-12-16-143486",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business & Law",
-        "reason": "A legal directive regarding the preservation of data in a corporate/celebrity dispute, which is a matter of public record but not of broad international consequence."
-      },
-      "classified_at": "2026-12-16T13:47:28.679228+00:00"
-    },
     {
       "title": "Despite Lack of Water Sports Infrastructure How Haryana, Manipur Rowers Dominated KIYG 2026",
       "domain": "republicworld.com",
