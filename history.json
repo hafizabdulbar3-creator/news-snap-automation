@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/akhilesh-yadav-vs-rahul-gandhi-will-delimitation-fallout-give-sp-chief-his-big-brother-moment-in-up-ws-l-10452159.html?comscorekw=jionews",
-      "title": "Akhilesh Vs Rahul Gandhi: Will Delimitation Fallout Give SP Chief His 'Big Brother' Moment?",
-      "headline": "SP Chief's 'Big Brother' Moment: Will Delimitation Fallout Favor Akhilesh Yadav?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18102895442671801",
-      "timestamp": "2026-12-04T06:10:04.232159+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/rahul-gandhi-cant-claim-moral-high-ground-in-delimitation-vote-congress-started-mandate-chori-ws-l-10452381.html?comscorekw=jionews",
       "title": "Rahul Gandhi Can't Claim Moral High Ground In Delimitation Vote. Congress Started 'Mandate Chori'",
       "headline": "Rahul Gandhi Can't Claim Moral High Ground In Delimitation Vote",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18041257619660275",
       "timestamp": "2026-12-16T11:37:27.691298+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/mohali-congress-chief-kamal-kishore-sharma-shot-outside-party-office-in-chandigarh-2026-12-16-143474",
+      "title": "Mohali Congress Chief Kamal Kishore Sharma Shot Outside Punjab Congress Headquarters in Chandigarh",
+      "headline": "Mohali Congress Chief Shot Dead Outside Punjab Congress HQ",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17930638821205874",
+      "timestamp": "2026-12-16T12:03:24.230901+00:00"
     }
   ],
   "processed": [
@@ -4651,17 +4651,6 @@
         "reason": "A diplomatic visit and meeting with the diaspora is a standard engagement for a national leader."
       },
       "classified_at": "2026-12-16T11:37:04.816804+00:00"
-    },
-    {
-      "title": "Mohali Congress Chief Kamal Kishore Sharma Shot Outside Punjab Congress Headquarters in Chandigarh",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/mohali-congress-chief-kamal-kishore-sharma-shot-outside-party-office-in-chandigarh-2026-12-16-143474",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Crime",
-        "reason": "A political leader being shot is a significant violent incident with potential political implications."
-      },
-      "classified_at": "2026-12-16T11:37:04.816807+00:00"
     },
     {
       "title": "'Mother of All Deals'!: PM Modi Arrives in Brussels for Historic India-EU FTA",
