@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/guwahati/assam-rifles-state-police-crpf-bsf-destroy-510-acres-of-illegal-poppy-cultivation-in-manipur-ws-l-10452397.html?comscorekw=jionews",
-      "title": "Assam Rifles, State Police, CRPF, BSF Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
-      "headline": "Security Forces Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18121379159112461",
-      "timestamp": "2026-12-04T09:23:09.711475+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/if-rebel-tmc-mps-are-disqualified-from-june-14-will-delimitation-bills-survive-what-constitution-says-ws-lt-10452644.html?comscorekw=jionews",
       "title": "If Rebel TMC MPs Are Disqualified From June 14, Will Delimitation Bills Survive? What Constitution Says",
       "headline": "If Rebel TMC MPs Are Disqualified From June 14, Will Delimitation Bills Survive?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18035980175884990",
       "timestamp": "2026-12-16T14:39:57.114455+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/rohit-sharma-s-record-breaking-179-powers-india-to-mammoth-3978-in-bengaluru-odi-2026-12-16-143466",
+      "title": "Rohit Sharma's Record-Breaking 179 Powers India To Mammoth 397/8 In Bengaluru ODI",
+      "headline": "Rohit Sharma Smashes 179 As India Post 397/8 Against Sri Lanka",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18081957983761788",
+      "timestamp": "2026-12-16T15:06:13.281751+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Rohit Sharma's Record-Breaking 179 Powers India To Mammoth 397/8 In Bengaluru ODI",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/rohit-sharma-s-record-breaking-179-powers-india-to-mammoth-3978-in-bengaluru-odi-2026-12-16-143466",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A notable cricket record and match result, which is of public interest but falls under sports coverage."
-      },
-      "classified_at": "2026-12-16T13:47:28.679225+00:00"
-    },
     {
       "title": "Sunjay Kapur Will Row: Delhi HC Directs Airtel To Preserve CDRs Of Sunjay, Priya Sachdev",
       "domain": "republicworld.com",
