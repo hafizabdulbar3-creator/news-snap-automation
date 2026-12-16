@@ -4609,6 +4609,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/second-year-btech-student-dies-after-fall-from-hostel-building-in-dadri-2026-12-16-143412",
+      "title": "Second-Year B.Tech Student Dies After Fall From Hostel Building In Dadri",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-16T01:17:42.207244+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
