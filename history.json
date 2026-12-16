@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/false-completely-without-merit-trump-slams-reports-on-replacing-war-secretary-hegseth-2026-12-03-142469",
-      "title": "'False, Completely Without Merit': Trump Slams Reports on Replacing War Secretary Hegseth",
-      "headline": "Trump Rejects Reports of Replacing Pentagon Chief Hegseth",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18109101812002308",
-      "timestamp": "2026-12-03T16:27:23.117688+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/not-about-who-huang-slept-with-elizabeth-warren-questions-nvidia-s-role-in-china-chip-smuggling-2026-12-03-142471",
       "title": "'Not About Who Huang Slept With': Elizabeth Warren Questions Nvidia's Role in China Chip Smuggling",
       "headline": "Warren Questions Nvidia CEO Over China Chip Smuggling",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18406141795206567",
       "timestamp": "2026-12-16T01:54:26.196739+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/asansol-mine-explosion-death-toll-rises-to-8-as-rescue-operations-enter-day-4-2026-12-16-143415",
+      "title": "Asansol Mine Explosion: Death Toll Rises to 8 as Rescue Operations Enter Day 4",
+      "headline": "Asansol Mine Explosion: Death Toll Rises to 8 as Rescue Operations Enter Day 4",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18103381985104133",
+      "timestamp": "2026-12-16T02:20:31.129676+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "From AI Skills to Clean Energy: PM Modi Unveils 10-Point G20 Agenda for Global South",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/from-ai-skills-to-clean-energy-pm-modi-unveils-10-point-g20-agenda-for-global-south-2026-12-16-143416",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "PM Modi's G20 agenda addresses critical global issues like AI and clean energy, representing a significant geopolitical initiative."
+      },
+      "classified_at": "2026-12-16T02:20:00.942919+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
