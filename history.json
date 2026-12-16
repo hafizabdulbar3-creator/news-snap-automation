@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/hyderabad-news/babies-sourced-from-gujarat-sold-in-hyderabad-inside-an-interstate-baby-selling-racket-ws-l-10452142.html?comscorekw=jionews",
-      "title": "Babies Sourced From Gujarat, Sold In Hyderabad: Inside An Interstate Baby-Selling Racket",
-      "headline": "Babies Sourced From Gujarat Sold In Hyderabad",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17962836801266206",
-      "timestamp": "2026-12-04T04:52:01.650832+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/travel/winter-charm-returns-to-himachal-fresh-snowfall-in-manali-raises-hopes-of-a-strong-tourist-season-2026-12-04-142503",
       "title": "Winter Charm Returns To Himachal - Fresh Snowfall In Manali Raises Hopes Of A Strong Tourist Season",
       "headline": "Manali Blanketed In Snow As Winter Charm Returns To Himachal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18346944793257809",
       "timestamp": "2026-12-16T10:14:14.161529+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-road-rage-tcs-techie-attacked-with-iron-rod-stone-after-asking-drivers-to-clear-road-ws-l-10469565.html?comscorekw=jionews",
+      "title": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod, Stone After Asking Drivers To Clear Road",
+      "headline": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod After Asking Drivers To Clear",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17880679953676721",
+      "timestamp": "2026-12-16T10:45:42.863892+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod, Stone After Asking Drivers To Clear Road",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-road-rage-tcs-techie-attacked-with-iron-rod-stone-after-asking-drivers-to-clear-road-ws-l-10469565.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "Report on a local road rage incident."
-      },
-      "classified_at": "2026-12-16T08:55:37.235766+00:00"
-    },
     {
       "title": "Pappu Yadav Denied Z-Category Security By High Court, Centre Directed To Reconsider",
       "domain": "republicworld.com",
