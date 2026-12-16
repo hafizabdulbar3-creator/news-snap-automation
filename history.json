@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/nvidia-ceo-jensen-huang-admits-ai-chips-are-being-smuggled-into-china-cites-complex-global-supply-chain-2026-12-03-142472",
-      "title": "Nvidia CEO Jensen Huang Admits AI Chips Are Being Smuggled Into China, Cites Complex Global Supply Chain",
-      "headline": "Nvidia CEO Admits AI Chips Being Smuggled Into China",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17917581861664440",
-      "timestamp": "2026-12-03T17:19:30.935465+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/nvidia-has-not-sold-restricted-chips-jensen-huang-testifies-before-key-senate-committee-ws-l-10451879.html?comscorekw=jionews",
       "title": "'Regretfully, I Do...': Jensen Huang Admits Sensitive Nvidia Chips Being Smuggled Overseas",
       "headline": "Nvidia CEO Admits Restricted Chips Being Smuggled Overseas",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18655008619007737",
       "timestamp": "2026-12-16T02:46:23.388815+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-says-he-is-proud-of-iran-war-at-g20-calls-rising-oil-prices-a-small-price-to-pay-2026-12-16-143419",
+      "title": "Trump Says He Is 'Proud' of Iran War at G20, Calls Rising Oil Prices a 'Small Price to Pay'",
+      "headline": "Trump Says He Is 'Proud' of Iran War at G20, Calls Rising Oil Prices",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18032205608872792",
+      "timestamp": "2026-12-16T03:12:21.936706+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Asian Stocks Fall Sharply As Worries Over AI Trade, US Rate Hikes Swirl",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-ws-l-10468977.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A standard financial market report regarding economic trends and stock performance."
+      },
+      "classified_at": "2026-12-16T03:11:57.191267+00:00"
+    },
+    {
+      "title": "Trump Claims Greenland Is 'Ours Forever' In Bold Statement During G20 Closing Remarks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-claims-greenland-is-ours-forever-in-bold-statement-during-g20-closing-remarks-2026-12-16-143417",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A notable political statement regarding international territory, though less consequential than war."
+      },
+      "classified_at": "2026-12-16T03:11:57.191286+00:00"
+    },
+    {
+      "title": "Meloni Says Zelenskyy Should Have Been Invited to G20, Argues Putin Is 'The One Who Is Not Dancing'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/meloni-says-zelenskyy-should-have-been-invited-to-g20-argues-putin-is-the-one-who-is-not-dancing-2026-12-16-143418",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A standard diplomatic commentary regarding international summits and invitations."
+      },
+      "classified_at": "2026-12-16T03:11:57.191289+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
