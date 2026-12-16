@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/the-silent-thief-why-inflation-makes-safe-savings-risky-2026-12-04-142528",
-      "title": "The Silent Thief: Why Inflation Makes 'Safe' Savings Risky",
-      "headline": "Why Inflation Makes 'Safe' Savings Risky",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18193001842416445",
-      "timestamp": "2026-12-04T12:04:32.403395+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/west-bengal-speaker-reappoints-ritabrata-banerjee-as-lop-akhruzzaman-as-chief-whip-after-court-order-2026-12-04-142525",
       "title": "West Bengal Speaker Reappoints Ritabrata Banerjee as LoP, Akhruzzaman as Chief Whip After Court Order",
       "headline": "West Bengal Speaker Reappoints LoP, Chief Whip After Court Order",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18131149945910420",
       "timestamp": "2026-12-16T17:32:24.321580+00:00"
+    },
+    {
+      "url": "https://www.news18.com/explainers/indias-china-moment-the-indian-industries-positioned-to-capture-billions-from-the-eu-trade-deal-ws-lrt-10470687.html?comscorekw=jionews",
+      "title": "India's China Moment? The Indian Industries Positioned To Capture Billions From The EU Trade Deal",
+      "headline": "India's China Moment? Industries Positioned To Capture Billions From EU Trade Deal",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18089451506706232",
+      "timestamp": "2026-12-16T17:58:52.150810+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump's TRIPP Gets Longer: Will Asia-Europe Trade Corridor Help India?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/explainers/trumps-tripp-get-longer-will-asia-europe-trade-corridor-help-india-ws-klr-10469705.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business & Economy",
+        "reason": "Discusses the impact of a trade corridor on India, falling under economic policy and trade analysis."
+      },
+      "classified_at": "2026-12-16T17:58:24.853534+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
