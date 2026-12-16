@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/pm-modi-holds-roadshow-in-tirupati-with-chandrababu-naidu-gets-grand-welcome-ahead-of-temple-visit-2026-12-04-142537",
-      "title": "PM Modi Holds Roadshow In Tirupati With Chandrababu Naidu, Gets Grand Welcome Ahead Of Temple Visit",
-      "headline": "PM Modi Holds Grand Roadshow in Tirupati With Chandrababu Naidu",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18110602469346325",
-      "timestamp": "2026-12-04T13:01:41.940168+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/india-us-hold-counter-terrorism-talks-in-canberra-reaffirm-joint-fight-against-all-forms-of-terror-2026-12-04-142538",
       "title": "India, US Hold Counter-terrorism Talks in Canberra; Reaffirm Joint Fight against all Forms of Terror",
       "headline": "India, US Hold Counter-terrorism Talks in Canberra",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18079016264762591",
       "timestamp": "2026-12-16T18:30:06.965349+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/israeli-strike-on-un-facility-in-syria-kills-2-nepalese-peacekeepers-12-others-injured-un-chief-says-2026-12-16-143502",
+      "title": "Israeli Strike on UN Facility in Syria Kills 2 Nepalese Peacekeepers, 12 Others Injured",
+      "headline": "Israeli Strike on UN Facility in Syria Kills 2 Nepalese Peacekeepers",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18147362449609682",
+      "timestamp": "2026-12-16T18:56:27.284187+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,41 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Winter Nutrition, Naturally: The Plant-Based Omega-3 Goodness of Chilean Walnuts",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/winter-nutrition-naturally-the-plant-based-omega-3-goodness-of-chilean-walnuts-2026-12-16-143504",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "A feature article about nutrition and health benefits, which is a legitimate public interest topic but does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-16T18:56:02.170721+00:00"
+    },
+    {
+      "title": "Rasmalé: The $20 Billion Waterfront Project Changing the Maldives",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/rasmale-the-20-billion-waterfront-project-changing-the-maldives-2026-12-16-143505",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A report on a specific economic development project in the Maldives, which is a regional economic trend rather than a global crisis or summit."
+      },
+      "classified_at": "2026-12-16T18:56:02.170737+00:00"
+    },
+    {
+      "title": "Five Years to the Big League: Smartworld Developers Remarkable Rise in NCR's Real Estate Market",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/five-years-to-the-big-league-smartworld-developers-remarkable-rise-in-ncr-s-real-estate-market-2026-12-16-143503",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate milestone regarding a real estate developer, which falls under national/regional economic trends."
+      },
+      "classified_at": "2026-12-16T18:56:02.170741+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
