@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/lifestyle/art-culture/more-than-bridal-art-how-indias-beloved-mehendi-tradition-earned-a-spot-on-unescos-global-stage-2026-12-04-142481",
-      "title": "More Than Bridal Art, How India's Beloved Mehendi Tradition Earned A Spot On UNESCO's Global Stage",
-      "headline": "India's Mehendi Tradition Earns UNESCO Global Recognition",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18122933450022207",
-      "timestamp": "2026-12-04T03:07:46.644810+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/russia-not-genuinely-interested-in-ending-war-in-ukraine-us-secretary-of-state-tells-nato-allies-2026-12-04-142497",
       "title": "Russia Not Genuinely Interested in Ending War in Ukraine: US Secretary of State Tells NATO Allies",
       "headline": "Russia Not Genuinely Interested in Ending War in Ukraine: US Secretary of State",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18114967451634414",
       "timestamp": "2026-12-16T08:26:06.644518+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/can-congress-rjd-rift-rock-hemant-soren-govt-what-jharkhands-numbers-say-ws-kl-10469587.html?comscorekw=jionews",
+      "title": "Can Congress-RJD Rift Rock Hemant Soren Govt? What Jharkhand's Numbers Say",
+      "headline": "Can Congress-RJD Rift Rock Hemant Soren Govt?",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18132328699888888",
+      "timestamp": "2026-12-16T08:56:05.546949+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,74 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Anand Mahindra Welcomes DocuBay Screening Room With PVR Cinemas, Says Real-Life Stories Can Rival Fiction",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/celebrities/reality-can-be-every-bit-as-riveting-as-fiction-anand-mahindra-welcomes-docubay-pvr-s-initiative-to-bring-documentaries-to-cinemas-2026-12-16-143459",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Corporate partnership announcement and industry commentary."
+      },
+      "classified_at": "2026-12-16T08:55:37.235758+00:00"
+    },
+    {
+      "title": "Has Security Cover Become a Status Symbol? SC Questions Need for Z+ Protection for Abhishek Banerjee",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/has-security-cover-become-a-status-symbol-sc-questions-need-for-z-protection-for-abhishek-banerjee-2026-12-16-143460",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Legal and political debate regarding security protocols for politicians."
+      },
+      "classified_at": "2026-12-16T08:55:37.235760+00:00"
+    },
+    {
+      "title": "Girl's Grit, Surgeons' Skill & Ayushman Bharat: How A Teenager Who Drank Acid Is Learning To Eat Again",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/girls-grit-surgeons-skill-ayushman-bharat-how-a-teenager-who-drank-acid-is-learning-to-eat-again-ws-klrt-10469506.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "Human interest story about medical treatment and healthcare policy."
+      },
+      "classified_at": "2026-12-16T08:55:37.235762+00:00"
+    },
+    {
+      "title": "Who Is Nagma Shaikh? Mumbai Influencer Arrested After Police Seize MD Drugs Worth Rs 45 Lakh",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/who-is-nagma-shaikh-mumbai-influencer-arrested-after-police-seize-md-drugs-worth-rs-45-lakh-ws-kl-10469648.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Report on a criminal arrest involving drugs."
+      },
+      "classified_at": "2026-12-16T08:55:37.235764+00:00"
+    },
+    {
+      "title": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod, Stone After Asking Drivers To Clear Road",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-road-rage-tcs-techie-attacked-with-iron-rod-stone-after-asking-drivers-to-clear-road-ws-l-10469565.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "Report on a local road rage incident."
+      },
+      "classified_at": "2026-12-16T08:55:37.235766+00:00"
+    },
+    {
+      "title": "Pappu Yadav Denied Z-Category Security By High Court, Centre Directed To Reconsider",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-hc-declines-to-grant-z-category-security-to-pappu-yadav-asks-him-to-submit-fresh-representation-to-centre-2026-12-16-143453",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Update on security clearance for a political figure."
+      },
+      "classified_at": "2026-12-16T08:55:37.235767+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
