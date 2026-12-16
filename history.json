@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/radixweb-ceo-divyesh-patel-on-the-ai-productivity-paradox-why-faster-software-development-isn-t-enough-2026-12-03-142479",
-      "title": "Radixweb CEO Divyesh Patel on the AI Productivity Paradox: Why Faster Software Development Isn't Enough",
-      "headline": "Radixweb CEO: AI Speed Isn't Enough for Real Software Advantage",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18143754319724759",
-      "timestamp": "2026-12-04T00:28:24.316454+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/lords-mark-industries-ventures-beyond-human-healthcare-with-lords-vetcare-2026-12-03-142478",
       "title": "Lord's Mark Industries Ventures Beyond Human Healthcare With Lord's VetCare",
       "headline": "Lord's Mark Industries Launches Lord's VetCare for Veterinary Sector",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18022584458974697",
       "timestamp": "2026-12-16T06:04:07.120628+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/three-students-killed-four-injured-as-autorickshaw-overturns-in-telangana-s-sangareddy-2026-12-16-143424",
+      "title": "Three Students Killed, Four Injured as Autorickshaw Overturns in Telangana's Sangareddy",
+      "headline": "Three Students Killed, Four Injured in Sangareddy Accident",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17896304124452957",
+      "timestamp": "2026-12-16T06:29:54.427184+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "High-level diplomatic pressure involving a major world leader and a key geopolitical figure."
       },
       "classified_at": "2026-12-16T04:56:11.551838+00:00"
-    },
-    {
-      "title": "Three Students Killed, Four Injured as Autorickshaw Overturns in Telangana's Sangareddy",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/three-students-killed-four-injured-as-autorickshaw-overturns-in-telangana-s-sangareddy-2026-12-16-143424",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "Report on a traffic accident resulting in casualties."
-      },
-      "classified_at": "2026-12-16T04:56:11.551854+00:00"
     },
     {
       "title": "'Very Fruitful Conversation': PM Modi Speaks With Italian Counterpart Meloni: What Did They Discuss?",
