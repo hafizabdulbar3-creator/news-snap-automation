@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/resuming-israeli-strikes-on-iran-after-new-govt-forms-would-certainly-make-sense-trump-2026-12-04-142517",
-      "title": "Resuming Israeli Strikes on Iran After New Govt Forms 'Would Certainly Make Sense': Trump",
-      "headline": "Trump: Resuming Israeli Strikes on Iran 'Would Certainly Make Sense",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18105246254423627",
-      "timestamp": "2026-12-04T08:30:47.582419+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/welcome-home-captain-sahab-rahul-gandhis-message-for-amarinder-singhs-return-to-congress-ws-l-10452669.html?comscorekw=jionews",
       "title": "'Welcome Home, Captain Sahab': Rahul Gandhi's Message For Amarinder Singh's Return To Congress",
       "headline": "Rahul Gandhi Welcomes Amarinder Singh Back Into Congress",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17895505542468438",
       "timestamp": "2026-12-16T13:47:51.609518+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/science/space/former-drdo-chief-g-satheesh-reddy-elected-fellow-of-us-aerospace-body-aiaa-for-defence-contributions-2026-12-16-143484",
+      "title": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body AIAA for Defence Contributions",
+      "headline": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18147856372718891",
+      "timestamp": "2026-12-16T14:13:59.886305+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body AIAA for Defence Contributions",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/science/space/former-drdo-chief-g-satheesh-reddy-elected-fellow-of-us-aerospace-body-aiaa-for-defence-contributions-2026-12-16-143484",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology & Defense",
-        "reason": "A professional honor for a defense scientist, relevant to the industry but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-16T13:47:28.679205+00:00"
-    },
     {
       "title": "Rohit Sharma's Record-Breaking 179 Powers India To Mammoth 397/8 In Bengaluru ODI",
       "domain": "republicworld.com",
