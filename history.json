@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/election-time-hindus-cm-yogi-takes-dig-at-rahul-gandhi-akhilesh-yadav-over-temple-visits-ws-kl-10466409.html?comscorekw=jionews",
-      "title": "'Election-Time Hindus': CM Yogi Takes Dig At Rahul Gandhi, Akhilesh Yadav Over Temple Visits",
-      "domain": "news18.com",
-      "timestamp": "2026-12-14T13:08:10.628874+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/india/end-of-the-road-for-rjd-alliance-bihar-congress-to-reconsider-30-year-tie-up-at-key-meet-today-ws-kl-10467214.html?comscorekw=jionews",
       "title": "End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today",
       "domain": "news18.com",
@@ -4627,20 +4618,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/two-indian-origin-men-arrested-in-us-over-alleged-200-million-nvidia-chip-theft-2026-12-16-143499",
+      "title": "Two Indian-Origin Men Arrested in US Over Alleged $200 Million Nvidia Chip Theft, FBI Probing Case",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-16T17:26:48.232706+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Two Indian-Origin Men Arrested in US Over Alleged $200 Million Nvidia Chip Theft, FBI Probing Case",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/two-indian-origin-men-arrested-in-us-over-alleged-200-million-nvidia-chip-theft-2026-12-16-143499",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The alleged theft of $200 million worth of advanced Nvidia chips involves international law enforcement and has major implications for global supply chains and national security."
-      },
-      "classified_at": "2026-12-16T17:00:48.624910+00:00"
-    },
     {
       "title": "India, Belgium Elevate Ties To Strategic Partnership After PM Modi-Bart De Wever Talks In Brussels",
       "domain": "republicworld.com",
