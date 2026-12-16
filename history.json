@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/amit-shahs-mission-up-temple-visits-across-six-regions-to-be-key-focus-of-bjps-2027-campaign-ws-lt-10452806.html?comscorekw=jionews",
-      "title": "Amit Shah's Mission UP: Temple Visits Across Six Regions To Be Key Focus Of BJP's 2027 Campaign",
-      "headline": "Amit Shah's Mission UP: Temple Visits Key To BJP's 2027 Campaign",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18126250094282216",
-      "timestamp": "2026-12-04T10:14:52.228612+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/mumbais-anti-encroachment-drive-bmc-tears-down-231-illegal-constructions-in-4-days-ws-l-10452749.html?comscorekw=jionews",
       "title": "Mumbai's Anti-Encroachment Drive: BMC Tears Down 231 Illegal Constructions In 4 Days",
       "headline": "BMC Razes 231 Illegal Structures In Mumbai In 4 Days",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18025939319731278",
       "timestamp": "2026-12-16T15:37:25.849079+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/despite-lack-of-water-sports-infrastructure-how-haryana-manipur-rowers-dominated-kiyg-2026-2026-12-16-143487",
+      "title": "Despite Lack of Water Sports Infrastructure How Haryana, Manipur Rowers Dominated KIYG 2026",
+      "headline": "Haryana, Manipur Rowers Dominate KIYG 2026 Despite Lack of Water Sports Infrastructure",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18133797307928345",
+      "timestamp": "2026-12-16T16:03:31.198240+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Despite Lack of Water Sports Infrastructure How Haryana, Manipur Rowers Dominated KIYG 2026",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/despite-lack-of-water-sports-infrastructure-how-haryana-manipur-rowers-dominated-kiyg-2026-2026-12-16-143487",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "An analysis of sports performance and infrastructure in a specific regional event (Kalinga Institute of Sports Games)."
-      },
-      "classified_at": "2026-12-16T13:47:28.679230+00:00"
-    },
     {
       "title": "Supreme Court Asks Centre to Examine Need for Gender-Neutral Laws on Sexual Assault Against Men",
       "domain": "republicworld.com",
