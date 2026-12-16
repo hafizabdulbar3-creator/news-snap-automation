@@ -4693,12 +4693,12 @@
   },
   "token_metadata": {
     "token_type": "bearer",
-    "expires_in": 5184000,
-    "refreshed_at": "2026-12-15T23:43:39.702348+00:00",
-    "expires_at": "2027-02-13T23:43:39.702348+00:00",
+    "expires_in": 5129779,
+    "refreshed_at": "2026-12-16T14:47:20.294689+00:00",
+    "expires_at": "2027-02-13T23:43:39.294689+00:00",
     "secret_updated": true,
     "secret_status": "UPDATED_SUCCESSFULLY",
     "status": "HEALTHY",
-    "updated_at": "2026-12-15T23:43:40.987350+00:00"
+    "updated_at": "2026-12-16T14:47:21.433493+00:00"
   }
 }
