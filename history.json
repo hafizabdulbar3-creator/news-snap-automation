@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/india-us-hold-counter-terrorism-talks-in-canberra-reaffirm-joint-fight-against-all-forms-of-terror-2026-12-04-142538",
-      "title": "India, US Hold Counter-terrorism Talks in Canberra; Reaffirm Joint Fight against all Forms of Terror",
-      "headline": "India, US Hold Counter-terrorism Talks in Canberra",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18042032972851482",
-      "timestamp": "2026-12-04T13:33:22.224568+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/captains-congress-return-was-inevitable-how-else-could-he-alter-punjabs-political-equations-ws-blrt-10453150.html?comscorekw=jionews",
       "title": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
       "headline": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18147362449609682",
       "timestamp": "2026-12-16T18:56:27.284187+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/winter-nutrition-naturally-the-plant-based-omega-3-goodness-of-chilean-walnuts-2026-12-16-143504",
+      "title": "Winter Nutrition, Naturally: The Plant-Based Omega-3 Goodness of Chilean Walnuts",
+      "headline": "Winter Nutrition: Chilean Walnuts Pack Plant-Based Omega-3",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18033219614701112",
+      "timestamp": "2026-12-16T19:28:05.822845+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Winter Nutrition, Naturally: The Plant-Based Omega-3 Goodness of Chilean Walnuts",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/winter-nutrition-naturally-the-plant-based-omega-3-goodness-of-chilean-walnuts-2026-12-16-143504",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Lifestyle",
-        "reason": "A feature article about nutrition and health benefits, which is a legitimate public interest topic but does not rise to the level of a major geopolitical event."
-      },
-      "classified_at": "2026-12-16T18:56:02.170721+00:00"
-    },
     {
       "title": "Rasmalé: The $20 Billion Waterfront Project Changing the Maldives",
       "domain": "republicworld.com",
