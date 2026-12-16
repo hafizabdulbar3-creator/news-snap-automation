@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/russia-not-genuinely-interested-in-ending-war-in-ukraine-us-secretary-of-state-tells-nato-allies-2026-12-04-142497",
-      "title": "Russia Not Genuinely Interested in Ending War in Ukraine: US Secretary of State Tells NATO Allies",
-      "headline": "Russia Not Genuinely Interested in Ending War in Ukraine: US Secretary of State",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18117894455163385",
-      "timestamp": "2026-12-04T03:33:57.767361+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/ghaziabad/luxury-car-demanded-as-dowry-newlywed-teacher-found-dead-days-after-wedding-husband-and-in-laws-held-ws-l-10452078.html?comscorekw=jionews",
       "title": "'Luxury Car Demanded As Dowry': Newlywed Teacher Found Dead Days After Wedding, Husband And In-Laws Held",
       "headline": "Teacher Found Dead, Husband And In-Laws Arrested Over Dowry Demand",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18132328699888888",
       "timestamp": "2026-12-16T08:56:05.546949+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/celebrities/reality-can-be-every-bit-as-riveting-as-fiction-anand-mahindra-welcomes-docubay-pvr-s-initiative-to-bring-documentaries-to-cinemas-2026-12-16-143459",
+      "title": "Anand Mahindra Welcomes DocuBay Screening Room With PVR Cinemas, Says Real-Life Stories Can Rival Fiction",
+      "headline": "Mahindra Welcomes DocuBay & PVR Initiative to Bring Documentaries to Cinemas",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18080546396772308",
+      "timestamp": "2026-12-16T09:22:14.611224+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Anand Mahindra Welcomes DocuBay Screening Room With PVR Cinemas, Says Real-Life Stories Can Rival Fiction",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/celebrities/reality-can-be-every-bit-as-riveting-as-fiction-anand-mahindra-welcomes-docubay-pvr-s-initiative-to-bring-documentaries-to-cinemas-2026-12-16-143459",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Corporate partnership announcement and industry commentary."
-      },
-      "classified_at": "2026-12-16T08:55:37.235758+00:00"
-    },
     {
       "title": "Has Security Cover Become a Status Symbol? SC Questions Need for Z+ Protection for Abhishek Banerjee",
       "domain": "republicworld.com",
