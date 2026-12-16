@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/not-about-who-huang-slept-with-elizabeth-warren-questions-nvidia-s-role-in-china-chip-smuggling-2026-12-03-142471",
-      "title": "'Not About Who Huang Slept With': Elizabeth Warren Questions Nvidia's Role in China Chip Smuggling",
-      "headline": "Warren Questions Nvidia CEO Over China Chip Smuggling",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18132495184860730",
-      "timestamp": "2026-12-03T16:53:55.935200+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/nvidia-ceo-jensen-huang-admits-ai-chips-are-being-smuggled-into-china-cites-complex-global-supply-chain-2026-12-03-142472",
       "title": "Nvidia CEO Jensen Huang Admits AI Chips Are Being Smuggled Into China, Cites Complex Global Supply Chain",
       "headline": "Nvidia CEO Admits AI Chips Being Smuggled Into China",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18103381985104133",
       "timestamp": "2026-12-16T02:20:31.129676+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/from-ai-skills-to-clean-energy-pm-modi-unveils-10-point-g20-agenda-for-global-south-2026-12-16-143416",
+      "title": "From AI Skills to Clean Energy: PM Modi Unveils 10-Point G20 Agenda for Global South",
+      "headline": "PM Modi Unveils 10-Point G20 Agenda for Global South",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18655008619007737",
+      "timestamp": "2026-12-16T02:46:23.388815+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "From AI Skills to Clean Energy: PM Modi Unveils 10-Point G20 Agenda for Global South",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/from-ai-skills-to-clean-energy-pm-modi-unveils-10-point-g20-agenda-for-global-south-2026-12-16-143416",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "PM Modi's G20 agenda addresses critical global issues like AI and clean energy, representing a significant geopolitical initiative."
-      },
-      "classified_at": "2026-12-16T02:20:00.942919+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
