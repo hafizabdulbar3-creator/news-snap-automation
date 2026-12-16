@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/welcome-home-captain-sahab-rahul-gandhis-message-for-amarinder-singhs-return-to-congress-ws-l-10452669.html?comscorekw=jionews",
-      "title": "'Welcome Home, Captain Sahab': Rahul Gandhi's Message For Amarinder Singh's Return To Congress",
-      "headline": "Rahul Gandhi Welcomes Amarinder Singh Back Into Congress",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18107053064037218",
-      "timestamp": "2026-12-04T08:56:54.469978+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/guwahati/assam-rifles-state-police-crpf-bsf-destroy-510-acres-of-illegal-poppy-cultivation-in-manipur-ws-l-10452397.html?comscorekw=jionews",
       "title": "Assam Rifles, State Police, CRPF, BSF Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
       "headline": "Security Forces Destroy 510 Acres Of Illegal Poppy Cultivation In Manipur",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18147856372718891",
       "timestamp": "2026-12-16T14:13:59.886305+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/india-vs-sri-lanka-live-cricket-score-2nd-odi-ind-vs-sl-latest-scorecard-bengaluru-match-updates-liveblog-ws-l-10469495.html?comscorekw=jionews",
+      "title": "Rohit Sharma Scores Magnificent 179 to Post Massive Total Against Sri Lanka",
+      "headline": "Rohit Sharma Scores Magnificent 179 to Post Massive Total Against Sri Lanka",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18035980175884990",
+      "timestamp": "2026-12-16T14:39:57.114455+00:00"
     }
   ],
   "processed": [
@@ -4673,17 +4673,6 @@
         "reason": "A Supreme Court directive asking the government to examine a legal issue, which is a matter of public interest and judicial oversight."
       },
       "classified_at": "2026-12-16T13:47:28.679232+00:00"
-    },
-    {
-      "title": "Rohit Sharma Scores Magnificent 179 to Post Massive Total Against Sri Lanka",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/india-vs-sri-lanka-live-cricket-score-2nd-odi-ind-vs-sl-latest-scorecard-bengaluru-match-updates-liveblog-ws-l-10469495.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A notable cricket record and match result, which is of public interest but falls under sports coverage."
-      },
-      "classified_at": "2026-12-16T13:47:28.679235+00:00"
     }
   ],
   "quota_cooldown": {
