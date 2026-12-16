@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/captains-congress-return-was-inevitable-how-else-could-he-alter-punjabs-political-equations-ws-blrt-10453150.html?comscorekw=jionews",
-      "title": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
-      "headline": "Captain's Congress Return Was 'Inevitable': How Else Could He Alter Punjab's Political Equations?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18107077031379070",
-      "timestamp": "2026-12-04T13:59:23.154627+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/doesn-t-matter-where-he-goes-sukhbir-badal-dismisses-amarinder-singh-s-return-to-congress-2026-12-04-142529",
       "title": "'Doesn't Matter Where He Goes': Sukhbir Badal Dismisses Amarinder Singh's Return to Congress",
       "headline": "Sukhbir Badal: Amarinder Singh's Return Holds No Significance",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18033219614701112",
       "timestamp": "2026-12-16T19:28:05.822845+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/rasmale-the-20-billion-waterfront-project-changing-the-maldives-2026-12-16-143505",
+      "title": "Rasmalé: The $20 Billion Waterfront Project Changing the Maldives",
+      "headline": "Eagle Hills Unveils $20 Billion Rasmalé Project in Maldives",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18127170316992289",
+      "timestamp": "2026-12-16T19:59:20.128101+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Rasmalé: The $20 Billion Waterfront Project Changing the Maldives",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/rasmale-the-20-billion-waterfront-project-changing-the-maldives-2026-12-16-143505",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A report on a specific economic development project in the Maldives, which is a regional economic trend rather than a global crisis or summit."
-      },
-      "classified_at": "2026-12-16T18:56:02.170737+00:00"
-    },
     {
       "title": "Five Years to the Big League: Smartworld Developers Remarkable Rise in NCR's Real Estate Market",
       "domain": "republicworld.com",
