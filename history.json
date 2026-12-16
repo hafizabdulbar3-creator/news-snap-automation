@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/india-canada-trade-deals-must-deliver-not-just-promise-the-claw-back-clause-giving-india-leverage-ws-lt-10465819.html?comscorekw=jionews",
-      "title": "Trade Deals Must Deliver, Not Just Promise: The 'Claw Back' Clause Giving India Leverage",
-      "domain": "news18.com",
-      "timestamp": "2026-12-14T08:10:53.434367+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 17."
-    },
-    {
-      "url": "https://www.republicworld.com/india/tell-that-young-man-to-control-himself-suvendu-adhikari-hits-back-at-abhishek-banerjee-2026-12-14-143265",
-      "title": "'Tell That Young Man to Control Himself': Suvendu Adhikari Hits Back at Abhishek Banerjee",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-14T08:42:11.832298+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/election-time-hindus-cm-yogi-takes-dig-at-rahul-gandhi-akhilesh-yadav-over-temple-visits-ws-kl-10466409.html?comscorekw=jionews",
       "title": "'Election-Time Hindus': CM Yogi Takes Dig At Rahul Gandhi, Akhilesh Yadav Over Temple Visits",
       "domain": "news18.com",
@@ -4636,20 +4618,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/who-is-nagma-shaikh-mumbai-influencer-arrested-after-police-seize-md-drugs-worth-rs-45-lakh-ws-kl-10469648.html?comscorekw=jionews",
+      "title": "Who Is Nagma Shaikh? Mumbai Influencer Arrested After Police Seize MD Drugs Worth Rs 45 Lakh",
+      "domain": "news18.com",
+      "timestamp": "2026-12-16T10:39:57.179853+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Who Is Nagma Shaikh? Mumbai Influencer Arrested After Police Seize MD Drugs Worth Rs 45 Lakh",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/who-is-nagma-shaikh-mumbai-influencer-arrested-after-police-seize-md-drugs-worth-rs-45-lakh-ws-kl-10469648.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Report on a criminal arrest involving drugs."
-      },
-      "classified_at": "2026-12-16T08:55:37.235764+00:00"
-    },
     {
       "title": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod, Stone After Asking Drivers To Clear Road",
       "domain": "news18.com",
