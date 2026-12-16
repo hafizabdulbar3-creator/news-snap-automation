@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/rbi-s-50-bps-repo-rate-hike-how-much-more-you-may-pay-on-home-car-personal-and-education-loans-2026-12-04-142526",
-      "title": "RBI's 50 BPS Repo Rate Hike: How Much More You May Pay on Home, Car, Personal and Education Loans",
-      "headline": "RBI Hikes Repo Rate by 50 BPS to 6%",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17983478796141346",
-      "timestamp": "2026-12-04T11:33:30.389036+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/the-silent-thief-why-inflation-makes-safe-savings-risky-2026-12-04-142528",
       "title": "The Silent Thief: Why Inflation Makes 'Safe' Savings Risky",
       "headline": "Why Inflation Makes 'Safe' Savings Risky",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18099082403182975",
       "timestamp": "2026-12-16T17:01:17.184544+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/india-belgium-elevate-ties-to-strategic-partnership-after-pm-modi-bart-de-wever-talks-in-brussels-2026-12-16-143495",
+      "title": "India, Belgium Elevate Ties To Strategic Partnership After PM Modi-Bart De Wever Talks In Brussels",
+      "headline": "India, Belgium Elevate Ties To Strategic Partnership",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18131149945910420",
+      "timestamp": "2026-12-16T17:32:24.321580+00:00"
     }
   ],
   "processed": [
@@ -4629,19 +4629,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "India, Belgium Elevate Ties To Strategic Partnership After PM Modi-Bart De Wever Talks In Brussels",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/india-belgium-elevate-ties-to-strategic-partnership-after-pm-modi-bart-de-wever-talks-in-brussels-2026-12-16-143495",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "While it involves a national leader and a foreign country, elevating diplomatic ties to a strategic partnership is a standard diplomatic development rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-16T17:00:48.624913+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
