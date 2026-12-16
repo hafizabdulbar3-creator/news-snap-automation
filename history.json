@@ -4627,6 +4627,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/very-fruitful-conversation-pm-modi-speaks-with-italian-counterpart-meloni-what-did-they-discuss-2026-12-16-143423",
+      "title": "'Very Fruitful Conversation': PM Modi Speaks With Italian Counterpart Meloni: What Did They Discuss?",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-16T06:55:42.673273+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
@@ -4640,17 +4649,6 @@
         "reason": "High-level diplomatic pressure involving a major world leader and a key geopolitical figure."
       },
       "classified_at": "2026-12-16T04:56:11.551838+00:00"
-    },
-    {
-      "title": "'Very Fruitful Conversation': PM Modi Speaks With Italian Counterpart Meloni: What Did They Discuss?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/very-fruitful-conversation-pm-modi-speaks-with-italian-counterpart-meloni-what-did-they-discuss-2026-12-16-143423",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Standard diplomatic communication between heads of state."
-      },
-      "classified_at": "2026-12-16T04:56:11.551856+00:00"
     }
   ],
   "quota_cooldown": {
