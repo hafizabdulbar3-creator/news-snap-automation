@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/ancient-wisdom-modern-tech-online-vaidya-ji-brings-ayush-doctors-to-your-home-2026-12-03-142477",
-      "title": "Ancient Wisdom, Modern Tech: Online Vaidya Ji Brings AYUSH Doctors To Your Home",
-      "headline": "AI-Powered Platform Connects Users With AYUSH Doctors Online",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18163655140515523",
-      "timestamp": "2026-12-04T00:02:17.388050+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/radixweb-ceo-divyesh-patel-on-the-ai-productivity-paradox-why-faster-software-development-isn-t-enough-2026-12-03-142479",
       "title": "Radixweb CEO Divyesh Patel on the AI Productivity Paradox: Why Faster Software Development Isn't Enough",
       "headline": "Radixweb CEO: AI Speed Isn't Enough for Real Software Advantage",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18062914985803647",
       "timestamp": "2026-12-16T05:38:05.642966+00:00"
+    },
+    {
+      "url": "https://www.news18.com/business/markets/market-today-sensex-falls-over-270-points-nifty-opens-below-25850-it-stocks-lead-losses-ws-l-10469019.html?comscorekw=jionews",
+      "title": "Market Today: Sensex Falls Over 270 Points, Nifty Opens Below 25,850; IT Stocks Lead Losses",
+      "headline": "Sensex Falls Over 270 Points, Nifty Opens Below 25,850",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18022584458974697",
+      "timestamp": "2026-12-16T06:04:07.120628+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "High-level diplomatic pressure involving a major world leader and a key geopolitical figure."
       },
       "classified_at": "2026-12-16T04:56:11.551838+00:00"
-    },
-    {
-      "title": "Market Today: Sensex Falls Over 270 Points, Nifty Opens Below 25,850; IT Stocks Lead Losses",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/business/markets/market-today-sensex-falls-over-270-points-nifty-opens-below-25850-it-stocks-lead-losses-ws-l-10469019.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Standard financial market report regarding index movements."
-      },
-      "classified_at": "2026-12-16T04:56:11.551849+00:00"
     },
     {
       "title": "Three Students Killed, Four Injured as Autorickshaw Overturns in Telangana's Sangareddy",
