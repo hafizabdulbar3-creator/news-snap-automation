@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/india-us-trade-deal-finalised-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal-2026-12-03-142470",
-      "title": "India-US Trade Deal Finalised Multiple Times but Changing US Policies Delayed Progress: Piyush Goyal",
-      "headline": "India-US Trade Deal Stalled by Shifting US Policies",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18136196764689723",
-      "timestamp": "2026-12-03T18:11:55.809905+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/dandruff-treatment-at-home-remedies-the-right-shampoo-and-when-to-see-a-doctor-2026-12-03-142474",
       "title": "Dandruff Treatment At Home: Remedies, The Right Shampoo And When To See A Doctor",
       "headline": "Dandruff Treatment At Home: Remedies, Shampoo And When To See A Doctor",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18028569020715677",
       "timestamp": "2026-12-16T03:38:15.760087+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/meloni-says-zelenskyy-should-have-been-invited-to-g20-argues-putin-is-the-one-who-is-not-dancing-2026-12-16-143418",
+      "title": "Meloni Says Zelenskyy Should Have Been Invited to G20, Argues Putin Is 'The One Who Is Not Dancing'",
+      "headline": "Meloni Says Zelenskyy Should Have Been Invited to G20",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17915179305597976",
+      "timestamp": "2026-12-16T04:04:21.952244+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "A notable political statement regarding international territory, though less consequential than war."
       },
       "classified_at": "2026-12-16T03:11:57.191286+00:00"
-    },
-    {
-      "title": "Meloni Says Zelenskyy Should Have Been Invited to G20, Argues Putin Is 'The One Who Is Not Dancing'",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/meloni-says-zelenskyy-should-have-been-invited-to-g20-argues-putin-is-the-one-who-is-not-dancing-2026-12-16-143418",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A standard diplomatic commentary regarding international summits and invitations."
-      },
-      "classified_at": "2026-12-16T03:11:57.191289+00:00"
     }
   ],
   "quota_cooldown": {
