@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/ghaziabad/luxury-car-demanded-as-dowry-newlywed-teacher-found-dead-days-after-wedding-husband-and-in-laws-held-ws-l-10452078.html?comscorekw=jionews",
-      "title": "'Luxury Car Demanded As Dowry': Newlywed Teacher Found Dead Days After Wedding, Husband And In-Laws Held",
-      "headline": "Teacher Found Dead, Husband And In-Laws Arrested Over Dowry Demand",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18162045298453618",
-      "timestamp": "2026-12-04T04:00:02.889750+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/maharashtra-fda-bans-unauthorised-refilling-of-branded-water-bottles-issues-strict-compliance-order-2026-12-04-142496",
       "title": "Maharashtra FDA Bans Unauthorised Refilling of Branded Water Bottles, Issues Strict Compliance Order",
       "headline": "Maharashtra FDA Bans Unauthorised Refilling of Branded Water Bottles",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18080546396772308",
       "timestamp": "2026-12-16T09:22:14.611224+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/girls-grit-surgeons-skill-ayushman-bharat-how-a-teenager-who-drank-acid-is-learning-to-eat-again-ws-klrt-10469506.html?comscorekw=jionews",
+      "title": "Girl's Grit, Surgeons' Skill & Ayushman Bharat: How A Teenager Who Drank Acid Is Learning To Eat Again",
+      "headline": "Teenager Builds New Food Pipe From Colon After Acid Ingestion",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18117511915880130",
+      "timestamp": "2026-12-16T09:47:59.837924+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "Legal and political debate regarding security protocols for politicians."
       },
       "classified_at": "2026-12-16T08:55:37.235760+00:00"
-    },
-    {
-      "title": "Girl's Grit, Surgeons' Skill & Ayushman Bharat: How A Teenager Who Drank Acid Is Learning To Eat Again",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/girls-grit-surgeons-skill-ayushman-bharat-how-a-teenager-who-drank-acid-is-learning-to-eat-again-ws-klrt-10469506.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "Human interest story about medical treatment and healthcare policy."
-      },
-      "classified_at": "2026-12-16T08:55:37.235762+00:00"
     },
     {
       "title": "Who Is Nagma Shaikh? Mumbai Influencer Arrested After Police Seize MD Drugs Worth Rs 45 Lakh",
