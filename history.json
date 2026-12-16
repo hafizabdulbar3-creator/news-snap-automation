@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/jem-operative-umar-baig-idolised-masood-azhar-studied-how-to-set-fires-and-damage-buildings-delhi-police-2026-12-03-142473",
-      "title": "JeM Operative Umar Baig Idolised Masood Azhar And Studied Arson Techniques",
-      "headline": "JeM Operative Idolised Masood Azhar, Studied Arson Techniques",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18102839222428323",
-      "timestamp": "2026-12-03T23:10:09.022981+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/delimitation-cross-voting-lalu-prasad-yadav-issues-show-cause-notices-to-daughter-misa-bharti-2-other-rjd-mps-ws-lrt-10451999.html?comscorekw=jionews",
       "title": "Lalu Prasad Yadav Issues Show-Cause Notices To Misa Bharti And Two Other RJD MPs",
       "headline": "Lalu Prasad Yadav Issues Show-Cause Notices To Misa Bharti And Two Other RJD MPs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136062901764717",
       "timestamp": "2026-12-16T04:30:26.036949+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/crpf-withdraws-caste-column-in-rd-medal-nomination-form-after-criticism-exclusive-ws-lt-10469139.html?comscorekw=jionews",
+      "title": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism | Exclusive",
+      "headline": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18022289543957988",
+      "timestamp": "2026-12-16T05:01:36.919089+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "High-level diplomatic pressure involving a major world leader and a key geopolitical figure."
       },
       "classified_at": "2026-12-16T04:56:11.551838+00:00"
-    },
-    {
-      "title": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism | Exclusive",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/crpf-withdraws-caste-column-in-rd-medal-nomination-form-after-criticism-exclusive-ws-lt-10469139.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A policy adjustment regarding a specific government nomination form."
-      },
-      "classified_at": "2026-12-16T04:56:11.551843+00:00"
     },
     {
       "title": "Security Tightened Around Chhattisgarh Assembly After Tribal Protest, Vandalism",
