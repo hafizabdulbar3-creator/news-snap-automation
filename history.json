@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/rahul-gandhi-cant-claim-moral-high-ground-in-delimitation-vote-congress-started-mandate-chori-ws-l-10452381.html?comscorekw=jionews",
-      "title": "Rahul Gandhi Can't Claim Moral High Ground In Delimitation Vote. Congress Started 'Mandate Chori'",
-      "headline": "Rahul Gandhi Can't Claim Moral High Ground In Delimitation Vote",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17916507201577840",
-      "timestamp": "2026-12-04T06:46:20.754500+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/varanasi-delhi-vande-bharat-sleeper-records-114-occupancy-check-route-timings-and-fare-ws-l-10452353.html?comscorekw=jionews",
       "title": "Varanasi-Delhi Vande Bharat Sleeper Records 114% Occupancy. Check Route, Timings And Fare",
       "headline": "Vande Bharat Sleeper Hits 114% Occupancy on Varanasi-Delhi Route",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17930638821205874",
       "timestamp": "2026-12-16T12:03:24.230901+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/videos/global/mother-of-all-deals-pm-modi-arrives-in-brussels-for-historic-india-eu-fta-2026-12-16-143475",
+      "title": "'Mother of All Deals'!: PM Modi Arrives in Brussels for Historic India-EU FTA",
+      "headline": "PM Modi Arrives in Brussels for Historic India-EU FTA",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17880795615582744",
+      "timestamp": "2026-12-16T12:29:23.624642+00:00"
     }
   ],
   "processed": [
@@ -4651,17 +4651,6 @@
         "reason": "A diplomatic visit and meeting with the diaspora is a standard engagement for a national leader."
       },
       "classified_at": "2026-12-16T11:37:04.816804+00:00"
-    },
-    {
-      "title": "'Mother of All Deals'!: PM Modi Arrives in Brussels for Historic India-EU FTA",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/videos/global/mother-of-all-deals-pm-modi-arrives-in-brussels-for-historic-india-eu-fta-2026-12-16-143475",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "International Relations",
-        "reason": "The arrival for a historic Free Trade Agreement represents a major geopolitical and economic milestone."
-      },
-      "classified_at": "2026-12-16T11:37:04.816809+00:00"
     }
   ],
   "quota_cooldown": {
