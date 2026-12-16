@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/big-relief-for-pbks-bcci-restores-marco-jansens-rs-7-crore-fee-in-auction-purse-ws-klrt-10465653.html?comscorekw=jionews",
-      "title": "Big Relief For PBKS: BCCI Restores Marco Jansen's Rs 7 Crore Fee In Auction Purse",
-      "domain": "news18.com",
-      "timestamp": "2026-12-14T04:31:49.085564+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 19."
-    },
-    {
       "url": "https://www.news18.com/india/india-canada-trade-deals-must-deliver-not-just-promise-the-claw-back-clause-giving-india-leverage-ws-lt-10465819.html?comscorekw=jionews",
       "title": "Trade Deals Must Deliver, Not Just Promise: The 'Claw Back' Clause Giving India Leverage",
       "domain": "news18.com",
@@ -4618,9 +4609,96 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/after-weak-monsoon-strong-el-nino-puts-rabi-crops-at-risk-as-imd-warns-of-warmer-winter-ws-kl-10469160.html?comscorekw=jionews",
+      "title": "After Weak Monsoon, Strong El Niño Puts Rabi Crops At Risk As IMD Warns Of Warmer Winter",
+      "domain": "news18.com",
+      "timestamp": "2026-12-16T04:56:15.923370+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'He Should Do It': Trump Pushes Zelenskyy On Elections And Resignation, Calls Himself A Deal Person",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/he-should-do-it-trump-pushes-zelenskyy-on-elections-and-resignation-calls-himself-a-deal-person-2026-12-16-143426",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "High-level diplomatic pressure involving a major world leader and a key geopolitical figure."
+      },
+      "classified_at": "2026-12-16T04:56:11.551838+00:00"
+    },
+    {
+      "title": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism | Exclusive",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/crpf-withdraws-caste-column-in-rd-medal-nomination-form-after-criticism-exclusive-ws-lt-10469139.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A policy adjustment regarding a specific government nomination form."
+      },
+      "classified_at": "2026-12-16T04:56:11.551843+00:00"
+    },
+    {
+      "title": "Security Tightened Around Chhattisgarh Assembly After Tribal Protest, Vandalism",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/security-tightened-around-chhattisgarh-assembly-after-tribal-protest-vandalism-2026-12-16-143428",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Local security measures in response to a regional protest."
+      },
+      "classified_at": "2026-12-16T04:56:11.551846+00:00"
+    },
+    {
+      "title": "Market Today: Sensex Falls Over 270 Points, Nifty Opens Below 25,850; IT Stocks Lead Losses",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/business/markets/market-today-sensex-falls-over-270-points-nifty-opens-below-25850-it-stocks-lead-losses-ws-l-10469019.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Standard financial market report regarding index movements."
+      },
+      "classified_at": "2026-12-16T04:56:11.551849+00:00"
+    },
+    {
+      "title": "IndiGo Back To Normal After Microsoft Azure Outage Grounds 280 Flights; What Caused The Disruption?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/indigo-back-to-normal-after-microsoft-azure-outage-grounds-280-flights-what-caused-the-disruption-2026-12-16-143425",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "Disruption caused by a technical outage affecting a major airline."
+      },
+      "classified_at": "2026-12-16T04:56:11.551852+00:00"
+    },
+    {
+      "title": "Three Students Killed, Four Injured as Autorickshaw Overturns in Telangana's Sangareddy",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/three-students-killed-four-injured-as-autorickshaw-overturns-in-telangana-s-sangareddy-2026-12-16-143424",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "Report on a traffic accident resulting in casualties."
+      },
+      "classified_at": "2026-12-16T04:56:11.551854+00:00"
+    },
+    {
+      "title": "'Very Fruitful Conversation': PM Modi Speaks With Italian Counterpart Meloni: What Did They Discuss?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/very-fruitful-conversation-pm-modi-speaks-with-italian-counterpart-meloni-what-did-they-discuss-2026-12-16-143423",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Standard diplomatic communication between heads of state."
+      },
+      "classified_at": "2026-12-16T04:56:11.551856+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
