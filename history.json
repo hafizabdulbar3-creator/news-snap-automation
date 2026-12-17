@@ -4663,20 +4663,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/cities/hyderabad-news/211-challans-rs-2-13-lakh-fine-hyderabad-scooters-traffic-violation-record-goes-viral-ws-l-10471547.html?comscorekw=jionews",
+      "title": "211 Challans, Rs 2.13 Lakh Fine: Hyderabad Scooter's Traffic Violation Record Goes Viral",
+      "domain": "news18.com",
+      "timestamp": "2026-12-17T10:12:47.620569+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
     }
   ],
   "classified_pool": [
-    {
-      "title": "211 Challans, Rs 2.13 Lakh Fine: Hyderabad Scooter's Traffic Violation Record Goes Viral",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/hyderabad-news/211-challans-rs-2-13-lakh-fine-hyderabad-scooters-traffic-violation-record-goes-viral-ws-l-10471547.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A notable local incident involving traffic violations that has gone viral, representing a specific public interest story."
-      },
-      "classified_at": "2026-12-17T10:07:47.200714+00:00"
-    },
     {
       "title": "19-Year-Old Arrested For Rs 4.63 Lakh Sextortion Of Borivali Man Using Fake Dating Profile",
       "domain": "news18.com",
