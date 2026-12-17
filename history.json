@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/end-of-the-road-for-rjd-alliance-bihar-congress-to-reconsider-30-year-tie-up-at-key-meet-today-ws-kl-10467214.html?comscorekw=jionews",
-      "title": "End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today",
-      "domain": "news18.com",
-      "timestamp": "2026-12-15T04:21:14.594023+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('End Of The Road For RJD Alliance? Bihar Congress To Reconsider 30-Year Tie-Up At Key Meet Today'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
       "url": "https://www.news18.com/world/will-sheikh-hasina-return-to-bangladesh-bgb-erects-bamboo-poles-sandbag-walls-to-stop-her-ws-klrt-10468469.html?comscorekw=jionews",
       "title": "Will Sheikh Hasina Return To Bangladesh? BGB Erects Bamboo Poles, Sandbag Walls To Stop Her",
       "domain": "news18.com",
@@ -4636,20 +4627,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.news18.com/world/us-undisputed-leader-g20-nations-push-back-at-trump-over-russia-ukraine-war-ws-l-10471035.html?comscorekw=jionews",
+      "title": "US 'Undisputed Leader'? G20 Nations Push Back At Trump Over Russia-Ukraine War",
+      "domain": "news18.com",
+      "timestamp": "2026-12-17T07:04:15.528633+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 19."
     }
   ],
   "classified_pool": [
-    {
-      "title": "US 'Undisputed Leader'? G20 Nations Push Back At Trump Over Russia-Ukraine War",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/us-undisputed-leader-g20-nations-push-back-at-trump-over-russia-ukraine-war-ws-l-10471035.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Reports on a diplomatic conflict at the G20 summit regarding the Russia-Ukraine war, a major geopolitical event with international consequences."
-      },
-      "classified_at": "2026-12-17T06:11:27.124741+00:00"
-    },
     {
       "title": "UP Election 2027: Mayawati's BSP Releases Second List Of 25 Candidates, Announces 50 Names So Far",
       "domain": "republicworld.com",
