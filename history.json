@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/no-leadership-change-no-confusion-nitin-nabin-makes-bjps-modi-yogi-formula-clear-for-up-2027-2026-12-04-142562",
-      "title": "No Leadership Change, No Confusion: Nitin Nabin Makes BJP's Modi-Yogi Formula Clear for Up 2027",
-      "headline": "BJP to Fight UP 2027 Polls Under Modi, Yogi Adityanath Leadership",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18138395488817318",
-      "timestamp": "2026-12-05T06:18:59.543169+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/himalayan-glaciers-melting-chhota-shigri-himachal-pradesh-drang-drung-ladakh-el-nino-iit-indore-report-ws-el-10453870.html?comscorekw=jionews",
       "title": "Two Himalayan Glaciers In Himachal Pradesh, Ladakh Record Highest-Ever Annual Ice Loss In 2025-26",
       "headline": "Two Himalayan Glaciers Record Highest-Ever Ice Loss in 2025-26",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17969233194018639",
       "timestamp": "2026-12-17T08:39:14.604913+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/indore/video-of-5-women-made-to-do-sit-ups-for-collecting-wood-goes-viral-madhya-pradesh-cm-orders-probe-ws-l-10471164.html?comscorekw=jionews",
+      "title": "Video Of 5 Women Made To Do Sit-Ups For Collecting Wood Goes Viral, Madhya Pradesh CM Orders Probe",
+      "headline": "MP CM Orders Probe After Viral Video Shows Women Doing Sit-Ups For Wood",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18473395465138262",
+      "timestamp": "2026-12-17T09:06:04.476039+00:00"
     }
   ],
   "processed": [
@@ -4667,17 +4667,6 @@
         "reason": "A judicial order allowing local authorities to use drones for specific regulatory purposes is a notable regional administrative action."
       },
       "classified_at": "2026-12-17T08:12:51.225926+00:00"
-    },
-    {
-      "title": "Video Of 5 Women Made To Do Sit-Ups For Collecting Wood Goes Viral, Madhya Pradesh CM Orders Probe",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/indore/video-of-5-women-made-to-do-sit-ups-for-collecting-wood-goes-viral-madhya-pradesh-cm-orders-probe-ws-l-10471164.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A viral video involving local authorities and a social issue has prompted a government probe, representing a notable local public interest story."
-      },
-      "classified_at": "2026-12-17T08:12:51.225929+00:00"
     }
   ],
   "quota_cooldown": {
