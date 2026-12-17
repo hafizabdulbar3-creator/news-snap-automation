@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/we-can-finish-them-off-whenever-we-want-trump-warns-iran-of-fresh-us-military-action-2026-12-05-142575",
-      "title": "'We Can Finish Them Off Whenever We Want': Trump Warns Iran Of Fresh US Military Action",
-      "headline": "Trump Warns Iran Of Fresh US Military Action",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18003300258014593",
-      "timestamp": "2026-12-05T08:28:17.166852+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/supreme-court-forms-5-judge-bench-to-hear-challenge-to-2023-election-commissioner-appointment-law-2026-12-05-142577",
       "title": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
       "headline": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18133903609866350",
       "timestamp": "2026-12-17T11:16:02.570564+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/setback-for-asim-munir-after-barrick-evacuation-pakistan-scrambles-for-partners-to-rescue-reko-diq-project-ws-l-10471825.html?comscorekw=jionews",
+      "title": "Pakistan Scrambles for New Partners to Rescue Reko Diq Project",
+      "headline": "Pakistan Seeks New Partners to Rescue Reko Diq Project",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18123317615074872",
+      "timestamp": "2026-12-17T11:47:48.768156+00:00"
     }
   ],
   "processed": [
@@ -4692,19 +4692,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Pakistan Scrambles for New Partners to Rescue Reko Diq Project",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/setback-for-asim-munir-after-barrick-evacuation-pakistan-scrambles-for-partners-to-rescue-reko-diq-project-ws-l-10471825.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "The article discusses economic policy and corporate projects, which are legitimate topics of public interest, though not of global geopolitical consequence."
-      },
-      "classified_at": "2026-12-17T11:42:00.959921+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
