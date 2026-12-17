@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood-2026-12-05-142599",
-      "title": "An Army Firing Squad Is Set to Execute Nidal Hasan for Fatally Shooting 13 at Fort Hood",
-      "headline": "Army Firing Squad Set to Execute Nidal Hasan for Fort Hood Shooting",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18111631610219404",
-      "timestamp": "2026-12-05T13:24:24.683349+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/asian-games-medalist-rp-singh-elected-hockey-india-president-defeats-hitesh-sindwani-48-2-2026-12-05-142600",
       "title": "Asian Games Medalist RP Singh Elected Hockey India President, Defeats Hitesh Sindwani 48-2",
       "headline": "Asian Games Medalist RP Singh Elected Hockey India President",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18350819323280663",
       "timestamp": "2026-12-17T19:09:34.580900+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/web-series/harry-potter-first-reviews-hbo-series-wins-praise-for-book-accurate-adaptation-paapa-essiedus-snape-ws-klt-10472344.html?comscorekw=jionews",
+      "title": "Harry Potter First Reviews: HBO Series Wins Praise For Book-Accurate Adaptation, Paapa Essiedu's Snape",
+      "headline": "Harry Potter HBO Series Wins Praise For Book-Accurate Adaptation",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18157241125510228",
+      "timestamp": "2026-12-17T19:41:23.368596+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Harry Potter First Reviews: HBO Series Wins Praise For Book-Accurate Adaptation, Paapa Essiedu's Snape",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/web-series/harry-potter-first-reviews-hbo-series-wins-praise-for-book-accurate-adaptation-paapa-essiedus-snape-ws-klt-10472344.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "Review of a television series adaptation, which is a notable public interest story but does not meet the threshold for a major geopolitical event."
-      },
-      "classified_at": "2026-12-17T19:35:13.047718+00:00"
-    },
     {
       "title": "From Poultry Farmer's Son To IPL Crorepati: Bailapudi Yeshwanth's Incredible Journey",
       "domain": "news18.com",
