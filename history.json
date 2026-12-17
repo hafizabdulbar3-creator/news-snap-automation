@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/whatsapp-glitch-adds-multiple-bengaluru-property-brokers-to-womans-group-chat-ceo-kunal-shah-promises-fix-ws-l-10453881.html?comscorekw=jionews",
-      "title": "WhatsApp Bug Accidentally Adds Multiple Bengaluru Flat Brokers To Woman's Group Chat",
-      "headline": "WhatsApp Bug Adds Multiple Bengaluru Brokers to Woman's Group Chat",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18116789774132684",
-      "timestamp": "2026-12-05T05:52:49.401397+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/no-leadership-change-no-confusion-nitin-nabin-makes-bjps-modi-yogi-formula-clear-for-up-2027-2026-12-04-142562",
       "title": "No Leadership Change, No Confusion: Nitin Nabin Makes BJP's Modi-Yogi Formula Clear for Up 2027",
       "headline": "BJP to Fight UP 2027 Polls Under Modi, Yogi Adityanath Leadership",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17926222911462784",
       "timestamp": "2026-12-17T08:13:13.065770+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/us-senate-passes-bill-to-keep-chinese-cars-out-of-american-market-until-2042-house-vote-next-2026-12-17-143533",
+      "title": "US Senate Passes Bill To Keep Chinese Cars Out Of American Market Until 2042, House Vote Next",
+      "headline": "US Senate Passes Bill To Keep Chinese Cars Out Of US Market Until 2042",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17969233194018639",
+      "timestamp": "2026-12-17T08:39:14.604913+00:00"
     }
   ],
   "processed": [
@@ -4657,17 +4657,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "US Senate Passes Bill To Keep Chinese Cars Out Of American Market Until 2042, House Vote Next",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/us-senate-passes-bill-to-keep-chinese-cars-out-of-american-market-until-2042-house-vote-next-2026-12-17-143533",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The US Senate passing a bill to ban Chinese cars until 2042 is a significant geopolitical and economic policy shift with major implications for trade and national security."
-      },
-      "classified_at": "2026-12-17T08:12:51.225902+00:00"
-    },
     {
       "title": "Delhi HC Allows MCD, Police To Use Drones To Track Unauthorised Social Functions During Marriage Season",
       "domain": "republicworld.com",
