@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/13-states-plan-special-sessions-to-ratify-women-s-quota-bill-nda-has-numbers-advantage-2026-12-05-142573",
-      "title": "13 States Plan Special Sessions To Ratify Women's Quota Bill; NDA Has Numbers Advantage",
-      "headline": "13 States Plan Special Sessions To Ratify Women's Quota Bill",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18110485541202980",
-      "timestamp": "2026-12-05T10:17:34.867086+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/lucknow-news/samajwadi-party-youth-leader-shot-in-broad-daylight-in-saharanpur-4-bullets-hit-both-legs-ws-l-10454134.html?comscorekw=jionews",
       "title": "Samajwadi Party Youth Leader Shot In Broad Daylight In Saharanpur, 4 Bullets Hit Both Legs",
       "headline": "Samajwadi Party Youth Leader Shot In Saharanpur, 4 Bullets Hit Both Legs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136073417492705",
       "timestamp": "2026-12-17T13:16:08.456767+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/philippine-vice-president-sara-duterte-impeached-removed-from-office-following-senate-vote-2026-12-17-143546",
+      "title": "Philippine Vice President Sara Duterte Impeached, Removed From Office Following Senate Vote",
+      "headline": "Philippine Vice President Sara Duterte Impeached and Removed From Office",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17992576578105788",
+      "timestamp": "2026-12-17T13:48:10.456691+00:00"
     }
   ],
   "processed": [
@@ -4701,7 +4701,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Back To 2007 Formula? Mayawati's First List Signals Outreach To Brahmins, Rajputs, Muslims And OBCs'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Online harassment of embassy official over praising PM Modi exposes free speech hypocrisy.",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/disagree-but-don-t-harass-embassy-official-gowri-shaivas-online-harassment-for-praising-pm-modi-exposes-free-speech-hypocrisy-2026-12-14-143228",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Social Issues",
+        "reason": "While it involves a public official, the story focuses on online harassment and free speech, which is a notable public interest topic."
+      },
+      "classified_at": "2026-12-17T13:47:36.985252+00:00"
+    },
+    {
+      "title": "Startup Founder Rejects Candidates Over Relocation Debate",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/viral/founder-rejects-2-candidates-as-they-werent-willing-to-relocate-to-chennai-everyone-wants-to-work-in-bangalore-ws-l-10472015.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "This is a regional business story regarding corporate hiring practices."
+      },
+      "classified_at": "2026-12-17T13:47:36.985256+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
