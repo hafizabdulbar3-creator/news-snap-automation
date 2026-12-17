@@ -4672,6 +4672,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
+    },
+    {
+      "url": "https://www.news18.com/cities/kolkata-news/dna-test-confirms-baby-swap-at-durgapur-hospital-two-families-raise-each-others-daughters-for-3-years-ws-l-10471624.html?comscorekw=jionews",
+      "title": "DNA Test Confirms Baby Swap At Durgapur Hospital, Two Families Raise Each Other's Daughters For 3 Years",
+      "domain": "news18.com",
+      "timestamp": "2026-12-17T10:44:19.036748+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [],
