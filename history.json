@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/transline-technologies-showcases-integrated-security-solutions-at-ifsec-india-2026-2026-12-05-142589",
-      "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
-      "headline": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18114964535246460",
-      "timestamp": "2026-12-05T12:27:14.818327+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/bengaluru-woman-detained-after-viral-bank-confrontation-video-asi-suspended-over-hair-grabbing-incident-2026-12-05-142587",
       "title": "Bengaluru Woman Detained After Viral Bank Confrontation Video; ASI Suspended Over Hair-Grabbing Incident",
       "headline": "Woman Detained After Viral Bank Confrontation; ASI Suspended",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120505880334064",
       "timestamp": "2026-12-17T15:32:36.080564+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/eu-fines-tiktok-eur-191-billion-over-addictive-design-cites-risks-to-minors-2026-12-17-143550",
+      "title": "EU Fines TikTok EUR 1.91 Billion over Addictive Design, Cites Risks to Minors",
+      "headline": "EU Fines TikTok EUR 1.91 Billion over Addictive Design",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18382440514208137",
+      "timestamp": "2026-12-17T18:43:06.951736+00:00"
     }
   ],
   "processed": [
@@ -4702,17 +4702,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "EU Fines TikTok EUR 1.91 Billion over Addictive Design, Cites Risks to Minors",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/eu-fines-tiktok-eur-191-billion-over-addictive-design-cites-risks-to-minors-2026-12-17-143550",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "A record-breaking fine imposed by the European Union on a major global tech platform regarding consumer protection and minors' safety is a significant regulatory and economic event."
-      },
-      "classified_at": "2026-12-17T15:32:11.291348+00:00"
-    },
     {
       "title": "ISI Under Scrutiny As Khyber Pakhtunkhwa Probes 'Misconduct' By Peace Committees | Exclusive Details",
       "domain": "news18.com",
