@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/carney-to-welcome-pm-modi-in-canada-on-december-11-first-bilateral-visit-by-indian-pm-since-2015-2026-12-04-142563",
-      "title": "Carney to Welcome PM Modi in Canada on December 11; First Bilateral Visit by Indian PM Since 2015",
-      "headline": "PM Modi to Visit Canada on December 11 for First Bilateral Visit Since 2015",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18104765066657901",
-      "timestamp": "2026-12-05T03:58:22.984903+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/she-called-him-over-husband-shut-the-blue-drum-how-bhiwandi-couple-killed-wifes-26-year-old-lover-ws-l-10453738.html?comscorekw=jionews",
       "title": "She Called Him Over, Husband Shut The 'Blue Drum': How Bhiwandi Couple Killed Wife's 26-Year-Old Lover",
       "headline": "She Called Him Over, Husband Shut The 'Blue Drum': How Bhiwandi Couple Killed Lover",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18141086539740391",
       "timestamp": "2026-12-17T06:11:48.928686+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/gulf-of-aden-shipwreck-2-indians-among-4-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti-2026-12-17-143518",
+      "title": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti",
+      "headline": "Chinese Cargo Ship Sinks in Gulf of Aden, 2 Indians Missing",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18017196029767058",
+      "timestamp": "2026-12-17T06:38:02.152217+00:00"
     }
   ],
   "processed": [
@@ -4693,17 +4693,6 @@
         "reason": "Reports on weather-related disruptions to airport operations, which is a localized incident affecting travel but not a major disaster."
       },
       "classified_at": "2026-12-17T06:11:27.124754+00:00"
-    },
-    {
-      "title": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/gulf-of-aden-shipwreck-2-indians-among-4-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti-2026-12-17-143518",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Reports on a maritime disaster involving a Chinese-flagged ship and the loss of Indian nationals, constituting a major international incident."
-      },
-      "classified_at": "2026-12-17T06:11:27.124757+00:00"
     }
   ],
   "quota_cooldown": {
