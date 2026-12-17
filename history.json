@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/china-linked-hackers-target-fbi-cia-networks-using-ai-powered-tool-artex-report-2026-12-05-142569",
-      "title": "China-Linked Hackers Target FBI, CIA Networks Using AI-Powered Tool Artex: Report",
-      "headline": "China-Linked Hackers Use AI Tool Artex to Target FBI, CIA Networks",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18073965197507716",
-      "timestamp": "2026-12-05T05:01:13.146271+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/who-is-michael-waltz-trumps-ex-national-security-adviser-named-next-white-house-press-secretary-ws-l-10453797.html?comscorekw=jionews",
       "title": "Trump names UN ambassador Michael Waltz as new White House press secretary",
       "headline": "Trump names UN Ambassador Michael Waltz as new White House press secretary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120933635013538",
       "timestamp": "2026-12-17T07:09:24.950109+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/up-election-2027-mayawati-s-bsp-releases-second-list-of-25-candidates-announces-50-names-so-far-2026-12-17-143515",
+      "title": "UP Election 2027: Mayawati's BSP Releases Second List Of 25 Candidates, Announces 50 Names So Far",
+      "headline": "BSP Announces 25 More Candidates For UP Assembly Elections 2027",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18048146705831884",
+      "timestamp": "2026-12-17T07:35:39.934802+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "UP Election 2027: Mayawati's BSP Releases Second List Of 25 Candidates, Announces 50 Names So Far",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/up-election-2027-mayawati-s-bsp-releases-second-list-of-25-candidates-announces-50-names-so-far-2026-12-17-143515",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Details the release of a candidate list for a state-level election (UP Election 2027), which is a significant political development but regional in scope."
-      },
-      "classified_at": "2026-12-17T06:11:27.124745+00:00"
-    },
     {
       "title": "Kamala Harris Considers 2028 White House Run After Defeat",
       "domain": "republicworld.com",
