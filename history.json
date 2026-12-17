@@ -4627,6 +4627,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/cricket/australia-vs-new-zealand-live-cricket-score-2nd-test-day-1-aus-vs-nz-latest-scorecard-adelaide-match-updates-liveblog-ws-l-10470752.html?comscorekw=jionews",
+      "title": "Australia Vs New Zealand Live Score, 2nd Test Day 1: Follow Scorecard And Match Action From Adelaide",
+      "domain": "news18.com",
+      "timestamp": "2026-12-17T00:05:03.820204+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [],
