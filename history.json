@@ -4636,6 +4636,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 19."
+    },
+    {
+      "url": "https://www.news18.com/india/dense-fog-disrupts-flight-operations-at-delhi-noida-airports-indigo-issues-advisory-ws-kl-10471040.html?comscorekw=jionews",
+      "title": "Dense Fog Disrupts Flight Operations At Delhi, Noida Airports; IndiGo Issues Advisory",
+      "domain": "news18.com",
+      "timestamp": "2026-12-17T08:02:19.939843+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4649,17 +4658,6 @@
         "reason": "Reports on a potential future political candidacy, which is a political development but currently speculative and not a confirmed major event."
       },
       "classified_at": "2026-12-17T06:11:27.124752+00:00"
-    },
-    {
-      "title": "Dense Fog Disrupts Flight Operations At Delhi, Noida Airports; IndiGo Issues Advisory",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/dense-fog-disrupts-flight-operations-at-delhi-noida-airports-indigo-issues-advisory-ws-kl-10471040.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "Reports on weather-related disruptions to airport operations, which is a localized incident affecting travel but not a major disaster."
-      },
-      "classified_at": "2026-12-17T06:11:27.124754+00:00"
     }
   ],
   "quota_cooldown": {
