@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/exposed-jk-bjp-chief-slams-congress-accuses-party-of-bid-to-block-womens-reservation-ws-l-10453484.html?comscorekw=jionews",
-      "title": "'Exposed': J&K BJP Chief Slams Congress, Accuses Party Of Bid To Block Women's Reservation",
-      "headline": "J&K BJP Chief Slams Congress Over Alleged Bid To Block Women's Reservation",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18125789281943276",
-      "timestamp": "2026-12-04T19:07:14.964496+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/salman-khans-maatrubhumi-cant-release-with-madirapan-song-sunidhi-chauhan-backs-diljit-dosanjh-amid-restrictions-ws-kl-10453559.html?comscorekw=jionews",
       "title": "High Court Orders Removal of Song from Salman Khan's Film Amid Restrictions",
       "headline": "High Court Orders Removal of 'Madirapan' from Salman Khan's Film",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17995730051859182",
       "timestamp": "2026-12-17T04:27:11.305248+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/asansol-coal-mine-blast-15-more-bodies-found-death-toll-reaches-33-10470965.html?comscorekw=jionews",
+      "title": "Asansol Coal Mine Blast: 15 More Bodies Found, Death Toll Reaches 33",
+      "headline": "Asansol Coal Mine Blast: Death Toll Reaches 33",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18136976494776419",
+      "timestamp": "2026-12-17T04:53:29.196534+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,30 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Hospitals Buy Medicines Cheap, But Patients Pay Up To 3,092% More, Maharashtra FDA Finds",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/hospitals-buy-medicines-cheap-but-patients-pay-up-to-3092-more-maharashtra-fda-finds-ws-l-10470862.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "A significant consumer protection issue regarding healthcare pricing, though it is a specific regional regulatory finding rather than a global geopolitical event."
+      },
+      "classified_at": "2026-12-17T04:53:02.137219+00:00"
+    },
+    {
+      "title": "3 Killed As Rogue Elephant Goes On Rampage In Arunachal; Journalist's Vehicle Crushed",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/3-killed-as-rogue-elephant-goes-on-rampage-in-arunachal-journalists-vehicle-crushed-ws-kl-10470936.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A tragic but localized incident involving wildlife and a journalist, which is a notable public safety event but lacks the scale of a major geopolitical crisis."
+      },
+      "classified_at": "2026-12-17T04:53:02.137240+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
