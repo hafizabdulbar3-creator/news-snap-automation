@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/she-called-him-over-husband-shut-the-blue-drum-how-bhiwandi-couple-killed-wifes-26-year-old-lover-ws-l-10453738.html?comscorekw=jionews",
-      "title": "She Called Him Over, Husband Shut The 'Blue Drum': How Bhiwandi Couple Killed Wife's 26-Year-Old Lover",
-      "headline": "She Called Him Over, Husband Shut The 'Blue Drum': How Bhiwandi Couple Killed Lover",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18116687000190451",
-      "timestamp": "2026-12-05T04:29:49.612306+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/china-linked-hackers-target-fbi-cia-networks-using-ai-powered-tool-artex-report-2026-12-05-142569",
       "title": "China-Linked Hackers Target FBI, CIA Networks Using AI-Powered Tool Artex: Report",
       "headline": "China-Linked Hackers Use AI Tool Artex to Target FBI, CIA Networks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18017196029767058",
       "timestamp": "2026-12-17T06:38:02.152217+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/hyderabad-news/drugs-hidden-in-toys-pickle-bottles-telangana-eagle-force-busts-multi-state-syndicate-ws-l-10471004.html?comscorekw=jionews",
+      "title": "Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate",
+      "headline": "Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120933635013538",
+      "timestamp": "2026-12-17T07:09:24.950109+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "Details the release of a candidate list for a state-level election (UP Election 2027), which is a significant political development but regional in scope."
       },
       "classified_at": "2026-12-17T06:11:27.124745+00:00"
-    },
-    {
-      "title": "Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/hyderabad-news/drugs-hidden-in-toys-pickle-bottles-telangana-eagle-force-busts-multi-state-syndicate-ws-l-10471004.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Reports on a law enforcement bust of a drug syndicate, which is a notable public safety issue but does not rise to the level of a major geopolitical event."
-      },
-      "classified_at": "2026-12-17T06:11:27.124749+00:00"
     },
     {
       "title": "Kamala Harris Considers 2028 White House Run After Defeat",
