@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/supreme-court-forms-5-judge-bench-to-hear-challenge-to-2023-election-commissioner-appointment-law-2026-12-05-142577",
-      "title": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
-      "headline": "Supreme Court Forms 5-Judge Bench To Hear Challenge To 2023 Election Commissioner Appointment Law",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18093886052252270",
-      "timestamp": "2026-12-05T08:59:28.026454+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/bjp-national-president-nitin-nabin-arrives-in-lucknow-key-meet-on-2027-up-polls-today-2026-12-05-142572",
       "title": "BJP National President Nitin Nabin Arrives In Lucknow; Key Meet On 2027 UP Polls Today",
       "headline": "BJP National President Arrives in Lucknow for 2027 UP Polls Meet",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123317615074872",
       "timestamp": "2026-12-17T11:47:48.768156+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/final-720-meters-most-dangerous-bengal-cm-suvendu-adhikari-on-rescue-progress-in-eastern-coalfields-limited-s-chinakuri-colliery-2026-12-17-143544",
+      "title": "Rescue Teams Enter Final Dangerous Stretch at Chinakuri Mine",
+      "headline": "Rescue Teams Enter Final Dangerous Stretch at Chinakuri Mine",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18014533853783652",
+      "timestamp": "2026-12-17T12:13:50.588039+00:00"
     }
   ],
   "processed": [
@@ -4692,7 +4692,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Back To 2007 Formula? Mayawati's First List Signals Outreach To Brahmins, Rajputs, Muslims And OBCs",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/back-to-2007-formula-mayawatis-first-list-signals-outreach-to-brahmins-rajputs-muslims-and-obcs-ws-kl-10471891.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political development regarding a state election list, which is significant regionally but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-17T12:13:28.325522+00:00"
+    },
+    {
+      "title": "Court Upholds DU Student Suspension Over Stalking",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-hc-upholds-du-action-barring-two-law-students-accused-of-stalking-woman-from-campus-says-safety-of-female-students-paramount-2026-12-17-143542",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime & Justice",
+        "reason": "A court ruling on a student suspension is a legitimate legal matter of public interest."
+      },
+      "classified_at": "2026-12-17T12:13:28.325543+00:00"
+    },
+    {
+      "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/microsoft-365-outage-disrupts-sign-ins-to-outlook-teams-and-other-apps-ws-kl-10471831.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "A widespread outage affecting Microsoft 365 services disrupts business and communication globally."
+      },
+      "classified_at": "2026-12-17T12:13:28.325546+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
