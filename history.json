@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/bjp-national-president-nitin-nabin-arrives-in-lucknow-key-meet-on-2027-up-polls-today-2026-12-05-142572",
-      "title": "BJP National President Nitin Nabin Arrives In Lucknow; Key Meet On 2027 UP Polls Today",
-      "headline": "BJP National President Arrives in Lucknow for 2027 UP Polls Meet",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18003067272012823",
-      "timestamp": "2026-12-05T09:25:41.732363+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/us-supreme-court-rejects-last-minute-appeal-clears-way-for-fort-hood-shooter-s-execution-2026-12-05-142576",
       "title": "US Supreme Court Rejects Last-Minute Appeal, Clears Way For Fort Hood Shooter's Execution",
       "headline": "US Supreme Court Rejects Appeal, Clears Way For Fort Hood Shooter's Execution",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18014533853783652",
       "timestamp": "2026-12-17T12:13:50.588039+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/microsoft-365-outage-disrupts-sign-ins-to-outlook-teams-and-other-apps-ws-kl-10471831.html?comscorekw=jionews",
+      "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
+      "headline": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18138961948798989",
+      "timestamp": "2026-12-17T12:44:51.368923+00:00"
     }
   ],
   "processed": [
@@ -4714,17 +4714,6 @@
         "reason": "A court ruling on a student suspension is a legitimate legal matter of public interest."
       },
       "classified_at": "2026-12-17T12:13:28.325543+00:00"
-    },
-    {
-      "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/microsoft-365-outage-disrupts-sign-ins-to-outlook-teams-and-other-apps-ws-kl-10471831.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Technology",
-        "reason": "A widespread outage affecting Microsoft 365 services disrupts business and communication globally."
-      },
-      "classified_at": "2026-12-17T12:13:28.325546+00:00"
     }
   ],
   "quota_cooldown": {
