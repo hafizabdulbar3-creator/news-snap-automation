@@ -4503,51 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/world/will-sheikh-hasina-return-to-bangladesh-bgb-erects-bamboo-poles-sandbag-walls-to-stop-her-ws-klrt-10468469.html?comscorekw=jionews",
-      "title": "Will Sheikh Hasina Return To Bangladesh? BGB Erects Bamboo Poles, Sandbag Walls To Stop Her",
-      "domain": "news18.com",
-      "timestamp": "2026-12-15T14:15:42.069078+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Will Sheikh Hasina Return To Bangladesh? BGB Erects Bamboo Poles, Sandbag Walls To Stop Her'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/lifestyle/travel/thailand-holiday-to-get-costlier-country-approves-1200-entry-fee-for-foreign-tourists-ws-l-10468466.html?comscorekw=jionews",
-      "title": "Thailand Holiday To Get Costlier? Country Approves ₹1,200 Entry Fee For Foreign Tourists",
-      "domain": "news18.com",
-      "timestamp": "2026-12-15T15:12:54.503421+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 19."
-    },
-    {
-      "url": "https://www.news18.com/india/kerala-police-use-artificial-traffic-jam-to-nab-notorious-criminal-veerappan-santhosh-ws-lt-10468666.html?comscorekw=jionews",
-      "title": "Kerala Police Use Artificial Traffic Jam To Nab Notorious Criminal 'Veerappan Santhosh'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-15T17:39:11.082609+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/india/mumbai-police-summons-cjp-founder-abhijeet-dipke-in-october-shivaji-park-protest-case-2026-12-15-143387",
-      "title": "Mumbai Police Summons CJP Founder Abhijeet Dipke In October Shivaji Park Protest Case",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-15T18:10:35.436809+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/sports/dipa-karmakar-makes-winning-debut-as-coach-at-khelo-india-youth-games-2026-dreams-of-producing-10-olympic-champions-2026-12-15-143385",
-      "title": "Dipa Karmakar Debuts As Coach Winning Gold And Striving For Olympic Champions",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-15T18:16:07.785586+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/one-rule-125-million-views-how-a-proud-indian-in-cyprus-started-the-world-s-newest-festival-2026-12-15-143404",
       "title": "One Rule, 125 Million Views: How a Proud Indian in Cyprus Started the World's Newest Festival",
       "domain": "republicworld.com",
@@ -4699,9 +4654,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Back To 2007 Formula? Mayawati's First List Signals Outreach To Brahmins, Rajputs, Muslims And OBCs'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/india/byculla-jail-lodged-owner-of-mumbai-film-production-company-on-special-cell-s-radar-in-du-professor-s-digital-arrest-case-2026-12-17-143560",
+      "title": "Jail-Inmate Film Firm Owner on Police Radar Over Digital Arrest Scam",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-17T19:35:18.452992+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Harry Potter First Reviews: HBO Series Wins Praise For Book-Accurate Adaptation, Paapa Essiedu's Snape",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/web-series/harry-potter-first-reviews-hbo-series-wins-praise-for-book-accurate-adaptation-paapa-essiedus-snape-ws-klt-10472344.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "Review of a television series adaptation, which is a notable public interest story but does not meet the threshold for a major geopolitical event."
+      },
+      "classified_at": "2026-12-17T19:35:13.047718+00:00"
+    },
+    {
+      "title": "From Poultry Farmer's Son To IPL Crorepati: Bailapudi Yeshwanth's Incredible Journey",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/from-poultry-farmers-son-to-ipl-crorepati-bailapudi-yeshwanths-incredible-journey-ws-l-10472362.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A profile of an individual's career success in sports business, which is a regional/regional interest story rather than a major international event."
+      },
+      "classified_at": "2026-12-17T19:35:13.047732+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
