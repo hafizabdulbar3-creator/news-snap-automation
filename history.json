@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/who-is-michael-waltz-trumps-ex-national-security-adviser-named-next-white-house-press-secretary-ws-l-10453797.html?comscorekw=jionews",
-      "title": "Trump names UN ambassador Michael Waltz as new White House press secretary",
-      "headline": "Trump names UN Ambassador Michael Waltz as new White House press secretary",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18158150653536876",
-      "timestamp": "2026-12-05T05:26:47.144757+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/whatsapp-glitch-adds-multiple-bengaluru-property-brokers-to-womans-group-chat-ceo-kunal-shah-promises-fix-ws-l-10453881.html?comscorekw=jionews",
       "title": "WhatsApp Bug Accidentally Adds Multiple Bengaluru Flat Brokers To Woman's Group Chat",
       "headline": "WhatsApp Bug Adds Multiple Bengaluru Brokers to Woman's Group Chat",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18048146705831884",
       "timestamp": "2026-12-17T07:35:39.934802+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/historic-trade-deals-why-pacts-with-india-are-a-big-win-for-us-and-europe-ws-l-10471302.html?comscorekw=jionews",
+      "title": "Historic Trade Deals: Why Pacts With India Are A Big Win For US And Europe",
+      "headline": "India's Historic Trade Deals: A Win for US and Europe",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17926222911462784",
+      "timestamp": "2026-12-17T08:13:13.065770+00:00"
     }
   ],
   "processed": [
@@ -4656,7 +4656,41 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "US Senate Passes Bill To Keep Chinese Cars Out Of American Market Until 2042, House Vote Next",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/us-senate-passes-bill-to-keep-chinese-cars-out-of-american-market-until-2042-house-vote-next-2026-12-17-143533",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The US Senate passing a bill to ban Chinese cars until 2042 is a significant geopolitical and economic policy shift with major implications for trade and national security."
+      },
+      "classified_at": "2026-12-17T08:12:51.225902+00:00"
+    },
+    {
+      "title": "Delhi HC Allows MCD, Police To Use Drones To Track Unauthorised Social Functions During Marriage Season",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-hc-allows-mcd-police-to-use-drones-to-track-unauthorised-social-functions-during-marriage-season-2026-12-17-143530",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A judicial order allowing local authorities to use drones for specific regulatory purposes is a notable regional administrative action."
+      },
+      "classified_at": "2026-12-17T08:12:51.225926+00:00"
+    },
+    {
+      "title": "Video Of 5 Women Made To Do Sit-Ups For Collecting Wood Goes Viral, Madhya Pradesh CM Orders Probe",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/indore/video-of-5-women-made-to-do-sit-ups-for-collecting-wood-goes-viral-madhya-pradesh-cm-orders-probe-ws-l-10471164.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A viral video involving local authorities and a social issue has prompted a government probe, representing a notable local public interest story."
+      },
+      "classified_at": "2026-12-17T08:12:51.225929+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
