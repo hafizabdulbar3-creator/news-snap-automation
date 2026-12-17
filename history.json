@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/asian-games-medalist-rp-singh-elected-hockey-india-president-defeats-hitesh-sindwani-48-2-2026-12-05-142600",
-      "title": "Asian Games Medalist RP Singh Elected Hockey India President, Defeats Hitesh Sindwani 48-2",
-      "headline": "Asian Games Medalist RP Singh Elected Hockey India President",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18126196465947928",
-      "timestamp": "2026-12-05T13:55:43.371613+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/violent-protests-at-jaisalmer-cement-plant-after-labourer-s-death-vehicles-vandalised-100-cops-deployed-2026-12-05-142601",
       "title": "Violent Protests at Jaisalmer Cement Plant After Labourer's Death; Vehicles Vandalised, 100 Cops Deployed",
       "headline": "Violent Protests Erupt at Jaisalmer Cement Plant After Labourer's Death",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18157241125510228",
       "timestamp": "2026-12-17T19:41:23.368596+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/from-poultry-farmers-son-to-ipl-crorepati-bailapudi-yeshwanths-incredible-journey-ws-l-10472362.html?comscorekw=jionews",
+      "title": "From Poultry Farmer's Son To IPL Crorepati: Bailapudi Yeshwanth's Incredible Journey",
+      "headline": "Poultry Farmer's Son Bags Rs 15.25 Crore SRH Deal",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120230570331049",
+      "timestamp": "2026-12-17T20:07:19.463220+00:00"
     }
   ],
   "processed": [
@@ -4665,19 +4665,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "From Poultry Farmer's Son To IPL Crorepati: Bailapudi Yeshwanth's Incredible Journey",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/from-poultry-farmers-son-to-ipl-crorepati-bailapudi-yeshwanths-incredible-journey-ws-l-10472362.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A profile of an individual's career success in sports business, which is a regional/regional interest story rather than a major international event."
-      },
-      "classified_at": "2026-12-17T19:35:13.047732+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
