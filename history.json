@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/salman-khans-maatrubhumi-cant-release-with-madirapan-song-sunidhi-chauhan-backs-diljit-dosanjh-amid-restrictions-ws-kl-10453559.html?comscorekw=jionews",
-      "title": "High Court Orders Removal of Song from Salman Khan's Film Amid Restrictions",
-      "headline": "High Court Orders Removal of 'Madirapan' from Salman Khan's Film",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18114282899227947",
-      "timestamp": "2026-12-04T19:38:48.220420+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/what-is-saronic-corsair-drone-boat-that-rescued-us-f-16-pilot-near-strait-of-hormuz-ws-l-10453678.html?comscorekw=jionews",
       "title": "What Is Saronic Corsair? Drone Boat That Rescued US F-16 Pilot Near Strait Of Hormuz",
       "headline": "What Is Saronic Corsair? Drone Boat That Rescued US F-16 Pilot",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136976494776419",
       "timestamp": "2026-12-17T04:53:29.196534+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/hospitals-buy-medicines-cheap-but-patients-pay-up-to-3092-more-maharashtra-fda-finds-ws-l-10470862.html?comscorekw=jionews",
+      "title": "Hospitals Buy Medicines Cheap, But Patients Pay Up To 3,092% More, Maharashtra FDA Finds",
+      "headline": "Maharashtra FDA Finds Patients Pay Up To 3,092% More For Medicines",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18147464296614439",
+      "timestamp": "2026-12-17T05:19:31.218592+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Hospitals Buy Medicines Cheap, But Patients Pay Up To 3,092% More, Maharashtra FDA Finds",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/hospitals-buy-medicines-cheap-but-patients-pay-up-to-3092-more-maharashtra-fda-finds-ws-l-10470862.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "A significant consumer protection issue regarding healthcare pricing, though it is a specific regional regulatory finding rather than a global geopolitical event."
-      },
-      "classified_at": "2026-12-17T04:53:02.137219+00:00"
-    },
     {
       "title": "3 Killed As Rogue Elephant Goes On Rampage In Arunachal; Journalist's Vehicle Crushed",
       "domain": "news18.com",
