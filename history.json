@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/how-an-emerging-indian-brand-durell-is-bringing-performance-driven-surfaces-to-modern-interiors-2026-12-05-142592",
-      "title": "How an Emerging Indian Brand, Durell, Is Bringing Performance-Driven Surfaces to Modern Interiors",
-      "headline": "Indian Brand Durell Expands Manufacturing with 1 Crore Sq. Ft. Facility",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18104750543059526",
-      "timestamp": "2026-12-05T12:01:21.932129+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/transline-technologies-showcases-integrated-security-solutions-at-ifsec-india-2026-2026-12-05-142589",
       "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
       "headline": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17879560614593730",
       "timestamp": "2026-12-17T15:07:01.849913+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/not-soft-on-national-security-howard-lutnick-says-alice-huang-who-had-affair-with-jensen-huang-will-be-indicted-ws-l-10472221.html?comscorekw=jionews",
+      "title": "Howard Lutnick Denies National Security Accusations and Announces Imictment",
+      "headline": "Howard Lutnick Denies National Security Accusations",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120505880334064",
+      "timestamp": "2026-12-17T15:32:36.080564+00:00"
     }
   ],
   "processed": [
@@ -4701,7 +4701,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Back To 2007 Formula? Mayawati's First List Signals Outreach To Brahmins, Rajputs, Muslims And OBCs'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "EU Fines TikTok EUR 1.91 Billion over Addictive Design, Cites Risks to Minors",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/eu-fines-tiktok-eur-191-billion-over-addictive-design-cites-risks-to-minors-2026-12-17-143550",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Technology",
+        "reason": "A record-breaking fine imposed by the European Union on a major global tech platform regarding consumer protection and minors' safety is a significant regulatory and economic event."
+      },
+      "classified_at": "2026-12-17T15:32:11.291348+00:00"
+    },
+    {
+      "title": "ISI Under Scrutiny As Khyber Pakhtunkhwa Probes 'Misconduct' By Peace Committees | Exclusive Details",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/isi-under-scrutiny-as-khyber-pakhtunkhwa-probes-misconduct-by-peace-committees-exclusive-details-ws-lr-10472176.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Investigations into a national intelligence agency (ISI) and misconduct by peace committees in a volatile region constitute a major geopolitical and security issue."
+      },
+      "classified_at": "2026-12-17T15:32:11.291352+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
