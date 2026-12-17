@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/lucknow-news/samajwadi-party-youth-leader-shot-in-broad-daylight-in-saharanpur-4-bullets-hit-both-legs-ws-l-10454134.html?comscorekw=jionews",
-      "title": "Samajwadi Party Youth Leader Shot In Broad Daylight In Saharanpur, 4 Bullets Hit Both Legs",
-      "headline": "Samajwadi Party Youth Leader Shot In Saharanpur, 4 Bullets Hit Both Legs",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17890273983624440",
-      "timestamp": "2026-12-05T10:43:32.546254+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/iem-uem-group-records-847-placement-offers-for-the-2027-graduating-batch-alongside-india-s-leading-engineering-institutions-2026-12-05-142593",
       "title": "IEM-UEM Group Secures 847 Placement Offers For 2027 Batch",
       "headline": "IEM-UEM Group Records 847 Placement Offers For 2027 Batch",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17992576578105788",
       "timestamp": "2026-12-17T13:48:10.456691+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/founder-rejects-2-candidates-as-they-werent-willing-to-relocate-to-chennai-everyone-wants-to-work-in-bangalore-ws-l-10472015.html?comscorekw=jionews",
+      "title": "Startup Founder Rejects Candidates Over Relocation Debate",
+      "headline": "Startup Founder Rejects Candidates Over Relocation Debate",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18359558455268125",
+      "timestamp": "2026-12-17T14:14:03.297996+00:00"
     }
   ],
   "processed": [
@@ -4712,17 +4712,6 @@
         "reason": "While it involves a public official, the story focuses on online harassment and free speech, which is a notable public interest topic."
       },
       "classified_at": "2026-12-17T13:47:36.985252+00:00"
-    },
-    {
-      "title": "Startup Founder Rejects Candidates Over Relocation Debate",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/viral/founder-rejects-2-candidates-as-they-werent-willing-to-relocate-to-chennai-everyone-wants-to-work-in-bangalore-ws-l-10472015.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "This is a regional business story regarding corporate hiring practices."
-      },
-      "classified_at": "2026-12-17T13:47:36.985256+00:00"
     }
   ],
   "quota_cooldown": {
