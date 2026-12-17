@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/us-supreme-court-rejects-last-minute-appeal-clears-way-for-fort-hood-shooter-s-execution-2026-12-05-142576",
-      "title": "US Supreme Court Rejects Last-Minute Appeal, Clears Way For Fort Hood Shooter's Execution",
-      "headline": "US Supreme Court Rejects Appeal, Clears Way For Fort Hood Shooter's Execution",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18047100665845282",
-      "timestamp": "2026-12-05T09:51:33.143650+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/13-states-plan-special-sessions-to-ratify-women-s-quota-bill-nda-has-numbers-advantage-2026-12-05-142573",
       "title": "13 States Plan Special Sessions To Ratify Women's Quota Bill; NDA Has Numbers Advantage",
       "headline": "13 States Plan Special Sessions To Ratify Women's Quota Bill",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18138961948798989",
       "timestamp": "2026-12-17T12:44:51.368923+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/delhi-hc-upholds-du-action-barring-two-law-students-accused-of-stalking-woman-from-campus-says-safety-of-female-students-paramount-2026-12-17-143542",
+      "title": "Court Upholds DU Student Suspension Over Stalking",
+      "headline": "Delhi HC Upholds DU Suspension of Law Students Accused of Stalking",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18136073417492705",
+      "timestamp": "2026-12-17T13:16:08.456767+00:00"
     }
   ],
   "processed": [
@@ -4703,17 +4703,6 @@
         "reason": "A political development regarding a state election list, which is significant regionally but not a major geopolitical event."
       },
       "classified_at": "2026-12-17T12:13:28.325522+00:00"
-    },
-    {
-      "title": "Court Upholds DU Student Suspension Over Stalking",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/delhi-hc-upholds-du-action-barring-two-law-students-accused-of-stalking-woman-from-campus-says-safety-of-female-students-paramount-2026-12-17-143542",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime & Justice",
-        "reason": "A court ruling on a student suspension is a legitimate legal matter of public interest."
-      },
-      "classified_at": "2026-12-17T12:13:28.325543+00:00"
     }
   ],
   "quota_cooldown": {
