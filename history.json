@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/what-is-saronic-corsair-drone-boat-that-rescued-us-f-16-pilot-near-strait-of-hormuz-ws-l-10453678.html?comscorekw=jionews",
-      "title": "What Is Saronic Corsair? Drone Boat That Rescued US F-16 Pilot Near Strait Of Hormuz",
-      "headline": "What Is Saronic Corsair? Drone Boat That Rescued US F-16 Pilot",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18133423124513373",
-      "timestamp": "2026-12-05T03:06:23.035073+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/suryakumar-yadav-becomes-3rd-indian-to-score-10000-runs-in-t20s-ws-l-10453665.html?comscorekw=jionews",
       "title": "Suryakumar Yadav Becomes 3rd Indian To Score 10,000 Runs In T20s",
       "headline": "Suryakumar Yadav Becomes 3rd Indian To Score 10,000 Runs In T20s",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18147464296614439",
       "timestamp": "2026-12-17T05:19:31.218592+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/3-killed-as-rogue-elephant-goes-on-rampage-in-arunachal-journalists-vehicle-crushed-ws-kl-10470936.html?comscorekw=jionews",
+      "title": "3 Killed As Rogue Elephant Goes On Rampage In Arunachal; Journalist's Vehicle Crushed",
+      "headline": "3 Killed As Rogue Elephant Rampages In Arunachal",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17876477790647238",
+      "timestamp": "2026-12-17T05:45:44.202434+00:00"
     }
   ],
   "processed": [
@@ -4638,19 +4638,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "3 Killed As Rogue Elephant Goes On Rampage In Arunachal; Journalist's Vehicle Crushed",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/3-killed-as-rogue-elephant-goes-on-rampage-in-arunachal-journalists-vehicle-crushed-ws-kl-10470936.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A tragic but localized incident involving wildlife and a journalist, which is a notable public safety event but lacks the scale of a major geopolitical crisis."
-      },
-      "classified_at": "2026-12-17T04:53:02.137240+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
