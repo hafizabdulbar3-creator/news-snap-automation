@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/suryakumar-yadav-becomes-3rd-indian-to-score-10000-runs-in-t20s-ws-l-10453665.html?comscorekw=jionews",
-      "title": "Suryakumar Yadav Becomes 3rd Indian To Score 10,000 Runs In T20s",
-      "headline": "Suryakumar Yadav Becomes 3rd Indian To Score 10,000 Runs In T20s",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18121417997595704",
-      "timestamp": "2026-12-05T03:32:33.818587+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/carney-to-welcome-pm-modi-in-canada-on-december-11-first-bilateral-visit-by-indian-pm-since-2015-2026-12-04-142563",
       "title": "Carney to Welcome PM Modi in Canada on December 11; First Bilateral Visit by Indian PM Since 2015",
       "headline": "PM Modi to Visit Canada on December 11 for First Bilateral Visit Since 2015",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17876477790647238",
       "timestamp": "2026-12-17T05:45:44.202434+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/trump-vetoes-epstein-files-transparency-act-ii-bill-in-us-despite-overwhelming-support-in-congress-2026-12-17-143521",
+      "title": "Trump Vetoes Epstein Files Transparency Act II Bill In US Despite Overwhelming Support In Congress",
+      "headline": "Trump Vetoes Epstein Files Transparency Act II Despite Overwhelming Congressional Support",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18141086539740391",
+      "timestamp": "2026-12-17T06:11:48.928686+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,74 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "US 'Undisputed Leader'? G20 Nations Push Back At Trump Over Russia-Ukraine War",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/us-undisputed-leader-g20-nations-push-back-at-trump-over-russia-ukraine-war-ws-l-10471035.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Reports on a diplomatic conflict at the G20 summit regarding the Russia-Ukraine war, a major geopolitical event with international consequences."
+      },
+      "classified_at": "2026-12-17T06:11:27.124741+00:00"
+    },
+    {
+      "title": "UP Election 2027: Mayawati's BSP Releases Second List Of 25 Candidates, Announces 50 Names So Far",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/up-election-2027-mayawati-s-bsp-releases-second-list-of-25-candidates-announces-50-names-so-far-2026-12-17-143515",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Details the release of a candidate list for a state-level election (UP Election 2027), which is a significant political development but regional in scope."
+      },
+      "classified_at": "2026-12-17T06:11:27.124745+00:00"
+    },
+    {
+      "title": "Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/hyderabad-news/drugs-hidden-in-toys-pickle-bottles-telangana-eagle-force-busts-multi-state-syndicate-ws-l-10471004.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Reports on a law enforcement bust of a drug syndicate, which is a notable public safety issue but does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-17T06:11:27.124749+00:00"
+    },
+    {
+      "title": "Kamala Harris Considers 2028 White House Run After Defeat",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/i-m-actively-thinking-about-it-is-kamala-harris-preparing-for-2028-white-house-comeback-after-2024-defeat-2026-12-17-143519",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Reports on a potential future political candidacy, which is a political development but currently speculative and not a confirmed major event."
+      },
+      "classified_at": "2026-12-17T06:11:27.124752+00:00"
+    },
+    {
+      "title": "Dense Fog Disrupts Flight Operations At Delhi, Noida Airports; IndiGo Issues Advisory",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/dense-fog-disrupts-flight-operations-at-delhi-noida-airports-indigo-issues-advisory-ws-kl-10471040.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "Reports on weather-related disruptions to airport operations, which is a localized incident affecting travel but not a major disaster."
+      },
+      "classified_at": "2026-12-17T06:11:27.124754+00:00"
+    },
+    {
+      "title": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/gulf-of-aden-shipwreck-2-indians-among-4-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti-2026-12-17-143518",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Reports on a maritime disaster involving a Chinese-flagged ship and the loss of Indian nationals, constituting a major international incident."
+      },
+      "classified_at": "2026-12-17T06:11:27.124757+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
