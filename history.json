@@ -4636,6 +4636,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/nora-fatehi-jason-derulo-set-sunburn-2026-stage-ablaze-with-snake-actress-grooves-to-saki-saki-ws-kl-10473871.html?comscorekw=jionews",
+      "title": "Nora Fatehi, Jason Derulo Set Sunburn 2026 Stage Ablaze With Snake, Actress Grooves To Saki Saki",
+      "domain": "news18.com",
+      "timestamp": "2026-12-18T17:18:39.824770+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
