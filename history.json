@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/this-is-the-winter-ukrainians-will-fall-cia-chief-on-putin-s-war-plans-and-ukraine-s-next-move-2026-12-06-142640",
-      "title": "'This Is The Winter Ukrainians Will Fall': CIA Chief On Putin's War Plans And Ukraine's Next Move",
-      "headline": "CIA Chief Warns Of 'Winter Ukrainians Will Fall' In Putin's War Plans",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17873138148660019",
-      "timestamp": "2026-12-06T09:09:32.033814+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/cia-chief-flags-china-s-intelligence-links-in-nvidia-chip-controversy-says-jensen-huang-should-have-disclosed-ties-with-alice-huang-2026-12-06-142638",
       "title": "CIA Director John Ratcliffe Flags China Links In Nvidia Chip Controversy",
       "headline": "CIA Director John Ratcliffe Flags China Links In Nvidia Chip Controversy",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18656268439043350",
       "timestamp": "2026-12-18T15:32:51.412004+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/indian-agencies-secure-deportation-of-fugitives-jahnvi-malik-kunal-mahajan-from-azerbaijan-2026-12-18-143610",
+      "title": "Indian Agencies Secure Deportation of Fugitives Jahnvi Malik, Kunal Mahajan from Azerbaijan",
+      "headline": "Indian Agencies Secure Deportation of Fugitives Jahnvi Malik, Kunal Mahajan",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18654386068042030",
+      "timestamp": "2026-12-18T15:59:10.993065+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "A meeting between the Prime Ministers of India and Israel discussing strategic ties and regional stability constitutes a major geopolitical event."
       },
       "classified_at": "2026-12-18T14:12:10.239161+00:00"
-    },
-    {
-      "title": "Indian Agencies Secure Deportation of Fugitives Jahnvi Malik, Kunal Mahajan from Azerbaijan",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/indian-agencies-secure-deportation-of-fugitives-jahnvi-malik-kunal-mahajan-from-azerbaijan-2026-12-18-143610",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The deportation of fugitives by Indian agencies is a notable law enforcement success story with implications for national security."
-      },
-      "classified_at": "2026-12-18T14:12:10.239169+00:00"
     }
   ],
   "quota_cooldown": {
