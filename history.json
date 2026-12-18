@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/pentagon-may-release-nidal-hasan-s-execution-footage-after-scrapping-livestream-plan-report-2026-12-06-142624",
-      "title": "Pentagon May Release Nidal Hasan's Execution Footage After Scrapping Livestream Plan: Report",
-      "headline": "Pentagon May Release Hasan Execution Footage After Scrapping Livestream",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17975547063083571",
-      "timestamp": "2026-12-06T02:24:59.059705+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/barrick-mining-halts-reko-diq-operations-after-8-killed-pakistan-s-security-questioned-2026-12-06-142627",
       "title": "Barrick Mining Halts Reko Diq Operations After 8 Killed; Pakistan's Security Questioned",
       "headline": "Barrick Halts Reko Diq Operations After 8 Killed",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18158926873544966",
       "timestamp": "2026-12-18T09:58:39.086127+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/all-15-indian-seafarers-safe-after-oil-tanker-targeted-in-strait-of-hormuz-attack-shipping-minister-2026-12-18-143600",
+      "title": "All 15 Indian Seafarers Safe After Oil Tanker Targeted in Strait of Hormuz Attack: Shipping Minister",
+      "headline": "All 15 Indian Seafarers Safe After Oil Tanker Attack in Strait of Hormuz",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18135275638934688",
+      "timestamp": "2026-12-18T10:24:54.948046+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,52 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "ISI's Bengal Playbook? Why Bangladesh Minister's Asansol Outreach Has Drawn Intel Attention | Exclusive",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/isis-bengal-playbook-why-bangladesh-ministers-asansol-outreach-has-drawn-intel-attention-exclusive-ws-l-10473305.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Security",
+        "reason": "This covers a regional political outreach and intelligence concerns regarding national security, which is a matter of public interest."
+      },
+      "classified_at": "2026-12-18T10:24:26.187740+00:00"
+    },
+    {
+      "title": "PM Modi, Rahul Gandhi, Gyanesh Kumar And More: 10 Names That Will Set India's Political Agenda In 2027",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/pm-modi-rahul-gandhi-gyanesh-kumar-and-more-10-names-that-will-set-indias-political-agenda-in-2027-ws-kl-10473228.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This discusses political figures and future political agendas, which is relevant to national politics."
+      },
+      "classified_at": "2026-12-18T10:24:26.187757+00:00"
+    },
+    {
+      "title": "Bengaluru Takes Action Against Water Misuse, Fines 10 People Rs 50,000 In A Day",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-takes-action-against-water-misuse-fines-10-people-rs-50000-in-a-day-ws-l-10473116.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "This reports on a specific administrative action regarding water usage in a city, which is a regional policy matter."
+      },
+      "classified_at": "2026-12-18T10:24:26.187760+00:00"
+    },
+    {
+      "title": "No More Sending Damaged Drones To Delhi: CRPF Opens UAV Lab In Manipur",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/guwahati/no-more-sending-damaged-drones-to-delhi-crpf-opens-uav-lab-in-manipur-ws-l-10472938.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National Security",
+        "reason": "This reports on a security measure and infrastructure development by a central force, which is a matter of public interest."
+      },
+      "classified_at": "2026-12-18T10:24:26.187763+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
