@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/firing-squad-dead-islamist-justice-us-war-secy-pete-hegseth-ahead-of-fort-hood-shooter-s-execution-2026-12-05-142619",
-      "title": "'Firing Squad. Dead Islamist. Justice': US War Secy Pete Hegseth Ahead of Fort Hood Shooter's Execution",
-      "headline": "US War Secy Hegseth Calls Fort Hood Shooter's Execution 'Justice",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18122348591055483",
-      "timestamp": "2026-12-05T17:39:38.471864+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/former-india-cricketer-vinod-kambli-hospitalised-in-thane-after-blood-clot-detected-in-brain-2026-12-05-142618",
       "title": "Former India Cricketer Vinod Kambli Hospitalised in Thane After Blood Clot Detected in Brain",
       "headline": "Former India Cricketer Vinod Kambli Hospitalized in Thane",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17932759689432668",
       "timestamp": "2026-12-18T05:02:46.777696+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/patna-news/nia-raids-11-locations-over-bihar-ammunition-smuggling-racket-probes-up-haryana-links-ws-l-10472558.html?comscorekw=jionews",
+      "title": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket, Probes UP, Haryana Links",
+      "headline": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18107773373536390",
+      "timestamp": "2026-12-18T05:29:05.123789+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket, Probes UP, Haryana Links",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/patna-news/nia-raids-11-locations-over-bihar-ammunition-smuggling-racket-probes-up-haryana-links-ws-l-10472558.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A significant law enforcement operation targeting a smuggling ring, but it is a specific criminal investigation rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-18T05:02:18.701051+00:00"
-    },
     {
       "title": "How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains",
       "domain": "republicworld.com",
