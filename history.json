@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms-2026-12-05-142604",
-      "title": "Democrats See New Leverage to Restrict Trump's War in Iran as a Possible Government Shutdown Looms",
-      "headline": "Democrats Seek Leverage to Limit Iran War Funding Amid Shutdown Threat",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18083714855724325",
-      "timestamp": "2026-12-05T14:52:40.313779+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event-2026-12-05-142610",
       "title": "Even Without a Livestream, Military Execution of Hasan for Killing 13 People Is a Media Event",
       "headline": "Hasan Execution Sparks Debate Over Media Transparency",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18174783121470610",
       "timestamp": "2026-12-18T02:34:25.618484+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/netflix-secures-fifa-world-cup-2030-and-2034-rights-in-nearly-usd-4-billion-deal-2026-12-18-143567",
+      "title": "Netflix Secures FIFA World Cup 2030 and 2034 Rights In Nearly USD 4 Billion Deal",
+      "headline": "Netflix Secures FIFA World Cup Rights for 2030 and 2034",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18378570388245334",
+      "timestamp": "2026-12-18T03:11:28.986838+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Welcome Baby Leo!': Mark Zuckerberg, Priscilla Chan Welcome Their Fourth Child",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/welcome-baby-leo-mark-zuckerberg-priscilla-chan-welcome-their-fourth-child-2026-12-18-143568",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A personal family announcement regarding a celebrity, which is of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-18T03:11:03.458991+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
