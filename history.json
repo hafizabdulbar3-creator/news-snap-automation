@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/after-weak-monsoon-strong-el-nino-puts-rabi-crops-at-risk-as-imd-warns-of-warmer-winter-ws-kl-10469160.html?comscorekw=jionews",
-      "title": "After Weak Monsoon, Strong El Niño Puts Rabi Crops At Risk As IMD Warns Of Warmer Winter",
-      "domain": "news18.com",
-      "timestamp": "2026-12-16T04:56:15.923370+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/india/security-tightened-around-chhattisgarh-assembly-after-tribal-protest-vandalism-2026-12-16-143428",
-      "title": "Security Tightened Around Chhattisgarh Assembly After Tribal Protest, Vandalism",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-16T05:27:20.339872+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/world-news/very-fruitful-conversation-pm-modi-speaks-with-italian-counterpart-meloni-what-did-they-discuss-2026-12-16-143423",
       "title": "'Very Fruitful Conversation': PM Modi Speaks With Italian Counterpart Meloni: What Did They Discuss?",
       "domain": "republicworld.com",
@@ -4645,20 +4627,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/how-will-naksha-2026-benefit-citizens-and-strengthen-urban-governance-shivraj-singh-chouhan-explains-2026-12-18-143574",
+      "title": "How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-18T05:54:53.892848+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
   "classified_pool": [
-    {
-      "title": "How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/how-will-naksha-2026-benefit-citizens-and-strengthen-urban-governance-shivraj-singh-chouhan-explains-2026-12-18-143574",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A policy explanation regarding urban governance, which is a regional/national administrative matter of public interest."
-      },
-      "classified_at": "2026-12-18T05:02:18.701066+00:00"
-    },
     {
       "title": "ED Searches AAP Leaders' Residences in Money Laundering Case in Punjab; Party Alleges Political Vendetta",
       "domain": "republicworld.com",
