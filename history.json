@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/tukaram-mundhe-fda-rats-in-karan-johar-neuma-poor-hygiene-malaika-arora-scarlett-house-dhurandhar-re-release-ws-l-10454687.html?comscorekw=jionews",
-      "title": "FDA Finds Rats In Karan's Neuma, Poor Hygiene In Malaika's Restaurant; Dhurandhar Franchise To Re-Release",
-      "headline": "FDA Suspends Licences Of Neuma & Scarlett House Cafe",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18240086473318968",
-      "timestamp": "2026-12-05T19:08:25.818186+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/nidal-hasan-executed-by-firing-squad-at-fort-hood-for-killing-13-in-front-of-70-witnesses-2026-12-05-142622",
       "title": "Nidal Hasan Executed By Firing Squad At Texas Military Base For Killing 13 in 2009 Fort Hood Massacre",
       "headline": "Nidal Hasan Executed By Firing Squad At Fort Hood",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17906457705610114",
       "timestamp": "2026-12-18T06:27:00.498949+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/massive-explosion-rocks-amritsar-s-tarn-taran-road-shops-and-buildings-damaged-several-injured-2026-12-18-143569",
+      "title": "Two Injured as Massive Explosion Rocks Amritsar's Tarn Taran; Road, Shops Roofs Collapse; Probe On",
+      "headline": "Massive Explosion Rocks Amritsar's Tarn Taran, Two Injured",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18187172539448778",
+      "timestamp": "2026-12-18T06:53:48.143947+00:00"
     }
   ],
   "processed": [
@@ -4682,17 +4682,6 @@
         "reason": "Fluctuations in stock market indices are standard economic news."
       },
       "classified_at": "2026-12-18T06:26:32.404481+00:00"
-    },
-    {
-      "title": "Two Injured as Massive Explosion Rocks Amritsar's Tarn Taran; Road, Shops Roofs Collapse; Probe On",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/massive-explosion-rocks-amritsar-s-tarn-taran-road-shops-and-buildings-damaged-several-injured-2026-12-18-143569",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A massive explosion causing injuries and structural collapse is a major disaster requiring immediate attention."
-      },
-      "classified_at": "2026-12-18T06:26:32.404484+00:00"
     }
   ],
   "quota_cooldown": {
