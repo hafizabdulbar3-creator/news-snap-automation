@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/women-wrestlers-case-delhi-court-hears-arguments-on-appeal-against-brij-bhushan-sharan-singh-s-acquittal-2026-12-05-142607",
-      "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
-      "headline": "Delhi Court Hears Arguments on Appeal Against Brij Bhushan's Acquittal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18361060273172291",
-      "timestamp": "2026-12-05T17:02:42.867158+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/firing-squad-dead-islamist-justice-us-war-secy-pete-hegseth-ahead-of-fort-hood-shooter-s-execution-2026-12-05-142619",
       "title": "'Firing Squad. Dead Islamist. Justice': US War Secy Pete Hegseth Ahead of Fort Hood Shooter's Execution",
       "headline": "US War Secy Hegseth Calls Fort Hood Shooter's Execution 'Justice",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17956323165050999",
       "timestamp": "2026-12-18T04:36:44.363653+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/asansol-coal-mine-blast-death-toll-rises-to-36-as-rescue-teams-recover-3-more-bodies-2026-12-18-143564",
+      "title": "Asansol Mine Blast: PM Modi Chairs High-Level Review Meeting As Death Toll Rises To 36",
+      "headline": "PM Modi Chairs High-Level Review Meeting As Asansol Mine Blast Death Toll Rises",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17932759689432668",
+      "timestamp": "2026-12-18T05:02:46.777696+00:00"
     }
   ],
   "processed": [
@@ -4647,7 +4647,41 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket, Probes UP, Haryana Links",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/patna-news/nia-raids-11-locations-over-bihar-ammunition-smuggling-racket-probes-up-haryana-links-ws-l-10472558.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A significant law enforcement operation targeting a smuggling ring, but it is a specific criminal investigation rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-18T05:02:18.701051+00:00"
+    },
+    {
+      "title": "How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/how-will-naksha-2026-benefit-citizens-and-strengthen-urban-governance-shivraj-singh-chouhan-explains-2026-12-18-143574",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A policy explanation regarding urban governance, which is a regional/national administrative matter of public interest."
+      },
+      "classified_at": "2026-12-18T05:02:18.701066+00:00"
+    },
+    {
+      "title": "ED Searches AAP Leaders' Residences in Money Laundering Case in Punjab; Party Alleges Political Vendetta",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/ed-searches-aap-leaders-residences-in-money-laundering-case-in-punjab-party-alleges-political-vendetta-2026-12-18-143575",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A legal investigation involving political figures, which is a notable public interest story but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-18T05:02:18.701070+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
