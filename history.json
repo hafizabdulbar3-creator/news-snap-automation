@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/nyc-mayor-zohran-mamdanis-spotify-wrapped-reveals-his-desi-side-internet-says-my-mayors-got-good-taste-ws-l-10454922.html?comscorekw=jionews",
-      "title": "NYC Mayor Zohran Mamdani's Spotify Wrapped Reveals His Desi Side",
-      "headline": "NYC Mayor Zohran Mamdani's Spotify Wrapped Reveals His Desi Side",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17989803597092714",
-      "timestamp": "2026-12-06T07:51:34.783898+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/chicago-med-star-marlyne-barrett-passes-away-at-48-nbc-calls-her-loss-immeasurable-2026-12-06-142634",
       "title": "'Chicago Med' Star Marlyne Barrett Passes Away At 48; NBC Calls Her Loss 'Immeasurable'",
       "headline": "Chicago Med Star Marlyne Barrett Passes Away At 48",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18130439338906870",
       "timestamp": "2026-12-18T14:12:37.049941+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/allahabad-hc-reserves-verdict-on-uppsc-plea-against-cancellation-of-three-exam-results-2026-12-18-143624",
+      "title": "Allahabad HC Reserves Verdict on UPPSC Plea Against Cancellation of Three Exam Results",
+      "headline": "Allahabad HC Reserves Verdict on UPPSC Plea Against Cancellation of Exam Results",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17902762650611360",
+      "timestamp": "2026-12-18T14:39:22.494759+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Allahabad HC Reserves Verdict on UPPSC Plea Against Cancellation of Three Exam Results",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/allahabad-hc-reserves-verdict-on-uppsc-plea-against-cancellation-of-three-exam-results-2026-12-18-143624",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Domestic Politics",
-        "reason": "A judicial ruling regarding public service exam cancellations is a matter of significant public interest and administrative consequence within the region."
-      },
-      "classified_at": "2026-12-18T14:12:10.239141+00:00"
-    },
     {
       "title": "PM Modi Speaks with Israel's New PM Eisenkot, Reaffirm Strategic Ties, Discuss West Asia Situation",
       "domain": "republicworld.com",
