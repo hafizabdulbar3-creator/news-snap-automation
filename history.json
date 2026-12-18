@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/ready-aim-fire-nidal-hasan-executed-by-firing-squad-after-17-years-trump-calls-it-act-of-justice-pentagon-may-release-footage-2026-12-06-142631",
-      "title": "Nidal Hasan Executed By Firing Squad After Seventeen Years As Trump Applauds Justice",
-      "headline": "Nidal Hasan Executed By Firing Squad After Seventeen Years As Trump Applauds Justice",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18120121036830907",
-      "timestamp": "2026-12-06T07:25:31.647036+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/nyc-mayor-zohran-mamdanis-spotify-wrapped-reveals-his-desi-side-internet-says-my-mayors-got-good-taste-ws-l-10454922.html?comscorekw=jionews",
       "title": "NYC Mayor Zohran Mamdani's Spotify Wrapped Reveals His Desi Side",
       "headline": "NYC Mayor Zohran Mamdani's Spotify Wrapped Reveals His Desi Side",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18152759266542343",
       "timestamp": "2026-12-18T13:46:05.502674+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/72-magnitude-earthquake-jolts-japan-2026-12-18-143622",
+      "title": "7.2-Magnitude Earthquake Strikes Off Eastern Hokkaido in Japan",
+      "headline": "7.2-Magnitude Earthquake Strikes Off Eastern Hokkaido",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18130439338906870",
+      "timestamp": "2026-12-18T14:12:37.049941+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,63 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Allahabad HC Reserves Verdict on UPPSC Plea Against Cancellation of Three Exam Results",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/allahabad-hc-reserves-verdict-on-uppsc-plea-against-cancellation-of-three-exam-results-2026-12-18-143624",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Domestic Politics",
+        "reason": "A judicial ruling regarding public service exam cancellations is a matter of significant public interest and administrative consequence within the region."
+      },
+      "classified_at": "2026-12-18T14:12:10.239141+00:00"
+    },
+    {
+      "title": "PM Modi Speaks with Israel's New PM Eisenkot, Reaffirm Strategic Ties, Discuss West Asia Situation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/pm-modi-speaks-with-israel-s-new-pm-eisenkot-reaffirm-strategic-ties-discuss-west-asia-situation-2026-12-18-143623",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A meeting between the Prime Ministers of India and Israel discussing strategic ties and regional stability constitutes a major geopolitical event."
+      },
+      "classified_at": "2026-12-18T14:12:10.239161+00:00"
+    },
+    {
+      "title": "PM Modi speaks with Israel's new PM, vows to deepen strategic ties",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/pm-modi-congratulates-israels-new-prime-minister-gadi-eisenkot-in-first-phone-call-10473606.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A meeting between the Prime Ministers of India and Israel discussing strategic ties constitutes a major geopolitical event."
+      },
+      "classified_at": "2026-12-18T14:12:10.239164+00:00"
+    },
+    {
+      "title": "Anti-narcotics Agencies Bust Two Drug Labs in Greater Noida, Arrest Two Foreign Nationals",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/anti-narcotics-agencies-bust-two-drug-labs-in-greater-noida-arrest-two-foreign-nationals-2026-12-18-143616",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The busting of drug labs and arrest of foreign nationals is a significant law enforcement action with public safety implications."
+      },
+      "classified_at": "2026-12-18T14:12:10.239166+00:00"
+    },
+    {
+      "title": "Indian Agencies Secure Deportation of Fugitives Jahnvi Malik, Kunal Mahajan from Azerbaijan",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/indian-agencies-secure-deportation-of-fugitives-jahnvi-malik-kunal-mahajan-from-azerbaijan-2026-12-18-143610",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The deportation of fugitives by Indian agencies is a notable law enforcement success story with implications for national security."
+      },
+      "classified_at": "2026-12-18T14:12:10.239169+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
