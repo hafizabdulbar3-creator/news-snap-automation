@@ -4627,6 +4627,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Will King Outdo Jawan And Pathaan? Shah Rukh Khan Says 'Don't Compare And Get Distracted''), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-reveals-reason-behind-kings-delay-plans-to-work-more-in-coming-years-ws-lr-10473299.html?comscorekw=jionews",
+      "title": "'I Got Injured': Shah Rukh Khan Reveals Reason Behind King's Delay, Plans To 'Work More' In Coming Years",
+      "domain": "news18.com",
+      "timestamp": "2026-12-18T12:47:18.326644+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
