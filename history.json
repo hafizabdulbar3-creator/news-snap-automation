@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/54-year-old-peon-arrested-for-alleged-sexual-harassment-of-class-8-student-in-thane-school-2026-12-06-142646",
-      "title": "54-year-old Peon Arrested for Alleged Sexual Harassment of Class 8 Student in Thane School",
-      "headline": "54-Year-Old Peon Arrested for Alleged Sexual Harassment in Thane School",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18116598863129264",
-      "timestamp": "2026-12-06T12:21:37.630232+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/spicejet-auditors-flag-going-concern-risks-as-airline-reports-rs-1843-crore-net-loss-in-fy26-2026-12-06-142647",
       "title": "SpiceJet Auditors Flag 'Going Concern' Risks as Airline Reports Rs 1,843 Crore Net Loss in FY26",
       "headline": "SpiceJet Auditors Flag 'Going Concern' Risks Amid FY26 Loss",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18119533316025540",
       "timestamp": "2026-12-18T18:43:20.908040+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/psl-flexes-financial-muscle-puts-ipl-on-notice-but-is-it-sustainable-ws-klnt-10473650.html?comscorekw=jionews",
+      "title": "PSL Flexes Financial Muscle, Puts IPL On Notice - But Is It Sustainable?",
+      "headline": "PSL Lures Top IPL Players With Multimillion-Dollar Deals",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17944576548403254",
+      "timestamp": "2026-12-18T19:10:11.177068+00:00"
     }
   ],
   "processed": [
@@ -4647,7 +4647,52 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "How Do You Calculate the Real CAGR of a ULIP You Already Hold?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/how-do-you-calculate-the-real-cagr-of-a-ulip-you-already-hold-2026-12-18-143638",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Finance",
+        "reason": "This is a financial advisory article regarding calculating returns on a specific financial product, which is a legitimate economic trend topic."
+      },
+      "classified_at": "2026-12-18T19:09:44.973428+00:00"
+    },
+    {
+      "title": "What Is a Trifold Mattress? Benefits, Uses and Buying Guide",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/what-is-a-trifold-mattress-benefits-uses-and-buying-guide-2026-12-18-143639",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "This is a consumer guide about a product category, which is a notable public interest story."
+      },
+      "classified_at": "2026-12-18T19:09:44.973444+00:00"
+    },
+    {
+      "title": "Justin Timberlake Reveals He Was Abused As A Toddler: 'Sent A Shockwave Through Our Family'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/hollywood/justin-timberlake-reveals-he-was-abused-as-a-toddler-sent-a-shockwave-through-our-family-ws-klt-10473723.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This is a celebrity news story about a personal revelation, which falls under entertainment trivia."
+      },
+      "classified_at": "2026-12-18T19:09:44.973452+00:00"
+    },
+    {
+      "title": "'That Chapter Is Closed': BCCI Moves On From Gautam Gambhir's Explosive Remarks",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/that-chapter-is-closed-bcci-moves-on-from-gautam-gambhirs-explosive-remarks-ws-lrt-10473676.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "This discusses a public figure's remarks within a sports context, which is a notable public interest story."
+      },
+      "classified_at": "2026-12-18T19:09:44.973454+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
