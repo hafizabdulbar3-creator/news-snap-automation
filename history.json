@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/chicago-med-star-marlyne-barrett-passes-away-at-48-nbc-calls-her-loss-immeasurable-2026-12-06-142634",
-      "title": "'Chicago Med' Star Marlyne Barrett Passes Away At 48; NBC Calls Her Loss 'Immeasurable'",
-      "headline": "Chicago Med Star Marlyne Barrett Passes Away At 48",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17934559404425350",
-      "timestamp": "2026-12-06T08:17:25.932533+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/telugu-cinema/new-mom-samantha-ruth-prabhu-shares-adorable-photo-with-baby-boy-dev-he-already-has-me-in-a-chokehold-ws-kl-10455024.html?comscorekw=jionews",
       "title": "New Mom Samantha Ruth Prabhu Shares Adorable Photo With Baby Boy Dev: 'He Already Has Me In A Chokehold'",
       "headline": "Samantha Ruth Prabhu Shares Adorable Photo With Baby Boy Dev",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17902762650611360",
       "timestamp": "2026-12-18T14:39:22.494759+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/pm-modi-congratulates-israels-new-prime-minister-gadi-eisenkot-in-first-phone-call-10473606.html?comscorekw=jionews",
+      "title": "PM Modi speaks with Israel's new PM, vows to deepen strategic ties",
+      "headline": "PM Modi calls Israel's new PM, vows to deepen strategic ties",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18099556460168022",
+      "timestamp": "2026-12-18T15:05:29.875970+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "A meeting between the Prime Ministers of India and Israel discussing strategic ties and regional stability constitutes a major geopolitical event."
       },
       "classified_at": "2026-12-18T14:12:10.239161+00:00"
-    },
-    {
-      "title": "PM Modi speaks with Israel's new PM, vows to deepen strategic ties",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/pm-modi-congratulates-israels-new-prime-minister-gadi-eisenkot-in-first-phone-call-10473606.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A meeting between the Prime Ministers of India and Israel discussing strategic ties constitutes a major geopolitical event."
-      },
-      "classified_at": "2026-12-18T14:12:10.239164+00:00"
     },
     {
       "title": "Anti-narcotics Agencies Bust Two Drug Labs in Greater Noida, Arrest Two Foreign Nationals",
