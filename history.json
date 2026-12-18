@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/russia-ukraine-look-towards-india-s-leadership-for-peace-rajnath-singh-2026-12-05-142605",
-      "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
-      "headline": "Russia, Ukraine Seek India's Leadership for Peace",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18137983357823284",
-      "timestamp": "2026-12-05T16:31:51.904157+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/women-wrestlers-case-delhi-court-hears-arguments-on-appeal-against-brij-bhushan-sharan-singh-s-acquittal-2026-12-05-142607",
       "title": "Women Wrestlers Case: Delhi Court Hears Arguments on Appeal against Brij Bhushan Sharan Singh's Acquittal",
       "headline": "Delhi Court Hears Arguments on Appeal Against Brij Bhushan's Acquittal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17992940717880606",
       "timestamp": "2026-12-18T04:10:10.545317+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-plans-more-water-for-drought-hit-regions-new-river-links-irrigation-survey-for-140-villages-ws-l-10472490.html?comscorekw=jionews",
+      "title": "Maharashtra Plans More Water For Drought-Hit Regions: New River Links, Irrigation Survey For 140 Villages",
+      "headline": "Maharashtra Plans More Water For Drought-Hit Regions",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17956323165050999",
+      "timestamp": "2026-12-18T04:36:44.363653+00:00"
     }
   ],
   "processed": [
@@ -4647,19 +4647,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Maharashtra Plans More Water For Drought-Hit Regions: New River Links, Irrigation Survey For 140 Villages",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-plans-more-water-for-drought-hit-regions-new-river-links-irrigation-survey-for-140-villages-ws-l-10472490.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional Policy",
-        "reason": "A state government's plan to address drought conditions through infrastructure projects is a significant regional policy matter."
-      },
-      "classified_at": "2026-12-18T03:42:51.622926+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
