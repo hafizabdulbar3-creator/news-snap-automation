@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/nidal-hasan-executed-by-firing-squad-at-fort-hood-for-killing-13-in-front-of-70-witnesses-2026-12-05-142622",
-      "title": "Nidal Hasan Executed By Firing Squad At Texas Military Base For Killing 13 in 2009 Fort Hood Massacre",
-      "headline": "Nidal Hasan Executed By Firing Squad At Fort Hood",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18122348591055483",
-      "timestamp": "2026-12-05T20:05:53.665126+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/jensen-huang-s-legal-team-received-white-house-guidance-before-congressional-testimony-report-2026-12-05-142623",
       "title": "Jensen Huang's Legal Team Received White House 'Guidance' Before Congressional Testimony: Report",
       "headline": "Nvidia CEO's Legal Team Received White House Guidance Before Testimony",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18187172539448778",
       "timestamp": "2026-12-18T06:53:48.143947+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-likely-to-visit-india-in-early-2027-sources-2026-12-18-143583",
+      "title": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027: Sources",
+      "headline": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18118780676616081",
+      "timestamp": "2026-12-18T07:19:48.234488+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "Trade deals and economic policy initiatives are standard national/regional business news."
       },
       "classified_at": "2026-12-18T06:26:32.404471+00:00"
-    },
-    {
-      "title": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027: Sources",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-likely-to-visit-india-in-early-2027-sources-2026-12-18-143583",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A potential visit by a foreign leader is a standard diplomatic and political news story."
-      },
-      "classified_at": "2026-12-18T06:26:32.404475+00:00"
     },
     {
       "title": "BJP to Hold Two-Day National Executive Meet on Dec 19-20; PM Modi Likely to Attend",
