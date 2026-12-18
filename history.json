@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/us-probes-f-16-crash-near-strait-of-hormuz-as-possible-friendly-fire-incident-report-2026-12-06-142629",
-      "title": "US Probes F-16 Crash Near Strait Of Hormuz As Possible Friendly Fire Incident: Report",
-      "headline": "US Probes F-16 Crash Near Strait Of Hormuz As Possible Friendly Fire",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18031274570703019",
-      "timestamp": "2026-12-06T04:34:34.088181+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pm-modi-to-offer-prayers-at-madurai-temple-today-deepathoon-row-casts-shadow-2026-12-06-142630",
       "title": "PM Modi To Offer Prayers At Madurai Temple Today, Deepathoon Row Casts Shadow",
       "headline": "PM Modi Visits Madurai Temple Amid Left Party Objections",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17998503981099178",
       "timestamp": "2026-12-18T11:23:31.112232+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/no-more-sending-damaged-drones-to-delhi-crpf-opens-uav-lab-in-manipur-ws-l-10472938.html?comscorekw=jionews",
+      "title": "No More Sending Damaged Drones To Delhi: CRPF Opens UAV Lab In Manipur",
+      "headline": "CRPF Opens UAV Lab In Manipur To Repair Drones Locally",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18158687731539899",
+      "timestamp": "2026-12-18T11:49:51.970083+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "This discusses political figures and future political agendas, which is relevant to national politics."
       },
       "classified_at": "2026-12-18T10:24:26.187757+00:00"
-    },
-    {
-      "title": "No More Sending Damaged Drones To Delhi: CRPF Opens UAV Lab In Manipur",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/guwahati/no-more-sending-damaged-drones-to-delhi-crpf-opens-uav-lab-in-manipur-ws-l-10472938.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Security",
-        "reason": "This reports on a security measure and infrastructure development by a central force, which is a matter of public interest."
-      },
-      "classified_at": "2026-12-18T10:24:26.187763+00:00"
     }
   ],
   "quota_cooldown": {
