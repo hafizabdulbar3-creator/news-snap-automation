@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/chuck-schumer-to-retire-from-us-senate-in-2028-says-it-s-time-to-pass-the-torch-to-new-leaders-2026-12-06-142651",
-      "title": "Chuck Schumer to Retire From US Senate in 2028, Says It's Time to 'Pass the Torch' to New Leaders",
-      "headline": "Chuck Schumer to Retire From US Senate in 2028",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18095280677206386",
-      "timestamp": "2026-12-06T13:39:31.946757+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/eagerly-awaiting-bangladesh-pms-adviser-says-as-dhaka-seeks-dialogue-with-delhi-on-ganges-water-treaty-ws-lr-10455230.html?comscorekw=jionews",
       "title": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Sharing Treaty",
       "headline": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Treaty",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18142822342654909",
       "timestamp": "2026-12-18T22:35:30.452894+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/what-is-a-trifold-mattress-benefits-uses-and-buying-guide-2026-12-18-143639",
+      "title": "What Is a Trifold Mattress? Benefits, Uses and Buying Guide",
+      "headline": "What Is a Trifold Mattress? Benefits, Uses and Buying Guide",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18118818359610728",
+      "timestamp": "2026-12-18T23:02:07.619146+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "What Is a Trifold Mattress? Benefits, Uses and Buying Guide",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/what-is-a-trifold-mattress-benefits-uses-and-buying-guide-2026-12-18-143639",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Lifestyle",
-        "reason": "This is a consumer guide about a product category, which is a notable public interest story."
-      },
-      "classified_at": "2026-12-18T19:09:44.973444+00:00"
-    },
     {
       "title": "'That Chapter Is Closed': BCCI Moves On From Gautam Gambhir's Explosive Remarks",
       "domain": "news18.com",
