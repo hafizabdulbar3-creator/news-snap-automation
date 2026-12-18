@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/barrick-mining-halts-reko-diq-operations-after-8-killed-pakistan-s-security-questioned-2026-12-06-142627",
-      "title": "Barrick Mining Halts Reko Diq Operations After 8 Killed; Pakistan's Security Questioned",
-      "headline": "Barrick Halts Reko Diq Operations After 8 Killed",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17895088257457505",
-      "timestamp": "2026-12-06T03:42:45.173871+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-aqi-remains-very-poor-at-330-as-winter-chill-intensifies-sirifort-hits-400-2026-12-06-142626",
       "title": "Delhi AQI Remains 'Very Poor' At 330 As Winter Chill Intensifies; Sirifort Hits 400",
       "headline": "Delhi AQI Hits 330 As Winter Chill Intensifies",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18135275638934688",
       "timestamp": "2026-12-18T10:24:54.948046+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/isis-bengal-playbook-why-bangladesh-ministers-asansol-outreach-has-drawn-intel-attention-exclusive-ws-l-10473305.html?comscorekw=jionews",
+      "title": "ISI's Bengal Playbook? Why Bangladesh Minister's Asansol Outreach Has Drawn Intel Attention | Exclusive",
+      "headline": "Why Bangladesh Minister's Asansol Visit Has Drawn Intel Attention",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18111432380258686",
+      "timestamp": "2026-12-18T10:52:59.982259+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "ISI's Bengal Playbook? Why Bangladesh Minister's Asansol Outreach Has Drawn Intel Attention | Exclusive",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/isis-bengal-playbook-why-bangladesh-ministers-asansol-outreach-has-drawn-intel-attention-exclusive-ws-l-10473305.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National Security",
-        "reason": "This covers a regional political outreach and intelligence concerns regarding national security, which is a matter of public interest."
-      },
-      "classified_at": "2026-12-18T10:24:26.187740+00:00"
-    },
     {
       "title": "PM Modi, Rahul Gandhi, Gyanesh Kumar And More: 10 Names That Will Set India's Political Agenda In 2027",
       "domain": "news18.com",
