@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/jensen-huang-s-legal-team-received-white-house-guidance-before-congressional-testimony-report-2026-12-05-142623",
-      "title": "Jensen Huang's Legal Team Received White House 'Guidance' Before Congressional Testimony: Report",
-      "headline": "Nvidia CEO's Legal Team Received White House Guidance Before Testimony",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18031800233927173",
-      "timestamp": "2026-12-05T20:36:20.495547+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/reko-diq-attack-exposes-serious-pakistan-security-lapses-as-3-foreign-nationals-5-locals-killed-exclusive-details-ws-lr-10454705.html?comscorekw=jionews",
       "title": "Reko Diq Attack Exposes Security Lapses As Eight Hostages Killed",
       "headline": "Reko Diq Attack Exposes Security Lapses As Eight Hostages Killed",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118780676616081",
       "timestamp": "2026-12-18T07:19:48.234488+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/sensex-plunges-over-300-points-nifty-slips-below-25600-amid-mixed-global-domestic-cues-2026-12-18-143582",
+      "title": "Sensex Plunges Over 300 Points, Nifty Slips Below 25,600 Amid Mixed Global, Domestic Cues",
+      "headline": "Sensex Drops Over 300 Points, Nifty Slips Below 25,600",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18016017497771702",
+      "timestamp": "2026-12-18T07:46:26.029906+00:00"
     }
   ],
   "processed": [
@@ -4660,17 +4660,6 @@
         "reason": "A meeting of a political party's executive committee is a routine political event."
       },
       "classified_at": "2026-12-18T06:26:32.404478+00:00"
-    },
-    {
-      "title": "Sensex Plunges Over 300 Points, Nifty Slips Below 25,600 Amid Mixed Global, Domestic Cues",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/sensex-plunges-over-300-points-nifty-slips-below-25600-amid-mixed-global-domestic-cues-2026-12-18-143582",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Fluctuations in stock market indices are standard economic news."
-      },
-      "classified_at": "2026-12-18T06:26:32.404481+00:00"
     }
   ],
   "quota_cooldown": {
