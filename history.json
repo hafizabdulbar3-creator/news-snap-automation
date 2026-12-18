@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/what-to-know-about-fort-hood-shooter-nidal-hasan-s-execution-in-us-2026-12-05-142608",
-      "title": "What to Know About Fort Hood Shooter Nidal Hasan's Execution in US",
-      "headline": "Fort Hood Shooter Nidal Hasan Faces Firing Squad After Supreme Court Rejects Appeal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18047100665845282",
-      "timestamp": "2026-12-05T15:49:45.213869+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/russia-ukraine-look-towards-india-s-leadership-for-peace-rajnath-singh-2026-12-05-142605",
       "title": "'Russia, Ukraine Look Towards India's Leadership for Peace': Rajnath Singh",
       "headline": "Russia, Ukraine Seek India's Leadership for Peace",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18117252013887272",
       "timestamp": "2026-12-18T03:43:13.973553+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/earthquake-in-ladakh-43-magnitude-quake-jolts-leh-epicentre-228-km-from-gulmarg-here-s-what-we-know-2026-12-18-143572",
+      "title": "Earthquake in Ladakh: 4.3-Magnitude Quake Strikes Leh, Epicentre 228 KM From Gulmarg; Here's What We Know",
+      "headline": "4.3-Magnitude Quake Jolts Leh, Epicentre 228 KM From Gulmarg",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17992940717880606",
+      "timestamp": "2026-12-18T04:10:10.545317+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Earthquake in Ladakh: 4.3-Magnitude Quake Strikes Leh, Epicentre 228 KM From Gulmarg; Here's What We Know",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/earthquake-in-ladakh-43-magnitude-quake-jolts-leh-epicentre-228-km-from-gulmarg-here-s-what-we-know-2026-12-18-143572",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Natural Disasters",
-        "reason": "A 4.3-magnitude earthquake is a minor seismic event with limited regional impact, classified as a local news item."
-      },
-      "classified_at": "2026-12-18T03:42:51.622911+00:00"
-    },
     {
       "title": "Maharashtra Plans More Water For Drought-Hit Regions: New River Links, Irrigation Survey For 140 Villages",
       "domain": "news18.com",
