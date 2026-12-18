@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/pm-modi-at-thirupparankundram-today-will-he-visit-disputed-deepathoon-or-light-lamp-elsewhere-ws-lrt-10454723.html?comscorekw=jionews",
-      "title": "PM Modi At Thirupparankundram Today: Will He Visit Disputed Deepathoon Or Light Lamp Elsewhere?",
-      "headline": "PM Modi At Thirupparankundram: Will He Visit Disputed Deepathoon?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18113795912631345",
-      "timestamp": "2026-12-06T00:09:53.840819+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/raphinha-reaches-100-barcelona-goals-as-catalans-extend-la-liga-lead-to-9-points-ws-l-10454728.html?comscorekw=jionews",
       "title": "Raphinha Reaches 100 Barcelona Goals As Catalans Extend La Liga Lead To 9 Points",
       "headline": "Raphinha Reaches 100 Barcelona Goals As Catalans Extend La Liga Lead To 9 Points",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18449899951177335",
       "timestamp": "2026-12-18T08:12:39.284079+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/3-trade-deals-in-6-days-pm-modi-says-indias-global-push-will-open-up-opportunities-for-youth-2026-12-18-143580",
+      "title": "3 Trade Deals In 6 Days: PM Modi Says India's Global Push Will Open Up Opportunities For Youth",
+      "headline": "PM Modi Announces 3 Trade Deals In 6 Days",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17962740036287608",
+      "timestamp": "2026-12-18T08:39:12.866079+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "3 Trade Deals In 6 Days: PM Modi Says India's Global Push Will Open Up Opportunities For Youth",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/3-trade-deals-in-6-days-pm-modi-says-indias-global-push-will-open-up-opportunities-for-youth-2026-12-18-143580",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Trade deals and economic policy initiatives are standard national/regional business news."
-      },
-      "classified_at": "2026-12-18T06:26:32.404471+00:00"
-    },
     {
       "title": "BJP to Hold Two-Day National Executive Meet on Dec 19-20; PM Modi Likely to Attend",
       "domain": "republicworld.com",
