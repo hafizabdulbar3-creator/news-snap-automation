@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/initiatives/one-rule-125-million-views-how-a-proud-indian-in-cyprus-started-the-world-s-newest-festival-2026-12-15-143404",
-      "title": "One Rule, 125 Million Views: How a Proud Indian in Cyprus Started the World's Newest Festival",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-15T20:57:08.748120+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 16."
-    },
-    {
-      "url": "https://www.news18.com/india/distasteful-not-hate-speech-delhi-court-rejects-plea-against-mallikarjun-kharge-over-poisonous-snake-jibe-at-pm-modi-bjp-ws-lrt-10468896.html?comscorekw=jionews",
-      "title": "Delhi Court Rejects Plea Against Mallikarjun Kharge Over Poisonous Snake Remark",
-      "domain": "news18.com",
-      "timestamp": "2026-12-15T21:54:37.421792+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/second-year-btech-student-dies-after-fall-from-hostel-building-in-dadri-2026-12-16-143412",
-      "title": "Second-Year B.Tech Student Dies After Fall From Hostel Building In Dadri",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-16T01:17:42.207244+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/after-weak-monsoon-strong-el-nino-puts-rabi-crops-at-risk-as-imd-warns-of-warmer-winter-ws-kl-10469160.html?comscorekw=jionews",
       "title": "After Weak Monsoon, Strong El Niño Puts Rabi Crops At Risk As IMD Warns Of Warmer Winter",
       "domain": "news18.com",
@@ -4663,21 +4636,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
-    }
-  ],
-  "classified_pool": [
+    },
     {
+      "url": "https://www.republicworld.com/entertainment/welcome-baby-leo-mark-zuckerberg-priscilla-chan-welcome-their-fourth-child-2026-12-18-143568",
       "title": "'Welcome Baby Leo!': Mark Zuckerberg, Priscilla Chan Welcome Their Fourth Child",
       "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/welcome-baby-leo-mark-zuckerberg-priscilla-chan-welcome-their-fourth-child-2026-12-18-143568",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "A personal family announcement regarding a celebrity, which is of public interest but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-18T03:11:03.458991+00:00"
+      "timestamp": "2026-12-18T03:37:40.814842+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
