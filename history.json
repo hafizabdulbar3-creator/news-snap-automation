@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/spicejet-auditors-flag-going-concern-risks-as-airline-reports-rs-1843-crore-net-loss-in-fy26-2026-12-06-142647",
-      "title": "SpiceJet Auditors Flag 'Going Concern' Risks as Airline Reports Rs 1,843 Crore Net Loss in FY26",
-      "headline": "SpiceJet Auditors Flag 'Going Concern' Risks Amid FY26 Loss",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18086445122711173",
-      "timestamp": "2026-12-06T12:47:29.454023+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/we-instruct-nato-zelenskyy-claims-ukraines-army-among-worlds-best-russia-reacts-ws-lr-10455256.html?comscorekw=jionews",
       "title": "'We Instruct NATO': Zelenskyy Claims Ukraine's Army Among World's Best. Russia Reacts",
       "headline": "Zelenskyy Claims Ukraine's Army Among World's Best, Instructs NATO",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17944576548403254",
       "timestamp": "2026-12-18T19:10:11.177068+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/how-do-you-calculate-the-real-cagr-of-a-ulip-you-already-hold-2026-12-18-143638",
+      "title": "How Do You Calculate the Real CAGR of a ULIP You Already Hold?",
+      "headline": "How Do You Calculate the Real CAGR of a ULIP You Already Hold?",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17979973395193585",
+      "timestamp": "2026-12-18T19:37:05.694792+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "How Do You Calculate the Real CAGR of a ULIP You Already Hold?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/how-do-you-calculate-the-real-cagr-of-a-ulip-you-already-hold-2026-12-18-143638",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Finance",
-        "reason": "This is a financial advisory article regarding calculating returns on a specific financial product, which is a legitimate economic trend topic."
-      },
-      "classified_at": "2026-12-18T19:09:44.973428+00:00"
-    },
     {
       "title": "What Is a Trifold Mattress? Benefits, Uses and Buying Guide",
       "domain": "republicworld.com",
