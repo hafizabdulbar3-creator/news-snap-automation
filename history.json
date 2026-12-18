@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-aqi-remains-very-poor-at-330-as-winter-chill-intensifies-sirifort-hits-400-2026-12-06-142626",
-      "title": "Delhi AQI Remains 'Very Poor' At 330 As Winter Chill Intensifies; Sirifort Hits 400",
-      "headline": "Delhi AQI Hits 330 As Winter Chill Intensifies",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17960950098317556",
-      "timestamp": "2026-12-06T04:08:35.772138+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/us-probes-f-16-crash-near-strait-of-hormuz-as-possible-friendly-fire-incident-report-2026-12-06-142629",
       "title": "US Probes F-16 Crash Near Strait Of Hormuz As Possible Friendly Fire Incident: Report",
       "headline": "US Probes F-16 Crash Near Strait Of Hormuz As Possible Friendly Fire",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18111432380258686",
       "timestamp": "2026-12-18T10:52:59.982259+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-takes-action-against-water-misuse-fines-10-people-rs-50000-in-a-day-ws-l-10473116.html?comscorekw=jionews",
+      "title": "Bengaluru Takes Action Against Water Misuse, Fines 10 People Rs 50,000 In A Day",
+      "headline": "Bengaluru Fines 10 People Rs 50,000 For Water Misuse",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17998503981099178",
+      "timestamp": "2026-12-18T11:23:31.112232+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "This discusses political figures and future political agendas, which is relevant to national politics."
       },
       "classified_at": "2026-12-18T10:24:26.187757+00:00"
-    },
-    {
-      "title": "Bengaluru Takes Action Against Water Misuse, Fines 10 People Rs 50,000 In A Day",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-takes-action-against-water-misuse-fines-10-people-rs-50000-in-a-day-ws-l-10473116.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "This reports on a specific administrative action regarding water usage in a city, which is a regional policy matter."
-      },
-      "classified_at": "2026-12-18T10:24:26.187760+00:00"
     },
     {
       "title": "No More Sending Damaged Drones To Delhi: CRPF Opens UAV Lab In Manipur",
