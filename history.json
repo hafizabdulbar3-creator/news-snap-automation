@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/very-fruitful-conversation-pm-modi-speaks-with-italian-counterpart-meloni-what-did-they-discuss-2026-12-16-143423",
-      "title": "'Very Fruitful Conversation': PM Modi Speaks With Italian Counterpart Meloni: What Did They Discuss?",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-16T06:55:42.673273+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/who-is-nagma-shaikh-mumbai-influencer-arrested-after-police-seize-md-drugs-worth-rs-45-lakh-ws-kl-10469648.html?comscorekw=jionews",
-      "title": "Who Is Nagma Shaikh? Mumbai Influencer Arrested After Police Seize MD Drugs Worth Rs 45 Lakh",
-      "domain": "news18.com",
-      "timestamp": "2026-12-16T10:39:57.179853+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/two-indian-origin-men-arrested-in-us-over-alleged-200-million-nvidia-chip-theft-2026-12-16-143499",
       "title": "Two Indian-Origin Men Arrested in US Over Alleged $200 Million Nvidia Chip Theft, FBI Probing Case",
       "domain": "republicworld.com",
@@ -4636,6 +4618,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/will-king-outdo-jawan-and-pathaan-shah-rukh-khan-says-dont-compare-and-get-distracted-ws-klt-10473393.html?comscorekw=jionews",
+      "title": "Will King Outdo Jawan And Pathaan? Shah Rukh Khan Says 'Don't Compare And Get Distracted'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-18T12:42:02.197962+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Will King Outdo Jawan And Pathaan? Shah Rukh Khan Says 'Don't Compare And Get Distracted''), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
   "classified_pool": [
