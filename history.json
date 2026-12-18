@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/eagerly-awaiting-bangladesh-pms-adviser-says-as-dhaka-seeks-dialogue-with-delhi-on-ganges-water-treaty-ws-lr-10455230.html?comscorekw=jionews",
-      "title": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Sharing Treaty",
-      "headline": "Bangladesh Seeks Early Dialogue With India Over Expiring Ganges Water Treaty",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18042684488902540",
-      "timestamp": "2026-12-06T14:05:37.526459+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/nepal-returns-remains-of-10-flood-victims-to-families-after-dna-identification-in-first-such-handover-2026-12-06-142654",
       "title": "Nepal Returns Remains of 10 Flood Victims to Families After DNA Identification in First Such Handover",
       "headline": "Nepal Returns Remains of 10 Flood Victims to Families",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118818359610728",
       "timestamp": "2026-12-18T23:02:07.619146+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/that-chapter-is-closed-bcci-moves-on-from-gautam-gambhirs-explosive-remarks-ws-lrt-10473676.html?comscorekw=jionews",
+      "title": "'That Chapter Is Closed': BCCI Moves On From Gautam Gambhir's Explosive Remarks",
+      "headline": "BCCI Moves On From Gautam Gambhir's Explosive Remarks",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18137988679764048",
+      "timestamp": "2026-12-18T23:28:29.526976+00:00"
     }
   ],
   "processed": [
@@ -4647,19 +4647,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'That Chapter Is Closed': BCCI Moves On From Gautam Gambhir's Explosive Remarks",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/that-chapter-is-closed-bcci-moves-on-from-gautam-gambhirs-explosive-remarks-ws-lrt-10473676.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "This discusses a public figure's remarks within a sports context, which is a notable public interest story."
-      },
-      "classified_at": "2026-12-18T19:09:44.973454+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
