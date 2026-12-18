@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/telugu-cinema/new-mom-samantha-ruth-prabhu-shares-adorable-photo-with-baby-boy-dev-he-already-has-me-in-a-chokehold-ws-kl-10455024.html?comscorekw=jionews",
-      "title": "New Mom Samantha Ruth Prabhu Shares Adorable Photo With Baby Boy Dev: 'He Already Has Me In A Chokehold'",
-      "headline": "Samantha Ruth Prabhu Shares Adorable Photo With Baby Boy Dev",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18116781650137082",
-      "timestamp": "2026-12-06T08:43:27.670653+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/this-is-the-winter-ukrainians-will-fall-cia-chief-on-putin-s-war-plans-and-ukraine-s-next-move-2026-12-06-142640",
       "title": "'This Is The Winter Ukrainians Will Fall': CIA Chief On Putin's War Plans And Ukraine's Next Move",
       "headline": "CIA Chief Warns Of 'Winter Ukrainians Will Fall' In Putin's War Plans",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18099556460168022",
       "timestamp": "2026-12-18T15:05:29.875970+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/anti-narcotics-agencies-bust-two-drug-labs-in-greater-noida-arrest-two-foreign-nationals-2026-12-18-143616",
+      "title": "Anti-narcotics Agencies Bust Two Drug Labs in Greater Noida, Arrest Two Foreign Nationals",
+      "headline": "Anti-Narcotics Agencies Bust Two Drug Labs in Greater Noida",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18656268439043350",
+      "timestamp": "2026-12-18T15:32:51.412004+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "A meeting between the Prime Ministers of India and Israel discussing strategic ties and regional stability constitutes a major geopolitical event."
       },
       "classified_at": "2026-12-18T14:12:10.239161+00:00"
-    },
-    {
-      "title": "Anti-narcotics Agencies Bust Two Drug Labs in Greater Noida, Arrest Two Foreign Nationals",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/anti-narcotics-agencies-bust-two-drug-labs-in-greater-noida-arrest-two-foreign-nationals-2026-12-18-143616",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The busting of drug labs and arrest of foreign nationals is a significant law enforcement action with public safety implications."
-      },
-      "classified_at": "2026-12-18T14:12:10.239166+00:00"
     },
     {
       "title": "Indian Agencies Secure Deportation of Fugitives Jahnvi Malik, Kunal Mahajan from Azerbaijan",
