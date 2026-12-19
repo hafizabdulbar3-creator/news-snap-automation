@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/rajasthan-royals-confirms-riyan-parag-as-captain-for-ipl-2027-rr-ws-l-10471584.html?comscorekw=jionews",
-      "title": "Rajasthan Royals Confirms Riyan Parag As Captain For IPL 2027",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T10:07:50.131527+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/cities/hyderabad-news/211-challans-rs-2-13-lakh-fine-hyderabad-scooters-traffic-violation-record-goes-viral-ws-l-10471547.html?comscorekw=jionews",
-      "title": "211 Challans, Rs 2.13 Lakh Fine: Hyderabad Scooter's Traffic Violation Record Goes Viral",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T10:12:47.620569+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption plus required image attribution exceeds 2,200 characters; refusing output"
-    },
-    {
       "url": "https://www.news18.com/cities/kolkata-news/dna-test-confirms-baby-swap-at-durgapur-hospital-two-families-raise-each-others-daughters-for-3-years-ws-l-10471624.html?comscorekw=jionews",
       "title": "DNA Test Confirms Baby Swap At Durgapur Hospital, Two Families Raise Each Other's Daughters For 3 Years",
       "domain": "news18.com",
@@ -4618,20 +4600,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/no-e-cigarettes-on-flights-delhi-high-court-upholds-ban-cites-passenger-safety-2026-12-19-143680",
+      "title": "No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-19T10:23:23.357100+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
   "classified_pool": [
-    {
-      "title": "No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/no-e-cigarettes-on-flights-delhi-high-court-upholds-ban-cites-passenger-safety-2026-12-19-143680",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Policy",
-        "reason": "A judicial ruling on a specific regulation regarding e-cigarettes and passenger safety, which is a regional policy matter."
-      },
-      "classified_at": "2026-12-19T09:30:50.984118+00:00"
-    },
     {
       "title": "Pune Cab Fares To Change From January 1: Check New Uber, Ola, Rapido And Other Taxi Rates",
       "domain": "news18.com",
