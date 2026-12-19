@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/i-did-it-eisenkot-tells-herzog-he-has-formed-government-putting-netanyahu-s-long-reign-on-brink-2026-12-07-142679",
-      "title": "'I Did It': Eisenkot Tells Herzog He Has Formed Government, Putting Netanyahu's Long Reign on Brink",
-      "headline": "Eisenkot Claims Government Formation, Netanyahu's Reign on Brink",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18094867091695751",
-      "timestamp": "2026-12-07T03:31:53.540888+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-since-july-centcom-2026-12-07-142680",
       "title": "US Forces Disable Tanker in Gulf of Oman Over Iran Blockade Breach",
       "headline": "US Forces Disable Tanker in Gulf of Oman Over Iran Blockade Breach",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122728661591495",
       "timestamp": "2026-12-19T07:14:04.638448+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/dense-fog-turns-deadly-two-medical-college-doctors-die-in-bengal-s-jalpaiguri-road-accident-2026-12-19-143671",
+      "title": "Dense Fog Turns Deadly: Two Medical College Doctors Die In Bengal's Jalpaiguri Road Accident",
+      "headline": "Dense Fog Claims Lives of Two Medical College Doctors in Bengal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18020366906755672",
+      "timestamp": "2026-12-19T07:40:15.896729+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Dense Fog Turns Deadly: Two Medical College Doctors Die In Bengal's Jalpaiguri Road Accident",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/dense-fog-turns-deadly-two-medical-college-doctors-die-in-bengal-s-jalpaiguri-road-accident-2026-12-19-143671",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Local road accident involving medical professionals."
-      },
-      "classified_at": "2026-12-19T05:48:47.313188+00:00"
-    },
     {
       "title": "Gurugram Horror: 9-Year-Old Girl Beaten To Death By Neighbour; Minor's Family Also Attacked",
       "domain": "republicworld.com",
