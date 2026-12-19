@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/cryptocurrency/bitcoin-price-today-btc-rebounds-over-6-after-sharp-selloff-etf-outflows-fed-decision-in-focus-ws-l-10455589.html?comscorekw=jionews",
-      "title": "Bitcoin Price Today: BTC Rebounds Over 6% After Sharp Selloff; ETF Outflows, Fed Decision In Focus",
-      "headline": "Bitcoin Rebounds Over 6% Following Sharp Selloff",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18123273476105578",
-      "timestamp": "2026-12-07T04:24:02.008108+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/15-workers-injured-after-bus-overturns-near-kompally-in-telangana-2026-12-07-142678",
       "title": "15 Workers Injured After Bus Overturns Near Kompally in Telangana",
       "headline": "15 Workers Injured After Bus Overturns Near Kompally",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116651513227534",
       "timestamp": "2026-12-19T08:06:49.154574+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/from-century-old-bagdadi-to-75-year-old-crystal-fda-suspends-licences-of-43-mumbai-eateries-ws-l-10474267.html?comscorekw=jionews",
+      "title": "From Century-Old Bagdadi To 75-Year-Old Crystal: FDA Suspends Licences Of 43 Mumbai Eateries",
+      "headline": "FDA Suspends Licences Of 43 Mumbai Eateries",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17999631588025466",
+      "timestamp": "2026-12-19T08:38:23.894599+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "From Century-Old Bagdadi To 75-Year-Old Crystal: FDA Suspends Licences Of 43 Mumbai Eateries",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/from-century-old-bagdadi-to-75-year-old-crystal-fda-suspends-licences-of-43-mumbai-eateries-ws-l-10474267.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "Regulatory action by a health authority (FDA) affecting food safety and business licenses is a matter of public interest and economic regulation."
-      },
-      "classified_at": "2026-12-19T08:32:49.917899+00:00"
-    },
     {
       "title": "Want To Move Your Old Delhi Vehicle To Another State? These 131 Cities Are Off-Limits",
       "domain": "news18.com",
