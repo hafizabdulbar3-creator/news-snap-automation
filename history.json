@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/after-centcom-s-account-iran-s-irgc-claims-us-carried-out-precise-strike-on-f-16c-2026-12-07-142671",
-      "title": "After CENTCOM's Account, Iran's IRGC Claims US Carried Out 'Precise Strike' on F-16C",
-      "headline": "IRGC Claims US F-16C Downed by 'Precise Strike",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18131384041910373",
-      "timestamp": "2026-12-07T02:13:44.512513+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/tensions-rise-in-gulf-saudi-arabia-s-riyadh-hit-by-drone-attack-office-tower-damaged-video-shows-aftermath-2026-12-07-142669",
       "title": "Gulf Tensions Rise as Drone Strike Damages Office Tower in Saudi Capital",
       "headline": "Drone Strike Damages Office Tower in Riyadh",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18088673918342309",
       "timestamp": "2026-12-19T05:54:30.584810+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/white-christmas-in-shimla-imd-predicts-50-chance-of-snowfall-as-himachal-braces-for-winter-spell-2026-12-19-143668",
+      "title": "White Christmas In Shimla? IMD Predicts 50% Chance of Snowfall as Himachal Braces for Winter Spell",
+      "headline": "IMD Predicts 50% Snowfall Chance for Shimla This Christmas",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18101841488537436",
+      "timestamp": "2026-12-19T06:21:24.543889+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "White Christmas In Shimla? IMD Predicts 50% Chance of Snowfall as Himachal Braces for Winter Spell",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/white-christmas-in-shimla-imd-predicts-50-chance-of-snowfall-as-himachal-braces-for-winter-spell-2026-12-19-143668",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "Regional weather forecast with moderate public interest."
-      },
-      "classified_at": "2026-12-19T05:48:47.313184+00:00"
-    },
     {
       "title": "Dense Fog Turns Deadly: Two Medical College Doctors Die In Bengal's Jalpaiguri Road Accident",
       "domain": "republicworld.com",
