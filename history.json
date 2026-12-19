@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-says-us-can-help-new-york-tackle-crime-almost-overnight-after-subway-killing-of-jacky-liang-2026-12-07-142668",
-      "title": "Trump Says US Can Help New York Tackle Crime 'Almost Overnight' After Subway Killing of Jacky Liang",
-      "headline": "Trump Offers US Help to NYC to Tackle Crime 'Almost Overnight",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18081007391443804",
-      "timestamp": "2026-12-07T01:47:38.197019+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/after-centcom-s-account-iran-s-irgc-claims-us-carried-out-precise-strike-on-f-16c-2026-12-07-142671",
       "title": "After CENTCOM's Account, Iran's IRGC Claims US Carried Out 'Precise Strike' on F-16C",
       "headline": "IRGC Claims US F-16C Downed by 'Precise Strike",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18050847749826578",
       "timestamp": "2026-12-19T05:23:00.183884+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/patna-news/bihars-vaishali-sees-deadly-shootout-3-killed-over-40-cartridges-recovered-ws-l-10474093.html?comscorekw=jionews",
+      "title": "Bihar's Vaishali Sees Deadly Shootout; 3 Killed, Over 40 Cartridges Recovered",
+      "headline": "Bihar Shootout: 3 Dead, Over 40 Cartridges Recovered",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18088673918342309",
+      "timestamp": "2026-12-19T05:54:30.584810+00:00"
     }
   ],
   "processed": [
@@ -4671,17 +4671,6 @@
         "reason": "Local crime incident involving a minor."
       },
       "classified_at": "2026-12-19T05:48:47.313191+00:00"
-    },
-    {
-      "title": "Bihar's Vaishali Sees Deadly Shootout; 3 Killed, Over 40 Cartridges Recovered",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/patna-news/bihars-vaishali-sees-deadly-shootout-3-killed-over-40-cartridges-recovered-ws-l-10474093.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Local shootout incident in Bihar."
-      },
-      "classified_at": "2026-12-19T05:48:47.313194+00:00"
     },
     {
       "title": "'Didn't Really Talk About Taiwan': Trump Downplays Beijing's Readout of XI Dinner",
