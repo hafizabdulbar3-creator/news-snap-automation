@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/global/israel-s-gadi-eisenkot-ready-to-form-government-oust-benjamin-netanyahu-2026-12-07-142711",
-      "title": "Israel's Gadi Eisenkot Ready To Form Government, Oust Benjamin Netanyahu",
-      "headline": "Israel's Gadi Eisenkot Ready To Form Government, Oust Netanyahu",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18104505224397950",
-      "timestamp": "2026-12-07T07:05:12.818746+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands-iran-fm-araghchi-2026-12-07-142707",
       "title": "Tehran Ready to Reopen Strait of Hormuz If US 'Implements' Demands: Iran FM Araghchi",
       "headline": "Iran FM: Strait of Hormuz Will Reopen If US 'Implements' Demands",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126866485990026",
       "timestamp": "2026-12-19T10:55:37.977752+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/german-upper-house-votes-to-probe-legal-grounds-for-banning-far-right-afd-2026-12-19-143692",
+      "title": "German Upper House Votes to Probe Legal Grounds for Banning Far-right AfD",
+      "headline": "German Upper House Votes to Probe Legal Grounds for Banning Far-right AfD",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18119085586878772",
+      "timestamp": "2026-12-19T11:21:50.536297+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Court Orders FIR on Complaint against Congress Leader Sonia Gandhi in Voter List Matter",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/court-orders-fir-on-complaint-against-congress-leader-sonia-gandhi-in-voter-list-matter-2026-12-19-143695",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A legal complaint against a prominent political leader regarding electoral rolls is a matter of public interest but does not constitute a major geopolitical event."
+      },
+      "classified_at": "2026-12-19T11:21:24.572001+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
