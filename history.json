@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/lifestyle/travel/mumbai-to-get-indias-first-electric-hydrofoil-water-taxi-devyaan-gateway-of-india-to-navi-mumbai-airport-in-20-25-minutes-ws-l-10455268.html?comscorekw=jionews",
-      "title": "India's First Electric Hydrofoil Water Taxi Devyaan Unveiled in Mumbai",
-      "headline": "India's First Electric Hydrofoil Water Taxi Unveiled in Mumbai",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18157731931550279",
-      "timestamp": "2026-12-06T16:46:55.058419+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pm-modi-sits-on-temple-floor-listens-to-young-girl-diya-s-thiruppugazh-rendition-in-madurai-watch-2026-12-06-142659",
       "title": "PM Modi Sits on Temple Floor, Listens to Young Girl Diya's Thiruppugazh Rendition in Madurai | WATCH",
       "headline": "PM Modi Sits on Temple Floor to Listen to Young Girl's Devotional Song",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18128681722730836",
       "timestamp": "2026-12-19T01:52:00.531169+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/death-toll-rises-to-16-in-serbia-s-prva-iskra-factory-accident-48-rescued-fire-extinguished-2026-12-19-143651",
+      "title": "Death Toll Rises to 16 in Serbia's Prva Iskra Factory Accident; 48 Rescued, Fire Extinguished",
+      "headline": "Death Toll Rises to 16 in Serbia's Prva Iskra Factory Accident",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18003743649021084",
+      "timestamp": "2026-12-19T02:18:29.914305+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Death Toll Rises to 16 in Serbia's Prva Iskra Factory Accident; 48 Rescued, Fire Extinguished",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/death-toll-rises-to-16-in-serbia-s-prva-iskra-factory-accident-48-rescued-fire-extinguished-2026-12-19-143651",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Reports a significant industrial accident with a high death toll, representing a major public safety and disaster story."
-      },
-      "classified_at": "2026-12-19T01:51:34.350085+00:00"
-    },
     {
       "title": "15 Dead, Two Missing After Migrant Boat Strikes Rocks Off Italy's Lampedusa",
       "domain": "republicworld.com",
