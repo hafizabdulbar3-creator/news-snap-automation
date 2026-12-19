@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/world/us-undisputed-leader-g20-nations-push-back-at-trump-over-russia-ukraine-war-ws-l-10471035.html?comscorekw=jionews",
-      "title": "US 'Undisputed Leader'? G20 Nations Push Back At Trump Over Russia-Ukraine War",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T07:04:15.528633+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 19."
-    },
-    {
-      "url": "https://www.news18.com/india/dense-fog-disrupts-flight-operations-at-delhi-noida-airports-indigo-issues-advisory-ws-kl-10471040.html?comscorekw=jionews",
-      "title": "Dense Fog Disrupts Flight Operations At Delhi, Noida Airports; IndiGo Issues Advisory",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T08:02:19.939843+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/global-news/i-m-actively-thinking-about-it-is-kamala-harris-preparing-for-2028-white-house-comeback-after-2024-defeat-2026-12-17-143519",
-      "title": "Kamala Harris Considers 2028 White House Run After Defeat",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-17T08:07:40.523564+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cricket/rajasthan-royals-confirms-riyan-parag-as-captain-for-ipl-2027-rr-ws-l-10471584.html?comscorekw=jionews",
       "title": "Rajasthan Royals Confirms Riyan Parag As Captain For IPL 2027",
       "domain": "news18.com",
@@ -4636,9 +4609,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/punjab-congress-leader-murder-minor-among-3-suspects-detained-gangster-accused-of-planning-killing-from-jail-2026-12-19-143672",
+      "title": "Punjab Congress Leader Murder: Minor Among 3 Detained; Gangster Accused Of Planning Killing From Jail",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-19T08:32:56.347403+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "From Century-Old Bagdadi To 75-Year-Old Crystal: FDA Suspends Licences Of 43 Mumbai Eateries",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/from-century-old-bagdadi-to-75-year-old-crystal-fda-suspends-licences-of-43-mumbai-eateries-ws-l-10474267.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "Regulatory action by a health authority (FDA) affecting food safety and business licenses is a matter of public interest and economic regulation."
+      },
+      "classified_at": "2026-12-19T08:32:49.917899+00:00"
+    },
+    {
+      "title": "Want To Move Your Old Delhi Vehicle To Another State? These 131 Cities Are Off-Limits",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/new-delhi-news/want-to-move-your-old-delhi-vehicle-to-another-state-these-131-cities-are-off-limits-ws-l-10474141.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Policy",
+        "reason": "This is a regional administrative policy regarding vehicle registration and state restrictions, which is a matter of public interest and regulation."
+      },
+      "classified_at": "2026-12-19T08:32:49.917905+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
