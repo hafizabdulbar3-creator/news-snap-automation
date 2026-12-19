@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/sourav-joshi-breaks-silence-after-brother-pushes-grandfather-into-pool-it-was-a-mistake-ws-kl-10455467.html?comscorekw=jionews",
-      "title": "Sourav Joshi Breaks Silence After Brother Pushes Grandfather Into Pool: 'It Was A Mistake'",
-      "headline": "Sourav Joshi Breaks Silence on Grandfather's Pool Incident: 'It Was a Mistake",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17983790402946800",
-      "timestamp": "2026-12-06T20:04:43.470670+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/football/lazio-maintain-unbeaten-run-to-retain-no-1-position-in-serie-a-ac-milan-defeat-parma-ws-l-10455534.html?comscorekw=jionews",
       "title": "Lazio Maintain Unbeaten Run To Retain No. 1 Position In Serie A, AC Milan Defeat Parma",
       "headline": "Lazio Retain No. 1 Spot In Serie A With Unbeaten Run",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17901621840416252",
       "timestamp": "2026-12-19T04:30:27.118018+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/upi-to-link-with-canada-sending-money-between-india-and-canada-may-soon-get-faster-and-cheaper-2026-12-19-143650",
+      "title": "UPI To Link With Canada: Sending Money Between India And Canada May Soon Get Faster And Cheaper",
+      "headline": "UPI To Link With Canada: Faster Money Transfers Coming Soon",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18077573351490231",
+      "timestamp": "2026-12-19T04:56:27.042253+00:00"
     }
   ],
   "processed": [
@@ -4658,17 +4658,6 @@
         "reason": "Discussions regarding a ceasefire involving high-profile leaders like Zelenskyy and Trump constitute a major geopolitical development."
       },
       "classified_at": "2026-12-19T03:10:52.234253+00:00"
-    },
-    {
-      "title": "UPI To Link With Canada: Sending Money Between India And Canada May Soon Get Faster And Cheaper",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/upi-to-link-with-canada-sending-money-between-india-and-canada-may-soon-get-faster-and-cheaper-2026-12-19-143650",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business & Economy",
-        "reason": "A financial infrastructure update affecting cross-border payments is a significant economic trend."
-      },
-      "classified_at": "2026-12-19T03:10:52.234255+00:00"
     }
   ],
   "quota_cooldown": {
