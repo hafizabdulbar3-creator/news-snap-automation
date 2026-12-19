@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/musk-calls-gates-scumbag-as-feud-escalates-over-doge-cuts-to-usaid-media-funding-2026-12-07-142705",
-      "title": "Musk Calls Gates 'Scumbag' as Feud Escalates Over DOGE Cuts to USAID, Media Funding",
-      "headline": "Musk Calls Gates 'Scumbag' as Feud Escalates Over DOGE Cuts",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17923622772466167",
-      "timestamp": "2026-12-07T07:56:54.894993+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/mayawatis-four-state-formula-for-uttar-pradesh-the-regions-the-rationale-and-the-roadblocks-ws-l-10455771.html?comscorekw=jionews",
       "title": "Mayawati's Four-State Formula For Uttar Pradesh: The Regions, The Rationale And The Roadblocks",
       "headline": "Mayawati's Four-State Formula: Regions, Rationale And Roadblocks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18008297718001022",
       "timestamp": "2026-12-19T11:48:33.177928+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-administration-moves-to-advance-nearly-7b-in-arms-sales-to-israel-bypassing-congress-2026-12-19-143696",
+      "title": "Trump Administration Moves to Advance Nearly $7B in Arms Sales to Israel, Bypassing Congress",
+      "headline": "Trump Administration Advances Nearly $7B in Arms Sales to Israel",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17868421137695878",
+      "timestamp": "2026-12-19T12:14:37.955253+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Target Olympics: How Army Marksman Unit In Mhow Is Churning Out Talented Shooters",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/target-olympics-how-army-marksman-unit-in-mhow-is-churning-out-talented-shooters-2026-12-19-143699",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Focuses on a specific military unit training athletes for the Olympics, which is a regional sports story rather than a global event."
+      },
+      "classified_at": "2026-12-19T12:14:11.797276+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
