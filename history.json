@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/fervour-of-faith-warmth-of-people-pm-modi-recalls-thiruparankundram-visit-in-madurai-2026-12-07-142694",
-      "title": "'Fervour of Faith, Warmth of People': PM Modi Recalls Thiruparankundram Visit in Madurai",
-      "headline": "PM Modi Recalls Madurai Visit: 'Fervour of Faith, Warmth of People",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18117713804579727",
-      "timestamp": "2026-12-07T05:16:33.645644+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/fir-registered-against-congress-mla-harish-for-alleged-threats-to-uttarakhand-cm-dhami-2026-12-07-142693",
       "title": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM Dhami",
       "headline": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18171775483422830",
       "timestamp": "2026-12-19T09:04:48.963966+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/wild-elephant-that-killed-four-captured-in-nagarahole-after-21-hour-operation-2026-12-19-143681",
+      "title": "Wild Elephant That Killed Four Captured in Nagarahole After 21-Hour Operation",
+      "headline": "Wild Elephant That Killed Four Captured in Nagarahole",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18474165235140812",
+      "timestamp": "2026-12-19T09:31:12.976196+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,41 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "J&K ASI Threatened Family With Arrest, Took Rs 11,000 Bribe; ACB Catches Him",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/jammu/j-acb-catches-him-ws-l-10474513.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A specific instance of corruption involving a local official, which is a matter of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-19T09:30:50.984095+00:00"
+    },
+    {
+      "title": "No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/no-e-cigarettes-on-flights-delhi-high-court-upholds-ban-cites-passenger-safety-2026-12-19-143680",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Policy",
+        "reason": "A judicial ruling on a specific regulation regarding e-cigarettes and passenger safety, which is a regional policy matter."
+      },
+      "classified_at": "2026-12-19T09:30:50.984118+00:00"
+    },
+    {
+      "title": "Pune Cab Fares To Change From January 1: Check New Uber, Ola, Rapido And Other Taxi Rates",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/pune/pune-cab-fares-to-change-from-january-1-check-new-uber-ola-rapido-and-other-taxi-rates-ws-l-10474461.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "A change in local transportation fares affecting a specific city, which is a regional economic trend."
+      },
+      "classified_at": "2026-12-19T09:30:50.984121+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
