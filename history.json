@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/fir-registered-against-congress-mla-harish-for-alleged-threats-to-uttarakhand-cm-dhami-2026-12-07-142693",
-      "title": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM Dhami",
-      "headline": "FIR Registered Against Congress MLA Harish for Alleged Threats to Uttarakhand CM",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18034935737684083",
-      "timestamp": "2026-12-07T05:47:22.384130+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/aspiring-actor-with-us-turkish-made-pistols-arrested-probe-uncovers-suspected-pakistan-links-2026-12-07-142696",
       "title": "Aspiring Actor With US, Turkish-Made Pistols Arrested; Probe Uncovers Suspected Pakistan Links",
       "headline": "Aspiring Actor Arrested With US, Turkish-Made Pistols",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18474165235140812",
       "timestamp": "2026-12-19T09:31:12.976196+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/jammu/j-acb-catches-him-ws-l-10474513.html?comscorekw=jionews",
+      "title": "J&K ASI Threatened Family With Arrest, Took Rs 11,000 Bribe; ACB Catches Him",
+      "headline": "J&K ASI Threatened Family With Arrest, Took Rs 11,000 Bribe",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18134018629981048",
+      "timestamp": "2026-12-19T09:57:33.498430+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "J&K ASI Threatened Family With Arrest, Took Rs 11,000 Bribe; ACB Catches Him",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/jammu/j-acb-catches-him-ws-l-10474513.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A specific instance of corruption involving a local official, which is a matter of public interest but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-19T09:30:50.984095+00:00"
-    },
     {
       "title": "No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety",
       "domain": "republicworld.com",
