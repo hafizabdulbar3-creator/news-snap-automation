@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/hollywood/bruce-willis-dementia-battle-family-stays-close-as-actor-faces-growing-communication-difficulties-ws-klt-10455442.html?comscorekw=jionews",
-      "title": "Bruce Willis' Dementia Battle: Family Stays Close As Actor Faces Growing Communication Difficulties",
-      "headline": "Bruce Willis' Communication Declines Amid Dementia Battle",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18346044613261205",
-      "timestamp": "2026-12-06T18:10:09.247924+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/a-bizarre-govt-where-prisoners-tiger-escape-aiadmk-s-edappadi-palaniswami-makes-big-allegations-against-vijay-led-tvk-govt-2026-12-06-142665",
       "title": "AIADMK Slams Tamil Nadu Govt Over Escaped Prisoners And Tigers",
       "headline": "AIADMK Slams TN Govt Over Escaped Prisoners And Tigers",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18037799348859929",
       "timestamp": "2026-12-19T03:11:25.517731+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/noida/car-bursts-into-flames-on-noida-expressway-thick-smoke-triggers-panic-among-commuters-video-ws-l-10473978.html?comscorekw=jionews",
+      "title": "Car Bursts Into Flames On Noida Expressway, Thick Smoke Triggers Panic Among Commuters | Video",
+      "headline": "CNG Ertiga Catches Fire On Noida Expressway",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18025594529952473",
+      "timestamp": "2026-12-19T03:37:31.778320+00:00"
     }
   ],
   "processed": [
@@ -4658,17 +4658,6 @@
         "reason": "The launch of a media network is a notable business and media development."
       },
       "classified_at": "2026-12-19T03:10:52.234247+00:00"
-    },
-    {
-      "title": "Car Bursts Into Flames On Noida Expressway, Thick Smoke Triggers Panic Among Commuters | Video",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/noida/car-bursts-into-flames-on-noida-expressway-thick-smoke-triggers-panic-among-commuters-video-ws-l-10473978.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A vehicle fire causing panic is a notable local incident."
-      },
-      "classified_at": "2026-12-19T03:10:52.234251+00:00"
     },
     {
       "title": "Zelenskyy Outlines Three-Phase Ceasefire Discussed with Trump; Here's What We Know So Far",
