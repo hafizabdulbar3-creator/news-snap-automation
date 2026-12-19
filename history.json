@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/fcra-bill-row-escalates-bjp-rejects-minority-targeting-charge-congress-vows-to-oppose-legislation-2026-12-07-142713",
-      "title": "Is FCRA Bill Targeting Minorities? BJP Rejects Congress Charge Ahead Of Parliament's Winter Session",
-      "headline": "BJP Rejects Congress Charge That FCRA Bill Targets Minorities",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17914796883309785",
-      "timestamp": "2026-12-07T08:49:14.867506+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/hit-and-run-mystery-in-central-delhi-suv-rams-into-bike-rider-severely-injured-cops-find-no-cctv-2026-12-07-142706",
       "title": "Hit-And-Run Mystery in Central Delhi: SUV Rams Into Bike, Rider Severely Injured; Cops Find No CCTV",
       "headline": "SUV Hits Bike in Central Delhi, Rider Severely Injured",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18130126471913252",
       "timestamp": "2026-12-19T12:40:47.472411+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/3-surrender-in-asansol-s-chinakuri-colliery-blast-case-as-death-toll-hits-42-34-bodies-retrieved-2026-12-19-143701",
+      "title": "3 Surrender in Asansol's Chinakuri Colliery Blast Case as Death Toll Hits 42; 34 Bodies Retrieved",
+      "headline": "3 Surrender in Asansol Blast Case as Death Toll Hits 42",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18041968211887810",
+      "timestamp": "2026-12-19T13:07:02.346351+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "FIR filed against Sonia Gandhi after Delhi Court directive in Voter list controversy",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/delhi-police-files-fir-against-sonia-gandhi-in-voter-list-case-following-court-order-10474785.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A legal case involving a prominent political figure and a court directive, though significant domestically, does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-19T13:06:34.448057+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
