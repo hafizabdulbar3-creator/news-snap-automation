@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/tensions-rise-in-gulf-saudi-arabia-s-riyadh-hit-by-drone-attack-office-tower-damaged-video-shows-aftermath-2026-12-07-142669",
-      "title": "Gulf Tensions Rise as Drone Strike Damages Office Tower in Saudi Capital",
-      "headline": "Drone Strike Damages Office Tower in Riyadh",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18357990742283279",
-      "timestamp": "2026-12-07T02:39:45.530814+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/air-india-refutes-claims-of-safety-lapses-on-kolkata-delhi-flight-says-all-checks-completed-2026-12-07-142670",
       "title": "Air India Refutes Claims of Safety Lapses on Kolkata-Delhi Flight, Says All Checks Completed",
       "headline": "Air India Refutes Claims of Safety Lapses on Kolkata-Delhi Flight",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18101841488537436",
       "timestamp": "2026-12-19T06:21:24.543889+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/didn-t-really-talk-about-taiwan-trump-downplays-beijing-s-readout-of-xi-dinner-2026-12-19-143665",
+      "title": "'Didn't Really Talk About Taiwan': Trump Downplays Beijing's Readout of XI Dinner",
+      "headline": "Trump Downplays Beijing's Readout of Xi Dinner",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18093856514261819",
+      "timestamp": "2026-12-19T06:47:50.797236+00:00"
     }
   ],
   "processed": [
@@ -4660,17 +4660,6 @@
         "reason": "Local crime incident involving a minor."
       },
       "classified_at": "2026-12-19T05:48:47.313191+00:00"
-    },
-    {
-      "title": "'Didn't Really Talk About Taiwan': Trump Downplays Beijing's Readout of XI Dinner",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/didn-t-really-talk-about-taiwan-trump-downplays-beijing-s-readout-of-xi-dinner-2026-12-19-143665",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Geopolitical event involving a US President and China."
-      },
-      "classified_at": "2026-12-19T05:48:47.313197+00:00"
     },
     {
       "title": "NCB Busts Two Secret Drug Labs In Greater Noida, Seizes Drugs Worth Rs 11 Crore; 2 Foreigners Held",
