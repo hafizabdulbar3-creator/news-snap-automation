@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/saif-ali-khan-goes-shirtless-in-towel-video-at-56-mahhi-vij-shares-first-post-after-her-eviction-from-bigg-boss-20-ws-kl-10455484.html?comscorekw=jionews",
-      "title": "Kareena Kapoor Reacts To Saif Ali Khan's Viral Towel Video",
-      "headline": "Kareena Kapoor Reacts To Saif Ali Khan's Viral Towel Video",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17958905889037648",
-      "timestamp": "2026-12-06T19:17:35.487828+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/sourav-joshi-breaks-silence-after-brother-pushes-grandfather-into-pool-it-was-a-mistake-ws-kl-10455467.html?comscorekw=jionews",
       "title": "Sourav Joshi Breaks Silence After Brother Pushes Grandfather Into Pool: 'It Was A Mistake'",
       "headline": "Sourav Joshi Breaks Silence on Grandfather's Pool Incident: 'It Was a Mistake",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920296756515762",
       "timestamp": "2026-12-19T04:03:49.006138+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/one-killed-three-injured-as-17-year-old-takes-uncles-car-for-joyride-runs-over-pedestrians-in-delhi-ws-l-10473958.html?comscorekw=jionews",
+      "title": "One Killed, Three Injured As 17-Year-Old Takes Uncle's Car For Joyride, Runs Over Pedestrians In Delhi",
+      "headline": "One Killed, Three Injured As 17-Year-Old Joyrides In Delhi",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17901621840416252",
+      "timestamp": "2026-12-19T04:30:27.118018+00:00"
     }
   ],
   "processed": [
@@ -4669,17 +4669,6 @@
         "reason": "A financial infrastructure update affecting cross-border payments is a significant economic trend."
       },
       "classified_at": "2026-12-19T03:10:52.234255+00:00"
-    },
-    {
-      "title": "One Killed, Three Injured As 17-Year-Old Takes Uncle's Car For Joyride, Runs Over Pedestrians In Delhi",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/new-delhi-news/one-killed-three-injured-as-17-year-old-takes-uncles-car-for-joyride-runs-over-pedestrians-in-delhi-ws-l-10473958.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "A traffic accident resulting in injuries is a notable public safety incident."
-      },
-      "classified_at": "2026-12-19T03:10:52.234257+00:00"
     }
   ],
   "quota_cooldown": {
