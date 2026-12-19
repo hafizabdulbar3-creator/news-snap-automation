@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/air-india-refutes-claims-of-safety-lapses-on-kolkata-delhi-flight-says-all-checks-completed-2026-12-07-142670",
-      "title": "Air India Refutes Claims of Safety Lapses on Kolkata-Delhi Flight, Says All Checks Completed",
-      "headline": "Air India Refutes Claims of Safety Lapses on Kolkata-Delhi Flight",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18111421829198261",
-      "timestamp": "2026-12-07T03:05:54.372656+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/i-did-it-eisenkot-tells-herzog-he-has-formed-government-putting-netanyahu-s-long-reign-on-brink-2026-12-07-142679",
       "title": "'I Did It': Eisenkot Tells Herzog He Has Formed Government, Putting Netanyahu's Long Reign on Brink",
       "headline": "Eisenkot Claims Government Formation, Netanyahu's Reign on Brink",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18093856514261819",
       "timestamp": "2026-12-19T06:47:50.797236+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/noida/ncb-busts-two-secret-drug-labs-in-greater-noida-seizes-drugs-worth-rs-11-crore-2-foreigners-held-ws-l-10474016.html?comscorekw=jionews",
+      "title": "NCB Busts Two Secret Drug Labs In Greater Noida, Seizes Drugs Worth Rs 11 Crore; 2 Foreigners Held",
+      "headline": "NCB Busts Two Secret Drug Labs In Greater Noida, Seizes Rs 11 Crore Worth",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18122728661591495",
+      "timestamp": "2026-12-19T07:14:04.638448+00:00"
     }
   ],
   "processed": [
@@ -4660,17 +4660,6 @@
         "reason": "Local crime incident involving a minor."
       },
       "classified_at": "2026-12-19T05:48:47.313191+00:00"
-    },
-    {
-      "title": "NCB Busts Two Secret Drug Labs In Greater Noida, Seizes Drugs Worth Rs 11 Crore; 2 Foreigners Held",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/noida/ncb-busts-two-secret-drug-labs-in-greater-noida-seizes-drugs-worth-rs-11-crore-2-foreigners-held-ws-l-10474016.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Local drug bust in Greater Noida."
-      },
-      "classified_at": "2026-12-19T05:48:47.313200+00:00"
     }
   ],
   "quota_cooldown": {
