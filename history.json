@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/two-indian-origin-men-arrested-in-us-over-alleged-200-million-nvidia-chip-theft-2026-12-16-143499",
-      "title": "Two Indian-Origin Men Arrested in US Over Alleged $200 Million Nvidia Chip Theft, FBI Probing Case",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-16T17:26:48.232706+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/cricket/australia-vs-new-zealand-live-cricket-score-2nd-test-day-1-aus-vs-nz-latest-scorecard-adelaide-match-updates-liveblog-ws-l-10470752.html?comscorekw=jionews",
-      "title": "Australia Vs New Zealand Live Score, 2nd Test Day 1: Follow Scorecard And Match Action From Adelaide",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T00:05:03.820204+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
       "url": "https://www.news18.com/world/us-undisputed-leader-g20-nations-push-back-at-trump-over-russia-ukraine-war-ws-l-10471035.html?comscorekw=jionews",
       "title": "US 'Undisputed Leader'? G20 Nations Push Back At Trump Over Russia-Ukraine War",
       "domain": "news18.com",
@@ -4645,9 +4627,85 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/bomb-threats-for-diljit-dosanjh-kolkata-concert-security-tightened-at-salt-lake-stadium-article-156696907",
+      "title": "Diljit Dosanjh's Kolkata concert gets bomb threats, security tightened",
+      "domain": "timesnownews.com",
+      "timestamp": "2026-12-19T05:48:51.380431+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "White Christmas In Shimla? IMD Predicts 50% Chance of Snowfall as Himachal Braces for Winter Spell",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/white-christmas-in-shimla-imd-predicts-50-chance-of-snowfall-as-himachal-braces-for-winter-spell-2026-12-19-143668",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "Regional weather forecast with moderate public interest."
+      },
+      "classified_at": "2026-12-19T05:48:47.313184+00:00"
+    },
+    {
+      "title": "Dense Fog Turns Deadly: Two Medical College Doctors Die In Bengal's Jalpaiguri Road Accident",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/dense-fog-turns-deadly-two-medical-college-doctors-die-in-bengal-s-jalpaiguri-road-accident-2026-12-19-143671",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Local road accident involving medical professionals."
+      },
+      "classified_at": "2026-12-19T05:48:47.313188+00:00"
+    },
+    {
+      "title": "Gurugram Horror: 9-Year-Old Girl Beaten To Death By Neighbour; Minor's Family Also Attacked",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gurugram-horror-9-year-old-girl-dies-after-brutal-attack-by-neighbour-minor-s-family-also-assaulted-2026-12-19-143653",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Local crime incident involving a minor."
+      },
+      "classified_at": "2026-12-19T05:48:47.313191+00:00"
+    },
+    {
+      "title": "Bihar's Vaishali Sees Deadly Shootout; 3 Killed, Over 40 Cartridges Recovered",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/patna-news/bihars-vaishali-sees-deadly-shootout-3-killed-over-40-cartridges-recovered-ws-l-10474093.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Local shootout incident in Bihar."
+      },
+      "classified_at": "2026-12-19T05:48:47.313194+00:00"
+    },
+    {
+      "title": "'Didn't Really Talk About Taiwan': Trump Downplays Beijing's Readout of XI Dinner",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/didn-t-really-talk-about-taiwan-trump-downplays-beijing-s-readout-of-xi-dinner-2026-12-19-143665",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Geopolitical event involving a US President and China."
+      },
+      "classified_at": "2026-12-19T05:48:47.313197+00:00"
+    },
+    {
+      "title": "NCB Busts Two Secret Drug Labs In Greater Noida, Seizes Drugs Worth Rs 11 Crore; 2 Foreigners Held",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/noida/ncb-busts-two-secret-drug-labs-in-greater-noida-seizes-drugs-worth-rs-11-crore-2-foreigners-held-ws-l-10474016.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Local drug bust in Greater Noida."
+      },
+      "classified_at": "2026-12-19T05:48:47.313200+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
