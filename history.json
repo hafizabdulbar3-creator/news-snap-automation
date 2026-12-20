@@ -4566,7 +4566,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Mamata Loses Ground, Vijay Carves Out New Niche: Why 2026 Was A Watershed Year For Regional Parties",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/mamata-loses-ground-vijay-carves-out-new-niche-why-2026-was-a-watershed-year-for-regional-parties-ws-klrt-10475319.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This article discusses the shifting political landscape and the performance of regional parties in 2026, which is a significant topic for political analysis and governance, but falls under national/regional policy and political trends rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-20T10:22:03.352115+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
