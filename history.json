@@ -4503,60 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cities/kolkata-news/dna-test-confirms-baby-swap-at-durgapur-hospital-two-families-raise-each-others-daughters-for-3-years-ws-l-10471624.html?comscorekw=jionews",
-      "title": "DNA Test Confirms Baby Swap At Durgapur Hospital, Two Families Raise Each Other's Daughters For 3 Years",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T10:44:19.036748+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/pm-modi-meets-ukrainian-president-zelenskyy-in-brussels-2026-12-17-143541",
-      "title": "PM Modi Meets Ukrainian President Zelenskyy in Brussels",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-17T11:42:05.855335+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/india/back-to-2007-formula-mayawatis-first-list-signals-outreach-to-brahmins-rajputs-muslims-and-obcs-ws-kl-10471891.html?comscorekw=jionews",
-      "title": "Back To 2007 Formula? Mayawati's First List Signals Outreach To Brahmins, Rajputs, Muslims And OBCs",
-      "domain": "news18.com",
-      "timestamp": "2026-12-17T13:42:31.411458+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Back To 2007 Formula? Mayawati's First List Signals Outreach To Brahmins, Rajputs, Muslims And OBCs'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/byculla-jail-lodged-owner-of-mumbai-film-production-company-on-special-cell-s-radar-in-du-professor-s-digital-arrest-case-2026-12-17-143560",
-      "title": "Jail-Inmate Film Firm Owner on Police Radar Over Digital Arrest Scam",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-17T19:35:18.452992+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/entertainment/welcome-baby-leo-mark-zuckerberg-priscilla-chan-welcome-their-fourth-child-2026-12-18-143568",
-      "title": "'Welcome Baby Leo!': Mark Zuckerberg, Priscilla Chan Welcome Their Fourth Child",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-18T03:37:40.814842+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/how-will-naksha-2026-benefit-citizens-and-strengthen-urban-governance-shivraj-singh-chouhan-explains-2026-12-18-143574",
-      "title": "How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-18T05:54:53.892848+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('How Will NAKSHA 2026 Benefit Citizens and Strengthen Urban Governance? Shivraj Singh Chouhan Explains'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/will-king-outdo-jawan-and-pathaan-shah-rukh-khan-says-dont-compare-and-get-distracted-ws-klt-10473393.html?comscorekw=jionews",
       "title": "Will King Outdo Jawan And Pathaan? Shah Rukh Khan Says 'Don't Compare And Get Distracted'",
       "domain": "news18.com",
@@ -4609,6 +4555,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/israel-protests-eisenkot-vows-to-stop-political-violence-as-golan-warns-against-netanyahu-intifada-2026-12-20-143739",
+      "title": "Israel Protests: Eisenkot Vows to Stop Political Violence as Golan Warns Against 'Netanyahu Intifada'",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-20T09:13:11.169700+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
