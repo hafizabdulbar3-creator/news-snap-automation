@@ -4611,7 +4611,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No E-Cigarettes on Flights? Delhi High Court Upholds Ban, Cites Passenger Safety'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "CM Suvendu Adhikari's Aircraft Lands Back In Kolkata Shortly After Departure For Delhi, But Why?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/cm-suvendu-adhikari-s-aircraft-lands-back-in-kolkata-shortly-after-departure-for-delhi-but-why-2026-12-20-143731",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This is a regional political news item concerning a specific politician's travel logistics. While notable within the state of West Bengal, it does not meet the threshold for a major geopolitical event or a story of broad international consequence."
+      },
+      "classified_at": "2026-12-20T05:51:55.026908+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
