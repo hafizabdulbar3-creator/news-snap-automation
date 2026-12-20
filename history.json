@@ -4564,9 +4564,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/russian-strikes-kill-4-wound-65-in-ukraine-s-zaporizhzhia-says-zelenskyy-2026-12-20-143745",
+      "title": "Russian Strikes Kill 4, Wound 65 in Ukraine's Zaporizhzhia, Says Zelenskyy",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-20T11:36:17.980724+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Period Full of Risks': Eisenkot to Visit US for Introductory, Working Meeting with Trump this Week",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/period-full-of-risks-eisenkot-to-visit-us-for-introductory-working-meeting-with-trump-this-week-2026-12-20-143746",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "The article covers a diplomatic visit and meeting between Israeli officials and a US presidential candidate, which is a standard political development."
+      },
+      "classified_at": "2026-12-20T11:36:14.618251+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
