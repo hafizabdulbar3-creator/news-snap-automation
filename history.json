@@ -4555,6 +4555,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/movies/television/pakistani-actress-mawra-hocane-calls-qazi-touqeer-the-only-winner-after-yung-dsa-wins-bigg-boss-20-ws-klt-10477125.html?comscorekw=jionews",
+      "title": "Pakistani Actress Mawra Hocane Calls Qazi Touqeer 'The Only Winner' After Yung DSA Wins Bigg Boss 20",
+      "domain": "news18.com",
+      "timestamp": "2026-12-21T11:49:07.240234+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
