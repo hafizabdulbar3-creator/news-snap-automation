@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/goa-police-arrest-beach-hotel-worker-over-alleged-assault-of-14-year-old-french-tourist-2026-12-08-142782",
-      "title": "Goa Police Arrest Beach Hotel Worker Over Alleged Assault of 14-Year-Old French Tourist",
-      "headline": "Goa Police Arrest Beach Hotel Worker Over Alleged Assault of 14-Year-Old French Tourist",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18221848957360574",
-      "timestamp": "2026-12-08T04:39:47.822644+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/netanyahu-is-a-criminal-araghchi-says-iran-doesn-t-care-about-israel-s-politics-amid-possible-leadership-change-2026-12-08-142776",
       "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
       "headline": "Iran Dismisses Israel Politics Amid Leadership Changes",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126007507975961",
       "timestamp": "2026-12-21T05:54:06.060320+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/pm-modi-takes-swipe-at-opposition-with-naraz-fufa-jibe-in-parliament-hails-india-us-eu-trade-deals-2026-12-21-143772",
+      "title": "PM Modi Takes Swipe At Opposition With 'Naraz Fufa' Jibe In Parliament, Hails India-US, EU Trade Deals",
+      "headline": "PM Modi Hits Back At Opposition In Parliament",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18034432109861796",
+      "timestamp": "2026-12-21T06:26:24.314099+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "PM Modi Takes Swipe At Opposition With 'Naraz Fufa' Jibe In Parliament, Hails India-US, EU Trade Deals",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/pm-modi-takes-swipe-at-opposition-with-naraz-fufa-jibe-in-parliament-hails-india-us-eu-trade-deals-2026-12-21-143772",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political commentary and parliamentary jibes regarding trade deals."
-      },
-      "classified_at": "2026-12-21T06:20:49.305898+00:00"
-    },
     {
       "title": "Trump Hails Legislative Wins, 734 Nominee Confirmations Ahead of Democratic Senate Takeover",
       "domain": "republicworld.com",
