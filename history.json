@@ -4564,6 +4564,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/shankar-mahadevans-son-siddharth-gets-engaged-to-aahana-khanna-shares-dreamy-proposal-photos-ws-kl-10477098.html?comscorekw=jionews",
+      "title": "Shankar Mahadevan's Son Siddharth Gets Engaged To Aahana Khanna; Shares Dreamy Proposal Photos",
+      "domain": "news18.com",
+      "timestamp": "2026-12-21T13:39:26.900587+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
