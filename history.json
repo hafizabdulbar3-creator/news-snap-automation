@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/afghanistan-warns-of-retaliation-as-pakistan-airstrikes-target-taliban-intel-headquarters-in-zaranj-ws-l-10457219.html?comscorekw=jionews",
-      "title": "Afghanistan Warns Of Retaliation As Pakistan Airstrikes Target Taliban Intel Headquarters In Zaranj",
-      "headline": "Afghanistan Warns Of Retaliation As Pakistan Strikes Taliban HQ",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17977427256187175",
-      "timestamp": "2026-12-08T06:28:59.669754+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/if-democrats-force-shutdown-trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-foreign-aid-including-ukraine-2026-12-08-142783",
       "title": "Trump Threatens Global Troop Pullout And Foreign Aid Cut Amid Shutdown Dispute",
       "headline": "Trump Threatens Global Troop Pullout Amid Shutdown Dispute",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18197480419402644",
       "timestamp": "2026-12-21T07:46:16.900453+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/gurugram-horror-woman-seen-dangling-from-16th-floor-balcony-as-massive-blaze-triggers-panic-video-2026-12-21-143775",
+      "title": "Gurugram Horror: Woman Seen Dangling From 16th-Floor Balcony As Massive Blaze Triggers Panic | VIDEO",
+      "headline": "Woman Dangles From Balcony During Massive Gurugram Apartment Fire",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17964939351255987",
+      "timestamp": "2026-12-21T08:13:04.275571+00:00"
     }
   ],
   "processed": [
@@ -4579,17 +4579,6 @@
         "reason": "A major box office performance for a film, which is a notable public interest story but not a major geopolitical event."
       },
       "classified_at": "2026-12-21T07:45:50.238733+00:00"
-    },
-    {
-      "title": "Gurugram Horror: Woman Seen Dangling From 16th-Floor Balcony As Massive Blaze Triggers Panic | VIDEO",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/gurugram-horror-woman-seen-dangling-from-16th-floor-balcony-as-massive-blaze-triggers-panic-video-2026-12-21-143775",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major fire incident involving a high-rise building and potential casualties is a significant disaster."
-      },
-      "classified_at": "2026-12-21T07:45:50.238740+00:00"
     }
   ],
   "quota_cooldown": {
