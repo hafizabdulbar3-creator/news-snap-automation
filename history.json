@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.timesnownews.com/entertainment-news/bollywood/bomb-threats-for-diljit-dosanjh-kolkata-concert-security-tightened-at-salt-lake-stadium-article-156696907",
-      "title": "Diljit Dosanjh's Kolkata concert gets bomb threats, security tightened",
-      "domain": "timesnownews.com",
-      "timestamp": "2026-12-19T05:48:51.380431+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/india/punjab-congress-leader-murder-minor-among-3-suspects-detained-gangster-accused-of-planning-killing-from-jail-2026-12-19-143672",
       "title": "Punjab Congress Leader Murder: Minor Among 3 Detained; Gangster Accused Of Planning Killing From Jail",
       "domain": "republicworld.com",
@@ -4555,9 +4546,52 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/fake-attendance-missing-safety-checks-union-flagged-lapses-at-asansol-mine-weeks-before-disaster-ws-l-10476149.html?comscorekw=jionews",
+      "title": "'Fake' Attendance, Missing Safety Checks: Union Flagged Lapses At Asansol Mine Weeks Before Disaster",
+      "domain": "news18.com",
+      "timestamp": "2026-12-21T06:20:53.240317+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "PM Modi Takes Swipe At Opposition With 'Naraz Fufa' Jibe In Parliament, Hails India-US, EU Trade Deals",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pm-modi-takes-swipe-at-opposition-with-naraz-fufa-jibe-in-parliament-hails-india-us-eu-trade-deals-2026-12-21-143772",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic political commentary and parliamentary jibes regarding trade deals."
+      },
+      "classified_at": "2026-12-21T06:20:49.305898+00:00"
+    },
+    {
+      "title": "Trump Hails Legislative Wins, 734 Nominee Confirmations Ahead of Democratic Senate Takeover",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-hails-legislative-wins-734-nominee-confirmations-ahead-of-democratic-senate-takeover-2026-12-21-143773",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic legislative updates and confirmation of nominees within the US political system."
+      },
+      "classified_at": "2026-12-21T06:20:49.305921+00:00"
+    },
+    {
+      "title": "Hope To Make 'Naraz Fufa' Happy: PM Modi's Dig At Opposition Ahead Of Winter Session Of Parliament",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/naraz-fufa-ke-chehre-par-muskaan-pm-modis-light-hearted-message-to-mps-as-winter-session-begins-10476177.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic political commentary regarding parliamentary sessions and opposition."
+      },
+      "classified_at": "2026-12-21T06:20:49.305924+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
