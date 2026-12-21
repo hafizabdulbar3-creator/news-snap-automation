@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/us-man-laid-off-6-times-twice-by-microsoft-says-repeated-job-losses-have-nearly-wiped-out-his-savings-ws-l-10457489.html?comscorekw=jionews",
-      "title": "US Man Laid Off 6 Times, Twice By Microsoft, Says Repeated Job Losses Have Nearly Wiped Out His Savings",
-      "headline": "US Tech Professional Laid Off Six Times, Twice By Microsoft",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17899550199616799",
-      "timestamp": "2026-12-08T12:13:15.846491+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/from-operation-barga-to-ease-of-doing-business-is-bengal-rewriting-its-industrial-policy-philosophy-ws-l-10457644.html?comscorekw=jionews",
       "title": "From Operation Barga To Ease Of Doing Business: Is Bengal Rewriting Its Industrial Policy Philosophy?",
       "headline": "Bengal Shifts Focus: From Land Reforms To Ease Of Doing Business",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920661190564405",
       "timestamp": "2026-12-21T16:13:47.704213+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-claims-iran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-2026-12-21-143804",
+      "title": "Trump Claims Iran 'Desperate for Deal', Accuses Democrats of Obstructing Defence Bill",
+      "headline": "Trump Claims Iran 'Desperate for Deal', Accuses Democrats of Obstructing Defence Bill",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18112386043973634",
+      "timestamp": "2026-12-21T16:40:33.842835+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Who Is Mahiya Mahi? Bangladeshi Actress And Sheikh Hasina Supporter Arrested In Attempted Murder Case'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Several Indians Among 12 Killed in Bus-Truck Collision in Sharjah; Consulate Offers Support",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/several-indians-among-12-killed-in-bus-truck-collision-in-sharjah-consulate-offers-support-2026-12-21-143805",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A traffic accident resulting in fatalities is a significant local event but does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-21T16:40:10.446110+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
