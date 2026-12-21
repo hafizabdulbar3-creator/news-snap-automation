@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/nvidia-hires-star-lawyer-neal-katyal-as-ceo-jensen-huang-faces-affair-lawsuits-2026-12-08-142797",
-      "title": "Nvidia Hires Star Lawyer Neal Katyal As CEO Jensen Huang Faces Affair Lawsuits",
-      "headline": "Nvidia Hires Star Lawyer Neal Katyal Amid Affair Lawsuits",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18198329698404714",
-      "timestamp": "2026-12-08T06:03:02.635910+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/afghanistan-warns-of-retaliation-as-pakistan-airstrikes-target-taliban-intel-headquarters-in-zaranj-ws-l-10457219.html?comscorekw=jionews",
       "title": "Afghanistan Warns Of Retaliation As Pakistan Airstrikes Target Taliban Intel Headquarters In Zaranj",
       "headline": "Afghanistan Warns Of Retaliation As Pakistan Strikes Taliban HQ",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18050065892642778",
       "timestamp": "2026-12-21T07:19:25.212605+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/irctc-money-laundering-case-tejashwi-yadav-rabri-devi-to-face-trial-as-delhi-court-frames-charges-2026-12-21-143781",
+      "title": "IRCTC Money Laundering Case: Tejashwi Yadav, Rabri Devi to Face Trial as Delhi Court Frames Charges",
+      "headline": "Tejashwi Yadav, Rabri Devi Face Trial in IRCTC Money Laundering Case",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18197480419402644",
+      "timestamp": "2026-12-21T07:46:16.900453+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,41 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Iss Session Mein Hi Ho Jayega': Congress-SP Seat-Sharing Deal Likely Soon After Akhilesh-Priyanka Meet",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/iss-session-mein-ho-jayega-akhilesh-priyanka-meet-up-seat-sharing-resolution-likely-soon-ws-l-10476413.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic political news regarding seat-sharing negotiations between major Indian political parties."
+      },
+      "classified_at": "2026-12-21T07:45:50.238713+00:00"
+    },
+    {
+      "title": "Avengers Doomsday Mints $975m Worldwide, Logs Second-Biggest Global Opening Ever And Record US Debut",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/hollywood/avengers-doomsday-mints-975m-worldwide-logs-second-biggest-global-opening-ever-and-record-us-debut-2026-12-21-143779",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A major box office performance for a film, which is a notable public interest story but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-21T07:45:50.238733+00:00"
+    },
+    {
+      "title": "Gurugram Horror: Woman Seen Dangling From 16th-Floor Balcony As Massive Blaze Triggers Panic | VIDEO",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gurugram-horror-woman-seen-dangling-from-16th-floor-balcony-as-massive-blaze-triggers-panic-video-2026-12-21-143775",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major fire incident involving a high-rise building and potential casualties is a significant disaster."
+      },
+      "classified_at": "2026-12-21T07:45:50.238740+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
