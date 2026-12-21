@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/chess/11-year-old-aarit-kapil-becomes-indias-second-youngest-international-master-ws-l-10457188.html?comscorekw=jionews",
-      "title": "11-Year-Old Aarit Kapil Becomes India's Second-Youngest International Master",
-      "headline": "11-Year-Old Aarit Kapil Becomes India's Second-Youngest International Master",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17909966178349418",
-      "timestamp": "2026-12-08T05:37:06.637617+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/nvidia-hires-star-lawyer-neal-katyal-as-ceo-jensen-huang-faces-affair-lawsuits-2026-12-08-142797",
       "title": "Nvidia Hires Star Lawyer Neal Katyal As CEO Jensen Huang Faces Affair Lawsuits",
       "headline": "Nvidia Hires Star Lawyer Neal Katyal Amid Affair Lawsuits",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18124055234058248",
       "timestamp": "2026-12-21T06:52:58.927508+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/naraz-fufa-ke-chehre-par-muskaan-pm-modis-light-hearted-message-to-mps-as-winter-session-begins-10476177.html?comscorekw=jionews",
+      "title": "Hope To Make 'Naraz Fufa' Happy: PM Modi's Dig At Opposition Ahead Of Winter Session Of Parliament",
+      "headline": "PM Modi's Light-Hearted Dig At Opposition Ahead Of Winter Session",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18050065892642778",
+      "timestamp": "2026-12-21T07:19:25.212605+00:00"
     }
   ],
   "processed": [
@@ -4557,19 +4557,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Hope To Make 'Naraz Fufa' Happy: PM Modi's Dig At Opposition Ahead Of Winter Session Of Parliament",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/naraz-fufa-ke-chehre-par-muskaan-pm-modis-light-hearted-message-to-mps-as-winter-session-begins-10476177.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political commentary regarding parliamentary sessions and opposition."
-      },
-      "classified_at": "2026-12-21T06:20:49.305924+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
