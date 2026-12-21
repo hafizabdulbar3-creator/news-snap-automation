@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/gukesh-strikes-back-champion-beats-sindarov-in-game-11-to-cut-lead-to-6-5-2026-12-08-142769",
-      "title": "Gukesh Strikes Back: Champion Beats Sindarov In Game 11 To Cut Lead To 6-5",
-      "headline": "Gukesh Beats Sindarov In Game 11 To Cut Lead To 6-5",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18156756538546392",
-      "timestamp": "2026-12-08T01:37:57.508117+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/trump-names-mike-waltz-as-new-white-house-press-secretary-2026-12-08-142768",
       "title": "Trump Names Mike Waltz As New White House Press Secretary",
       "headline": "Trump Names Mike Waltz As New White House Press Secretary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18099099134181308",
       "timestamp": "2026-12-21T02:43:25.035439+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/dmk-ncpsp-go-solo-rjd-skips-all-party-meet-india-bloc-rift-widens-ahead-of-winter-session-ws-kl-10475894.html?comscorekw=jionews",
+      "title": "DMK, NCP(SP) Go Solo, RJD Skips All-Party Meet: INDIA Bloc Rift Widens Ahead Of Winter Session",
+      "headline": "INDIA Bloc Rift Widens As DMK, NCP(SP) Skip All-Party Meet",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18019590224977067",
+      "timestamp": "2026-12-21T03:15:37.599654+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "DMK, NCP(SP) Go Solo, RJD Skips All-Party Meet: INDIA Bloc Rift Widens Ahead Of Winter Session",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/dmk-ncpsp-go-solo-rjd-skips-all-party-meet-india-bloc-rift-widens-ahead-of-winter-session-ws-kl-10475894.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This is a domestic political development regarding a coalition's internal rift, which is a notable regional story but not a major international event."
-      },
-      "classified_at": "2026-12-21T02:43:00.889025+00:00"
-    },
     {
       "title": "J-K: 15 Injured as Tourist Bus Skids Off Road in Sonamarg",
       "domain": "republicworld.com",
