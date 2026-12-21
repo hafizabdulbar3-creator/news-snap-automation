@@ -4503,33 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/movies/bollywood/will-king-outdo-jawan-and-pathaan-shah-rukh-khan-says-dont-compare-and-get-distracted-ws-klt-10473393.html?comscorekw=jionews",
-      "title": "Will King Outdo Jawan And Pathaan? Shah Rukh Khan Says 'Don't Compare And Get Distracted'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-18T12:42:02.197962+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Will King Outdo Jawan And Pathaan? Shah Rukh Khan Says 'Don't Compare And Get Distracted''), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-reveals-reason-behind-kings-delay-plans-to-work-more-in-coming-years-ws-lr-10473299.html?comscorekw=jionews",
-      "title": "'I Got Injured': Shah Rukh Khan Reveals Reason Behind King's Delay, Plans To 'Work More' In Coming Years",
-      "domain": "news18.com",
-      "timestamp": "2026-12-18T12:47:18.326644+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/nora-fatehi-jason-derulo-set-sunburn-2026-stage-ablaze-with-snake-actress-grooves-to-saki-saki-ws-kl-10473871.html?comscorekw=jionews",
-      "title": "Nora Fatehi, Jason Derulo Set Sunburn 2026 Stage Ablaze With Snake, Actress Grooves To Saki Saki",
-      "domain": "news18.com",
-      "timestamp": "2026-12-18T17:18:39.824770+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.timesnownews.com/entertainment-news/bollywood/bomb-threats-for-diljit-dosanjh-kolkata-concert-security-tightened-at-salt-lake-stadium-article-156696907",
       "title": "Diljit Dosanjh's Kolkata concert gets bomb threats, security tightened",
       "domain": "timesnownews.com",
@@ -4573,20 +4546,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khans-king-trailer-lights-up-burj-khalifa-actor-strikes-his-signature-pose-watch-ws-kl-10475927.html?comscorekw=jionews",
+      "title": "Shah Rukh Khan's King Trailer Lights Up Burj Khalifa, Actor Strikes His Signature Pose | Watch",
+      "domain": "news18.com",
+      "timestamp": "2026-12-21T03:10:05.856095+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Shah Rukh Khan's King Trailer Lights Up Burj Khalifa, Actor Strikes His Signature Pose | Watch",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khans-king-trailer-lights-up-burj-khalifa-actor-strikes-his-signature-pose-watch-ws-kl-10475927.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "This is a promotional event for a film trailer, falling under entertainment news rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-21T02:43:00.889002+00:00"
-    },
     {
       "title": "DMK, NCP(SP) Go Solo, RJD Skips All-Party Meet: INDIA Bloc Rift Widens Ahead Of Winter Session",
       "domain": "news18.com",
