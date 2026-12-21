@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/vance-says-us-not-in-stage-of-major-combat-operations-after-f-16-incident-araghchi-warns-it-could-have-started-new-war-2026-12-08-142781",
-      "title": "US Rejects Major Combat Operations as Iran Warns Jet Incident Sparked War Risks",
-      "headline": "US Rejects Major Combat Operations After Iran Warns of War Risks",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18456202996126946",
-      "timestamp": "2026-12-08T03:22:07.557300+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/jensen-huang-not-under-investigation-hasn-t-been-jd-vance-defends-nvidia-ceo-urges-congress-to-strengthen-export-controls-2026-12-08-142779",
       "title": "JD Vance Defends Nvidia CEO Jensen Huang And Urges Stronger Export Controls",
       "headline": "JD Vance Defends Nvidia CEO Huang Against Investigation Claims",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18159397051558417",
       "timestamp": "2026-12-21T04:34:45.512237+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/pro-pakistan-politics-taslima-nasrin-slams-tarique-rahman-govt-says-1971-war-history-being-erased-ws-l-10476031.html?comscorekw=jionews",
+      "title": "'Pro-Pakistan Politics': Taslima Nasrin Slams Tarique Rahman Govt, Says 1971 War History Being Erased",
+      "headline": "Taslima Nasrin Slams Tarique Rahman Govt Over 'Pro-Pakistan Politics",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18137911006774709",
+      "timestamp": "2026-12-21T05:01:05.833234+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,30 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Travis Head Open To Playing PSL In 2028 But Will Skip Franchise Cricket Next Year",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/travis-head-open-to-playing-psl-in-2028-but-will-skip-franchise-cricket-next-year-ws-lrt-10475979.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A statement regarding a cricketer's availability for a future franchise league is a standard sports update."
+      },
+      "classified_at": "2026-12-21T05:00:39.502338+00:00"
+    },
+    {
+      "title": "Ramayana: Rakul Preet Singh Says She Was Unsure About Playing Surpanakha, 'Which Is A Smaller Part'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/ramayana-rakul-preet-singh-says-she-was-unsure-about-playing-surpanakha-which-is-a-smaller-part-ws-l-10475938.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "An actor discussing their casting choice for a film role is a standard entertainment industry update."
+      },
+      "classified_at": "2026-12-21T05:00:39.502341+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
