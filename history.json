@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/netanyahu-is-a-criminal-araghchi-says-iran-doesn-t-care-about-israel-s-politics-amid-possible-leadership-change-2026-12-08-142776",
-      "title": "Iran Dismisses Israel Politics Amid Leadership Changes",
-      "headline": "Iran Dismisses Israel Politics Amid Leadership Changes",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18117836399582375",
-      "timestamp": "2026-12-08T05:06:02.553877+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/chess/11-year-old-aarit-kapil-becomes-indias-second-youngest-international-master-ws-l-10457188.html?comscorekw=jionews",
       "title": "11-Year-Old Aarit Kapil Becomes India's Second-Youngest International Master",
       "headline": "11-Year-Old Aarit Kapil Becomes India's Second-Youngest International Master",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18034432109861796",
       "timestamp": "2026-12-21T06:26:24.314099+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-hails-legislative-wins-734-nominee-confirmations-ahead-of-democratic-senate-takeover-2026-12-21-143773",
+      "title": "Trump Hails Legislative Wins, 734 Nominee Confirmations Ahead of Democratic Senate Takeover",
+      "headline": "Trump Hails Legislative Wins, 734 Confirmations Before Democratic Senate Takeover",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18124055234058248",
+      "timestamp": "2026-12-21T06:52:58.927508+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Trump Hails Legislative Wins, 734 Nominee Confirmations Ahead of Democratic Senate Takeover",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-hails-legislative-wins-734-nominee-confirmations-ahead-of-democratic-senate-takeover-2026-12-21-143773",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic legislative updates and confirmation of nominees within the US political system."
-      },
-      "classified_at": "2026-12-21T06:20:49.305921+00:00"
-    },
     {
       "title": "Hope To Make 'Naraz Fufa' Happy: PM Modi's Dig At Opposition Ahead Of Winter Session Of Parliament",
       "domain": "news18.com",
