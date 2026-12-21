@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/jensen-huang-not-under-investigation-hasn-t-been-jd-vance-defends-nvidia-ceo-urges-congress-to-strengthen-export-controls-2026-12-08-142779",
-      "title": "JD Vance Defends Nvidia CEO Jensen Huang And Urges Stronger Export Controls",
-      "headline": "JD Vance Defends Nvidia CEO Huang Against Investigation Claims",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17948267025092001",
-      "timestamp": "2026-12-08T03:47:58.085711+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/media-making-sensation-after-delimitation-cross-voting-row-rjd-clarifies-lalu-rabris-security-upgrade-ws-kl-10456977.html?comscorekw=jionews",
       "title": "RJD Clarifies Lalu and Rabri Security Upgrade Amid Cross-Voting Row",
       "headline": "RJD Clarifies Lalu, Rabri Devi Security Upgrade Amid Cross-Voting Row",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137911006774709",
       "timestamp": "2026-12-21T05:01:05.833234+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/travis-head-open-to-playing-psl-in-2028-but-will-skip-franchise-cricket-next-year-ws-lrt-10475979.html?comscorekw=jionews",
+      "title": "Travis Head Open To Playing PSL In 2028 But Will Skip Franchise Cricket Next Year",
+      "headline": "Travis Head To Skip Franchise Cricket In 2027, PSL 2028 Still On The Table",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18131413631474190",
+      "timestamp": "2026-12-21T05:27:32.682936+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Travis Head Open To Playing PSL In 2028 But Will Skip Franchise Cricket Next Year",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/travis-head-open-to-playing-psl-in-2028-but-will-skip-franchise-cricket-next-year-ws-lrt-10475979.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A statement regarding a cricketer's availability for a future franchise league is a standard sports update."
-      },
-      "classified_at": "2026-12-21T05:00:39.502338+00:00"
-    },
     {
       "title": "Ramayana: Rakul Preet Singh Says She Was Unsure About Playing Surpanakha, 'Which Is A Smaller Part'",
       "domain": "news18.com",
