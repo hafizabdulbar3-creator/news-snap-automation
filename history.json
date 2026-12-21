@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/if-democrats-force-shutdown-trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-foreign-aid-including-ukraine-2026-12-08-142783",
-      "title": "Trump Threatens Global Troop Pullout And Foreign Aid Cut Amid Shutdown Dispute",
-      "headline": "Trump Threatens Global Troop Pullout Amid Shutdown Dispute",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17954946930346790",
-      "timestamp": "2026-12-08T06:55:40.725600+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/global/netanyahu-finally-ousted-knesset-starts-7-day-countdown-for-vote-on-gadi-eisenkot-coalition-2026-12-08-142807",
       "title": "Netanyahu Finally Ousted? Knesset Starts 7-Day Countdown For Vote On Gadi Eisenkot Coalition",
       "headline": "Knesset Begins 7-Day Countdown For Vote On Gadi Eisenkot Coalition",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17964939351255987",
       "timestamp": "2026-12-21T08:13:04.275571+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/iss-session-mein-ho-jayega-akhilesh-priyanka-meet-up-seat-sharing-resolution-likely-soon-ws-l-10476413.html?comscorekw=jionews",
+      "title": "'Iss Session Mein Hi Ho Jayega': Congress-SP Seat-Sharing Deal Likely Soon After Akhilesh-Priyanka Meet",
+      "headline": "Congress-SP Seat-Sharing Deal Likely Soon After Akhilesh-Priyanka Meet",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18120285917038345",
+      "timestamp": "2026-12-21T08:39:04.317627+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Iss Session Mein Hi Ho Jayega': Congress-SP Seat-Sharing Deal Likely Soon After Akhilesh-Priyanka Meet",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/iss-session-mein-ho-jayega-akhilesh-priyanka-meet-up-seat-sharing-resolution-likely-soon-ws-l-10476413.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political news regarding seat-sharing negotiations between major Indian political parties."
-      },
-      "classified_at": "2026-12-21T07:45:50.238713+00:00"
-    },
     {
       "title": "Avengers Doomsday Mints $975m Worldwide, Logs Second-Biggest Global Opening Ever And Record US Debut",
       "domain": "republicworld.com",
