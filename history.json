@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/lucknow-jail-death-uapa-undertrial-filmmaker-vishal-singh-told-family-he-could-die-any-moment-found-dead-next-morning-2026-12-07-142765",
-      "title": "UAPA Undertrial Filmmaker Dies In Prison After Warning Family Of Impending Death",
-      "headline": "UAPA Undertrial Filmmaker Dies In Lucknow Jail After Kidney Failure",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18427143049156868",
-      "timestamp": "2026-12-07T23:37:59.617346+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/interpol-red-corner-notice-sought-against-pakistani-gangster-india-s-hunt-for-isi-linked-shahzad-bhatti-goes-global-2026-12-07-142766",
       "title": "India Seeks Interpol Red Notice Against ISI Linked Pakistani Gangster Shahzad Bhatti",
       "headline": "India Seeks Interpol Red Notice Against ISI Linked Pakistani Gangster Shahzad Bhatti",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18134698510883379",
       "timestamp": "2026-12-20T17:54:02.443034+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours-2026-12-21-143755",
+      "title": "Houthi Military Spokesperson Claims Saudi Coalition Conducted 146 Airstrikes Across Yemen in 24 Hours",
+      "headline": "Houthi Spokesperson Claims 146 Airstrikes by Saudi Coalition in 24 Hours",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18132793207909081",
+      "timestamp": "2026-12-21T01:50:30.431557+00:00"
     }
   ],
   "processed": [
@@ -4575,7 +4575,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "US Forces Divert 174 Vessels, Disable 7 Attempting to Breach Iran Blockade: CENTCOM",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/us-forces-divert-174-vessels-disable-7-attempting-to-breach-iran-blockade-centcom-2026-12-21-143754",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Details a significant maritime security operation and potential escalation in tensions involving Iran."
+      },
+      "classified_at": "2026-12-21T01:50:03.922541+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
