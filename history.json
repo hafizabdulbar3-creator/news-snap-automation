@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/first-far-right-german-state-leader-since-hitlers-defeat-afds-ulrich-siegmund-takes-power-in-saxony-anhalt-ws-lrt-10458729.html?comscorekw=jionews",
-      "title": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
-      "headline": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18205669930382914",
-      "timestamp": "2026-12-08T22:08:58.789293+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/afghan-taliban-claims-retaliatory-strike-on-pakistani-military-intelligence-facility-in-nushki-exclusive-details-ws-lr-10458732.html?comscorekw=jionews",
       "title": "Afghan Taliban Claims Retaliatory Strike On Pakistani Intelligence Facility",
       "headline": "Taliban Claims Retaliatory Strike On Pakistani Intelligence Facility",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18111416819251684",
       "timestamp": "2026-12-22T05:18:19.806714+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/gifts-for-public-good-up-cm-yogi-adityanath-welcomes-pm-modi-to-kashi-highlights-welfare-initiatives-2026-12-22-143840",
+      "title": "'Gifts for Public Good': UP CM Yogi Adityanath Welcomes PM Modi to Kashi, Highlights Welfare Initiatives",
+      "headline": "UP CM Yogi Adityanath Welcomes PM Modi to Kashi",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18010956813001414",
+      "timestamp": "2026-12-22T05:44:51.244408+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "A report on the registration figures for a specific state welfare scheme (Kamal Yojana) and a scheduled financial transfer."
       },
       "classified_at": "2026-12-22T04:51:39.073945+00:00"
-    },
-    {
-      "title": "'Gifts for Public Good': UP CM Yogi Adityanath Welcomes PM Modi to Kashi, Highlights Welfare Initiatives",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/gifts-for-public-good-up-cm-yogi-adityanath-welcomes-pm-modi-to-kashi-highlights-welfare-initiatives-2026-12-22-143840",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A report on a political visit and the promotion of state welfare initiatives by a Chief Minister."
-      },
-      "classified_at": "2026-12-22T04:51:39.073949+00:00"
     }
   ],
   "quota_cooldown": {
