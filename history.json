@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/after-leavitt-cheung-exits-trump-loses-another-top-communications-voice-2026-12-08-142849",
-      "title": "After Leavitt, Cheung Exits: Trump Loses Another Top Communications Voice",
-      "headline": "Cheung Departs: Trump Loses Another Top Communications Voice",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18152651797579102",
-      "timestamp": "2026-12-08T21:06:24.623209+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/pakistan-faces-diplomatic-heat-australia-demands-full-transparency-over-reko-diq-attack-exclusive-details-ws-lrt-10458726.html?comscorekw=jionews",
       "title": "Australia Demands Full Transparency From Pakistan Over Deadly Reko Diq Mining Attack",
       "headline": "Australia Demands Full Transparency Over Reko Diq Mining Attack",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17936771415165159",
       "timestamp": "2026-12-22T04:25:40.641882+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/israel-s-new-prime-minister-discusses-gaza-peace-plan-before-trip-to-us-for-a-meeting-with-trump-2026-12-22-143841",
+      "title": "Israel's New Prime Minister Discusses Gaza Peace Plan Before Trip to US for a Meeting with Trump",
+      "headline": "Israel's New PM Outlines Gaza Peace Plan Ahead of US Visit",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18119065535164203",
+      "timestamp": "2026-12-22T04:52:00.288972+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,41 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('From 100+ To 50-80? Round 1 Talks Done, Rahul Gandhi May Decide Congress's Final Seat Demand From SP'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Centre Redraws Protected Area Map In Jammu And Kashmir, Ladakh And Uttarakhand: Check Full List",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/srinagar/centre-redraws-protected-area-map-in-jammu-and-kashmir-ladakh-and-uttarakhand-check-full-list-ws-l-10477673.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional administrative policy change regarding protected area maps in specific Indian states."
+      },
+      "classified_at": "2026-12-22T04:51:39.073941+00:00"
+    },
+    {
+      "title": "UP's CM Kamal Yojana Gets 2.79 Crore Registrations In A Week, PM Modi To Send Money To Women Today",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/ups-cm-kamal-yojana-gets-2-79-crore-registrations-in-a-week-pm-modi-to-send-money-to-women-today-ws-l-10477730.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A report on the registration figures for a specific state welfare scheme (Kamal Yojana) and a scheduled financial transfer."
+      },
+      "classified_at": "2026-12-22T04:51:39.073945+00:00"
+    },
+    {
+      "title": "'Gifts for Public Good': UP CM Yogi Adityanath Welcomes PM Modi to Kashi, Highlights Welfare Initiatives",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gifts-for-public-good-up-cm-yogi-adityanath-welcomes-pm-modi-to-kashi-highlights-welfare-initiatives-2026-12-22-143840",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A report on a political visit and the promotion of state welfare initiatives by a Chief Minister."
+      },
+      "classified_at": "2026-12-22T04:51:39.073949+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
