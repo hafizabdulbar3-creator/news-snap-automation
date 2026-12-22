@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/can-pet-insurance-make-veterinary-treatment-more-affordable-2026-12-09-142919",
-      "title": "Can Pet Insurance Make Veterinary Treatment More Affordable?",
-      "headline": "Can Pet Insurance Make Veterinary Treatment More Affordable?",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18121227863014846",
-      "timestamp": "2026-12-09T15:52:14.673175+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/pm-modi-begins-4-nation-tour-today-czech-republic-canada-us-and-belgium-on-agenda-2026-12-09-142930",
       "title": "PM Modi Begins 4-Nation Tour Today: Czech Republic, Canada, US And Belgium On Agenda",
       "headline": "PM Modi Begins 4-Nation Tour: Czech Republic, Canada, US And Belgium",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18018923663992275",
       "timestamp": "2026-12-22T22:38:09.829449+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/defence/iaf-formally-inducts-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-2026-12-22-143918",
+      "title": "IAF Formally Inducts Indigenous HTT-40 Basic Trainer Aircraft 'Ankur' At Air Force Station Tambaram",
+      "headline": "IAF Inducts Indigenous HTT-40 'Ankur' Trainer Aircraft",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18662093095012997",
+      "timestamp": "2026-12-22T23:04:35.560815+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Microsoft's Xbox Live Gaming Network Hit By Major Outage, Users Blocked From Signing Into Profiles",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/tech/microsoft-s-xbox-live-gaming-network-hit-by-major-outage-users-blocked-from-signing-into-profiles-2026-12-22-143919",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A major outage affecting a global gaming network disrupts services for millions of users, representing a significant consumer technology issue."
+      },
+      "classified_at": "2026-12-22T23:04:11.223140+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
