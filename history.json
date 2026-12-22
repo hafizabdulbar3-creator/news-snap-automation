@@ -4591,9 +4591,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Who Is Mahiya Mahi? Bangladeshi Actress And Sheikh Hasina Supporter Arrested In Attempted Murder Case'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-any-day-between-dec-25-27-2026-12-22-143824",
+      "title": "Coming Soon? Sheikh Hasina Hints At Return To Bangladesh Between December 25-27",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-22T02:29:20.474028+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Coming Soon? Sheikh Hasina Hints At Return To Bangladesh Between December 25-27'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Pune Shocker: 17-Year-Old Stabbed Outside AISSMS College, Minor Accused on the Run",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pune-shocker-17-year-old-stabbed-outside-aissms-college-minor-accused-on-the-run-2026-12-22-143826",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "While a stabbing is serious, this is a localized incident involving a minor and does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-22T02:29:16.303554+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
