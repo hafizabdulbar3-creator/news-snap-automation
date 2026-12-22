@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/pm-modi-calls-aap-a-shraap-party-asserts-sad-bjp-alliance-is-dominant-everywhere-2026-12-09-142857",
-      "title": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere'",
-      "headline": "PM Modi Calls AAP a 'Shraap Party', Asserts SAD-BJP Alliance is 'Dominant Everywhere",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18017732138995220",
-      "timestamp": "2026-12-09T04:13:53.740217+00:00"
-    },
-    {
       "url": "https://www.news18.com/sports/chess/its-still-not-over-d-gukesh-not-losing-hope-despite-crushing-blow-in-world-chess-championship-ws-lr-10458884.html?comscorekw=jionews",
       "title": "'It's Still Not Over': D Gukesh Not Losing Hope Despite Crushing Blow In World Chess Championship",
       "headline": "Gukesh Vows to Fight After Crushing Loss in World Chess Championship",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18460302187123197",
       "timestamp": "2026-12-22T09:05:53.345139+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/ups-cm-kamal-yojana-gets-2-79-crore-registrations-in-a-week-pm-modi-to-send-money-to-women-today-ws-l-10477730.html?comscorekw=jionews",
+      "title": "UP's CM Kamal Yojana Gets 2.79 Crore Registrations In A Week, PM Modi To Send Money To Women Today",
+      "headline": "UP's CM Kamal Yojana Hits 2.79 Crore Registrations",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18143347633652943",
+      "timestamp": "2026-12-22T09:32:22.463179+00:00"
     }
   ],
   "processed": [
@@ -4638,19 +4638,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "UP's CM Kamal Yojana Gets 2.79 Crore Registrations In A Week, PM Modi To Send Money To Women Today",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/ups-cm-kamal-yojana-gets-2-79-crore-registrations-in-a-week-pm-modi-to-send-money-to-women-today-ws-l-10477730.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A report on the registration figures for a specific state welfare scheme (Kamal Yojana) and a scheduled financial transfer."
-      },
-      "classified_at": "2026-12-22T04:51:39.073945+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
