@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/air-india-s-first-airbus-a350-1000-lands-in-delhi-marking-a-major-milestone-in-fleet-modernisation-2026-12-09-142883",
-      "title": "Air India's First Airbus A350-1000 Lands in Delhi, Marking a Major Milestone in Fleet Modernisation",
-      "headline": "Air India's First Airbus A350-1000 Lands in Delhi",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17920127934471617",
-      "timestamp": "2026-12-09T07:26:47.760907+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/reach-out-to-women-on-reservation-bill-fight-polls-unitedly-pm-modis-message-to-bjp-leaders-ws-kl-10459132.html?comscorekw=jionews",
       "title": "Reach Out To Women On Reservation Bill, Fight Polls Unitedly: PM Modi's Message To BJP Leaders",
       "headline": "PM Modi Urges BJP Leaders To Reach Out To Women On Reservation Bill",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18157640911521152",
       "timestamp": "2026-12-22T12:21:47.414614+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/indore/mp-police-outpost-blast-truck-driver-confesses-to-planting-bomb-on-orders-of-3-men-ats-probes-ws-l-10478231.html?comscorekw=jionews",
+      "title": "MP Police Outpost Blast: Truck Driver Confesses To Planting Bomb On Orders Of 3 Men, ATS Probes",
+      "headline": "MP Police Outpost Blast: Truck Driver Confesses To Planting Bomb",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17984911470134905",
+      "timestamp": "2026-12-22T12:48:43.644036+00:00"
     }
   ],
   "processed": [
@@ -4660,17 +4660,6 @@
         "reason": "A follow-up report on the firing incident at the Ajmer court complex."
       },
       "classified_at": "2026-12-22T09:58:15.266862+00:00"
-    },
-    {
-      "title": "MP Police Outpost Blast: Truck Driver Confesses To Planting Bomb On Orders Of 3 Men, ATS Probes",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/indore/mp-police-outpost-blast-truck-driver-confesses-to-planting-bomb-on-orders-of-3-men-ats-probes-ws-l-10478231.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A police outpost blast in Madhya Pradesh involving a confession and ATS investigation."
-      },
-      "classified_at": "2026-12-22T09:58:15.266864+00:00"
     },
     {
       "title": "One Form, 46 Years And FIR Against Sonia Gandhi: The Paper Trail Nobody Has Found Yet",
