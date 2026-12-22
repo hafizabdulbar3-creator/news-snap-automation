@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/nirmala-sitharaman-on-why-women-s-quota-delimitation-census-are-linked-nation-wants-to-know-2026-12-09-142874",
-      "title": "Nirmala Sitharaman On Why Women's Quota, Delimitation & Census Are Linked | Nation Wants To Know",
-      "headline": "Sitharaman Explains Link Between Women's Quota, Delimitation & Census",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18017653748761727",
-      "timestamp": "2026-12-09T06:29:00.134153+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/banke-bihari-temple-was-misused-pilgrims-harassed-cji-surya-kant-pulls-up-vrindavan-priests-ws-l-10459130.html?comscorekw=jionews",
       "title": "'Banke Bihari Temple Was Misused, Pilgrims Harassed': CJI Surya Kant Pulls Up Vrindavan Priests",
       "headline": "CJI Surya Kant Criticizes Vrindavan Priests Over Temple Misuse",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18158579161527216",
       "timestamp": "2026-12-22T11:28:45.961554+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/jaipur/ajmer-court-firing-history-sheeter-sanjay-meena-associate-killed-lawyer-injured-two-detained-ws-l-10478404.html?comscorekw=jionews",
+      "title": "Ajmer Court Firing: History-Sheeter Sanjay Meena, Associate Killed; Lawyer Injured, Two Detained",
+      "headline": "Two Killed, Lawyer Injured in Ajmer Court Firing",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18104356934665545",
+      "timestamp": "2026-12-22T11:55:21.820899+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Ajmer Court Firing: History-Sheeter Sanjay Meena, Associate Killed; Lawyer Injured, Two Detained",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/jaipur/ajmer-court-firing-history-sheeter-sanjay-meena-associate-killed-lawyer-injured-two-detained-ws-l-10478404.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A shooting incident at a court involving history-sheeters and local law enforcement."
-      },
-      "classified_at": "2026-12-22T09:58:15.266845+00:00"
-    },
     {
       "title": "'Painful Revenge': Rezaei Threatens Over Suspected US Strike in Iraq That Killed Three Iranians",
       "domain": "republicworld.com",
