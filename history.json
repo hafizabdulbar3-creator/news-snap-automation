@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/chess/its-still-not-over-d-gukesh-not-losing-hope-despite-crushing-blow-in-world-chess-championship-ws-lr-10458884.html?comscorekw=jionews",
-      "title": "'It's Still Not Over': D Gukesh Not Losing Hope Despite Crushing Blow In World Chess Championship",
-      "headline": "Gukesh Vows to Fight After Crushing Loss in World Chess Championship",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18357085753268613",
-      "timestamp": "2026-12-09T04:45:02.772683+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/swiggy-instamart-to-exit-10-smaller-cities-amid-rising-losses-340-jobs-already-cut-in-restructuring-push-2026-12-09-142870",
       "title": "Swiggy Instamart to Exit 10 Smaller Cities Amid Rising Losses; 340 Jobs Already Cut in Restructuring Push",
       "headline": "Swiggy Instamart to Exit 10 Smaller Cities Amid Rising Losses",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18143347633652943",
       "timestamp": "2026-12-22T09:32:22.463179+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/bangladeshs-law-and-order-crisis-deepens-as-gopalganj-madaripur-violence-leaves-9-dead-ws-kl-10478369.html?comscorekw=jionews",
+      "title": "Bangladesh's Law And Order Crisis Deepens As Gopalganj-Madaripur Violence Leaves 9 Dead",
+      "headline": "Bangladesh Law and Order Crisis Deepens After Gopalganj-Madaripur Violence Leaves 9 Dead",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18514883407103917",
+      "timestamp": "2026-12-22T09:58:41.037978+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,118 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Woh Kaun Se Doodh Ke Dhule Hain?' RJD MP Who Cross-Voted Takes Dig At Congress Amid Alliance Rift",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/woh-kaun-se-doodh-ke-dhule-hain-rjd-mp-abhay-kushwaha-who-cross-voted-takes-dig-at-congress-amid-alliance-rift-ws-l-10478309.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political commentary and internal rifts within a regional alliance."
+      },
+      "classified_at": "2026-12-22T09:58:15.266824+00:00"
+    },
+    {
+      "title": "Ajmer Court Firing: History-Sheeter Sanjay Meena, Associate Killed; Lawyer Injured, Two Detained",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/jaipur/ajmer-court-firing-history-sheeter-sanjay-meena-associate-killed-lawyer-injured-two-detained-ws-l-10478404.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A shooting incident at a court involving history-sheeters and local law enforcement."
+      },
+      "classified_at": "2026-12-22T09:58:15.266845+00:00"
+    },
+    {
+      "title": "Gurugram Fire Tragedy: ILD Builder, Son On The Run; Police Initiate Lookout Circular",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gurugram-fire-tragedy-ild-builder-son-on-the-run-police-initiate-lookout-circular-2026-12-22-143876",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "A fire tragedy involving a builder and the subsequent police response."
+      },
+      "classified_at": "2026-12-22T09:58:15.266849+00:00"
+    },
+    {
+      "title": "CLAT 2027 Row: Plea in Delhi HC Seeks Stay on Counselling, Fresh Exam Over Answer Key Errors",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/education/clat-2027-row-plea-in-delhi-hc-seeks-stay-on-counselling-fresh-exam-over-answer-key-errors-2026-12-22-143867",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Education",
+        "reason": "A legal dispute regarding an entrance exam (CLAT) and counselling procedures."
+      },
+      "classified_at": "2026-12-22T09:58:15.266855+00:00"
+    },
+    {
+      "title": "'Painful Revenge': Rezaei Threatens Over Suspected US Strike in Iraq That Killed Three Iranians",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/painful-revenge-rezaei-threatens-over-suspected-us-strike-in-iraq-that-killed-three-iranians-2026-12-22-143869",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "International",
+        "reason": "A political threat following a suspected military strike in Iraq."
+      },
+      "classified_at": "2026-12-22T09:58:15.266857+00:00"
+    },
+    {
+      "title": "Hyderabad Shocker: 23-Year-Old Engineer Allegedly Kills Mother With Cutting Pliers After Family Dispute",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/hyderabad-shocker-23-year-old-engineer-allegedly-kills-mother-with-cutting-pliers-after-family-dispute-2026-12-22-143874",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A shocking but isolated incident of domestic violence resulting in a death."
+      },
+      "classified_at": "2026-12-22T09:58:15.266859+00:00"
+    },
+    {
+      "title": "3 Injured, Including Lawyer, in Firing at Rajasthan's Ajmer District Court Complex",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/3-injured-including-lawyer-in-firing-at-rajasthan-s-ajmer-district-court-complex-2026-12-22-143870",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A follow-up report on the firing incident at the Ajmer court complex."
+      },
+      "classified_at": "2026-12-22T09:58:15.266862+00:00"
+    },
+    {
+      "title": "MP Police Outpost Blast: Truck Driver Confesses To Planting Bomb On Orders Of 3 Men, ATS Probes",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/indore/mp-police-outpost-blast-truck-driver-confesses-to-planting-bomb-on-orders-of-3-men-ats-probes-ws-l-10478231.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A police outpost blast in Madhya Pradesh involving a confession and ATS investigation."
+      },
+      "classified_at": "2026-12-22T09:58:15.266864+00:00"
+    },
+    {
+      "title": "One Form, 46 Years And FIR Against Sonia Gandhi: The Paper Trail Nobody Has Found Yet",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/one-form-46-years-and-fir-against-sonia-gandhi-the-paper-trail-nobody-has-found-yet-ws-l-10478318.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political controversy regarding a document and a public figure."
+      },
+      "classified_at": "2026-12-22T09:58:15.266866+00:00"
+    },
+    {
+      "title": "'14 Shirts For Rs 1,000' Offer Triggers Stampede At Maharashtra Shop, Over 30 Injured",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/14-shirts-for-rs-1000-offer-triggers-stampede-at-maharashtra-shop-over-30-injured-ws-l-10478253.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A stampede caused by a promotional offer at a retail shop."
+      },
+      "classified_at": "2026-12-22T09:58:15.266868+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
