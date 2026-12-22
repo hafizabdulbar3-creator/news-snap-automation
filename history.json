@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/actress-held-with-4-smuggled-guns-in-mumbai-was-promised-rs-24-lakh-for-their-delivery-ws-l-10459016.html?comscorekw=jionews",
-      "title": "Actress Held With 4 Smuggled Guns In Mumbai, Was Promised Rs 24 Lakh For Their Delivery",
-      "headline": "Actress Held With 4 Smuggled Guns In Mumbai",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18081351320461749",
-      "timestamp": "2026-12-09T08:44:38.066741+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/2-men-found-dead-after-suspected-gunfire-at-japan-s-hiroshima-dental-clinic-weapon-like-object-recovered-2026-12-09-142877",
       "title": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic, Weapon-Like Object Recovered",
       "headline": "2 Men Found Dead After Suspected Gunfire At Japan's Hiroshima Dental Clinic",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18028068335933284",
       "timestamp": "2026-12-22T13:47:26.678217+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/3-injured-including-lawyer-in-firing-at-rajasthan-s-ajmer-district-court-complex-2026-12-22-143870",
+      "title": "3 Injured, Including Lawyer, in Firing at Rajasthan's Ajmer District Court Complex",
+      "headline": "3 Injured, Including Lawyer, in Firing at Ajmer District Court Complex",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18185847463441911",
+      "timestamp": "2026-12-22T14:13:28.761713+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "3 Injured, Including Lawyer, in Firing at Rajasthan's Ajmer District Court Complex",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/3-injured-including-lawyer-in-firing-at-rajasthan-s-ajmer-district-court-complex-2026-12-22-143870",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A follow-up report on the firing incident at the Ajmer court complex."
-      },
-      "classified_at": "2026-12-22T09:58:15.266862+00:00"
-    },
     {
       "title": "'14 Shirts For Rs 1,000' Offer Triggers Stampede At Maharashtra Shop, Over 30 Injured",
       "domain": "news18.com",
