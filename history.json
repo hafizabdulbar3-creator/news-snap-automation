@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/national-herald-case-twist-subramanian-swamy-drops-2021-plea-ending-stay-on-trial-against-sonia-rahul-gandhi-ws-lrt-10458617.html?comscorekw=jionews",
-      "title": "Subramanian Swamy Withdraws 2021 Plea, Ending Trial Stay Against Sonia And Rahul Gandhi",
-      "headline": "Subramanian Swamy Withdraws Plea, Ending Stay on Sonia, Rahul Gandhi Trial",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18152955130491145",
-      "timestamp": "2026-12-08T17:37:26.841194+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/all-stranded-tourists-rescued-after-gulmarg-gondola-snag-igps-vehicle-assists-mauritian-couple-2026-12-08-142847",
       "title": "All Stranded Tourists Rescued After Gulmarg Gondola Snag; IGP's Vehicle Assists Mauritian Couple",
       "headline": "All Stranded Tourists Rescued After Gulmarg Gondola Snag",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18144833194727132",
       "timestamp": "2026-12-22T03:06:16.276232+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/iran-claims-shooting-down-another-us-mqm-170-drone-near-strait-of-hormuz-2026-12-22-143833",
+      "title": "Iran Claims Shooting Down Another US MQM-170 Drone Near Strait of Hormuz",
+      "headline": "Iran Claims Downing of US MQM-170 Drone Near Strait of Hormuz",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123493024802935",
+      "timestamp": "2026-12-22T03:32:47.858936+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('From 100+ To 50-80? Round 1 Talks Done, Rahul Gandhi May Decide Congress's Final Seat Demand From SP'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Sabarimala Rush: Pilgrim Vehicles Regulated at Multiple Points Along Transit Routes in Pathanamthitta",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/sabarimala-rush-pilgrim-vehicles-regulated-at-multiple-points-along-transit-routes-in-pathanamthitta-2026-12-22-143835",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "This is a standard administrative update regarding traffic regulation for a major religious pilgrimage, which is a notable public interest story but not of broad international consequence."
+      },
+      "classified_at": "2026-12-22T03:32:21.039252+00:00"
+    },
+    {
+      "title": "PM Modi to Visit Varanasi Today; to Launch 100-Bed Eye Hospital, Attend 'Nari Samman Karyakram'",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pm-modi-to-visit-varanasi-today-to-launch-100-bed-eye-hospital-attend-nari-samman-karyakram-2026-12-22-143836",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This is a domestic political event involving a Prime Minister's visit and local infrastructure launch, which is a standard national news item."
+      },
+      "classified_at": "2026-12-22T03:32:21.039269+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
