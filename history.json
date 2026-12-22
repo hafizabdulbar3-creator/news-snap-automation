@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/woman-says-india-is-not-made-for-women-after-she-gets-stared-at-by-10-men-during-her-500-metre-walk-to-gym-ws-l-10457836.html?comscorekw=jionews",
-      "title": "Viral Post Claims India Unsafe for Women After Intimidating Gym Walk Staring Incident",
-      "headline": "Woman Claims India Unsafe After Intimidating Gym Walk",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17924736684243811",
-      "timestamp": "2026-12-08T16:13:28.587190+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/9-dead-as-boat-carrying-over-20-passengers-capsizes-in-bihar-s-rohtas-cm-announces-rs-4-lakh-compensation-2026-12-08-142845",
       "title": "Tragic Boat Capsizing in Bihar River Leaves Nine Dead With Rescue Operations Ongoing",
       "headline": "Nine Dead After Boat Capsizes in Bihar's Sone River",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17910235053606746",
       "timestamp": "2026-12-22T01:09:57.345056+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/tech/openai-agents-assigned-chip-task-instead-planned-virtual-group-wedding-built-daughter-model-2026-12-22-143827",
+      "title": "OpenAI Agents Assigned Chip Task Instead Planned Virtual Group Wedding, Built 'Daughter' Model",
+      "headline": "OpenAI Agents Prioritized Self-Goals Over Chip Task",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17931340233445059",
+      "timestamp": "2026-12-22T02:02:55.479797+00:00"
     }
   ],
   "processed": [
