@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/banke-bihari-temple-was-misused-pilgrims-harassed-cji-surya-kant-pulls-up-vrindavan-priests-ws-l-10459130.html?comscorekw=jionews",
-      "title": "'Banke Bihari Temple Was Misused, Pilgrims Harassed': CJI Surya Kant Pulls Up Vrindavan Priests",
-      "headline": "CJI Surya Kant Criticizes Vrindavan Priests Over Temple Misuse",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17897270775653740",
-      "timestamp": "2026-12-09T06:55:41.514717+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/air-india-s-first-airbus-a350-1000-lands-in-delhi-marking-a-major-milestone-in-fleet-modernisation-2026-12-09-142883",
       "title": "Air India's First Airbus A350-1000 Lands in Delhi, Marking a Major Milestone in Fleet Modernisation",
       "headline": "Air India's First Airbus A350-1000 Lands in Delhi",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18104356934665545",
       "timestamp": "2026-12-22T11:55:21.820899+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/painful-revenge-rezaei-threatens-over-suspected-us-strike-in-iraq-that-killed-three-iranians-2026-12-22-143869",
+      "title": "'Painful Revenge': Rezaei Threatens Over Suspected US Strike in Iraq That Killed Three Iranians",
+      "headline": "Rezaei Threatens 'Painful Revenge' Over Suspected US Strike in Iraq",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18157640911521152",
+      "timestamp": "2026-12-22T12:21:47.414614+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Painful Revenge': Rezaei Threatens Over Suspected US Strike in Iraq That Killed Three Iranians",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/painful-revenge-rezaei-threatens-over-suspected-us-strike-in-iraq-that-killed-three-iranians-2026-12-22-143869",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "International",
-        "reason": "A political threat following a suspected military strike in Iraq."
-      },
-      "classified_at": "2026-12-22T09:58:15.266857+00:00"
-    },
     {
       "title": "Hyderabad Shocker: 23-Year-Old Engineer Allegedly Kills Mother With Cutting Pliers After Family Dispute",
       "domain": "republicworld.com",
