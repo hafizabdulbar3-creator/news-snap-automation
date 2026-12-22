@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/israel-protests-eisenkot-vows-to-stop-political-violence-as-golan-warns-against-netanyahu-intifada-2026-12-20-143739",
-      "title": "Israel Protests: Eisenkot Vows to Stop Political Violence as Golan Warns Against 'Netanyahu Intifada'",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-20T09:13:11.169700+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/russian-strikes-kill-4-wound-65-in-ukraine-s-zaporizhzhia-says-zelenskyy-2026-12-20-143745",
-      "title": "Russian Strikes Kill 4, Wound 65 in Ukraine's Zaporizhzhia, Says Zelenskyy",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-20T11:36:17.980724+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/shah-rukh-khans-king-trailer-lights-up-burj-khalifa-actor-strikes-his-signature-pose-watch-ws-kl-10475927.html?comscorekw=jionews",
       "title": "Shah Rukh Khan's King Trailer Lights Up Burj Khalifa, Actor Strikes His Signature Pose | Watch",
       "domain": "news18.com",
@@ -4636,6 +4618,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/film-bodies-fwice-iftda-slam-naseeruddin-shah-over-dhurandhar-remark-demand-unconditional-public-apology-ws-l-10479184.html?comscorekw=jionews",
+      "title": "Film Bodies Slam Naseeruddin Shah Over Dhurandhar Remark, Demand Unconditional Public Apology",
+      "domain": "news18.com",
+      "timestamp": "2026-12-22T17:24:39.773659+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [],
