@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/all-stranded-tourists-rescued-after-gulmarg-gondola-snag-igps-vehicle-assists-mauritian-couple-2026-12-08-142847",
-      "title": "All Stranded Tourists Rescued After Gulmarg Gondola Snag; IGP's Vehicle Assists Mauritian Couple",
-      "headline": "All Stranded Tourists Rescued After Gulmarg Gondola Snag",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18172283779488709",
-      "timestamp": "2026-12-08T20:14:30.441139+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/2611-conspiracy-case-nia-court-orders-proclamation-against-hafiz-saeed-lakhvi-in-indian-and-pakistani-papers-2026-12-08-142848",
       "title": "NIA Court Orders Proclamation Against Hafiz Saeed And Lakhvi in 26/11 Case",
       "headline": "NIA Court Orders Proclamation Against Hafiz Saeed And Lakhvi",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123493024802935",
       "timestamp": "2026-12-22T03:32:47.858936+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/sabarimala-rush-pilgrim-vehicles-regulated-at-multiple-points-along-transit-routes-in-pathanamthitta-2026-12-22-143835",
+      "title": "Sabarimala Rush: Pilgrim Vehicles Regulated at Multiple Points Along Transit Routes in Pathanamthitta",
+      "headline": "Kerala HC Holds Police Responsible for Crowd Management at Sabarimala",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18351423502163749",
+      "timestamp": "2026-12-22T03:59:04.289841+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sabarimala Rush: Pilgrim Vehicles Regulated at Multiple Points Along Transit Routes in Pathanamthitta",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/sabarimala-rush-pilgrim-vehicles-regulated-at-multiple-points-along-transit-routes-in-pathanamthitta-2026-12-22-143835",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "This is a standard administrative update regarding traffic regulation for a major religious pilgrimage, which is a notable public interest story but not of broad international consequence."
-      },
-      "classified_at": "2026-12-22T03:32:21.039252+00:00"
-    },
     {
       "title": "PM Modi to Visit Varanasi Today; to Launch 100-Bed Eye Hospital, Attend 'Nari Samman Karyakram'",
       "domain": "republicworld.com",
