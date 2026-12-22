@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/ncp-sp-mp-bats-for-supriya-sule-as-maharashtra-cm-fadnavis-s-delhi-visit-fuels-alliance-buzz-2026-12-09-142914",
-      "title": "NCP-SP MP Bats For Supriya Sule As Maharashtra CM, Fadnavis's Delhi Visit Fuels Alliance Buzz",
-      "headline": "NCP-SP MP Backs Supriya Sule as Maharashtra CM Amid Fadnavis's Delhi Visit",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18172973956478083",
-      "timestamp": "2026-12-09T13:46:40.469206+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/guruvayur-blast-indian-oil-adani-gas-executive-among-6-arrested-after-png-leak-kills-three-elderly-siblings-2026-12-09-142921",
       "title": "Six Arrested Over Gas Leak Explosion That Killed Three Siblings",
       "headline": "Six Arrested Over Gas Leak Explosion That Killed Three Siblings",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18160875283555579",
       "timestamp": "2026-12-22T20:46:58.204355+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/11-indian-nationals-among-12-killed-in-tragic-bus-truck-collision-in-sharjah-mea-confirms-2026-12-22-143906",
+      "title": "11 Indian Nationals Among 12 Killed In Tragic Bus-Truck Collision In Sharjah, MEA Confirms",
+      "headline": "11 Indian Nationals Among 12 Killed In Sharjah Bus-Truck Collision",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18051895550828054",
+      "timestamp": "2026-12-22T21:13:35.663018+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "83 Rescue Teams Comprising 498 Personnel Reach 3220 Metres Inside Chinakuri No. 3 Mine Near Asansol",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/83-rescue-teams-comprising-498-personnel-reach-3220-metres-inside-chinakuri-no-3-mine-near-asansol-2026-12-22-143905",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster Response",
+        "reason": "This describes a rescue operation at a mine, which is a significant public safety and logistical event, warranting NORMAL classification."
+      },
+      "classified_at": "2026-12-22T21:13:05.322727+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
