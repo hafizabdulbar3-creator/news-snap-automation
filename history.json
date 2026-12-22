@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/reach-out-to-women-on-reservation-bill-fight-polls-unitedly-pm-modis-message-to-bjp-leaders-ws-kl-10459132.html?comscorekw=jionews",
-      "title": "Reach Out To Women On Reservation Bill, Fight Polls Unitedly: PM Modi's Message To BJP Leaders",
-      "headline": "PM Modi Urges BJP Leaders To Reach Out To Women On Reservation Bill",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18035488652858595",
-      "timestamp": "2026-12-09T07:52:30.827683+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/can-t-download-apps-or-stream-music-major-apple-outage-hits-multiple-services-worldwide-what-went-wrong-2026-12-09-142881",
       "title": "Global Apple Outage Disrupts Music Streaming and App Downloads Worldwide",
       "headline": "Global Apple Outage Disrupts Music Streaming and App Downloads",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17984911470134905",
       "timestamp": "2026-12-22T12:48:43.644036+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/hyderabad-shocker-23-year-old-engineer-allegedly-kills-mother-with-cutting-pliers-after-family-dispute-2026-12-22-143874",
+      "title": "Hyderabad Shocker: 23-Year-Old Engineer Allegedly Kills Mother With Cutting Pliers After Family Dispute",
+      "headline": "Hyderabad: 23-Year-Old Engineer Allegedly Kills Mother With Cutting Pliers",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18105140990656397",
+      "timestamp": "2026-12-22T13:20:11.019139+00:00"
     }
   ],
   "processed": [
@@ -4639,17 +4639,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Hyderabad Shocker: 23-Year-Old Engineer Allegedly Kills Mother With Cutting Pliers After Family Dispute",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/hyderabad-shocker-23-year-old-engineer-allegedly-kills-mother-with-cutting-pliers-after-family-dispute-2026-12-22-143874",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A shocking but isolated incident of domestic violence resulting in a death."
-      },
-      "classified_at": "2026-12-22T09:58:15.266859+00:00"
-    },
     {
       "title": "3 Injured, Including Lawyer, in Firing at Rajasthan's Ajmer District Court Complex",
       "domain": "republicworld.com",
