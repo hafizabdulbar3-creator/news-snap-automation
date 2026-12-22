@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/pm-modi-begins-4-nation-tour-today-czech-republic-canada-us-and-belgium-on-agenda-2026-12-09-142930",
-      "title": "PM Modi Begins 4-Nation Tour Today: Czech Republic, Canada, US And Belgium On Agenda",
-      "headline": "PM Modi Begins 4-Nation Tour: Czech Republic, Canada, US And Belgium",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18439168897148834",
-      "timestamp": "2026-12-09T16:18:40.861176+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/delhi-hc-asks-centre-to-decide-plea-seeking-scrutiny-of-cjp-aisa-funding-ws-l-10459986.html?comscorekw=jionews",
       "title": "Delhi HC Asks Centre To Decide On Plea Seeking Scrutiny Of CJP, AISA Funding",
       "headline": "Delhi HC Asks Centre To Decide On Plea Seeking Scrutiny Of CJP, AISA Funding",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18662093095012997",
       "timestamp": "2026-12-22T23:04:35.560815+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/tech/microsoft-s-xbox-live-gaming-network-hit-by-major-outage-users-blocked-from-signing-into-profiles-2026-12-22-143919",
+      "title": "Microsoft's Xbox Live Gaming Network Hit By Major Outage, Users Blocked From Signing Into Profiles",
+      "headline": "Microsoft's Xbox Live Gaming Network Hit By Major Outage",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17920920495501532",
+      "timestamp": "2026-12-22T23:30:39.520299+00:00"
     }
   ],
   "processed": [
@@ -4638,19 +4638,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Microsoft's Xbox Live Gaming Network Hit By Major Outage, Users Blocked From Signing Into Profiles",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/tech/microsoft-s-xbox-live-gaming-network-hit-by-major-outage-users-blocked-from-signing-into-profiles-2026-12-22-143919",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A major outage affecting a global gaming network disrupts services for millions of users, representing a significant consumer technology issue."
-      },
-      "classified_at": "2026-12-22T23:04:11.223140+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
