@@ -4618,6 +4618,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/india/who-added-sonia-gandhis-name-to-1980-voter-list-delhi-police-looks-for-then-blo-ero-ws-kl-10478166.html?comscorekw=jionews",
+      "title": "Who Added Sonia Gandhi's Name To 1980 Voter List? Delhi Police Looks For Then BLO, ERO",
+      "domain": "news18.com",
+      "timestamp": "2026-12-22T08:02:22.822272+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Who Added Sonia Gandhi's Name To 1980 Voter List? Delhi Police Looks For Then BLO, ERO'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
   "classified_pool": [
