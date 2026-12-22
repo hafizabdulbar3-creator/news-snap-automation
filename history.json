@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/show-me-proof-of-bribes-or-threats-fm-sitharaman-tears-into-congress-gerrymandering-charge-2026-12-09-142875",
-      "title": "'Show Me Proof Of Bribes Or Threats': FM Sitharaman Tears Into Congress' Gerrymandering Charge",
-      "headline": "FM Sitharaman Demands Proof Of Bribes Or Threats",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17910547188672049",
-      "timestamp": "2026-12-09T06:02:56.066780+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/nirmala-sitharaman-on-why-women-s-quota-delimitation-census-are-linked-nation-wants-to-know-2026-12-09-142874",
       "title": "Nirmala Sitharaman On Why Women's Quota, Delimitation & Census Are Linked | Nation Wants To Know",
       "headline": "Sitharaman Explains Link Between Women's Quota, Delimitation & Census",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18110313752198071",
       "timestamp": "2026-12-22T11:02:04.062451+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/education/clat-2027-row-plea-in-delhi-hc-seeks-stay-on-counselling-fresh-exam-over-answer-key-errors-2026-12-22-143867",
+      "title": "CLAT 2027 Row: Plea in Delhi HC Seeks Stay on Counselling, Fresh Exam Over Answer Key Errors",
+      "headline": "CLAT 2027 Row: Plea in Delhi HC Seeks Stay on Counselling Over Answer Key",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18158579161527216",
+      "timestamp": "2026-12-22T11:28:45.961554+00:00"
     }
   ],
   "processed": [
@@ -4649,17 +4649,6 @@
         "reason": "A shooting incident at a court involving history-sheeters and local law enforcement."
       },
       "classified_at": "2026-12-22T09:58:15.266845+00:00"
-    },
-    {
-      "title": "CLAT 2027 Row: Plea in Delhi HC Seeks Stay on Counselling, Fresh Exam Over Answer Key Errors",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/education/clat-2027-row-plea-in-delhi-hc-seeks-stay-on-counselling-fresh-exam-over-answer-key-errors-2026-12-22-143867",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Education",
-        "reason": "A legal dispute regarding an entrance exam (CLAT) and counselling procedures."
-      },
-      "classified_at": "2026-12-22T09:58:15.266855+00:00"
     },
     {
       "title": "'Painful Revenge': Rezaei Threatens Over Suspected US Strike in Iraq That Killed Three Iranians",
