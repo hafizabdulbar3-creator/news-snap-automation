@@ -4627,6 +4627,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Who Added Sonia Gandhi's Name To 1980 Voter List? Delhi Police Looks For Then BLO, ERO'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/mumbai-techie-clones-railone-app-to-generate-fake-tickets-busted-with-65-bogus-passes-ws-l-10477917.html?comscorekw=jionews",
+      "title": "Mumbai Techie Clones RailOne App To Generate Fake Tickets, Busted With 65 Bogus Passes",
+      "domain": "news18.com",
+      "timestamp": "2026-12-22T08:07:49.364283+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
