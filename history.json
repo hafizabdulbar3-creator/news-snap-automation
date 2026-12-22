@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/swiggy-instamart-to-exit-10-smaller-cities-amid-rising-losses-340-jobs-already-cut-in-restructuring-push-2026-12-09-142870",
-      "title": "Swiggy Instamart to Exit 10 Smaller Cities Amid Rising Losses; 340 Jobs Already Cut in Restructuring Push",
-      "headline": "Swiggy Instamart to Exit 10 Smaller Cities Amid Rising Losses",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18507855712098513",
-      "timestamp": "2026-12-09T05:11:03.176659+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/17-year-old-faces-murder-charges-in-nyc-s-subway-attack-that-killed-brooklyn-chef-2026-12-09-142869",
       "title": "17-Year-Old Faces Murder Charges In NYC's Subway Attack That Killed Brooklyn Chef",
       "headline": "17-Year-Old Faces Murder Charges In NYC Subway Attack",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18514883407103917",
       "timestamp": "2026-12-22T09:58:41.037978+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/gurugram-fire-tragedy-ild-builder-son-on-the-run-police-initiate-lookout-circular-2026-12-22-143876",
+      "title": "Gurugram Fire Tragedy: ILD Builder, Son On The Run; Police Initiate Lookout Circular",
+      "headline": "ILD Builder, Son On The Run After Gurugram Fire Tragedy",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18130268020705124",
+      "timestamp": "2026-12-22T10:25:11.080470+00:00"
     }
   ],
   "processed": [
@@ -4660,17 +4660,6 @@
         "reason": "A shooting incident at a court involving history-sheeters and local law enforcement."
       },
       "classified_at": "2026-12-22T09:58:15.266845+00:00"
-    },
-    {
-      "title": "Gurugram Fire Tragedy: ILD Builder, Son On The Run; Police Initiate Lookout Circular",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/gurugram-fire-tragedy-ild-builder-son-on-the-run-police-initiate-lookout-circular-2026-12-22-143876",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "A fire tragedy involving a builder and the subsequent police response."
-      },
-      "classified_at": "2026-12-22T09:58:15.266849+00:00"
     },
     {
       "title": "CLAT 2027 Row: Plea in Delhi HC Seeks Stay on Counselling, Fresh Exam Over Answer Key Errors",
