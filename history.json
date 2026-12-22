@@ -4627,6 +4627,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/yusuf-pathan-files-defamation-suit-against-mahua-moitra-over-traitor-remark-seeks-rs-2-crore-damages-2026-12-22-143916",
+      "title": "Yusuf Pathan Files Defamation Suit Against Mahua Moitra Over 'Traitor' Remark, Seeks Rs 2 Crore Damages",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-22T22:32:36.748831+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
