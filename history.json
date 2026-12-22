@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/kingdom-tower-hit-missile-rocks-riyadh-hours-after-houthi-evacuation-warning-2026-12-09-142851",
-      "title": "Kingdom Tower Hit: Missile Rocks Riyadh Hours After Houthi Evacuation Warning",
-      "headline": "Missile Strikes Riyadh's Kingdom Tower After Houthi Warning",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18103151498424597",
-      "timestamp": "2026-12-09T02:50:08.957478+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/afghanistan-strikes-pakistan-s-intelligence-site-in-retaliation-24-military-personnel-killed-or-injured-2026-12-09-142858",
       "title": "Afghanistan Strikes Pakistan's Intelligence Site In Retaliation, 24 Military Personnel Killed Or Injured",
       "headline": "Afghanistan Strikes Pakistan's Intelligence Site In Retaliation",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18223569913355723",
       "timestamp": "2026-12-22T07:36:26.777031+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-brothers-attack-cops-with-machetes-during-raid-shot-in-legs-mother-detained-ws-l-10477957.html?comscorekw=jionews",
+      "title": "Bengaluru Brothers Attack Cops With Machetes During Raid, Shot In Legs; Mother Detained",
+      "headline": "Bengaluru Brothers Attack Cops With Machetes During Raid, Shot In Legs",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17902862154683692",
+      "timestamp": "2026-12-22T08:13:07.719245+00:00"
     }
   ],
   "processed": [
