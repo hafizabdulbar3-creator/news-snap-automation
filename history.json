@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/pakistan-faces-diplomatic-heat-australia-demands-full-transparency-over-reko-diq-attack-exclusive-details-ws-lrt-10458726.html?comscorekw=jionews",
-      "title": "Australia Demands Full Transparency From Pakistan Over Deadly Reko Diq Mining Attack",
-      "headline": "Australia Demands Full Transparency Over Reko Diq Mining Attack",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17884719561632812",
-      "timestamp": "2026-12-08T21:37:50.320545+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/first-far-right-german-state-leader-since-hitlers-defeat-afds-ulrich-siegmund-takes-power-in-saxony-anhalt-ws-lrt-10458729.html?comscorekw=jionews",
       "title": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
       "headline": "First Far-Right German State Leader Since Hitler's Defeat Takes Power In Saxony-Anhalt",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18119065535164203",
       "timestamp": "2026-12-22T04:52:00.288972+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/srinagar/centre-redraws-protected-area-map-in-jammu-and-kashmir-ladakh-and-uttarakhand-check-full-list-ws-l-10477673.html?comscorekw=jionews",
+      "title": "Centre Redraws Protected Area Map In Jammu And Kashmir, Ladakh And Uttarakhand: Check Full List",
+      "headline": "Centre Redraws Protected Area Map In J&K, Ladakh And Uttarakhand",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18111416819251684",
+      "timestamp": "2026-12-22T05:18:19.806714+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Centre Redraws Protected Area Map In Jammu And Kashmir, Ladakh And Uttarakhand: Check Full List",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/srinagar/centre-redraws-protected-area-map-in-jammu-and-kashmir-ladakh-and-uttarakhand-check-full-list-ws-l-10477673.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional administrative policy change regarding protected area maps in specific Indian states."
-      },
-      "classified_at": "2026-12-22T04:51:39.073941+00:00"
-    },
     {
       "title": "UP's CM Kamal Yojana Gets 2.79 Crore Registrations In A Week, PM Modi To Send Money To Women Today",
       "domain": "news18.com",
