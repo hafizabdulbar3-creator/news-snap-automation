@@ -4636,9 +4636,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/netanyahu-draws-red-lines-on-gaza-criticises-israel-pm-eisenkot-ahead-of-trump-meeting-2026-12-23-143932",
+      "title": "Netanyahu Draws 'Red Lines' on Gaza, Criticises Israel PM Eisenkot Ahead of Trump Meeting",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-23T03:02:21.970497+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Says Decision on Iran Coming If They Don't 'Virtually Surrender' After Meeting Israel PM Eisenkot",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-says-decision-on-iran-coming-if-they-don-t-virtually-surrender-after-meeting-israel-pm-eisenkot-2026-12-23-143931",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Significant diplomatic and military escalation involving a potential US military decision regarding Iran."
+      },
+      "classified_at": "2026-12-23T03:02:17.122647+00:00"
+    },
+    {
+      "title": "'No Longer Have Credibility': Trump Targets US Media, Says It Refuses to Acknowledge His Achievements",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/no-longer-have-credibility-trump-targets-us-media-says-it-refuses-to-acknowledge-his-achievements-2026-12-23-143924",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Political rhetoric and criticism directed at the media, which is a standard aspect of political reporting but lacks the scale of a major geopolitical event."
+      },
+      "classified_at": "2026-12-23T03:02:17.122650+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
