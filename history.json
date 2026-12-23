@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/assagao-turning-into-new-gurgaon-delhi-entrepreneur-on-growing-ncr-buyers-in-goa-video-gets-internet-talking-ws-l-10460827.html?comscorekw=jionews",
-      "title": "Delhi Entrepreneur Warns Assagao In Goa Is Rapidly Turning Into Another Gurgaon",
-      "headline": "Delhi Entrepreneur Warns Assagao Is Rapidly Turning Into Another Gurgaon",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18098441807679567",
-      "timestamp": "2026-12-10T07:41:42.974643+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/delhi-bans-complete-construction-till-january-20-as-aqi-remains-poor-check-whats-allowed-whats-not-ws-l-10460818.html?comscorekw=jionews",
       "title": "Delhi Bans Complete Construction Till January 20 As AQI Remains 'Poor': Check What's Allowed, What's Not",
       "headline": "Delhi Bans All Construction Till Jan 20 As AQI Remains Poor",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17996317460859709",
       "timestamp": "2026-12-23T10:04:18.606241+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/countering-radicalisation-is-as-much-about-winning-minds-as-defending-borders-former-cds-anil-chauhan-2026-12-23-143969",
+      "title": "'Countering Radicalisation Is As Much About Winning Minds As Defending Borders': Former CDS Anil Chauhan",
+      "headline": "Countering Radicalisation Requires Winning Minds, Says Former CDS Anil Chauhan",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17923764711535935",
+      "timestamp": "2026-12-23T10:31:06.868269+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Countering Radicalisation Is As Much About Winning Minds As Defending Borders': Former CDS Anil Chauhan",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/countering-radicalisation-is-as-much-about-winning-minds-as-defending-borders-former-cds-anil-chauhan-2026-12-23-143969",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "A statement by a former military chief regarding national security strategy, which is of public interest but does not constitute a major geopolitical event."
-      },
-      "classified_at": "2026-12-23T10:03:51.954764+00:00"
-    },
     {
       "title": "'50% Of Religious Problems Over If We Accept Equality Of Faiths': S Gurumurthy",
       "domain": "republicworld.com",
