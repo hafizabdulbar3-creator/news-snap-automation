@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/supreme-court-s-big-clarification-on-ews-quota-why-scs-sts-and-obcs-cannot-claim-additional-10-reservation-2026-12-09-142929",
-      "title": "Supreme Court Clarifies Why Reserved Categories Cannot Claim Additional EWS Quota Benefits",
-      "headline": "Supreme Court Rules EWS Quota Exclusive to General Category",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18421129846094774",
-      "timestamp": "2026-12-09T17:21:28.188467+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/deputy-nsa-pavan-kapoor-appointed-next-foreign-secretary-to-succeed-vikram-misri-on-dec-30-2026-12-09-142931",
       "title": "Deputy NSA Pavan Kapoor Appointed Next Foreign Secretary, To Succeed Vikram Misri On Dec 30",
       "headline": "Deputy NSA Pavan Kapoor Appointed Next Foreign Secretary",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18353491690285062",
       "timestamp": "2026-12-23T01:43:19.656138+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/landslide-kills-at-least-23-in-southern-peru-2026-12-23-143923",
+      "title": "Landslide Kills at Least 23 in Southern Peru",
+      "headline": "Landslide Kills at Least 23 in Southern Peru",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18010468223972636",
+      "timestamp": "2026-12-23T02:09:44.991432+00:00"
     }
   ],
   "processed": [
@@ -4638,7 +4638,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Says Israel No Longer 'Needs or Expects' US Aid After Eisenkot Talks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-says-israel-no-longer-needs-or-expects-us-aid-after-eisenkot-talks-2026-12-23-143922",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A statement regarding international aid policy and diplomatic discussions, though significant, is classified as a regional/national policy matter rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-23T02:09:19.036300+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
