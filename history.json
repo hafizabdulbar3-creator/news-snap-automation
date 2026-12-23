@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/exclusive-spicejet-left-with-just-3-operational-aircraft-dgca-steps-up-scrutiny-amid-flight-suspension-2026-12-10-142986",
-      "title": "SpiceJet Left With Just 3 Operational Aircraft, No Charter Flights Since December 5",
-      "headline": "SpiceJet Left With Just 3 Operational Aircraft",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18152989888561001",
-      "timestamp": "2026-12-10T14:40:26.032490+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/politically-dynamic-abbreviation-how-akhilesh-yadav-keeps-expanding-sps-pda-playbook-ws-lrt-10461521.html?comscorekw=jionews",
       "title": "'Politically Dynamic Abbreviation': How Akhilesh Yadav Keeps Expanding SP's 'PDA' Playbook",
       "headline": "Akhilesh Yadav Expands SP's 'PDA' Playbook",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17914125411606558",
       "timestamp": "2026-12-23T16:42:54.069356+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/highest-interest-savings-accounts-in-india-which-banks-pay-the-most-2026-12-23-144002",
+      "title": "Highest Interest Savings Accounts in India: Which Banks Pay the Most?",
+      "headline": "Highest Interest Savings Accounts in India: Which Banks Pay the Most?",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18104524373666208",
+      "timestamp": "2026-12-23T17:09:23.206600+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "RAC, Waiting List or Confirmed: What Each Ticket Status Means for Your Journey",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/initiatives/rac-waiting-list-or-confirmed-what-each-ticket-status-means-for-your-journey-2026-12-23-143996",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Travel",
+        "reason": "A consumer guide explaining train ticket statuses, which is a regional service detail."
+      },
+      "classified_at": "2026-12-23T17:08:57.682947+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
