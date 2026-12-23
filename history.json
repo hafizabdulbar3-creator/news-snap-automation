@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/bse-suspends-trading-in-spicejet-shares-over-delay-in-financial-results-filing-airline-moves-sat-2026-12-10-142960",
-      "title": "BSE Suspends Trading In SpiceJet Shares Over Delay In Financial Results Filing; Airline Moves SAT",
-      "headline": "BSE Suspends SpiceJet Trading Over Delayed Filing",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18023407397976403",
-      "timestamp": "2026-12-10T07:15:35.147317+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/assagao-turning-into-new-gurgaon-delhi-entrepreneur-on-growing-ncr-buyers-in-goa-video-gets-internet-talking-ws-l-10460827.html?comscorekw=jionews",
       "title": "Delhi Entrepreneur Warns Assagao In Goa Is Rapidly Turning Into Another Gurgaon",
       "headline": "Delhi Entrepreneur Warns Assagao Is Rapidly Turning Into Another Gurgaon",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17944176276406135",
       "timestamp": "2026-12-23T09:38:21.138909+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/varanasi/operation-talash-how-up-police-traced-945-missing-and-abducted-persons-across-9-districts-in-10-days-ws-l-10479939.html?comscorekw=jionews",
+      "title": "Operation Talash: How UP Police Traced 945 Missing And Abducted Persons Across 9 Districts In 10 Days",
+      "headline": "UP Police Trace 945 Missing Persons In 10-Day Operation",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17996317460859709",
+      "timestamp": "2026-12-23T10:04:18.606241+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,52 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Countering Radicalisation Is As Much About Winning Minds As Defending Borders': Former CDS Anil Chauhan",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/countering-radicalisation-is-as-much-about-winning-minds-as-defending-borders-former-cds-anil-chauhan-2026-12-23-143969",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A statement by a former military chief regarding national security strategy, which is of public interest but does not constitute a major geopolitical event."
+      },
+      "classified_at": "2026-12-23T10:03:51.954764+00:00"
+    },
+    {
+      "title": "'50% Of Religious Problems Over If We Accept Equality Of Faiths': S Gurumurthy",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/50-of-religious-problems-over-if-we-accept-equality-of-faiths-s-gurumurthy-2026-12-23-143970",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A commentary on religious equality, which is a matter of public policy and social discourse but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-23T10:03:51.954781+00:00"
+    },
+    {
+      "title": "Rahul Gandhi's Convoy Stopped In Asansol While En Route To Bengal Mine Blast Site",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/rahul-gandhi-blocked-from-entering-chinakuri-coal-mine-accident-site-in-asansol-2026-12-23-143968",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A political event involving a convoy en route to a disaster site, which is a matter of public interest and political activity but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-23T10:03:51.954787+00:00"
+    },
+    {
+      "title": "The Party-Hoppers Of 2026: 10 Leaders Who Changed Their Political Colours",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/the-party-hoppers-of-2026-10-leaders-who-changed-their-political-colours-ws-l-10479971.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A political analysis regarding leadership changes, which is of interest to the political sphere but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-23T10:03:51.954789+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
