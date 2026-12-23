@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/no-water-no-way-forward-women-take-to-streets-in-pakistan-s-gwadar-block-key-road-2026-12-10-142967",
-      "title": "Protesting Severe Water Shortages, Women Block Key Road In Balochistan",
-      "headline": "Women Block Gwadar Road Over Severe Water Shortages",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17999843703060339",
-      "timestamp": "2026-12-10T09:57:30.774233+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/kerala-assembly-rejects-centres-delimitation-bill-congress-and-left-join-hands-ws-lr-10461123.html?comscorekw=jionews",
       "title": "Keralam Assembly rejects Delimitation Bill, Congress and Left back resolution",
       "headline": "Kerala Assembly Rejects Centre's Delimitation Bill",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17910306075356188",
       "timestamp": "2026-12-23T12:17:53.791650+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/deeply-saddening-pm-modi-mourns-deaths-of-9-labourers-in-odisha-announces-rs-2-lakh-aid-2026-12-23-143973",
+      "title": "'Deeply Saddening': PM Modi Mourns Deaths Of 9 Labourers In Odisha, Announces Rs 2 Lakh Aid",
+      "headline": "PM Modi Announces Rs 2 Lakh Aid For 9 Laborers In Odisha",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18143668261788776",
+      "timestamp": "2026-12-23T12:44:08.998973+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Deeply Saddening': PM Modi Mourns Deaths Of 9 Labourers In Odisha, Announces Rs 2 Lakh Aid",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/deeply-saddening-pm-modi-mourns-deaths-of-9-labourers-in-odisha-announces-rs-2-lakh-aid-2026-12-23-143973",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A response by a national leader to a tragic local incident involving laborers. While it involves a Prime Minister, the event itself is a specific accident response rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-23T12:17:26.557908+00:00"
-    },
     {
       "title": "Delhi Airline Employee Stabbed To Death After Resisting Robbery Bid; Attackers Flee With Wallet",
       "domain": "news18.com",
