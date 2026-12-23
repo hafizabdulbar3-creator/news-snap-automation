@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-bans-complete-construction-till-january-20-as-aqi-remains-poor-check-whats-allowed-whats-not-ws-l-10460818.html?comscorekw=jionews",
-      "title": "Delhi Bans Complete Construction Till January 20 As AQI Remains 'Poor': Check What's Allowed, What's Not",
-      "headline": "Delhi Bans All Construction Till Jan 20 As AQI Remains Poor",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18195522658370588",
-      "timestamp": "2026-12-10T08:07:46.830420+00:00"
-    },
-    {
       "url": "https://www.news18.com/lifestyle/travel/vande-bharat-passengers-wont-have-to-pay-for-food-they-dont-want-railways-restores-opt-out-option-ws-l-10460759.html?comscorekw=jionews",
       "title": "Vande Bharat Passengers Won't Have To Pay For Food They Don't Want: Railways Restores Opt-Out Option",
       "headline": "Vande Bharat Passengers Can Opt-Out of Meals Again",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17923764711535935",
       "timestamp": "2026-12-23T10:31:06.868269+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/the-party-hoppers-of-2026-10-leaders-who-changed-their-political-colours-ws-l-10479971.html?comscorekw=jionews",
+      "title": "The Party-Hoppers Of 2026: 10 Leaders Who Changed Their Political Colours",
+      "headline": "10 Leaders Who Switched Political Parties In 2026",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18133007833899103",
+      "timestamp": "2026-12-23T10:57:53.957725+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "A political event involving a convoy en route to a disaster site, which is a matter of public interest and political activity but not a major geopolitical event."
       },
       "classified_at": "2026-12-23T10:03:51.954787+00:00"
-    },
-    {
-      "title": "The Party-Hoppers Of 2026: 10 Leaders Who Changed Their Political Colours",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/the-party-hoppers-of-2026-10-leaders-who-changed-their-political-colours-ws-l-10479971.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "A political analysis regarding leadership changes, which is of interest to the political sphere but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-23T10:03:51.954789+00:00"
     }
   ],
   "quota_cooldown": {
