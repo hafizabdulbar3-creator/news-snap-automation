@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/lifestyle/travel/vande-bharat-passengers-wont-have-to-pay-for-food-they-dont-want-railways-restores-opt-out-option-ws-l-10460759.html?comscorekw=jionews",
-      "title": "Vande Bharat Passengers Won't Have To Pay For Food They Don't Want: Railways Restores Opt-Out Option",
-      "headline": "Vande Bharat Passengers Can Opt-Out of Meals Again",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18041416766906903",
-      "timestamp": "2026-12-10T08:39:10.960166+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/i-m-not-giving-up-netanyahu-asked-to-vacate-pm-s-office-as-eisenkot-closes-in-on-ousting-israel-s-longest-serving-pm-2026-12-10-142966",
       "title": "Netanyahu Defiant as Eisenkot Nears Ousting Israel Leader",
       "headline": "Netanyahu Defiant as Eisenkot Nears Ousting Israel Leader",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18133007833899103",
       "timestamp": "2026-12-23T10:57:53.957725+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/50-of-religious-problems-over-if-we-accept-equality-of-faiths-s-gurumurthy-2026-12-23-143970",
+      "title": "'50% Of Religious Problems Over If We Accept Equality Of Faiths': S Gurumurthy",
+      "headline": "50% Of Religious Problems Over If We Accept Equality Of Faiths: S Gurumurthy",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18120074702010540",
+      "timestamp": "2026-12-23T11:24:26.022778+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'50% Of Religious Problems Over If We Accept Equality Of Faiths': S Gurumurthy",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/50-of-religious-problems-over-if-we-accept-equality-of-faiths-s-gurumurthy-2026-12-23-143970",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "A commentary on religious equality, which is a matter of public policy and social discourse but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-23T10:03:51.954781+00:00"
-    },
     {
       "title": "Rahul Gandhi's Convoy Stopped In Asansol While En Route To Bengal Mine Blast Site",
       "domain": "republicworld.com",
