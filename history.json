@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/putin-says-russia-will-decide-next-steps-on-ukraine-war-after-taking-full-control-of-donbas-region-2026-12-10-142985",
-      "title": "Putin Says Russia Will Decide Next Steps on Ukraine War After Taking Full Control of Donbas Region",
-      "headline": "Putin Says Russia Will Decide Next Steps on Ukraine War After Taking Full Control",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18213618187370093",
-      "timestamp": "2026-12-10T13:43:21.476928+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/delhi-govt-moves-to-bring-private-play-schools-under-education-act-registration-mandatory-ws-kl-10461399.html?comscorekw=jionews",
       "title": "Are Delhi's Private Play Schools Finally Set For Regulation? Education Minister Ashish Sood Explains",
       "headline": "Delhi Govt Moves To Regulate Private Play Schools",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17918133882484485",
       "timestamp": "2026-12-23T15:50:05.051839+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/meril-unveils-mizzo-orion-taking-a-bold-step-towards-democratizing-robotic-assisted-surgery-in-india-2026-12-23-143997",
+      "title": "Meril Unveils Mizzo Orion, Taking a Bold Step Towards Democratizing Robotic-Assisted Surgery in India",
+      "headline": "Meril Unveils Mizzo Orion to Democratize Robotic-Assisted Surgery in India",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17982048023935172",
+      "timestamp": "2026-12-23T16:16:24.282275+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Meril Unveils Mizzo Orion, Taking a Bold Step Towards Democratizing Robotic-Assisted Surgery in India",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/initiatives/meril-unveils-mizzo-orion-taking-a-bold-step-towards-democratizing-robotic-assisted-surgery-in-india-2026-12-23-143997",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A corporate product launch regarding medical technology, which is a notable industry milestone but does not meet the threshold for a major geopolitical event."
-      },
-      "classified_at": "2026-12-23T15:49:39.998855+00:00"
-    },
     {
       "title": "India and Georgia Discuss Strengthening Cooperation in Fields of Economy, Education and Culture",
       "domain": "republicworld.com",
