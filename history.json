@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/fake-attendance-missing-safety-checks-union-flagged-lapses-at-asansol-mine-weeks-before-disaster-ws-l-10476149.html?comscorekw=jionews",
-      "title": "'Fake' Attendance, Missing Safety Checks: Union Flagged Lapses At Asansol Mine Weeks Before Disaster",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T06:20:53.240317+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/india/not-even-christmas-eve-spared-tura-mp-slams-parliament-schedule-flags-minority-concerns-ws-l-10476804.html?comscorekw=jionews",
       "title": "'Not Even Christmas Eve Spared': Tura MP Slams Parliament Schedule, Flags Minority Concerns",
       "domain": "news18.com",
@@ -4663,20 +4654,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Headline appears clipped/incomplete (ends with trailing connector 'IN')."
+    },
+    {
+      "url": "https://www.republicworld.com/india/amit-shah-arrives-in-ayodhya-to-visit-ram-mandir-welcomed-by-bjp-workers-2026-12-23-143966",
+      "title": "Amit Shah Inaugurates Hutatma Smarak at Ayodhya, Commemorates Sacrifice of Kar Sevaks",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-23T08:39:21.635797+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
-    {
-      "title": "Amit Shah Inaugurates Hutatma Smarak at Ayodhya, Commemorates Sacrifice of Kar Sevaks",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/amit-shah-arrives-in-ayodhya-to-visit-ram-mandir-welcomed-by-bjp-workers-2026-12-23-143966",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A standard political inauguration and commemoration event."
-      },
-      "classified_at": "2026-12-23T08:13:02.657415+00:00"
-    },
     {
       "title": "NIA Raids Eight Places in Punjab, Delhi in BJP's Sangrur Office Attack Case",
       "domain": "republicworld.com",
