@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/withdraw-psos-from-politicians-without-posts-allahabad-hc-questions-up-government-over-security-for-judges-ws-kl-10460596.html?comscorekw=jionews",
-      "title": "Allahabad HC Questions UP Over Denying PSOs To Judges",
-      "headline": "Allahabad HC Questions UP Govt Over Denying PSOs To Judges",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18104692805415742",
-      "timestamp": "2026-12-10T06:18:42.239878+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/weaving-deceit-why-karnatakas-iconic-mysore-silk-has-become-a-happy-hunting-ground-for-fraudsters-ws-l-10460582.html?comscorekw=jionews",
       "title": "Weaving Deceit? Why Karnataka's Iconic Mysore Silk Has Become A Happy Hunting Ground For Fraudsters",
       "headline": "Weaving Deceit? Why Karnataka's Iconic Mysore Silk Has Become A Happy Hunting Ground",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17980975071178883",
       "timestamp": "2026-12-23T08:45:48.874256+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/tickets-to-dhaka-but-will-awami-league-fly-back-home-hasinas-return-plan-faces-a-reality-check-ws-l-10479818.html?comscorekw=jionews",
+      "title": "Tickets To Dhaka, But Will Awami League Fly Back Home? Hasina's Return Plan Faces A Reality Check",
+      "headline": "Awami League Leaders Await Hasina's Return Instructions",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17920567239552489",
+      "timestamp": "2026-12-23T09:12:00.547053+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "A transportation accident with injuries but no major geopolitical impact."
       },
       "classified_at": "2026-12-23T08:13:02.657436+00:00"
-    },
-    {
-      "title": "Tickets To Dhaka, But Will Awami League Fly Back Home? Hasina's Return Plan Faces A Reality Check",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/tickets-to-dhaka-but-will-awami-league-fly-back-home-hasinas-return-plan-faces-a-reality-check-ws-l-10479818.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A domestic political situation in Bangladesh."
-      },
-      "classified_at": "2026-12-23T08:13:02.657439+00:00"
     }
   ],
   "quota_cooldown": {
