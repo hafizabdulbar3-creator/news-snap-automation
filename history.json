@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/canada-raises-unacceptable-practices-with-pakistan-flags-harassment-of-citizens-families-exclusive-ws-kl-10460666.html?comscorekw=jionews",
-      "title": "Canada Raises 'Unacceptable Practices' With Pakistan, Flags Harassment Of Citizens' Families | Exclusive",
-      "headline": "Canada Raises 'Unacceptable Practices' With Pakistan Over Citizen Harassment",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18109838315003331",
-      "timestamp": "2026-12-10T05:26:00.633965+00:00"
-    },
-    {
       "url": "https://news.abplive.com/news/india/punjab-former-jail-aap-minister-laljit-bhullar-dies-by-sucide-in-amritsar-jail-1879637/amp",
       "title": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
       "headline": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18083036276752901",
       "timestamp": "2026-12-23T07:47:05.439834+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/gurgaon/after-fatal-flat-fire-haryana-orders-fire-safety-inspections-in-gurugram-faridabad-societies-ws-l-10479840.html?comscorekw=jionews",
+      "title": "After Fatal Flat Fire, Haryana Orders Fire Safety Inspections In Gurugram, Faridabad Societies",
+      "headline": "Haryana Orders Fire Safety Inspections In Gurugram, Faridabad",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18118024685132380",
+      "timestamp": "2026-12-23T08:13:30.066696+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,52 @@
       "rejection_reason": "Headline appears clipped/incomplete (ends with trailing connector 'IN')."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Amit Shah Inaugurates Hutatma Smarak at Ayodhya, Commemorates Sacrifice of Kar Sevaks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/amit-shah-arrives-in-ayodhya-to-visit-ram-mandir-welcomed-by-bjp-workers-2026-12-23-143966",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A standard political inauguration and commemoration event."
+      },
+      "classified_at": "2026-12-23T08:13:02.657415+00:00"
+    },
+    {
+      "title": "NIA Raids Eight Places in Punjab, Delhi in BJP's Sangrur Office Attack Case",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/nia-raids-eight-places-in-punjab-delhi-in-bjp-s-sangrur-office-attack-case-2026-12-23-143962",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A law enforcement action regarding a specific attack case."
+      },
+      "classified_at": "2026-12-23T08:13:02.657434+00:00"
+    },
+    {
+      "title": "5 Injured as Keisei Train Derails in Tokyo, Railway Services Disrupted: Japanese Media",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/5-injured-as-keisei-train-derails-in-tokyo-railway-services-disrupted-japanese-media-2026-12-23-143961",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A transportation accident with injuries but no major geopolitical impact."
+      },
+      "classified_at": "2026-12-23T08:13:02.657436+00:00"
+    },
+    {
+      "title": "Tickets To Dhaka, But Will Awami League Fly Back Home? Hasina's Return Plan Faces A Reality Check",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/tickets-to-dhaka-but-will-awami-league-fly-back-home-hasinas-return-plan-faces-a-reality-check-ws-l-10479818.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A domestic political situation in Bangladesh."
+      },
+      "classified_at": "2026-12-23T08:13:02.657439+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
