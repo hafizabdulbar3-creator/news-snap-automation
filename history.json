@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khans-king-trailer-lights-up-burj-khalifa-actor-strikes-his-signature-pose-watch-ws-kl-10475927.html?comscorekw=jionews",
-      "title": "Shah Rukh Khan's King Trailer Lights Up Burj Khalifa, Actor Strikes His Signature Pose | Watch",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T03:10:05.856095+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/india/fake-attendance-missing-safety-checks-union-flagged-lapses-at-asansol-mine-weeks-before-disaster-ws-l-10476149.html?comscorekw=jionews",
       "title": "'Fake' Attendance, Missing Safety Checks: Union Flagged Lapses At Asansol Mine Weeks Before Disaster",
       "domain": "news18.com",
@@ -4645,6 +4636,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 18."
+    },
+    {
+      "url": "https://www.news18.com/world/sheikh-hasina-a-dead-episode-in-bangladesh-says-dhaka-minister-sees-reset-with-india-in-2027-ws-kl-10479435.html?comscorekw=jionews",
+      "title": "Sheikh Hasina A 'Dead Episode' In Bangladesh, Says Dhaka Minister, Sees Reset With India In 2027",
+      "domain": "news18.com",
+      "timestamp": "2026-12-23T03:34:03.419615+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
