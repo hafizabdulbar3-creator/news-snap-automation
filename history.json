@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/kerala-assembly-rejects-centres-delimitation-bill-congress-and-left-join-hands-ws-lr-10461123.html?comscorekw=jionews",
-      "title": "Keralam Assembly rejects Delimitation Bill, Congress and Left back resolution",
-      "headline": "Kerala Assembly Rejects Centre's Delimitation Bill",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17927248809225706",
-      "timestamp": "2026-12-10T10:23:21.542481+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/who-gets-up-punjab-and-manipur-bjp-unveils-five-state-poll-strategy-names-bhupender-yadav-c-r-patil-as-election-in-charges-2026-12-10-142969",
       "title": "BJP Unveils Five-State Poll Strategy And Names Election In-Charges For 2027",
       "headline": "BJP Names Election In-Charges For Upcoming 2027 Assembly Polls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18143668261788776",
       "timestamp": "2026-12-23T12:44:08.998973+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/delhi-airline-employee-stabbed-to-death-after-resisting-robbery-bid-attackers-flee-with-wallet-ws-l-10480231.html?comscorekw=jionews",
+      "title": "Delhi Airline Employee Stabbed To Death After Resisting Robbery Bid; Attackers Flee With Wallet",
+      "headline": "Delhi Airline Employee Stabbed To Death After Resisting Robbery Bid",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18140639333497805",
+      "timestamp": "2026-12-23T13:10:36.562063+00:00"
     }
   ],
   "processed": [
@@ -4665,19 +4665,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Delhi Airline Employee Stabbed To Death After Resisting Robbery Bid; Attackers Flee With Wallet",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-airline-employee-stabbed-to-death-after-resisting-robbery-bid-attackers-flee-with-wallet-ws-l-10480231.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A local criminal incident involving a homicide. It is a specific crime story without broader international or national policy implications."
-      },
-      "classified_at": "2026-12-23T12:17:26.557911+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
