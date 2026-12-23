@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/fed-expected-to-raise-interest-rates-despite-pressure-from-trump-ws-l-10460362.html?comscorekw=jionews",
-      "title": "Defying Trump's Demand? US Fed May Raise Interest Rates As Inflation Hits 3-Year High",
-      "headline": "US Fed May Raise Rates Despite Trump's Pressure",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18013887158778863",
-      "timestamp": "2026-12-09T18:19:19.383817+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/over-13000-airbus-aircraft-may-face-engine-shutdown-risk-due-to-faulty-fire-switches-new-zealand-finds-2026-12-09-142935",
       "title": "New Zealand Finds Over 13,000 Airbus Aircraft Face Engine Shutdown Risk Due To Faulty Fire Switches",
       "headline": "New Zealand Warns 13,651 Airbus Aircraft Face Engine Shutdown Risk",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17943623889124626",
       "timestamp": "2026-12-23T02:36:06.972786+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-says-decision-on-iran-coming-if-they-don-t-virtually-surrender-after-meeting-israel-pm-eisenkot-2026-12-23-143931",
+      "title": "Trump Says Decision on Iran Coming If They Don't 'Virtually Surrender' After Meeting Israel PM Eisenkot",
+      "headline": "Trump: Decision on Iran Coming If They Don't 'Virtually Surrender",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18104664866396214",
+      "timestamp": "2026-12-23T03:07:54.146076+00:00"
     }
   ],
   "processed": [
@@ -4648,17 +4648,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Trump Says Decision on Iran Coming If They Don't 'Virtually Surrender' After Meeting Israel PM Eisenkot",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-says-decision-on-iran-coming-if-they-don-t-virtually-surrender-after-meeting-israel-pm-eisenkot-2026-12-23-143931",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Significant diplomatic and military escalation involving a potential US military decision regarding Iran."
-      },
-      "classified_at": "2026-12-23T03:02:17.122647+00:00"
-    },
     {
       "title": "'No Longer Have Credibility': Trump Targets US Media, Says It Refuses to Acknowledge His Achievements",
       "domain": "republicworld.com",
