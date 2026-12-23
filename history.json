@@ -4654,6 +4654,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('White Christmas In Himachal? Snowfall Forecast For Shimla, Manali; 39 Roads Blocked Across State'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/cricket/gill-bumrah-out-5-players-in-complete-changes-in-india-odi-squad-for-zimbabwe-series-ws-klnt-10479503.html?comscorekw=jionews",
+      "title": "Gill & Bumrah OUT, 5 Players IN: Complete Changes In India ODI Squad For Zimbabwe Series",
+      "domain": "news18.com",
+      "timestamp": "2026-12-23T05:29:45.765108+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Headline appears clipped/incomplete (ends with trailing connector 'IN')."
     }
   ],
   "classified_pool": [
