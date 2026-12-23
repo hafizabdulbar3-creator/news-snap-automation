@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://news.abplive.com/news/india/punjab-former-jail-aap-minister-laljit-bhullar-dies-by-sucide-in-amritsar-jail-1879637/amp",
-      "title": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
-      "headline": "Punjab ex-minister Laljit Bhullar dies by suicide in Amritsar Jail",
-      "domain": "abplive.com",
-      "published": true,
-      "media_id": "17924579436244337",
-      "timestamp": "2026-12-10T05:52:13.871665+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/withdraw-psos-from-politicians-without-posts-allahabad-hc-questions-up-government-over-security-for-judges-ws-kl-10460596.html?comscorekw=jionews",
       "title": "Allahabad HC Questions UP Over Denying PSOs To Judges",
       "headline": "Allahabad HC Questions UP Govt Over Denying PSOs To Judges",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118024685132380",
       "timestamp": "2026-12-23T08:13:30.066696+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/nia-raids-eight-places-in-punjab-delhi-in-bjp-s-sangrur-office-attack-case-2026-12-23-143962",
+      "title": "NIA Raids Eight Places in Punjab, Delhi in BJP's Sangrur Office Attack Case",
+      "headline": "NIA Raids Eight Locations in Sangrur BJP Office Attack Case",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17980975071178883",
+      "timestamp": "2026-12-23T08:45:48.874256+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "NIA Raids Eight Places in Punjab, Delhi in BJP's Sangrur Office Attack Case",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/nia-raids-eight-places-in-punjab-delhi-in-bjp-s-sangrur-office-attack-case-2026-12-23-143962",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A law enforcement action regarding a specific attack case."
-      },
-      "classified_at": "2026-12-23T08:13:02.657434+00:00"
-    },
     {
       "title": "5 Injured as Keisei Train Derails in Tokyo, Railway Services Disrupted: Japanese Media",
       "domain": "republicworld.com",
