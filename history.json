@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/rats-head-complaint-rodent-droppings-cockroaches-maharashtra-fdas-alarming-food-safety-findings-ws-l-10462097.html?comscorekw=jionews",
-      "title": "Rat's Head Complaint, Rodent Droppings, Cockroaches: Maharashtra FDA's Alarming Food Safety Findings",
-      "headline": "Rats, Cockroaches, and Expired Food: Maharashtra FDA Inspections Reveal Alarming Findings",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17916055629584779",
-      "timestamp": "2026-12-11T04:32:14.952994+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/mumbai-parents-want-fda-action-on-school-food-surprise-checks-pta-monitoring-among-demands-ws-l-10462255.html?comscorekw=jionews",
       "title": "Mumbai Parents Want FDA Action On School Food: Surprise Checks, PTA Monitoring Among Demands",
       "headline": "Mumbai Parents Demand FDA Action On School Food",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18150757252590133",
       "timestamp": "2026-12-24T04:57:10.711039+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/kochi/no-walk-in-darshan-booking-at-sabarimala-from-december-25-what-changes-for-pilgrims-ws-l-10481033.html?comscorekw=jionews",
+      "title": "No Walk-In Darshan Booking At Sabarimala From December 25: What Changes For Pilgrims",
+      "headline": "No Walk-In Darshan Booking At Sabarimala From Dec 25",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18182299285456334",
+      "timestamp": "2026-12-24T05:24:10.833671+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "No Walk-In Darshan Booking At Sabarimala From December 25: What Changes For Pilgrims",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/kochi/no-walk-in-darshan-booking-at-sabarimala-from-december-25-what-changes-for-pilgrims-ws-l-10481033.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Religion",
-        "reason": "A policy change regarding temple darshan bookings in India, which is a specific local/regional administrative update."
-      },
-      "classified_at": "2026-12-24T04:30:40.565746+00:00"
-    },
     {
       "title": "In Big BJP Push In UP Ahead Of 2027 Polls, Jan Ashirwad Yatra To Cover 9,500 Km Across State",
       "domain": "news18.com",
