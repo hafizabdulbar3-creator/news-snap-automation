@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/trump-says-us-and-china-will-extend-trade-truce-ahead-of-meeting-with-xi-jinping-next-week-2026-12-10-142991",
-      "title": "Trump Says US and China Will Extend Trade Truce Ahead of Meeting With Xi Jinping Next Week",
-      "headline": "Trump Announces Extension of US-China Trade Truce",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18113385770303858",
-      "timestamp": "2026-12-11T01:40:48.921535+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/karnatakas-caste-census-returns-to-haunt-congress-and-this-time-its-own-legislator-has-questions-ws-l-10461496.html?comscorekw=jionews",
       "title": "Karnataka's Caste Census Returns: Why Congress MLC Has Questions Over Delay In Survey's Release",
       "headline": "Congress MLC Questions Delay In Karnataka Caste Census Release",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18116808563524053",
       "timestamp": "2026-12-24T02:44:30.244831+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/people-must-stay-in-control-sam-altman-proposes-new-us-agency-to-regulate-advanced-ai-2026-12-24-144008",
+      "title": "'People Must Stay In Control': OpenAI CEO Sam Altman Proposes New US Agency To Regulate Advanced AI",
+      "headline": "OpenAI CEO Proposes New US Agency To Regulate Advanced AI",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18085244903570615",
+      "timestamp": "2026-12-24T03:11:26.178332+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,30 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Thank You For Buying Boeing': Trump Thanks Air India As Airline Deploys New Dreamliners On US Routes",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/thank-you-for-buying-boeing-trump-thanks-air-india-as-airline-deploys-new-dreamliners-on-us-routes-2026-12-24-144007",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "A corporate milestone involving a major airline and a political figure is a notable business and travel story, but lacks broad geopolitical consequence."
+      },
+      "classified_at": "2026-12-24T03:10:51.337770+00:00"
+    },
+    {
+      "title": "Food Safety Red Flags In Mumbai, Pune And Across Maharashtra: FDA Suspends 16 Licences, 8 Arrested",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/food-safety-red-flags-in-mumbai-pune-and-across-maharashtra-fda-suspends-16-licences-8-arrested-ws-l-10480979.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Public Health",
+        "reason": "A regional food safety crackdown involving arrests is a legitimate public interest story, but is confined to a specific state and does not meet the threshold for a major international event."
+      },
+      "classified_at": "2026-12-24T03:10:51.337775+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
