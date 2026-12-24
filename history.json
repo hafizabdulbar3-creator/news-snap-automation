@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/cricket/bcci-warns-gautam-gambhir-over-nri-remark-apologises-to-former-cricketers-amid-growing-controversy-2026-12-11-143052",
-      "title": "BCCI Warns Gautam Gambhir Over NRI Remark, Apologises to Former Cricketers Amid Growing Controversy",
-      "headline": "BCCI Warns Gambhir Over NRI Remark, Apologises to Former Cricketers",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18090447503707761",
-      "timestamp": "2026-12-11T11:07:55.101009+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/rainy-welcome-for-pm-modi-czech-pm-andrej-babis-holds-umbrella-for-indian-pm-video-goes-viral-2026-12-11-143024",
       "title": "Rainy Welcome for PM Modi! Czech PM Andrej Babis Holds Umbrella for Indian PM, Video Goes Viral | WATCH",
       "headline": "Czech PM Andrej Babis Holds Umbrella for PM Modi During Rainy Reception",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18158580148540137",
       "timestamp": "2026-12-24T11:34:46.787944+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/kochi/sabarimala-pilgrimage-rush-food-outlets-face-fines-heart-patients-warned-against-risky-hill-climb-ws-l-10481488.html?comscorekw=jionews",
+      "title": "Sabarimala Pilgrimage Rush: Food Outlets Face Fines, Heart Patients Warned Against Risky Hill Climb",
+      "headline": "Sabarimala Authorities Issue Fines to Food Outlets, Warn Heart Patients",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17917167339482865",
+      "timestamp": "2026-12-24T12:01:08.274684+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Sabarimala Pilgrimage Rush: Food Outlets Face Fines, Heart Patients Warned Against Risky Hill Climb",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/kochi/sabarimala-pilgrimage-rush-food-outlets-face-fines-heart-patients-warned-against-risky-hill-climb-ws-l-10481488.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "Public safety and administrative issues surrounding a major religious pilgrimage."
-      },
-      "classified_at": "2026-12-24T10:15:49.630492+00:00"
-    },
     {
       "title": "Inside India's Multi-Tier Religious Networks: Why Funding Trails And FCRA Violations Matter | Exclusive",
       "domain": "news18.com",
