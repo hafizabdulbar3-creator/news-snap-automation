@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/up-elections-2027-congress-sets-december-17-deadline-for-sp-seat-sharing-deal-warns-it-may-contest-alone-2026-12-11-143028",
-      "title": "UP Elections 2027: Congress Sets December 17 Deadline for SP Alliance Deal, Warns It May Contest Alone",
-      "headline": "Congress Sets Dec 17 Deadline for UP Alliance Deal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18064478762583275",
-      "timestamp": "2026-12-11T08:01:04.584145+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/from-puli-to-politics-how-tiger-kumar-became-tamil-nadus-hottest-political-property-ws-l-10462657.html?comscorekw=jionews",
       "title": "From 'Puli' To Politics: How Tiger Kumar Became Tamil Nadu's Hottest Political Property",
       "headline": "From 'Puli' To Politics: Tiger Kumar's Viral Rise",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122274826818316",
       "timestamp": "2026-12-24T08:29:02.762778+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/we-are-definitely-going-sheikh-hasina-s-aide-claims-20-million-to-gather-for-december-26-homecoming-2026-12-24-144014",
+      "title": "'We Are Definitely Going': Sheikh Hasina's Aide Claims 20 Million To Gather For December 26 Homecoming",
+      "headline": "20 Million Supporters Claimed Ready for Sheikh Hasina's December 26 Return",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17919799956480620",
+      "timestamp": "2026-12-24T08:56:07.798483+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'We Are Definitely Going': Sheikh Hasina's Aide Claims 20 Million To Gather For December 26 Homecoming",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/we-are-definitely-going-sheikh-hasina-s-aide-claims-20-million-to-gather-for-december-26-homecoming-2026-12-24-144014",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A political rally announcement regarding a leader's return, which is a standard political event."
-      },
-      "classified_at": "2026-12-24T06:42:58.112289+00:00"
-    },
     {
       "title": "BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On 'Dissent'",
       "domain": "news18.com",
