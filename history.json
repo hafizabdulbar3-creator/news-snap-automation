@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/economy/tvs-bharat-forge-two-business-family-disputes-both-in-court-but-two-different-routes-to-settlement-ws-l-10462355.html?comscorekw=jionews",
-      "title": "TVS & Bharat Forge: Two Business Family Disputes, Both In Court, But Two Different Routes To Settlement",
-      "headline": "TVS & Bharat Forge: Two Family Disputes, Two Different Court Routes",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18170552551494723",
-      "timestamp": "2026-12-11T07:08:40.393852+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/man-says-entire-team-was-laid-off-but-company-forgot-to-fire-him-no-idea-why-im-still-here-ws-l-10462429.html?comscorekw=jionews",
       "title": "Man Says Entire Team Was Laid Off, But Company 'Forgot' To Fire Him: 'No Idea Why I'm Still Here'",
       "headline": "Employee Claims Entire Team Laid Off, But Company 'Forgot' To Fire Him",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18134552188830195",
       "timestamp": "2026-12-24T07:36:12.156535+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/delhi-fog-horror-speeding-car-overturns-near-india-gate-2-critically-injured-2026-12-24-144016",
+      "title": "Delhi Fog Horror: Speeding Car Crashes Into Pole, Overturns Near India Gate; 2 Critically Injured",
+      "headline": "Delhi Fog Horror: Speeding Car Overturns Near India Gate, 2 Critically Injured",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18133792129857876",
+      "timestamp": "2026-12-24T08:02:39.284563+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "A message from the Prime Minister regarding internal party strategy and public messaging, which is a standard political activity."
       },
       "classified_at": "2026-12-24T06:42:58.112265+00:00"
-    },
-    {
-      "title": "Delhi Fog Horror: Speeding Car Crashes Into Pole, Overturns Near India Gate; 2 Critically Injured",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/delhi-fog-horror-speeding-car-overturns-near-india-gate-2-critically-injured-2026-12-24-144016",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A traffic accident involving injuries, which is a notable local event but does not rise to the level of a major geopolitical event."
-      },
-      "classified_at": "2026-12-24T06:42:58.112286+00:00"
     },
     {
       "title": "'We Are Definitely Going': Sheikh Hasina's Aide Claims 20 Million To Gather For December 26 Homecoming",
