@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/tamil-nadu-tiger-hunt-day-7-sees-high-drama-as-t-37-flees-after-being-hit-by-tranquiliser-dart-timeline-ws-klt-10462932.html?comscorekw=jionews",
-      "title": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
-      "headline": "Escaped Tiger T-37 Flees Into Thickets After Tranquiliser Dart Strike",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18033388649869508",
-      "timestamp": "2026-12-11T12:51:57.656153+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/reliance-industries-to-pay-govt-rs-16371-crore-to-settle-decade-old-kg-d6-gas-migration-dispute-2026-12-11-143049",
       "title": "Reliance Industries to Pay Rs 16371 Crore to Settle KG-D6 Gas Dispute",
       "headline": "Reliance Industries to Pay Rs 16,371 Crore to Settle KG-D6 Dispute",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17982351537170636",
       "timestamp": "2026-12-24T13:20:26.586680+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/man-arrested-for-raping-married-woman-at-knifepoint-in-bhopal-pressuring-her-for-religious-conversion-2026-12-24-144032",
+      "title": "Man Arrested for Raping Married Woman at Knifepoint in Bhopal, Pressuring Her for Religious Conversion",
+      "headline": "Man Arrested for Raping Married Woman at Knifepoint in Bhopal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17925029028530218",
+      "timestamp": "2026-12-24T13:52:10.986697+00:00"
     }
   ],
   "processed": [
@@ -4586,17 +4586,6 @@
         "reason": "A beauty tip column regarding natural ingredients for winter skincare."
       },
       "classified_at": "2026-12-24T13:46:34.812320+00:00"
-    },
-    {
-      "title": "Man Arrested for Raping Married Woman at Knifepoint in Bhopal, Pressuring Her for Religious Conversion",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/man-arrested-for-raping-married-woman-at-knifepoint-in-bhopal-pressuring-her-for-religious-conversion-2026-12-24-144032",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Crime",
-        "reason": "A serious criminal incident involving rape and religious coercion."
-      },
-      "classified_at": "2026-12-24T13:46:34.812341+00:00"
     }
   ],
   "quota_cooldown": {
