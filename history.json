@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/hyderabad-news/traffic-curbs-today-for-khelo-india-youth-games-check-affected-roads-and-diversions-ws-l-10462282.html?comscorekw=jionews",
-      "title": "Traffic Curbs Today For Khelo India Youth Games: Check Affected Roads And Diversions",
-      "headline": "Traffic Curbs Today For Khelo India Youth Games",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18436668877147590",
-      "timestamp": "2026-12-11T05:50:19.962419+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/who-is-gadi-eisenkot-israel-s-new-pm-who-replaced-benjamin-netanyahu-after-nearly-two-decades-in-power-2026-12-11-143019",
       "title": "Who Is Gadi Eisenkot? Israel's New PM Who Replaced Benjamin Netanyahu After Nearly Two Decades In Power",
       "headline": "Who Is Gadi Eisenkot? Israel's New PM After Netanyahu",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18154394887561073",
       "timestamp": "2026-12-24T06:16:35.352881+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/big-deal-trump-signs-14-trillion-farm-bill-boosts-farmer-subsidies-and-food-assistance-2026-12-24-144012",
+      "title": "'Big Deal': Trump Signs $1.4 Trillion Farm Bill, Boosts Farmer Subsidies And Food Assistance",
+      "headline": "Trump Signs $1.4 Trillion Farm Bill Into Law",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17920049415488123",
+      "timestamp": "2026-12-24T06:43:18.517758+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,85 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Take Trade Deal Benefits To People, Focus On Sports, Fitness: PM Modi's Message To NDA MPs",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/take-trade-deal-benefits-to-people-focus-on-khel-mahotsav-pm-modis-message-to-nda-mps-10481248.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A message from the Prime Minister regarding internal party strategy and public messaging, which is a standard political activity."
+      },
+      "classified_at": "2026-12-24T06:42:58.112265+00:00"
+    },
+    {
+      "title": "5.1 magnitude earthquake strikes Bangladesh, tremors felt in Meghalaya, Assam",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/bangladesh-earthquake-tremors-felt-in-assam-meghalaya-ws-l-10481306.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A significant natural disaster with a magnitude of 5.1 affecting a densely populated region, causing tremors in neighboring states."
+      },
+      "classified_at": "2026-12-24T06:42:58.112282+00:00"
+    },
+    {
+      "title": "Delhi Fog Horror: Speeding Car Crashes Into Pole, Overturns Near India Gate; 2 Critically Injured",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-fog-horror-speeding-car-overturns-near-india-gate-2-critically-injured-2026-12-24-144016",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A traffic accident involving injuries, which is a notable local event but does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-24T06:42:58.112286+00:00"
+    },
+    {
+      "title": "'We Are Definitely Going': Sheikh Hasina's Aide Claims 20 Million To Gather For December 26 Homecoming",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/we-are-definitely-going-sheikh-hasina-s-aide-claims-20-million-to-gather-for-december-26-homecoming-2026-12-24-144014",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A political rally announcement regarding a leader's return, which is a standard political event."
+      },
+      "classified_at": "2026-12-24T06:42:58.112289+00:00"
+    },
+    {
+      "title": "BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On 'Dissent'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/bjp-top-brass-backs-bhajan-lal-sharma-amid-rajasthan-leadership-buzz-keeps-watch-on-dissent-ws-l-10481279.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Internal party dynamics and leadership speculation within a major political party."
+      },
+      "classified_at": "2026-12-24T06:42:58.112291+00:00"
+    },
+    {
+      "title": "Nirmala Sitharaman To Introduce Banking Governance Bill, Move 3 GST Bills In Lok Sabha Today",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/nirmala-sitharaman-to-introduce-banking-governance-bill-move-3-gst-bills-in-lok-sabha-today-2026-12-24-144011",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "The introduction of specific legislative bills in the Lok Sabha, which is standard parliamentary activity."
+      },
+      "classified_at": "2026-12-24T06:42:58.112297+00:00"
+    },
+    {
+      "title": "Gaganyaan Mission: Rs 6,709 Crore Spent, ISRO Targets 2028 For First Crewed Flight",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/gaganyaan-mission-rs-6709-crore-spent-isro-targets-2028-for-first-crewed-flight-ws-kl-10481150.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Science & Technology",
+        "reason": "A major scientific milestone update regarding a national space program (Gaganyaan) with significant technological and strategic importance."
+      },
+      "classified_at": "2026-12-24T06:42:58.112299+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
