@@ -4503,105 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/india/not-even-christmas-eve-spared-tura-mp-slams-parliament-schedule-flags-minority-concerns-ws-l-10476804.html?comscorekw=jionews",
-      "title": "'Not Even Christmas Eve Spared': Tura MP Slams Parliament Schedule, Flags Minority Concerns",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T09:58:20.264170+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 19."
-    },
-    {
-      "url": "https://www.news18.com/world/let-infighting-in-pakistan-punjabi-pashtun-clashes-in-rawalpindi-trigger-emergency-truce-meet-ws-l-10476860.html?comscorekw=jionews",
-      "title": "LeT Infighting In Pakistan? Punjabi-Pashtun Clashes In Rawalpindi Trigger Emergency Truce Meet",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T10:30:34.566067+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/movies/television/pakistani-actress-mawra-hocane-calls-qazi-touqeer-the-only-winner-after-yung-dsa-wins-bigg-boss-20-ws-klt-10477125.html?comscorekw=jionews",
-      "title": "Pakistani Actress Mawra Hocane Calls Qazi Touqeer 'The Only Winner' After Yung DSA Wins Bigg Boss 20",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T11:49:07.240234+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/shankar-mahadevans-son-siddharth-gets-engaged-to-aahana-khanna-shares-dreamy-proposal-photos-ws-kl-10477098.html?comscorekw=jionews",
-      "title": "Shankar Mahadevan's Son Siddharth Gets Engaged To Aahana Khanna; Shares Dreamy Proposal Photos",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T13:39:26.900587+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/movies/web-series/panchayat-fame-sanvikaa-shares-appreciation-post-for-jitendra-kumar-you-made-my-journey-so-comfortable-ws-kl-10477277.html?comscorekw=jionews",
-      "title": "Panchayat Fame Sanvikaa Shares Appreciation Post For Jitendra Kumar: 'You Made My Journey So Comfortable'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T14:10:57.331752+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/who-is-mahiya-mahi-bangladeshi-actress-and-sheikh-hasina-supporter-arrested-in-attempted-murder-case-ws-klt-10477456.html?comscorekw=jionews",
-      "title": "Who Is Mahiya Mahi? Bangladeshi Actress And Sheikh Hasina Supporter Arrested In Attempted Murder Case",
-      "domain": "news18.com",
-      "timestamp": "2026-12-21T15:25:51.549982+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Who Is Mahiya Mahi? Bangladeshi Actress And Sheikh Hasina Supporter Arrested In Attempted Murder Case'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-any-day-between-dec-25-27-2026-12-22-143824",
-      "title": "Coming Soon? Sheikh Hasina Hints At Return To Bangladesh Between December 25-27",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-22T02:29:20.474028+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Coming Soon? Sheikh Hasina Hints At Return To Bangladesh Between December 25-27'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/india/from-100-to-50-80-round-1-talks-done-rahul-gandhi-may-decide-congresss-final-seat-demand-from-sp-ws-l-10477658.html?comscorekw=jionews",
-      "title": "From 100+ To 50-80? Round 1 Talks Done, Rahul Gandhi May Decide Congress's Final Seat Demand From SP",
-      "domain": "news18.com",
-      "timestamp": "2026-12-22T03:00:57.588317+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('From 100+ To 50-80? Round 1 Talks Done, Rahul Gandhi May Decide Congress's Final Seat Demand From SP'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/parliament-winter-session-live-piyush-goyal-to-brief-lok-sabha-on-india-us-india-eu-and-india-canada-trade-deals-live-news-2026-12-22-143849",
-      "title": "Parliament Winter Session LIVE: Kharge's 'RSS Volunteer' Remark Sparks Uproar; Nadda Hits Back",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-22T07:30:48.196253+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "headline failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/india/who-added-sonia-gandhis-name-to-1980-voter-list-delhi-police-looks-for-then-blo-ero-ws-kl-10478166.html?comscorekw=jionews",
-      "title": "Who Added Sonia Gandhi's Name To 1980 Voter List? Delhi Police Looks For Then BLO, ERO",
-      "domain": "news18.com",
-      "timestamp": "2026-12-22T08:02:22.822272+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Who Added Sonia Gandhi's Name To 1980 Voter List? Delhi Police Looks For Then BLO, ERO'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/cities/mumbai-news/mumbai-techie-clones-railone-app-to-generate-fake-tickets-busted-with-65-bogus-passes-ws-l-10477917.html?comscorekw=jionews",
-      "title": "Mumbai Techie Clones RailOne App To Generate Fake Tickets, Busted With 65 Bogus Passes",
-      "domain": "news18.com",
-      "timestamp": "2026-12-22T08:07:49.364283+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/film-bodies-fwice-iftda-slam-naseeruddin-shah-over-dhurandhar-remark-demand-unconditional-public-apology-ws-l-10479184.html?comscorekw=jionews",
       "title": "Film Bodies Slam Naseeruddin Shah Over Dhurandhar Remark, Demand Unconditional Public Apology",
       "domain": "news18.com",
@@ -4663,9 +4564,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/no-more-free-run-for-big-tech-govt-proposes-sweeping-online-safety-rules-2026-12-24-144037",
+      "title": "No More Free Run For Big Tech? Govt Proposes Sweeping Online Safety Rules",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-24T13:46:39.066335+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No More Free Run For Big Tech? Govt Proposes Sweeping Online Safety Rules'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Shahnaz Husain Suggests Best Natural Ingredients to Look for in Winter Skincare Products",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/lifestyle/beauty/shahnaz-husain-suggests-best-natural-ingredients-to-look-for-in-winter-skincare-products-2026-12-24-144040",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "A beauty tip column regarding natural ingredients for winter skincare."
+      },
+      "classified_at": "2026-12-24T13:46:34.812320+00:00"
+    },
+    {
+      "title": "Man Arrested for Raping Married Woman at Knifepoint in Bhopal, Pressuring Her for Religious Conversion",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/man-arrested-for-raping-married-woman-at-knifepoint-in-bhopal-pressuring-her-for-religious-conversion-2026-12-24-144032",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Crime",
+        "reason": "A serious criminal incident involving rape and religious coercion."
+      },
+      "classified_at": "2026-12-24T13:46:34.812341+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
