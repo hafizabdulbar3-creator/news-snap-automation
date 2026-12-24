@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/markets/gift-nifty-crashes-380-points-signals-weak-opening-for-indian-stock-market-today-ws-l-10462033.html?comscorekw=jionews",
-      "title": "GIFT Nifty Crashes 380 Points, Signals Weak Opening For Indian Stock Market Today",
-      "headline": "GIFT Nifty Crashes 380 Points, Signals Weak Opening",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18117505121138549",
-      "timestamp": "2026-12-11T03:30:03.031976+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/myanmars-opium-nightmare-war-hunger-fuel-21-year-high-in-poppy-cultivation-reveals-un-report-ws-kl-10462138.html?comscorekw=jionews",
       "title": "Myanmar's Opium Nightmare: War, Hunger Fuel 21-Year High In Poppy Cultivation, Reveals UN Report",
       "headline": "Myanmar's Opium Cultivation Hits 21-Year High Due to War and Hunger",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17917623126604404",
       "timestamp": "2026-12-24T04:04:07.460278+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/catherine-pollard-becomes-first-woman-to-lead-un-sworn-in-as-caretaker-secretary-general-2026-12-24-144010",
+      "title": "Catherine Pollard Becomes First Woman To Lead UN, Sworn In As Caretaker Secretary-General",
+      "headline": "Catherine Pollard Becomes First Woman To Lead UN",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18070236281796971",
+      "timestamp": "2026-12-24T04:31:18.094979+00:00"
     }
   ],
   "processed": [
@@ -4665,7 +4665,52 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Achcha Nahi Lagta': Akhilesh Warns Congress Against Calling Allies 'Gaddars', Says It Could Help BJP",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/achcha-nahi-lagta-akhilesh-warns-congress-against-calling-allies-gaddars-says-it-could-help-bjp-ws-l-10481058.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A domestic political warning regarding party alliances in India, which is a notable regional story but lacks broad international consequence."
+      },
+      "classified_at": "2026-12-24T04:30:40.565729+00:00"
+    },
+    {
+      "title": "No Walk-In Darshan Booking At Sabarimala From December 25: What Changes For Pilgrims",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/kochi/no-walk-in-darshan-booking-at-sabarimala-from-december-25-what-changes-for-pilgrims-ws-l-10481033.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Religion",
+        "reason": "A policy change regarding temple darshan bookings in India, which is a specific local/regional administrative update."
+      },
+      "classified_at": "2026-12-24T04:30:40.565746+00:00"
+    },
+    {
+      "title": "In Big BJP Push In UP Ahead Of 2027 Polls, Jan Ashirwad Yatra To Cover 9,500 Km Across State",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/in-big-bjp-push-in-up-ahead-of-2027-polls-jan-ashirwad-yatra-to-cover-9500-km-across-state-ws-l-10481115.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A campaign activity announcement for a state-level election in India, which is a significant regional political event but not a major geopolitical one."
+      },
+      "classified_at": "2026-12-24T04:30:40.565750+00:00"
+    },
+    {
+      "title": "Allegedly Asked To Lose Gold Medal Bout, Wrestler Refuses And Pins Opponent In 45 Seconds At Nationals",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/other-sports/allegedly-asked-to-lose-gold-medal-bout-wrestler-refuses-and-pins-opponent-in-45-seconds-at-nationals-ws-lr-10481070.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A specific incident in a national sports tournament involving a dispute over a match result."
+      },
+      "classified_at": "2026-12-24T04:30:40.565753+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
