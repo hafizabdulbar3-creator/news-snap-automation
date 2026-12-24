@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/israel-s-new-pm-eisenkot-appoints-ben-yosef-as-cabinet-secretary-koby-haber-as-pmo-director-general-2026-12-11-143064",
-      "title": "Israel's New PM Eisenkot Appoints Ben Yosef as Cabinet Secretary, Koby Haber as PMO Director General",
-      "headline": "Israel's New PM Eisenkot Appoints Key Cabinet Secretaries",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17938194843421293",
-      "timestamp": "2026-12-11T15:12:53.390940+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/air-india-flight-hit-by-fog-flyers-can-now-get-full-refund-or-complimentary-rescheduling-ws-klrt-10463075.html?comscorekw=jionews",
       "title": "Air India Flight Hit By Fog? Flyers Can Now Get Full Refund Or Complimentary Rescheduling",
       "headline": "Air India Offers Full Refund Or Rescheduling For Fog Disruptions",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17870124564692491",
       "timestamp": "2026-12-24T15:38:27.461836+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/china-says-us-chip-bill-violates-trump-xi-understanding-warns-of-fresh-trade-retaliation-2026-12-24-144044",
+      "title": "China Says US Chip Bill Violates Trump-Xi Understanding, Warns of Fresh Trade Retaliation",
+      "headline": "China Warns of Trade Retaliation Over US Chip Bill",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18494788840113375",
+      "timestamp": "2026-12-24T16:04:26.834776+00:00"
     }
   ],
   "processed": [
@@ -4575,7 +4575,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No More Free Run For Big Tech? Govt Proposes Sweeping Online Safety Rules'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'These Are Kids' Movies': Joe Russo Defends Marvel Films Amid Avengers: Doomsday Criticism",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/hollywood/these-are-kids-movies-joe-russo-defends-marvel-films-amid-avengers-doomsday-criticism-ws-lt-10482314.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This is a commentary on a film franchise and a director's defense against criticism, which falls under entertainment news rather than major geopolitical or economic events."
+      },
+      "classified_at": "2026-12-24T16:04:02.305459+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
