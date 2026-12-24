@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/rainy-welcome-for-pm-modi-czech-pm-andrej-babis-holds-umbrella-for-indian-pm-video-goes-viral-2026-12-11-143024",
-      "title": "Rainy Welcome for PM Modi! Czech PM Andrej Babis Holds Umbrella for Indian PM, Video Goes Viral | WATCH",
-      "headline": "Czech PM Andrej Babis Holds Umbrella for PM Modi During Rainy Reception",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18029360435955094",
-      "timestamp": "2026-12-11T11:33:48.199019+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/karnataka-passes-new-cow-protection-bill-amid-bjp-protests-repeat-offenders-face-7-years-in-jail-10-lakh-fine-ws-klt-10462954.html?comscorekw=jionews",
       "title": "'7 Years In Jail, ₹10 Lakh Fine': Karnataka Passes New Cow Protection Bill Amid BJP Protests",
       "headline": "Karnataka Passes New Cow Protection Bill Amid BJP Protests",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17917167339482865",
       "timestamp": "2026-12-24T12:01:08.274684+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/air-india-to-more-than-double-international-flights-from-mumbai-by-april-2027-ceo-reveals-hub-strategy-2026-12-24-144024",
+      "title": "Air India To More Than Double International Flights From Mumbai By April 2027, CEO Reveals Hub Strategy",
+      "headline": "Air India To More Than Double International Flights From Mumbai By April 2027",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18083152220427744",
+      "timestamp": "2026-12-24T12:27:34.293863+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "Investigative piece on domestic policy and regulatory compliance."
       },
       "classified_at": "2026-12-24T10:15:49.630494+00:00"
-    },
-    {
-      "title": "Air India To More Than Double International Flights From Mumbai By April 2027, CEO Reveals Hub Strategy",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/air-india-to-more-than-double-international-flights-from-mumbai-by-april-2027-ceo-reveals-hub-strategy-2026-12-24-144024",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Corporate strategy and economic development news."
-      },
-      "classified_at": "2026-12-24T10:15:49.630501+00:00"
     },
     {
       "title": "Ollie Robinson Suggests England Attack Better Off Without Ben Stokes: 'We Flogged Ourselves Early On'",
