@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/canada-welcomes-modi-indian-diaspora-rolls-out-multilingual-welcome-kuchipudi-performance-ahead-of-pm-s-visit-2026-12-11-143017",
-      "title": "Indian Diaspora Welcomes PM Modi With Cultural Performances",
-      "headline": "Indian Diaspora Welcomes PM Modi With Cultural Performances",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17926432131463441",
-      "timestamp": "2026-12-11T06:42:28.897657+00:00"
-    },
-    {
       "url": "https://www.news18.com/business/economy/tvs-bharat-forge-two-business-family-disputes-both-in-court-but-two-different-routes-to-settlement-ws-l-10462355.html?comscorekw=jionews",
       "title": "TVS & Bharat Forge: Two Business Family Disputes, Both In Court, But Two Different Routes To Settlement",
       "headline": "TVS & Bharat Forge: Two Family Disputes, Two Different Court Routes",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122460071022058",
       "timestamp": "2026-12-24T07:09:17.441919+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/gaganyaan-mission-rs-6709-crore-spent-isro-targets-2028-for-first-crewed-flight-ws-kl-10481150.html?comscorekw=jionews",
+      "title": "Gaganyaan Mission: Rs 6,709 Crore Spent, ISRO Targets 2028 For First Crewed Flight",
+      "headline": "ISRO Spends Rs 6,709 Crore On Gaganyaan, Targets 2028 For First Crewed Flight",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18134552188830195",
+      "timestamp": "2026-12-24T07:36:12.156535+00:00"
     }
   ],
   "processed": [
@@ -4720,17 +4720,6 @@
         "reason": "The introduction of specific legislative bills in the Lok Sabha, which is standard parliamentary activity."
       },
       "classified_at": "2026-12-24T06:42:58.112297+00:00"
-    },
-    {
-      "title": "Gaganyaan Mission: Rs 6,709 Crore Spent, ISRO Targets 2028 For First Crewed Flight",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/gaganyaan-mission-rs-6709-crore-spent-isro-targets-2028-for-first-crewed-flight-ws-kl-10481150.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Science & Technology",
-        "reason": "A major scientific milestone update regarding a national space program (Gaganyaan) with significant technological and strategic importance."
-      },
-      "classified_at": "2026-12-24T06:42:58.112299+00:00"
     }
   ],
   "quota_cooldown": {
