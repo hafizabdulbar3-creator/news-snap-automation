@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/air-india-flight-hit-by-fog-flyers-can-now-get-full-refund-or-complimentary-rescheduling-ws-klrt-10463075.html?comscorekw=jionews",
-      "title": "Air India Flight Hit By Fog? Flyers Can Now Get Full Refund Or Complimentary Rescheduling",
-      "headline": "Air India Offers Full Refund Or Rescheduling For Fog Disruptions",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18111713063204035",
-      "timestamp": "2026-12-11T15:39:32.610602+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/iran-threats-could-force-ex-trump-adviser-john-bolton-to-serve-6-month-prison-term-under-tight-security-2026-12-11-143060",
       "title": "Iran Threats Could Force Ex-Trump Adviser John Bolton to Serve 6-Month Prison Term Under Tight Security",
       "headline": "Iran Threats Could Force Ex-Trump Adviser John Bolton to Serve 6-Month Prison Term",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18494788840113375",
       "timestamp": "2026-12-24T16:04:26.834776+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/hollywood/these-are-kids-movies-joe-russo-defends-marvel-films-amid-avengers-doomsday-criticism-ws-lt-10482314.html?comscorekw=jionews",
+      "title": "'These Are Kids' Movies': Joe Russo Defends Marvel Films Amid Avengers: Doomsday Criticism",
+      "headline": "Russo Defends Marvel Films as 'Kids' Movies Amid Criticism",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18121065101118961",
+      "timestamp": "2026-12-24T16:31:51.070392+00:00"
     }
   ],
   "processed": [
@@ -4575,19 +4575,7 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('No More Free Run For Big Tech? Govt Proposes Sweeping Online Safety Rules'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'These Are Kids' Movies': Joe Russo Defends Marvel Films Amid Avengers: Doomsday Criticism",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/hollywood/these-are-kids-movies-joe-russo-defends-marvel-films-amid-avengers-doomsday-criticism-ws-lt-10482314.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "This is a commentary on a film franchise and a director's defense against criticism, which falls under entertainment news rather than major geopolitical or economic events."
-      },
-      "classified_at": "2026-12-24T16:04:02.305459+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
