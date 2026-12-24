@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/karnatakas-caste-census-returns-to-haunt-congress-and-this-time-its-own-legislator-has-questions-ws-l-10461496.html?comscorekw=jionews",
-      "title": "Karnataka's Caste Census Returns: Why Congress MLC Has Questions Over Delay In Survey's Release",
-      "headline": "Congress MLC Questions Delay In Karnataka Caste Census Release",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17942055981126671",
-      "timestamp": "2026-12-11T02:17:09.531596+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/planning-to-work-in-us-trump-s-new-h-1b-rule-raises-minimum-wage-benchmarks-indian-tech-workers-in-focus-2026-12-11-143012",
       "title": "New US H-1B Rule Raises Minimum Wage Benchmarks Up to 30 Percent",
       "headline": "Trump Administration Finalizes New H-1B Wage Rule Raising Benchmarks Up to 30%",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18085244903570615",
       "timestamp": "2026-12-24T03:11:26.178332+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/food-safety-red-flags-in-mumbai-pune-and-across-maharashtra-fda-suspends-16-licences-8-arrested-ws-l-10480979.html?comscorekw=jionews",
+      "title": "Food Safety Red Flags In Mumbai, Pune And Across Maharashtra: FDA Suspends 16 Licences, 8 Arrested",
+      "headline": "Maharashtra FDA Suspends 16 Licences Over Food Safety Violations",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18039462434907370",
+      "timestamp": "2026-12-24T03:37:51.396338+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "A corporate milestone involving a major airline and a political figure is a notable business and travel story, but lacks broad geopolitical consequence."
       },
       "classified_at": "2026-12-24T03:10:51.337770+00:00"
-    },
-    {
-      "title": "Food Safety Red Flags In Mumbai, Pune And Across Maharashtra: FDA Suspends 16 Licences, 8 Arrested",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/food-safety-red-flags-in-mumbai-pune-and-across-maharashtra-fda-suspends-16-licences-8-arrested-ws-l-10480979.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Public Health",
-        "reason": "A regional food safety crackdown involving arrests is a legitimate public interest story, but is confined to a specific state and does not meet the threshold for a major international event."
-      },
-      "classified_at": "2026-12-24T03:10:51.337775+00:00"
     }
   ],
   "quota_cooldown": {
