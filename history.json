@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/myanmars-opium-nightmare-war-hunger-fuel-21-year-high-in-poppy-cultivation-reveals-un-report-ws-kl-10462138.html?comscorekw=jionews",
-      "title": "Myanmar's Opium Nightmare: War, Hunger Fuel 21-Year High In Poppy Cultivation, Reveals UN Report",
-      "headline": "Myanmar's Opium Cultivation Hits 21-Year High Due to War and Hunger",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17963723694016500",
-      "timestamp": "2026-12-11T03:56:02.975661+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/rats-head-complaint-rodent-droppings-cockroaches-maharashtra-fdas-alarming-food-safety-findings-ws-l-10462097.html?comscorekw=jionews",
       "title": "Rat's Head Complaint, Rodent Droppings, Cockroaches: Maharashtra FDA's Alarming Food Safety Findings",
       "headline": "Rats, Cockroaches, and Expired Food: Maharashtra FDA Inspections Reveal Alarming Findings",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18070236281796971",
       "timestamp": "2026-12-24T04:31:18.094979+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/achcha-nahi-lagta-akhilesh-warns-congress-against-calling-allies-gaddars-says-it-could-help-bjp-ws-l-10481058.html?comscorekw=jionews",
+      "title": "'Achcha Nahi Lagta': Akhilesh Warns Congress Against Calling Allies 'Gaddars', Says It Could Help BJP",
+      "headline": "Akhilesh Yadav Warns Congress Against Calling Allies 'Gaddars",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18150757252590133",
+      "timestamp": "2026-12-24T04:57:10.711039+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Achcha Nahi Lagta': Akhilesh Warns Congress Against Calling Allies 'Gaddars', Says It Could Help BJP",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/achcha-nahi-lagta-akhilesh-warns-congress-against-calling-allies-gaddars-says-it-could-help-bjp-ws-l-10481058.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A domestic political warning regarding party alliances in India, which is a notable regional story but lacks broad international consequence."
-      },
-      "classified_at": "2026-12-24T04:30:40.565729+00:00"
-    },
     {
       "title": "No Walk-In Darshan Booking At Sabarimala From December 25: What Changes For Pilgrims",
       "domain": "news18.com",
