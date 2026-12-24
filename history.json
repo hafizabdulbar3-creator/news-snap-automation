@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/karnataka-passes-new-cow-protection-bill-amid-bjp-protests-repeat-offenders-face-7-years-in-jail-10-lakh-fine-ws-klt-10462954.html?comscorekw=jionews",
-      "title": "'7 Years In Jail, ₹10 Lakh Fine': Karnataka Passes New Cow Protection Bill Amid BJP Protests",
-      "headline": "Karnataka Passes New Cow Protection Bill Amid BJP Protests",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18402190189161432",
-      "timestamp": "2026-12-11T11:59:48.480285+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/cricket/bbl-ready-to-make-historic-india-debut-as-renegades-take-on-defending-champions-scorchers-in-chennai-2026-12-11-143055",
       "title": "BBL Ready to Make Historic India Debut as Renegades Take on Defending Champions Scorchers in Chennai",
       "headline": "BBL Makes Historic India Debut in Chennai",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18083152220427744",
       "timestamp": "2026-12-24T12:27:34.293863+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/inside-indias-multi-tier-religious-networks-why-funding-trails-and-fcra-violations-matter-exclusive-ws-kl-10481821.html?comscorekw=jionews",
+      "title": "Inside India's Multi-Tier Religious Networks: Why Funding Trails And FCRA Violations Matter | Exclusive",
+      "headline": "Inside India's Multi-Tier Religious Networks: Why Funding Trails And FCRA Violations Matter",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18130260551293395",
+      "timestamp": "2026-12-24T12:54:11.449185+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Inside India's Multi-Tier Religious Networks: Why Funding Trails And FCRA Violations Matter | Exclusive",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/inside-indias-multi-tier-religious-networks-why-funding-trails-and-fcra-violations-matter-exclusive-ws-kl-10481821.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Investigative piece on domestic policy and regulatory compliance."
-      },
-      "classified_at": "2026-12-24T10:15:49.630494+00:00"
-    },
     {
       "title": "Ollie Robinson Suggests England Attack Better Off Without Ben Stokes: 'We Flogged Ourselves Early On'",
       "domain": "news18.com",
