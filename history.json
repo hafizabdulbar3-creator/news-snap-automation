@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/from-puli-to-politics-how-tiger-kumar-became-tamil-nadus-hottest-political-property-ws-l-10462657.html?comscorekw=jionews",
-      "title": "From 'Puli' To Politics: How Tiger Kumar Became Tamil Nadu's Hottest Political Property",
-      "headline": "From 'Puli' To Politics: Tiger Kumar's Viral Rise",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18066526928799695",
-      "timestamp": "2026-12-11T08:26:33.955039+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/manipur-polls-2027-ec-announces-webcasting-at-all-3078-polling-stations-2026-12-11-143034",
       "title": "Manipur 2027 Polls Set For 100% Webcasting Across Booths",
       "headline": "EC Announces 100% Webcasting For Manipur 2027 Polls",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17919799956480620",
       "timestamp": "2026-12-24T08:56:07.798483+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/bjp-top-brass-backs-bhajan-lal-sharma-amid-rajasthan-leadership-buzz-keeps-watch-on-dissent-ws-l-10481279.html?comscorekw=jionews",
+      "title": "BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On 'Dissent'",
+      "headline": "BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18134962753875581",
+      "timestamp": "2026-12-24T09:23:13.840317+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On 'Dissent'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/bjp-top-brass-backs-bhajan-lal-sharma-amid-rajasthan-leadership-buzz-keeps-watch-on-dissent-ws-l-10481279.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Internal party dynamics and leadership speculation within a major political party."
-      },
-      "classified_at": "2026-12-24T06:42:58.112291+00:00"
-    },
     {
       "title": "Nirmala Sitharaman To Introduce Banking Governance Bill, Move 3 GST Bills In Lok Sabha Today",
       "domain": "republicworld.com",
