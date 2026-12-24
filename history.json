@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/who-is-gadi-eisenkot-israel-s-new-pm-who-replaced-benjamin-netanyahu-after-nearly-two-decades-in-power-2026-12-11-143019",
-      "title": "Who Is Gadi Eisenkot? Israel's New PM Who Replaced Benjamin Netanyahu After Nearly Two Decades In Power",
-      "headline": "Who Is Gadi Eisenkot? Israel's New PM After Netanyahu",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18206144290378316",
-      "timestamp": "2026-12-11T06:16:27.306011+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/canada-welcomes-modi-indian-diaspora-rolls-out-multilingual-welcome-kuchipudi-performance-ahead-of-pm-s-visit-2026-12-11-143017",
       "title": "Indian Diaspora Welcomes PM Modi With Cultural Performances",
       "headline": "Indian Diaspora Welcomes PM Modi With Cultural Performances",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920049415488123",
       "timestamp": "2026-12-24T06:43:18.517758+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/bangladesh-earthquake-tremors-felt-in-assam-meghalaya-ws-l-10481306.html?comscorekw=jionews",
+      "title": "5.1 magnitude earthquake strikes Bangladesh, tremors felt in Meghalaya, Assam",
+      "headline": "Magnitude 5.1 Earthquake Strikes Bangladesh, Tremors Felt in Northeast",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18122460071022058",
+      "timestamp": "2026-12-24T07:09:17.441919+00:00"
     }
   ],
   "processed": [
@@ -4676,17 +4676,6 @@
         "reason": "A message from the Prime Minister regarding internal party strategy and public messaging, which is a standard political activity."
       },
       "classified_at": "2026-12-24T06:42:58.112265+00:00"
-    },
-    {
-      "title": "5.1 magnitude earthquake strikes Bangladesh, tremors felt in Meghalaya, Assam",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/bangladesh-earthquake-tremors-felt-in-assam-meghalaya-ws-l-10481306.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A significant natural disaster with a magnitude of 5.1 affecting a densely populated region, causing tremors in neighboring states."
-      },
-      "classified_at": "2026-12-24T06:42:58.112282+00:00"
     },
     {
       "title": "Delhi Fog Horror: Speeding Car Crashes Into Pole, Overturns Near India Gate; 2 Critically Injured",
