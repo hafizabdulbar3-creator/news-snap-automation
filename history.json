@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/mumbai-parents-want-fda-action-on-school-food-surprise-checks-pta-monitoring-among-demands-ws-l-10462255.html?comscorekw=jionews",
-      "title": "Mumbai Parents Want FDA Action On School Food: Surprise Checks, PTA Monitoring Among Demands",
-      "headline": "Mumbai Parents Demand FDA Action On School Food",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17899533609653845",
-      "timestamp": "2026-12-11T04:58:18.505395+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/outstanding-talks-pm-modi-announces-india-czech-strategic-partnership-sets-5-year-trade-target-ws-kl-10462234.html?comscorekw=jionews",
       "title": "'Outstanding Talks': PM Modi Announces India-Czech Strategic Partnership, Sets 5-Year Trade Target",
       "headline": "PM Modi Announces India-Czech Strategic Partnership, Sets 5-Year Trade Target",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18182299285456334",
       "timestamp": "2026-12-24T05:24:10.833671+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/in-big-bjp-push-in-up-ahead-of-2027-polls-jan-ashirwad-yatra-to-cover-9500-km-across-state-ws-l-10481115.html?comscorekw=jionews",
+      "title": "In Big BJP Push In UP Ahead Of 2027 Polls, Jan Ashirwad Yatra To Cover 9,500 Km Across State",
+      "headline": "BJP Launches Jan Ashirwad Yatra Across UP Ahead Of 2027 Polls",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17922232686559869",
+      "timestamp": "2026-12-24T05:50:14.986204+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "In Big BJP Push In UP Ahead Of 2027 Polls, Jan Ashirwad Yatra To Cover 9,500 Km Across State",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/in-big-bjp-push-in-up-ahead-of-2027-polls-jan-ashirwad-yatra-to-cover-9500-km-across-state-ws-l-10481115.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A campaign activity announcement for a state-level election in India, which is a significant regional political event but not a major geopolitical one."
-      },
-      "classified_at": "2026-12-24T04:30:40.565750+00:00"
-    },
     {
       "title": "Allegedly Asked To Lose Gold Medal Bout, Wrestler Refuses And Pins Opponent In 45 Seconds At Nationals",
       "domain": "news18.com",
