@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/india-malaysia-defence-ties-gain-momentum-11th-army-staff-talks-focus-on-joint-drills-new-technologies-and-military-cooperation-2026-12-11-143042",
-      "title": "India And Malaysia Deepen Defence Ties During Eleventh Army Staff Talks",
-      "headline": "India And Malaysia Deepen Defence Ties During Eleventh Army Staff Talks",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18150165163582468",
-      "timestamp": "2026-12-11T09:50:01.068918+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/from-ai-to-energy-security-trump-s-3-big-priorities-for-2026-g20-summit-as-pm-modi-heads-to-miami-2026-12-11-143025",
       "title": "From AI to Energy Security: Trump's 3 Big Priorities for 2026 G20 Summit as PM Modi Heads to Miami",
       "headline": "Trump Outlines AI, Energy Security, Growth as 2026 G20 Priorities",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18141937621632151",
       "timestamp": "2026-12-24T10:16:17.100985+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/13-killed-in-suspected-suicide-bombing-at-funeral-in-pakistan-s-khyber-pakhtunkhwa-amid-afghan-tensions-2026-12-24-144026",
+      "title": "13 Killed In Suspected Suicide Bombing At Funeral In Pakistan's Khyber Pakhtunkhwa Amid Afghan Tensions",
+      "headline": "13 Killed In Suspected Suicide Bombing At Funeral In Pakistan",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18093826199281982",
+      "timestamp": "2026-12-24T10:41:55.584408+00:00"
     }
   ],
   "processed": [
@@ -4698,17 +4698,6 @@
         "reason": "Investigative piece on domestic policy and regulatory compliance."
       },
       "classified_at": "2026-12-24T10:15:49.630494+00:00"
-    },
-    {
-      "title": "13 Killed In Suspected Suicide Bombing At Funeral In Pakistan's Khyber Pakhtunkhwa Amid Afghan Tensions",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/13-killed-in-suspected-suicide-bombing-at-funeral-in-pakistan-s-khyber-pakhtunkhwa-amid-afghan-tensions-2026-12-24-144026",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major terrorist attack resulting in multiple casualties occurring in a conflict zone."
-      },
-      "classified_at": "2026-12-24T10:15:49.630497+00:00"
     },
     {
       "title": "Lakshadweep Administration Denies Blockade Claims, Says Essential Supplies Continue To Reach Islands",
