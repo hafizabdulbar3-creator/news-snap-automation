@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/man-raises-alarm-over-alleged-scam-outside-chennai-us-consulate-dont-let-anyone-exploit-your-anxiety-ws-lt-10462528.html?comscorekw=jionews",
-      "title": "Visa Applicant Warns Of Locker Scam Outside US Consulate",
-      "headline": "Visa Applicant Warns Of Locker Scam Outside US Consulate",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17879995503586507",
-      "timestamp": "2026-12-11T10:41:46.205515+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/cricket/bcci-warns-gautam-gambhir-over-nri-remark-apologises-to-former-cricketers-amid-growing-controversy-2026-12-11-143052",
       "title": "BCCI Warns Gautam Gambhir Over NRI Remark, Apologises to Former Cricketers Amid Growing Controversy",
       "headline": "BCCI Warns Gambhir Over NRI Remark, Apologises to Former Cricketers",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18424242898084099",
       "timestamp": "2026-12-24T11:08:19.453116+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/lakshadweep-administration-denies-blockade-claims-says-essential-supplies-continue-to-reach-islands-2026-12-24-144023",
+      "title": "Lakshadweep Administration Denies Blockade Claims, Says Essential Supplies Continue To Reach Islands",
+      "headline": "Lakshadweep Administration Denies Blockade Claims, Says Supplies Reach Islands",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18158580148540137",
+      "timestamp": "2026-12-24T11:34:46.787944+00:00"
     }
   ],
   "processed": [
@@ -4687,17 +4687,6 @@
         "reason": "Investigative piece on domestic policy and regulatory compliance."
       },
       "classified_at": "2026-12-24T10:15:49.630494+00:00"
-    },
-    {
-      "title": "Lakshadweep Administration Denies Blockade Claims, Says Essential Supplies Continue To Reach Islands",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/lakshadweep-administration-denies-blockade-claims-says-essential-supplies-continue-to-reach-islands-2026-12-24-144023",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "Administrative response to a local dispute regarding supply chains."
-      },
-      "classified_at": "2026-12-24T10:15:49.630499+00:00"
     },
     {
       "title": "Air India To More Than Double International Flights From Mumbai By April 2027, CEO Reveals Hub Strategy",
