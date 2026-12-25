@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cricket/gill-bumrah-out-5-players-in-complete-changes-in-india-odi-squad-for-zimbabwe-series-ws-klnt-10479503.html?comscorekw=jionews",
-      "title": "Gill & Bumrah OUT, 5 Players IN: Complete Changes In India ODI Squad For Zimbabwe Series",
-      "domain": "news18.com",
-      "timestamp": "2026-12-23T05:29:45.765108+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Headline appears clipped/incomplete (ends with trailing connector 'IN')."
-    },
-    {
       "url": "https://www.republicworld.com/india/amit-shah-arrives-in-ayodhya-to-visit-ram-mandir-welcomed-by-bjp-workers-2026-12-23-143966",
       "title": "Amit Shah Inaugurates Hutatma Smarak at Ayodhya, Commemorates Sacrifice of Kar Sevaks",
       "domain": "republicworld.com",
@@ -4564,6 +4555,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/television/qazi-touqeer-reacts-to-bigg-boss-20-vote-rigging-allegations-mujhe-lag-raha-hai-main-amar-ho-gaya-ws-l-10482858.html?comscorekw=jionews",
+      "title": "Qazi Touqeer Reacts To Bigg Boss 20 Vote Rigging Allegations: 'Mujhe Lag Raha Hai Main Amar Ho Gaya'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-25T07:29:29.200892+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains unverified allegation ('Qazi Touqeer Reacts To Bigg Boss 20 Vote Rigging Allegations: 'Mujhe Lag Raha Hai Main Amar Ho Gaya''), but generated post converts it to an established fact without attribution."
     }
   ],
   "classified_pool": [],
