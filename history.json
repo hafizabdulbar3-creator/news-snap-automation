@@ -4586,11 +4586,11 @@
   "token_metadata": {
     "token_type": "bearer",
     "expires_in": 5184000,
-    "refreshed_at": "2026-12-24T10:51:45.986345+00:00",
-    "expires_at": "2027-02-22T10:51:45.986345+00:00",
+    "refreshed_at": "2026-12-25T10:59:45.569122+00:00",
+    "expires_at": "2027-02-23T10:59:45.569122+00:00",
     "secret_updated": true,
     "secret_status": "UPDATED_SUCCESSFULLY",
     "status": "HEALTHY",
-    "updated_at": "2026-12-24T10:51:47.193877+00:00"
+    "updated_at": "2026-12-25T10:59:46.922847+00:00"
   }
 }
