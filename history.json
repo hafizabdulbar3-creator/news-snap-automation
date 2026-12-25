@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/yusuf-pathan-files-defamation-suit-against-mahua-moitra-over-traitor-remark-seeks-rs-2-crore-damages-2026-12-22-143916",
-      "title": "Yusuf Pathan Files Defamation Suit Against Mahua Moitra Over 'Traitor' Remark, Seeks Rs 2 Crore Damages",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-22T22:32:36.748831+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.republicworld.com/world-news/netanyahu-draws-red-lines-on-gaza-criticises-israel-pm-eisenkot-ahead-of-trump-meeting-2026-12-23-143932",
       "title": "Netanyahu Draws 'Red Lines' on Gaza, Criticises Israel PM Eisenkot Ahead of Trump Meeting",
       "domain": "republicworld.com",
@@ -4573,6 +4564,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/sports/batters-not-taking-responsibility-sri-lanka-captain-kusal-mendis-after-30-run-defeat-against-india-2026-12-25-144059",
+      "title": "'Batters Not Taking Responsibility': Sri Lanka Captain Kusal Mendis After 30-Run Defeat Against India",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-25T00:53:51.865812+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
