@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-ncr-weather-alert-more-rain-today-imd-warns-of-3-4c-temperature-drop-ws-l-10463485.html?comscorekw=jionews",
-      "title": "Delhi-NCR Weather Alert: More Rain Today, IMD Warns Of 3-4°C Temperature Drop",
-      "headline": "IMD Issues Delhi-NCR Weather Alert: Heavy Rain And 3-4°C Drop Expected",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120909230031298",
-      "timestamp": "2026-12-12T03:33:28.255119+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/we-dream-we-deliver-pm-modis-powerful-message-to-the-world-from-toronto-2026-12-12-143087",
       "title": "'We Dream, We Deliver': PM Modi's Powerful Message To The World From Toronto",
       "headline": "PM Modi Addresses 30,000 Diaspora Members In Toronto",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18141390137497335",
       "timestamp": "2026-12-25T07:03:41.207789+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/ujjain-airport-in-cms-home-turf-clears-green-hurdle-after-wildlife-river-concerns-exclusive-ws-l-10482984.html?comscorekw=jionews",
+      "title": "Ujjain Airport In CM's Home Turf Clears Green Hurdle After Wildlife, River Concerns | Exclusive",
+      "headline": "Ujjain Airport Clears Green Hurdle Ahead of Simhastha Mahakumbh",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18417704770089206",
+      "timestamp": "2026-12-25T07:35:15.907004+00:00"
     }
   ],
   "processed": [
