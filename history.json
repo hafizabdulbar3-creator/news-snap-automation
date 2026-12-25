@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/maharashtra-factory-horror-nitric-acid-gas-leak-kills-5-workers-11-injured-at-sambhajinagar-chemical-plant-2026-12-12-143104",
-      "title": "Nitric Acid Gas Leak at Chemical Plant Kills Five Workers and Injures Eleven",
-      "headline": "Nitric Acid Gas Leak Kills Five Workers at Chemical Plant",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18124789843966253",
-      "timestamp": "2026-12-12T06:36:01.484620+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/abhishek-banerjees-car-surrounded-by-protesters-in-joka-eggs-hurled-at-vehicle-ws-l-10463803.html?comscorekw=jionews",
       "title": "Mob attacks Abhishek Banerjee's convoy with sticks, raises 'chor chor' slogan",
       "headline": "Mob attacks Abhishek Banerjee's convoy with sticks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18089762117711434",
       "timestamp": "2026-12-25T11:05:43.841332+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/taiwan-rejects-china-s-one-country-two-systems-model-warns-against-beijing-s-control-2026-12-25-144085",
+      "title": "Taiwan Rejects China's 'One Country, Two Systems' Model, Warns against Beijing's Control",
+      "headline": "Taiwan Rejects China's 'One Country, Two Systems' Model",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18103297370112287",
+      "timestamp": "2026-12-25T11:42:52.051558+00:00"
     }
   ],
   "processed": [
@@ -4566,7 +4566,41 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains unverified allegation ('Qazi Touqeer Reacts To Bigg Boss 20 Vote Rigging Allegations: 'Mujhe Lag Raha Hai Main Amar Ho Gaya''), but generated post converts it to an established fact without attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Awami League Calls Two-Day Lockdown in Bangladesh Amid Tensions over Sheikh Hasina's Return Plan",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/awami-league-calls-two-day-lockdown-in-bangladesh-amid-tensions-over-sheikh-hasinas-return-plan-2026-12-25-144084",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A two-day lockdown in Bangladesh due to tensions over a political figure's return plan indicates potential instability and significant political unrest in a populous nation."
+      },
+      "classified_at": "2026-12-25T11:42:28.601436+00:00"
+    },
+    {
+      "title": "Atal Bihari Vajpayee Statue Unveiled in Kolkata, Sukanta Majumdar Seeks Renaming of Square as Atal Chowk",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/atal-bihari-vajpayee-statue-unveiled-in-kolkata-sukanta-majumdar-seeks-renaming-of-square-as-atal-chowk-2026-12-25-144086",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "The unveiling of a statue and a local proposal to rename a square is a regional political event of local significance rather than a matter of broad international consequence."
+      },
+      "classified_at": "2026-12-25T11:42:28.601439+00:00"
+    },
+    {
+      "title": "Punjab anti-drug activist killed with swords and lathis; 7 held",
+      "domain": "timesnownews.com",
+      "url": "https://www.timesnownews.com/india/punjab-anti-drug-activist-murdered-in-sangrur-village-8-accused-arrested-article-156725042",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The killing of an activist and the arrest of suspects is a serious crime story, but it is classified as a regional/local event rather than a major geopolitical or international crisis."
+      },
+      "classified_at": "2026-12-25T11:42:28.601441+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
