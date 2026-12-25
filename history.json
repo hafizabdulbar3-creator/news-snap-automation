@@ -4564,6 +4564,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/unknown-characters-ram-gopal-varma-takes-a-veiled-dig-at-siddharth-anands-king-praises-aditya-dhar-ws-klt-10483378.html?comscorekw=jionews",
+      "title": "'Unknown Characters': Ram Gopal Varma Takes A Veiled Dig At Siddharth Anand's King, Praises Aditya Dhar?",
+      "domain": "news18.com",
+      "timestamp": "2026-12-25T14:05:04.778092+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
