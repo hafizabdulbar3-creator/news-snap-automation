@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/world/sheikh-hasina-a-dead-episode-in-bangladesh-says-dhaka-minister-sees-reset-with-india-in-2027-ws-kl-10479435.html?comscorekw=jionews",
-      "title": "Sheikh Hasina A 'Dead Episode' In Bangladesh, Says Dhaka Minister, Sees Reset With India In 2027",
-      "domain": "news18.com",
-      "timestamp": "2026-12-23T03:34:03.419615+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/cities/shimla/white-christmas-in-himachal-snowfall-forecast-for-shimla-manali-39-roads-blocked-across-state-ws-l-10479357.html?comscorekw=jionews",
-      "title": "White Christmas In Himachal? Snowfall Forecast For Shimla, Manali; 39 Roads Blocked Across State",
-      "domain": "news18.com",
-      "timestamp": "2026-12-23T03:39:18.684410+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('White Christmas In Himachal? Snowfall Forecast For Shimla, Manali; 39 Roads Blocked Across State'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
       "url": "https://www.news18.com/cricket/gill-bumrah-out-5-players-in-complete-changes-in-india-odi-squad-for-zimbabwe-series-ws-klnt-10479503.html?comscorekw=jionews",
       "title": "Gill & Bumrah OUT, 5 Players IN: Complete Changes In India ODI Squad For Zimbabwe Series",
       "domain": "news18.com",
@@ -4570,6 +4552,15 @@
       "title": "Two Men Open Fire Outside Delhi's Greater Kailash Gym, Flee; Police Launch Probe",
       "domain": "news18.com",
       "timestamp": "2026-12-25T03:26:45.190928+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/cities/ghaziabad/ghaziabad-hit-and-run-one-killed-after-speeding-car-runs-over-bikers-on-nh-24-driver-flees-ws-l-10482708.html?comscorekw=jionews",
+      "title": "Ghaziabad Hit-And-Run: One Killed After Speeding Car Runs Over Bikers On NH-24; Driver Flees",
+      "domain": "news18.com",
+      "timestamp": "2026-12-25T04:13:56.903866+00:00",
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
