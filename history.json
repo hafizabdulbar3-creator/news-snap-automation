@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/world-news/netanyahu-draws-red-lines-on-gaza-criticises-israel-pm-eisenkot-ahead-of-trump-meeting-2026-12-23-143932",
-      "title": "Netanyahu Draws 'Red Lines' on Gaza, Criticises Israel PM Eisenkot Ahead of Trump Meeting",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-23T03:02:21.970497+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 18."
-    },
-    {
       "url": "https://www.news18.com/world/sheikh-hasina-a-dead-episode-in-bangladesh-says-dhaka-minister-sees-reset-with-india-in-2027-ws-kl-10479435.html?comscorekw=jionews",
       "title": "Sheikh Hasina A 'Dead Episode' In Bangladesh, Says Dhaka Minister, Sees Reset With India In 2027",
       "domain": "news18.com",
@@ -4573,6 +4564,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/two-men-open-fire-outside-delhis-greater-kailash-gym-flee-police-launch-probe-ws-l-10482633.html?comscorekw=jionews",
+      "title": "Two Men Open Fire Outside Delhi's Greater Kailash Gym, Flee; Police Launch Probe",
+      "domain": "news18.com",
+      "timestamp": "2026-12-25T03:26:45.190928+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
