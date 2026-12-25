@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/twishas-parents-get-fresh-hope-as-supreme-court-moves-trial-from-bhopal-to-delhi-after-fathers-plea-2026-12-11-143073",
-      "title": "Twisha's Parents Get Fresh Hope As Supreme Court Moves Trial From Bhopal To Delhi After Father's Plea",
-      "headline": "Supreme Court Moves Twisha Sharma Trial To Delhi After Father's Plea",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18006769230038324",
-      "timestamp": "2026-12-11T20:26:35.257326+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/gunfire-at-milwaukee-islamic-centre-multiple-feared-injured-suspected-gunman-dead-2026-12-11-143075",
       "title": "Gunfire At Milwaukee Islamic Centre: Multiple Feared Injured, Suspected Gunman Dead",
       "headline": "Gunfire At Milwaukee Islamic Centre: Multiple Feared Injured, Suspect Dead",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18084832610388232",
       "timestamp": "2026-12-25T01:41:38.679616+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/taiwan-detects-7-chinese-military-aircraft-sorties-8-navy-vessels-around-island-all-cross-median-line-2026-12-25-144068",
+      "title": "Taiwan Detects 7 Chinese Military Aircraft Sorties, 8 Navy Vessels Around Island; All Cross Median Line",
+      "headline": "Taiwan Detects 7 Chinese Military Aircraft Sorties, 8 Navy Vessels",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17910640293355876",
+      "timestamp": "2026-12-25T02:07:53.703297+00:00"
     }
   ],
   "processed": [
@@ -4575,7 +4575,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Mid-Air Horror In Indonesia: Smoke And Flames In Cabin Force Pelita Air Flight To Make Emergency Landing",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/mid-air-horror-in-indonesia-smoke-and-flames-in-cabin-force-pelita-air-flight-to-make-emergency-landing-2026-12-25-144065",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Transport",
+        "reason": "A major aviation incident involving an emergency landing, which is a significant safety event, though not a geopolitical crisis."
+      },
+      "classified_at": "2026-12-25T02:07:29.863637+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
