@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-congress-goes-for-temple-run-in-up-but-showers-praise-on-jinnah-2026-12-12-143105",
-      "title": "Debate With Arnab: Congress Goes For Temple Run In UP But Showers Praise On Jinnah",
-      "headline": "Congress Targets Temple Vote In UP But Praises Jinnah",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18116744327227762",
-      "timestamp": "2026-12-12T07:33:23.252985+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/rahul-gandhi-s-underlying-sentiments-pro-pakistan-bjp-attacks-congress-over-rajendra-pal-gautam-s-jinnah-remark-2026-12-12-143113",
       "title": "BJP Slams Congress Over Jinnah Remark",
       "headline": "BJP Slams Congress Over Jinnah Remark",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18087529277358905",
       "timestamp": "2026-12-25T12:08:58.761590+00:00"
+    },
+    {
+      "url": "https://www.timesnownews.com/india/punjab-anti-drug-activist-murdered-in-sangrur-village-8-accused-arrested-article-156725042",
+      "title": "Punjab anti-drug activist killed with swords and lathis; 7 held",
+      "headline": "Anti-drug activist killed with swords and lathis in Punjab",
+      "domain": "timesnownews.com",
+      "published": true,
+      "media_id": "18127465711936061",
+      "timestamp": "2026-12-25T12:41:07.205915+00:00"
     }
   ],
   "processed": [
@@ -4577,17 +4577,6 @@
         "reason": "The unveiling of a statue and a local proposal to rename a square is a regional political event of local significance rather than a matter of broad international consequence."
       },
       "classified_at": "2026-12-25T11:42:28.601439+00:00"
-    },
-    {
-      "title": "Punjab anti-drug activist killed with swords and lathis; 7 held",
-      "domain": "timesnownews.com",
-      "url": "https://www.timesnownews.com/india/punjab-anti-drug-activist-murdered-in-sangrur-village-8-accused-arrested-article-156725042",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The killing of an activist and the arrest of suspects is a serious crime story, but it is classified as a regional/local event rather than a major geopolitical or international crisis."
-      },
-      "classified_at": "2026-12-25T11:42:28.601441+00:00"
     }
   ],
   "quota_cooldown": {
