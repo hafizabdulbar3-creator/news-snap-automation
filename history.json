@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/ukraine-s-zelenskyy-says-he-s-afraid-of-the-presidential-election-in-france-here-s-why-2026-12-12-143097",
-      "title": "Ukraine's Zelenskyy Says He's 'Afraid' of the Presidential Election in France | Here's Why",
-      "headline": "Zelenskyy Expresses Fear Over French Presidential Election",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18041786807657996",
-      "timestamp": "2026-12-12T04:51:31.460951+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/two-killed-several-injured-in-shooting-outside-dombivli-hospital-old-rivalry-suspected-ws-l-10463580.html?comscorekw=jionews",
       "title": "Two Killed, Several Injured In Shooting Outside Dombivli Hospital; Old Rivalry Suspected",
       "headline": "Two Killed, Several Injured In Shooting Outside Dombivli Hospital",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17922322626264593",
       "timestamp": "2026-12-25T08:27:48.822873+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-ivf-clinics-under-scanner-karnataka-forms-task-forces-to-crack-down-on-illegal-egg-harvesting-ws-l-10483019.html?comscorekw=jionews",
+      "title": "Bengaluru IVF Clinics Under Scanner: Karnataka Forms Task Forces To Crack Down On Illegal Egg Harvesting",
+      "headline": "Karnataka Forms Task Forces To Crack Down On Illegal Egg Harvesting",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18121341974024802",
+      "timestamp": "2026-12-25T09:25:55.276530+00:00"
     }
   ],
   "processed": [
