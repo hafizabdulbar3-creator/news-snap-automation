@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/abhishek-banerjees-car-surrounded-by-protesters-in-joka-eggs-hurled-at-vehicle-ws-l-10463803.html?comscorekw=jionews",
-      "title": "Mob attacks Abhishek Banerjee's convoy with sticks, raises 'chor chor' slogan",
-      "headline": "Mob attacks Abhishek Banerjee's convoy with sticks",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120557774611334",
-      "timestamp": "2026-12-12T07:07:53.754904+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-congress-goes-for-temple-run-in-up-but-showers-praise-on-jinnah-2026-12-12-143105",
       "title": "Debate With Arnab: Congress Goes For Temple Run In UP But Showers Praise On Jinnah",
       "headline": "Congress Targets Temple Vote In UP But Praises Jinnah",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18103297370112287",
       "timestamp": "2026-12-25T11:42:52.051558+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/awami-league-calls-two-day-lockdown-in-bangladesh-amid-tensions-over-sheikh-hasinas-return-plan-2026-12-25-144084",
+      "title": "Awami League Calls Two-Day Lockdown in Bangladesh Amid Tensions over Sheikh Hasina's Return Plan",
+      "headline": "Awami League Calls Two-Day Lockdown in Bangladesh Amid Tensions",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18087529277358905",
+      "timestamp": "2026-12-25T12:08:58.761590+00:00"
     }
   ],
   "processed": [
@@ -4567,17 +4567,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Awami League Calls Two-Day Lockdown in Bangladesh Amid Tensions over Sheikh Hasina's Return Plan",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/awami-league-calls-two-day-lockdown-in-bangladesh-amid-tensions-over-sheikh-hasinas-return-plan-2026-12-25-144084",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A two-day lockdown in Bangladesh due to tensions over a political figure's return plan indicates potential instability and significant political unrest in a populous nation."
-      },
-      "classified_at": "2026-12-25T11:42:28.601436+00:00"
-    },
     {
       "title": "Atal Bihari Vajpayee Statue Unveiled in Kolkata, Sukanta Majumdar Seeks Renaming of Square as Atal Chowk",
       "domain": "republicworld.com",
