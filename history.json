@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/auto/mercedes-halted-this-suv-in-india-last-year-now-it-returns-with-631-km-electric-range-320-kw-charging-at-a-price-of-ws-lrt-10464471.html?comscorekw=jionews",
-      "title": "Mercedes GLB EV Returns To India With 631 Km Range And Fast Charging",
-      "headline": "Mercedes GLB EV Returns To India With 631 Km Range",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17999897577060647",
-      "timestamp": "2026-12-12T20:07:24.191390+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/delhi-riots-after-6-years-in-jail-umar-khalid-sharjeel-imam-return-to-sc-for-bail-hearing-by-three-judge-bench-ws-lrt-10464475.html?comscorekw=jionews",
       "title": "Umar Khalid And Sharjeel Imam Return To Supreme Court For Bail Hearing",
       "headline": "Umar Khalid, Sharjeel Imam Return To SC For Bail Hearing",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17917694499568070",
       "timestamp": "2026-12-26T09:58:42.363333+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/jk-weather-update-heavy-rain-and-thunderstorms-lash-rajouri-flights-disrupted-in-srinagar-2026-12-26-144133",
+      "title": "J&K Weather Alert: 40 Flights Cancelled As Heavy Snowfall Disrupts Srinagar Airport Operations",
+      "headline": "Heavy Snowfall Disrupts Srinagar Airport, 40 Flights Cancelled",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18133878289804292",
+      "timestamp": "2026-12-26T10:25:25.576191+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "J&K Weather Alert: 40 Flights Cancelled As Heavy Snowfall Disrupts Srinagar Airport Operations",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/jk-weather-update-heavy-rain-and-thunderstorms-lash-rajouri-flights-disrupted-in-srinagar-2026-12-26-144133",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "Local weather disruption affecting airport operations."
-      },
-      "classified_at": "2026-12-26T07:14:42.123175+00:00"
-    },
     {
       "title": "10 Injured in Fireworks Accident During Temple Festival in Keralam's Kozhikode",
       "domain": "republicworld.com",
