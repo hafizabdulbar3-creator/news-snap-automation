@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/male-infertility-is-rising-why-fertility-testing-must-start-with-both-partners-2026-12-13-143159",
-      "title": "Male Infertility Is Rising: Why Fertility Testing Must Start With Both Partners",
-      "headline": "Male Infertility Is Rising: Why Testing Must Start With Both Partners",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18124216885951417",
-      "timestamp": "2026-12-13T00:37:34.381690+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/chennai-tiger-scare-ends-escaped-12-year-old-man-eater-captured-alive-after-8-day-search-ws-l-10464492.html?comscorekw=jionews",
       "title": "Chennai Tiger Scare Ends: Escaped 12-Year-Old Man-Eater Captured Alive After 8-Day Search",
       "headline": "Chennai Tiger Scare Ends: 12-Year-Old Man-Eater Captured Alive",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18158400154544667",
       "timestamp": "2026-12-26T12:27:27.016684+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/dehradun/uttarakhand-police-bust-hidden-arms-factory-in-forest-arrest-man-who-fired-5-rounds-at-cops-ws-l-10484002.html?comscorekw=jionews",
+      "title": "Uttarakhand Police Bust Hidden Arms Factory In Forest, Arrest Man Who Fired 5 Rounds At Cops",
+      "headline": "Police Bust Hidden Arms Factory In Forest, Arrest Man Who Fired 5 Rounds",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17999786442062024",
+      "timestamp": "2026-12-26T12:53:51.238114+00:00"
     }
   ],
   "processed": [
@@ -4615,17 +4615,6 @@
         "reason": "A traffic accident involving injuries is a standard public safety and news event, though of lower scale than a major disaster."
       },
       "classified_at": "2026-12-26T11:55:25.854163+00:00"
-    },
-    {
-      "title": "Uttarakhand Police Bust Hidden Arms Factory In Forest, Arrest Man Who Fired 5 Rounds At Cops",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/dehradun/uttarakhand-police-bust-hidden-arms-factory-in-forest-arrest-man-who-fired-5-rounds-at-cops-ws-l-10484002.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The discovery of an illegal arms factory and arrest of an individual is a significant law enforcement action."
-      },
-      "classified_at": "2026-12-26T11:55:25.854169+00:00"
     }
   ],
   "quota_cooldown": {
