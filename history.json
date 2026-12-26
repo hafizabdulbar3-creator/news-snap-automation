@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/carney-is-fixing-what-his-predecessor-messed-up-amb-deepak-vohra-on-india-canada-reset-2026-12-12-143124",
-      "title": "'Carney Is Fixing What His Predecessor Messed Up!': Amb. Deepak Vohra On India-Canada Reset",
-      "headline": "Amb. Deepak Vohra: Carney Is Fixing What His Predecessor Messed Up",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17987819078900318",
-      "timestamp": "2026-12-12T12:03:59.761810+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/hes-only-five-get-real-parents-refuse-to-pay-150000-after-son-destroys-artists-lego-masterpiece-post-goes-viral-ws-l-10464009.html?comscorekw=jionews",
       "title": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
       "headline": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18124435610319247",
       "timestamp": "2026-12-26T02:24:30.403465+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/meghalaya-coal-mine-blast-8-workers-feared-dead-after-explosion-at-illegal-rat-hole-mine-2026-12-26-144115",
+      "title": "Meghalaya Horror: 8 Workers Feared Dead After Explosion At Illegal Rat-Hole Coal Mine",
+      "headline": "8 Workers Feared Dead After Explosion At Illegal Rat-Hole Coal Mine",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18136529203695776",
+      "timestamp": "2026-12-26T02:51:03.567111+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Meghalaya Horror: 8 Workers Feared Dead After Explosion At Illegal Rat-Hole Coal Mine",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/meghalaya-coal-mine-blast-8-workers-feared-dead-after-explosion-at-illegal-rat-hole-mine-2026-12-26-144115",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Industrial accident resulting in multiple fatalities."
-      },
-      "classified_at": "2026-12-26T02:24:06.156520+00:00"
-    },
     {
       "title": "Four Killed After Massive Shooting Stone Hits Moving Car On Jammu-Srinagar Highway",
       "domain": "news18.com",
