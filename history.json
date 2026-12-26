@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/politics/gurdwara-demolition-row-did-gujarat-deputy-cm-apologise-to-akal-takht-jathedar-behind-closed-doors-ws-l-10464239.html?comscorekw=jionews",
-      "title": "Gurdwara Demolition Row: Did Gujarat Deputy CM Apologise To Akal Takht Jathedar Behind Closed Doors?",
-      "headline": "Gujarat Deputy CM Apologised To Akal Takht Jathedar Behind Closed Doors?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17916315897483180",
-      "timestamp": "2026-12-12T15:53:01.104904+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/carney-sees-predecessors-diplomacy-as-preachy-ex-adviser-says-as-canada-india-trade-deal-nears-2026-12-12-143138",
       "title": "'Preachy' Trudeau-Era Diplomacy Out, Trade First: Carney Pushes Canada-India Deal Amid Trump Trade War",
       "headline": "Carney Pushes Canada-India Trade Deal Amid Trump Trade War",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18173770717479274",
       "timestamp": "2026-12-26T05:55:58.010406+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/no-christmas-celebrations-in-maldives-here-s-what-us-is-doing-for-american-tourists-2026-12-26-144117",
+      "title": "No Christmas Celebrations in Maldives? Here's What US Is Doing For American Tourists",
+      "headline": "Maldives Bans Public Christmas Celebrations",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17963929824335291",
+      "timestamp": "2026-12-26T06:22:23.621660+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "No Christmas Celebrations in Maldives? Here's What US Is Doing For American Tourists",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/no-christmas-celebrations-in-maldives-here-s-what-us-is-doing-for-american-tourists-2026-12-26-144117",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A diplomatic or logistical issue regarding tourism in the Maldives is a notable public interest story but lacks the scale of a major geopolitical event."
-      },
-      "classified_at": "2026-12-26T04:09:45.459737+00:00"
-    },
     {
       "title": "Heavy Snowfall Triggers Avalanche In J&K: 3 Killed, Including 6-Year-Old Child; 1 Missing In Bandipora",
       "domain": "republicworld.com",
