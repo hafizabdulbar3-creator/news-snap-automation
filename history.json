@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/indian-diaspora-in-canada-welcomes-pm-modis-visit-to-ottawa-expresses-optimism-over-renewed-india-canada-ties-2026-12-12-143150",
-      "title": "PM Modi Arrives in Ottawa for High-Stakes Meeting With Carney; CEPA to Take Centre Stage During Talks",
-      "headline": "PM Modi Arrives in Ottawa for High-Stakes Meeting With Carney",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18141297214793231",
-      "timestamp": "2026-12-12T18:34:00.323270+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/abhishek-banerjee-s-driver-aide-arrested-after-woman-hit-by-tmc-mp-s-convoy-in-kolkata-2026-12-12-143151",
       "title": "Abhishek Banerjee's Driver, Aide Arrested After Woman Injured by TMC MP's Convoy in Kolkata",
       "headline": "Abhishek Banerjee's Driver, Aide Arrested After Woman Hit by Convoy",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17988659090900867",
       "timestamp": "2026-12-26T08:39:00.313778+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bjp-takes-early-lead-in-chandigarh-municipal-corporation-elections-wins-6-seats-leads-in-3-2026-12-26-144137",
+      "title": "BJP Takes Early Lead in Chandigarh Municipal Corporation Elections; Wins 6 Seats, Leads in 3",
+      "headline": "BJP Takes Early Lead in Chandigarh Municipal Elections",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122503919038447",
+      "timestamp": "2026-12-26T09:05:41.795577+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BJP Takes Early Lead in Chandigarh Municipal Corporation Elections; Wins 6 Seats, Leads in 3",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/bjp-takes-early-lead-in-chandigarh-municipal-corporation-elections-wins-6-seats-leads-in-3-2026-12-26-144137",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Local municipal election results in a specific city."
-      },
-      "classified_at": "2026-12-26T07:14:42.123143+00:00"
-    },
     {
       "title": "Haryana: Milan Dhaba Firing Case Accused Lovepreet Killed in Rohtak Encounter",
       "domain": "republicworld.com",
