@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/telangana-reports-fresh-nipah-virus-case-state-s-tally-rises-to-7-299-under-home-quarantine-2026-12-12-143148",
-      "title": "Telangana Reports Fresh Nipah Virus Case, State's Tally Rises to 7; 299 Under Home Quarantine",
-      "headline": "Telangana Reports Fresh Nipah Virus Case, Tally Rises to 7",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18476010226191886",
-      "timestamp": "2026-12-12T17:41:49.546895+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/us-sees-good-chance-of-announcing-substantial-completion-of-india-trade-deal-at-g20-summit-2026-12-12-143149",
       "title": "US Sees 'Good Chance' of Announcing Substantial Completion of India Trade Deal at G20 Summit",
       "headline": "US Sees Good Chance of Announcing India Trade Deal at G20 Summit",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18086084954371511",
       "timestamp": "2026-12-26T07:46:38.211269+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/bangladesh-on-alert-amid-sheikh-hasina-s-remarks-on-returning-home-border-security-intensified-2026-12-26-144126",
+      "title": "Bangladesh On Alert Amid Sheikh Hasina's Remarks On Returning Home, Border Security Intensified",
+      "headline": "Bangladesh On Alert Amid Sheikh Hasina's Remarks On Returning Home",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17896237992460265",
+      "timestamp": "2026-12-26T08:12:45.156991+00:00"
     }
   ],
   "processed": [
@@ -4670,17 +4670,6 @@
         "reason": "Report on media freedom restrictions and bureau closures."
       },
       "classified_at": "2026-12-26T07:14:42.123184+00:00"
-    },
-    {
-      "title": "Bangladesh On Alert Amid Sheikh Hasina's Remarks On Returning Home, Border Security Intensified",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/bangladesh-on-alert-amid-sheikh-hasina-s-remarks-on-returning-home-border-security-intensified-2026-12-26-144126",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "National security alert and border measures due to political instability."
-      },
-      "classified_at": "2026-12-26T07:14:42.123186+00:00"
     }
   ],
   "quota_cooldown": {
