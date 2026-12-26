@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/lakshya-sens-dream-run-ends-as-antonsen-storms-into-world-tour-finals-final-2026-12-13-143156",
-      "title": "Lakshya Sen's Dream Run Ends As Antonsen Storms Into World Tour Finals Final",
-      "headline": "Lakshya Sen's Dream Run Ends As Antonsen Storms Into World Tour Finals Final",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18018180236972623",
-      "timestamp": "2026-12-13T00:11:40.340093+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/male-infertility-is-rising-why-fertility-testing-must-start-with-both-partners-2026-12-13-143159",
       "title": "Male Infertility Is Rising: Why Fertility Testing Must Start With Both Partners",
       "headline": "Male Infertility Is Rising: Why Testing Must Start With Both Partners",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17974013748212828",
       "timestamp": "2026-12-26T11:56:33.181032+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/mahadev-app-betting-scam-key-accused-anil-agrawal-produced-before-raipur-court-after-transit-remand-2026-12-26-144143",
+      "title": "Mahadev App Betting Scam: Key Accused Anil Agrawal Produced Before Raipur Court After Transit Remand",
+      "headline": "Mahadev App Scam: Anil Agrawal Produced Before Raipur Court",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18158400154544667",
+      "timestamp": "2026-12-26T12:27:27.016684+00:00"
     }
   ],
   "processed": [
@@ -4615,17 +4615,6 @@
         "reason": "A traffic accident involving injuries is a standard public safety and news event, though of lower scale than a major disaster."
       },
       "classified_at": "2026-12-26T11:55:25.854163+00:00"
-    },
-    {
-      "title": "Mahadev App Betting Scam: Key Accused Anil Agrawal Produced Before Raipur Court After Transit Remand",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/mahadev-app-betting-scam-key-accused-anil-agrawal-produced-before-raipur-court-after-transit-remand-2026-12-26-144143",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "Crime",
-        "reason": "The Mahadev App betting scam is a high-profile financial crime involving significant amounts of money and legal proceedings."
-      },
-      "classified_at": "2026-12-26T11:55:25.854166+00:00"
     },
     {
       "title": "Uttarakhand Police Bust Hidden Arms Factory In Forest, Arrest Man Who Fired 5 Rounds At Cops",
