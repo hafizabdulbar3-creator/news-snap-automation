@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/president-murmu-gives-assent-to-3-bills-for-33-women-s-reservation-in-lok-sabha-state-assemblies-2026-12-12-143139",
-      "title": "President Murmu Gives Assent to 3 Bills for 33% Women's Reservation in Lok Sabha, State Assemblies",
-      "headline": "President Murmu Gives Assent to Bills for 33% Women's Reservation",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17949889374367625",
-      "timestamp": "2026-12-12T13:37:30.483758+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/data-breach-hits-ryanair-jet2-and-wizz-air-over-575-lakh-passengers-information-compromised-2026-12-12-143141",
       "title": "Data Breach Hits Ryanair, Jet2 and Wizz Air; Over 5.75 Lakh Passengers' Information Compromised",
       "headline": "Data Breach Hits Ryanair, Jet2 and Wizz Air",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17916010638305031",
       "timestamp": "2026-12-26T03:43:38.063814+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-horror-indian-origin-woman-shoots-father-two-siblings-in-kansas-home-brother-dies-2026-12-26-144119",
+      "title": "US Horror: Indian-Origin Woman Shoots Father, Two Siblings In Kansas Home; Brother Dies",
+      "headline": "US Horror: Indian-Origin Woman Shoots Father, Two Siblings In Kansas Home",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18087373934345663",
+      "timestamp": "2026-12-26T04:10:10.432622+00:00"
     }
   ],
   "processed": [
@@ -4584,7 +4584,74 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Heavy Snowfall Stops Flights In Srinagar: What Should Passengers Do?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Mata Vaishno Devi Yatra Suspended Till Further Orders Amid Heavy Rain, Fresh Registrations Halted",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/jammu/mata-vaishno-devi-yatra-suspended-till-further-orders-amid-heavy-rain-fresh-registrations-halted-ws-l-10483734.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "The suspension of a major pilgrimage due to weather conditions is a significant regional event affecting public safety and religious tourism, but lacks broad international consequence."
+      },
+      "classified_at": "2026-12-26T04:09:45.459714+00:00"
+    },
+    {
+      "title": "4 Pakistani Nationals, Including Father And 3 Sons, Arrested At Delhi Airport Over Fake Indian Passports",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/4-pakistani-nationals-including-father-and-3-sons-arrested-at-delhi-airport-over-fake-indian-passports-2026-12-26-144118",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The arrest of Pakistani nationals with fake passports at a major international airport highlights national security concerns and international relations."
+      },
+      "classified_at": "2026-12-26T04:09:45.459731+00:00"
+    },
+    {
+      "title": "4 Odisha Tourists Killed After Boulder Falls On Cab Along Jammu-Srinagar Highway In Ramban",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/4-odisha-tourists-killed-after-boulder-falls-on-cab-along-jammu-srinagar-highway-in-ramban-2026-12-26-144120",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A fatal accident involving tourists on a major highway is a tragic event, but it is classified as a regional disaster rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-26T04:09:45.459733+00:00"
+    },
+    {
+      "title": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/srinagar/orange-alert-in-jammu-and-kashmir-himachal-amid-rain-snow-forecast-across-27-districts-check-full-list-ws-kl-10483708.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "Weather alerts for specific districts are important public safety information but are classified as regional news rather than major international news."
+      },
+      "classified_at": "2026-12-26T04:09:45.459735+00:00"
+    },
+    {
+      "title": "No Christmas Celebrations in Maldives? Here's What US Is Doing For American Tourists",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/no-christmas-celebrations-in-maldives-here-s-what-us-is-doing-for-american-tourists-2026-12-26-144117",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A diplomatic or logistical issue regarding tourism in the Maldives is a notable public interest story but lacks the scale of a major geopolitical event."
+      },
+      "classified_at": "2026-12-26T04:09:45.459737+00:00"
+    },
+    {
+      "title": "Heavy Snowfall Triggers Avalanche In J&K: 3 Killed, Including 6-Year-Old Child; 1 Missing In Bandipora",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/3-killed-including-6-year-old-child-1-missing-as-avalanche-hits-jk-s-bandipora-amid-heavy-snowfall-2026-12-26-144116",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A natural disaster causing fatalities in a specific region is a significant event, but it is classified as a regional disaster rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-26T04:09:45.459738+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
