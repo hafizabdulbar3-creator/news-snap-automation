@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/india-canada-sign-four-pacts-on-mobility-customs-and-food-safety-free-trade-agreement-remains-pending-2026-12-12-143147",
-      "title": "India, Canada Sign Four Pacts on Mobility, Customs and Food Safety; Free Trade Agreement Remains Pending",
-      "headline": "India, Canada Sign Four Pacts; Free Trade Agreement Remains Pending",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18127904591291888",
-      "timestamp": "2026-12-12T17:15:54.413398+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/telangana-reports-fresh-nipah-virus-case-state-s-tally-rises-to-7-299-under-home-quarantine-2026-12-12-143148",
       "title": "Telangana Reports Fresh Nipah Virus Case, State's Tally Rises to 7; 299 Under Home Quarantine",
       "headline": "Telangana Reports Fresh Nipah Virus Case, Tally Rises to 7",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18137765971878030",
       "timestamp": "2026-12-26T07:20:26.870717+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/one-killed-in-bangladesh-clashes-amid-reports-of-hasinas-dec-28-return-via-benapole-2026-12-26-144129",
+      "title": "One Killed in Bangladesh Clashes Amid Reports of Hasina's Dec 28 Return Via Benapole",
+      "headline": "One Killed in Bangladesh Clashes Amid Reports of Hasina's Dec 28 Return",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18086084954371511",
+      "timestamp": "2026-12-26T07:46:38.211269+00:00"
     }
   ],
   "processed": [
@@ -4659,17 +4659,6 @@
         "reason": "Local accident causing injuries during a festival."
       },
       "classified_at": "2026-12-26T07:14:42.123179+00:00"
-    },
-    {
-      "title": "One Killed in Bangladesh Clashes Amid Reports of Hasina's Dec 28 Return Via Benapole",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/one-killed-in-bangladesh-clashes-amid-reports-of-hasinas-dec-28-return-via-benapole-2026-12-26-144129",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Reports of violence and political instability in a country."
-      },
-      "classified_at": "2026-12-26T07:14:42.123181+00:00"
     },
     {
       "title": "'Serious Escalation': Al Jazeera Urges Pakistan To Lift Restrictions After Islamabad Bureau Closure",
