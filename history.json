@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/kajol-loses-her-cool-at-paparazzi-asks-them-to-stop-filming-video-goes-viral-ws-lr-10464270.html?comscorekw=jionews",
-      "title": "'Please Don't': Kajol Loses Her Cool At Paparazzi, Asks Them To Stop Filming | Video Goes Viral",
-      "headline": "Kajol Asks Paparazzi to Stop Filming After Losing Her Cool",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17920376595509179",
-      "timestamp": "2026-12-12T14:55:21.482606+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/g20-summit-in-miami-trump-hosts-world-leaders-amid-global-divisions-ukraine-war-and-questions-over-relevance-2026-12-12-143144",
       "title": "Global Leaders Gather In Florida For G20 Summit Amid Deep Divisions",
       "headline": "Trump Hosts G20 Summit in Miami Amid Global Divisions",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18192568288419041",
       "timestamp": "2026-12-26T05:03:05.643322+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/4-odisha-tourists-killed-after-boulder-falls-on-cab-along-jammu-srinagar-highway-in-ramban-2026-12-26-144120",
+      "title": "4 Odisha Tourists Killed After Boulder Falls On Cab Along Jammu-Srinagar Highway In Ramban",
+      "headline": "4 Odisha Tourists Killed After Boulder Falls On Cab In Ramban",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18073361600792298",
+      "timestamp": "2026-12-26T05:29:28.667702+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "4 Odisha Tourists Killed After Boulder Falls On Cab Along Jammu-Srinagar Highway In Ramban",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/4-odisha-tourists-killed-after-boulder-falls-on-cab-along-jammu-srinagar-highway-in-ramban-2026-12-26-144120",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A fatal accident involving tourists on a major highway is a tragic event, but it is classified as a regional disaster rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-26T04:09:45.459733+00:00"
-    },
     {
       "title": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List",
       "domain": "news18.com",
