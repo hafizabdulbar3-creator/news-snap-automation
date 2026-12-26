@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/abhishek-banerjee-s-driver-aide-arrested-after-woman-hit-by-tmc-mp-s-convoy-in-kolkata-2026-12-12-143151",
-      "title": "Abhishek Banerjee's Driver, Aide Arrested After Woman Injured by TMC MP's Convoy in Kolkata",
-      "headline": "Abhishek Banerjee's Driver, Aide Arrested After Woman Hit by Convoy",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18359827582168856",
-      "timestamp": "2026-12-12T19:00:01.891735+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/lakshya-sen-crashes-out-in-bwf-world-tour-finals-semifinals-as-india-s-campaign-ends-without-a-title-2026-12-12-143153",
       "title": "Lakshya Sen Crashes Out in BWF World Tour Finals Semifinals as India's Campaign Ends Without a Title",
       "headline": "Lakshya Sen Crashes Out in BWF Semis, India's Campaign Ends Without a Title",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122503919038447",
       "timestamp": "2026-12-26T09:05:41.795577+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/ahmedabad/switch-from-lpg-to-png-get-up-to-rs-6000-gujarat-rolls-out-new-gas-policy-with-vehicle-tax-benefits-ws-l-10483765.html?comscorekw=jionews",
+      "title": "Switch From LPG To PNG, Get Up To Rs 6,000: Gujarat Rolls Out New Gas Policy With Vehicle Tax Benefits",
+      "headline": "Gujarat Launches New Gas Policy With Up To Rs 6,000 Subsidy",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18144883930651882",
+      "timestamp": "2026-12-26T09:32:28.571502+00:00"
     }
   ],
   "processed": [
@@ -4615,17 +4615,6 @@
         "reason": "Local weather disruption affecting airport operations."
       },
       "classified_at": "2026-12-26T07:14:42.123175+00:00"
-    },
-    {
-      "title": "Switch From LPG To PNG, Get Up To Rs 6,000: Gujarat Rolls Out New Gas Policy With Vehicle Tax Benefits",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/ahmedabad/switch-from-lpg-to-png-get-up-to-rs-6000-gujarat-rolls-out-new-gas-policy-with-vehicle-tax-benefits-ws-l-10483765.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "State-level economic policy regarding gas subsidies and tax benefits."
-      },
-      "classified_at": "2026-12-26T07:14:42.123177+00:00"
     },
     {
       "title": "10 Injured in Fireworks Accident During Temple Festival in Keralam's Kozhikode",
