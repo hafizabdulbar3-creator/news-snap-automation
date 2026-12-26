@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/hyderabad-police-arrest-cameroonian-national-in-black-money-fraud-begin-deportation-of-3-others-2026-12-12-143140",
-      "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
-      "headline": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17929488228442721",
-      "timestamp": "2026-12-12T14:29:24.674637+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/kajol-loses-her-cool-at-paparazzi-asks-them-to-stop-filming-video-goes-viral-ws-lr-10464270.html?comscorekw=jionews",
       "title": "'Please Don't': Kajol Loses Her Cool At Paparazzi, Asks Them To Stop Filming | Video Goes Viral",
       "headline": "Kajol Asks Paparazzi to Stop Filming After Losing Her Cool",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17931268023201300",
       "timestamp": "2026-12-26T04:36:53.558043+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/jammu/mata-vaishno-devi-yatra-suspended-till-further-orders-amid-heavy-rain-fresh-registrations-halted-ws-l-10483734.html?comscorekw=jionews",
+      "title": "Mata Vaishno Devi Yatra Suspended Till Further Orders Amid Heavy Rain, Fresh Registrations Halted",
+      "headline": "Mata Vaishno Devi Yatra Suspended Amid Heavy Rain",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18192568288419041",
+      "timestamp": "2026-12-26T05:03:05.643322+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Mata Vaishno Devi Yatra Suspended Till Further Orders Amid Heavy Rain, Fresh Registrations Halted",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/jammu/mata-vaishno-devi-yatra-suspended-till-further-orders-amid-heavy-rain-fresh-registrations-halted-ws-l-10483734.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "The suspension of a major pilgrimage due to weather conditions is a significant regional event affecting public safety and religious tourism, but lacks broad international consequence."
-      },
-      "classified_at": "2026-12-26T04:09:45.459714+00:00"
-    },
     {
       "title": "4 Odisha Tourists Killed After Boulder Falls On Cab Along Jammu-Srinagar Highway In Ramban",
       "domain": "republicworld.com",
