@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/chennai-tiger-scare-ends-escaped-12-year-old-man-eater-captured-alive-after-8-day-search-ws-l-10464492.html?comscorekw=jionews",
-      "title": "Chennai Tiger Scare Ends: Escaped 12-Year-Old Man-Eater Captured Alive After 8-Day Search",
-      "headline": "Chennai Tiger Scare Ends: 12-Year-Old Man-Eater Captured Alive",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18118584851132621",
-      "timestamp": "2026-12-13T01:08:42.959045+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/chennai-breathes-again-as-escaped-vandalur-tiger-is-safely-recaptured-after-8-days-2026-12-13-143161",
       "title": "Chennai Breathes Again As Escaped Vandalur Tiger Is Safely Recaptured After 8 Days",
       "headline": "Chennai Breathes Again As Escaped Vandalur Tiger Is Safely Recaptured After 8 Days",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17999786442062024",
       "timestamp": "2026-12-26T12:53:51.238114+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/info/the-return-of-central-delhi-can-redevelopment-unlock-the-capitals-next-luxury-real-estate-opportunity-2026-12-26-144149",
+      "title": "The Return of Central Delhi: Can Redevelopment Unlock the Capital's Next Luxury Real Estate Opportunity?",
+      "headline": "Central Delhi Redevelopment: Unlocking the Next Luxury Real Estate Opportunity?",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18029188532941613",
+      "timestamp": "2026-12-26T13:20:32.287630+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "The Return of Central Delhi: Can Redevelopment Unlock the Capital's Next Luxury Real Estate Opportunity?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/info/the-return-of-central-delhi-can-redevelopment-unlock-the-capitals-next-luxury-real-estate-opportunity-2026-12-26-144149",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "Focuses on real estate trends and redevelopment opportunities in a specific city, which is a standard economic/property story."
-      },
-      "classified_at": "2026-12-26T11:55:25.854159+00:00"
-    },
     {
       "title": "Delhi Bus Accident: Private Bus Runs Over Pedestrians Near Lotus Temple In Kalkaji, 4 Injured",
       "domain": "republicworld.com",
