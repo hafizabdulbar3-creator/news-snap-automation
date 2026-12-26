@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/cepa-concluded-in-ottawa-india-canada-seal-mega-trade-deal-tariffs-on-95-of-goods-to-go-2026-12-12-143154",
-      "title": "CEPA Concluded In Ottawa: India-Canada Seal Mega Trade Deal, Tariffs On 95% Of Goods To Go",
-      "headline": "India, Canada Conclude CEPA Negotiations In Ottawa",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18130361512842699",
-      "timestamp": "2026-12-12T22:53:38.339806+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/trade-deal-going-fine-trump-confirms-miami-meeting-with-pm-modi-hints-at-progress-on-india-us-pact-ws-lrt-10464458.html?comscorekw=jionews",
       "title": "'Trade Deal Going Fine': Trump Confirms Miami Meeting With PM Modi, Hints At Progress On India-US Pact",
       "headline": "Trump Confirms Miami Meeting With PM Modi Amid Trade Talks",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18157427857557992",
       "timestamp": "2026-12-26T10:53:36.966855+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/serious-escalation-al-jazeera-urges-pakistan-to-lift-restrictions-after-islamabad-bureau-closure-2026-12-26-144130",
+      "title": "'Serious Escalation': Al Jazeera Urges Pakistan To Lift Restrictions After Islamabad Bureau Closure",
+      "headline": "Al Jazeera Urges Pakistan to Lift Restrictions After Bureau Closure",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17918227836575569",
+      "timestamp": "2026-12-26T11:25:41.407000+00:00"
     }
   ],
   "processed": [
@@ -4593,19 +4593,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'Serious Escalation': Al Jazeera Urges Pakistan To Lift Restrictions After Islamabad Bureau Closure",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/serious-escalation-al-jazeera-urges-pakistan-to-lift-restrictions-after-islamabad-bureau-closure-2026-12-26-144130",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Media",
-        "reason": "Report on media freedom restrictions and bureau closures."
-      },
-      "classified_at": "2026-12-26T07:14:42.123184+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
