@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/data-breach-hits-ryanair-jet2-and-wizz-air-over-575-lakh-passengers-information-compromised-2026-12-12-143141",
-      "title": "Data Breach Hits Ryanair, Jet2 and Wizz Air; Over 5.75 Lakh Passengers' Information Compromised",
-      "headline": "Data Breach Hits Ryanair, Jet2 and Wizz Air",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18426846643087906",
-      "timestamp": "2026-12-12T14:03:21.004178+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/hyderabad-police-arrest-cameroonian-national-in-black-money-fraud-begin-deportation-of-3-others-2026-12-12-143140",
       "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
       "headline": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18087373934345663",
       "timestamp": "2026-12-26T04:10:10.432622+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/4-pakistani-nationals-including-father-and-3-sons-arrested-at-delhi-airport-over-fake-indian-passports-2026-12-26-144118",
+      "title": "4 Pakistani Nationals, Including Father And 3 Sons, Arrested At Delhi Airport Over Fake Indian Passports",
+      "headline": "4 Pakistani Nationals, Including Father And 3 Sons, Arrested At Delhi Airport",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17931268023201300",
+      "timestamp": "2026-12-26T04:36:53.558043+00:00"
     }
   ],
   "processed": [
@@ -4595,17 +4595,6 @@
         "reason": "The suspension of a major pilgrimage due to weather conditions is a significant regional event affecting public safety and religious tourism, but lacks broad international consequence."
       },
       "classified_at": "2026-12-26T04:09:45.459714+00:00"
-    },
-    {
-      "title": "4 Pakistani Nationals, Including Father And 3 Sons, Arrested At Delhi Airport Over Fake Indian Passports",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/4-pakistani-nationals-including-father-and-3-sons-arrested-at-delhi-airport-over-fake-indian-passports-2026-12-26-144118",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The arrest of Pakistani nationals with fake passports at a major international airport highlights national security concerns and international relations."
-      },
-      "classified_at": "2026-12-26T04:09:45.459731+00:00"
     },
     {
       "title": "4 Odisha Tourists Killed After Boulder Falls On Cab Along Jammu-Srinagar Highway In Ramban",
