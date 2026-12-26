@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/trade-deal-going-fine-trump-confirms-miami-meeting-with-pm-modi-hints-at-progress-on-india-us-pact-ws-lrt-10464458.html?comscorekw=jionews",
-      "title": "'Trade Deal Going Fine': Trump Confirms Miami Meeting With PM Modi, Hints At Progress On India-US Pact",
-      "headline": "Trump Confirms Miami Meeting With PM Modi Amid Trade Talks",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18223930189351060",
-      "timestamp": "2026-12-12T23:19:24.972106+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/lakshya-sens-dream-run-ends-as-antonsen-storms-into-world-tour-finals-final-2026-12-13-143156",
       "title": "Lakshya Sen's Dream Run Ends As Antonsen Storms Into World Tour Finals Final",
       "headline": "Lakshya Sen's Dream Run Ends As Antonsen Storms Into World Tour Finals Final",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17918227836575569",
       "timestamp": "2026-12-26T11:25:41.407000+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-warship-spotted-heading-towards-cuba-amid-discussions-on-possible-military-action-2026-12-26-144144",
+      "title": "US Warship Spotted Heading Towards Cuba Amid Discussions on Possible Military Action",
+      "headline": "US Warship Heads to Cuba Amid Military Action Discussions",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17974013748212828",
+      "timestamp": "2026-12-26T11:56:33.181032+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "The Return of Central Delhi: Can Redevelopment Unlock the Capital's Next Luxury Real Estate Opportunity?",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/info/the-return-of-central-delhi-can-redevelopment-unlock-the-capitals-next-luxury-real-estate-opportunity-2026-12-26-144149",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Focuses on real estate trends and redevelopment opportunities in a specific city, which is a standard economic/property story."
+      },
+      "classified_at": "2026-12-26T11:55:25.854159+00:00"
+    },
+    {
+      "title": "Delhi Bus Accident: Private Bus Runs Over Pedestrians Near Lotus Temple In Kalkaji, 4 Injured",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-bus-accident-private-bus-runs-over-pedestrians-near-lotus-temple-in-kalkaji-4-injured-2026-12-26-144147",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "A traffic accident involving injuries is a standard public safety and news event, though of lower scale than a major disaster."
+      },
+      "classified_at": "2026-12-26T11:55:25.854163+00:00"
+    },
+    {
+      "title": "Mahadev App Betting Scam: Key Accused Anil Agrawal Produced Before Raipur Court After Transit Remand",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/mahadev-app-betting-scam-key-accused-anil-agrawal-produced-before-raipur-court-after-transit-remand-2026-12-26-144143",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "Crime",
+        "reason": "The Mahadev App betting scam is a high-profile financial crime involving significant amounts of money and legal proceedings."
+      },
+      "classified_at": "2026-12-26T11:55:25.854166+00:00"
+    },
+    {
+      "title": "Uttarakhand Police Bust Hidden Arms Factory In Forest, Arrest Man Who Fired 5 Rounds At Cops",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/dehradun/uttarakhand-police-bust-hidden-arms-factory-in-forest-arrest-man-who-fired-5-rounds-at-cops-ws-l-10484002.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The discovery of an illegal arms factory and arrest of an individual is a significant law enforcement action."
+      },
+      "classified_at": "2026-12-26T11:55:25.854169+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
