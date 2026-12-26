@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/hes-only-five-get-real-parents-refuse-to-pay-150000-after-son-destroys-artists-lego-masterpiece-post-goes-viral-ws-l-10464009.html?comscorekw=jionews",
-      "title": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
-      "headline": "Parents Refuse To Pay After Five-Year-Old Destroys $150k LEGO Masterpiece",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18113556116578142",
-      "timestamp": "2026-12-12T12:35:00.329928+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/tech/oura-ring-5-review-a-smarter-way-to-track-your-health-without-looking-like-a-gadget-2026-12-12-143127",
       "title": "Oura Ring 5 Review: A Smarter Way To Track Your Health Without Looking Like A Gadget",
       "headline": "Oura Ring 5 Review: Smaller, Lighter, And Better Looking",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18136529203695776",
       "timestamp": "2026-12-26T02:51:03.567111+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/christmas-charity-event-turns-tragic-in-nigeria-19-killed-in-stampede-multiple-others-injured-2026-12-26-144112",
+      "title": "Christmas Charity Event Turns Tragic In Nigeria, 19 Killed In Stampede; Multiple Others Injured",
+      "headline": "19 Killed In Stampede At Christmas Charity Event In Nigeria",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18145545187618936",
+      "timestamp": "2026-12-26T03:17:23.361998+00:00"
     }
   ],
   "processed": [
@@ -4595,17 +4595,6 @@
         "reason": "Tragic road accident, but lacks the scale of a major geopolitical event."
       },
       "classified_at": "2026-12-26T02:24:06.156524+00:00"
-    },
-    {
-      "title": "Christmas Charity Event Turns Tragic In Nigeria, 19 Killed In Stampede; Multiple Others Injured",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/christmas-charity-event-turns-tragic-in-nigeria-19-killed-in-stampede-multiple-others-injured-2026-12-26-144112",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Mass casualty incident during a public event."
-      },
-      "classified_at": "2026-12-26T02:24:06.156527+00:00"
     }
   ],
   "quota_cooldown": {
