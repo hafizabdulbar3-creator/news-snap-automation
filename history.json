@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/g20-summit-in-miami-trump-hosts-world-leaders-amid-global-divisions-ukraine-war-and-questions-over-relevance-2026-12-12-143144",
-      "title": "Global Leaders Gather In Florida For G20 Summit Amid Deep Divisions",
-      "headline": "Trump Hosts G20 Summit in Miami Amid Global Divisions",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18120943361100185",
-      "timestamp": "2026-12-12T15:26:38.806096+00:00"
-    },
-    {
       "url": "https://www.news18.com/politics/gurdwara-demolition-row-did-gujarat-deputy-cm-apologise-to-akal-takht-jathedar-behind-closed-doors-ws-l-10464239.html?comscorekw=jionews",
       "title": "Gurdwara Demolition Row: Did Gujarat Deputy CM Apologise To Akal Takht Jathedar Behind Closed Doors?",
       "headline": "Gujarat Deputy CM Apologised To Akal Takht Jathedar Behind Closed Doors?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18073361600792298",
       "timestamp": "2026-12-26T05:29:28.667702+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/srinagar/orange-alert-in-jammu-and-kashmir-himachal-amid-rain-snow-forecast-across-27-districts-check-full-list-ws-kl-10483708.html?comscorekw=jionews",
+      "title": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List",
+      "headline": "Orange Alert Issued For J&K, Himachal Amid Rain, Snow Forecast",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18173770717479274",
+      "timestamp": "2026-12-26T05:55:58.010406+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Orange Alert In J&K, Himachal Amid Rain, Snow Forecast Across 27 Districts | Check Full List",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/srinagar/orange-alert-in-jammu-and-kashmir-himachal-amid-rain-snow-forecast-across-27-districts-check-full-list-ws-kl-10483708.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "Weather alerts for specific districts are important public safety information but are classified as regional news rather than major international news."
-      },
-      "classified_at": "2026-12-26T04:09:45.459735+00:00"
-    },
     {
       "title": "No Christmas Celebrations in Maldives? Here's What US Is Doing For American Tourists",
       "domain": "republicworld.com",
