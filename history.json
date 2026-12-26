@@ -4582,9 +4582,129 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Heavy Snowfall Stops Flights In Srinagar: What Should Passengers Do?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/india/2020-delhi-riots-case-umar-khalid-surrenders-before-tihar-jail-after-interim-bail-2026-12-26-144139",
+      "title": "2020 Delhi Riots Case: Umar Khalid Surrenders Before Tihar Jail After Interim Bail",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-26T07:14:47.895728+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BJP Takes Early Lead in Chandigarh Municipal Corporation Elections; Wins 6 Seats, Leads in 3",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bjp-takes-early-lead-in-chandigarh-municipal-corporation-elections-wins-6-seats-leads-in-3-2026-12-26-144137",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Local municipal election results in a specific city."
+      },
+      "classified_at": "2026-12-26T07:14:42.123143+00:00"
+    },
+    {
+      "title": "Haryana: Milan Dhaba Firing Case Accused Lovepreet Killed in Rohtak Encounter",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/haryana-milan-dhaba-firing-case-accused-lovepreet-killed-in-rohtak-encounter-2026-12-26-144140",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Local criminal case involving a shooting and an encounter."
+      },
+      "classified_at": "2026-12-26T07:14:42.123167+00:00"
+    },
+    {
+      "title": "Delhi Gym Firing: Four Arrested After 200 CCTV Cameras Tracked Accused; Two Revolvers Recovered",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/new-delhi-news/delhi-gym-firing-four-arrested-after-200-cctv-cameras-tracked-accused-two-revolvers-recovered-ws-l-10483836.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Local shooting incident with arrests and recovery of weapons."
+      },
+      "classified_at": "2026-12-26T07:14:42.123170+00:00"
+    },
+    {
+      "title": "'Either She Will Be Hanged or Killed': SP Leader Advises Sheikh Hasina Against Returning to Bangladesh",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/either-she-will-be-hanged-or-killed-sp-leader-advises-sheikh-hasina-against-returning-to-bangladesh-2026-12-26-144136",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Political statement from a high-ranking leader regarding the potential return of a head of state."
+      },
+      "classified_at": "2026-12-26T07:14:42.123172+00:00"
+    },
+    {
+      "title": "J&K Weather Alert: 40 Flights Cancelled As Heavy Snowfall Disrupts Srinagar Airport Operations",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jk-weather-update-heavy-rain-and-thunderstorms-lash-rajouri-flights-disrupted-in-srinagar-2026-12-26-144133",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "Local weather disruption affecting airport operations."
+      },
+      "classified_at": "2026-12-26T07:14:42.123175+00:00"
+    },
+    {
+      "title": "Switch From LPG To PNG, Get Up To Rs 6,000: Gujarat Rolls Out New Gas Policy With Vehicle Tax Benefits",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/ahmedabad/switch-from-lpg-to-png-get-up-to-rs-6000-gujarat-rolls-out-new-gas-policy-with-vehicle-tax-benefits-ws-l-10483765.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "State-level economic policy regarding gas subsidies and tax benefits."
+      },
+      "classified_at": "2026-12-26T07:14:42.123177+00:00"
+    },
+    {
+      "title": "10 Injured in Fireworks Accident During Temple Festival in Keralam's Kozhikode",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/10-injured-in-fireworks-accident-during-temple-festival-in-keralam-s-kozhikode-2026-12-26-144131",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "Local accident causing injuries during a festival."
+      },
+      "classified_at": "2026-12-26T07:14:42.123179+00:00"
+    },
+    {
+      "title": "One Killed in Bangladesh Clashes Amid Reports of Hasina's Dec 28 Return Via Benapole",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/one-killed-in-bangladesh-clashes-amid-reports-of-hasinas-dec-28-return-via-benapole-2026-12-26-144129",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Reports of violence and political instability in a country."
+      },
+      "classified_at": "2026-12-26T07:14:42.123181+00:00"
+    },
+    {
+      "title": "'Serious Escalation': Al Jazeera Urges Pakistan To Lift Restrictions After Islamabad Bureau Closure",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/serious-escalation-al-jazeera-urges-pakistan-to-lift-restrictions-after-islamabad-bureau-closure-2026-12-26-144130",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Media",
+        "reason": "Report on media freedom restrictions and bureau closures."
+      },
+      "classified_at": "2026-12-26T07:14:42.123184+00:00"
+    },
+    {
+      "title": "Bangladesh On Alert Amid Sheikh Hasina's Remarks On Returning Home, Border Security Intensified",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/bangladesh-on-alert-amid-sheikh-hasina-s-remarks-on-returning-home-border-security-intensified-2026-12-26-144126",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "National security alert and border measures due to political instability."
+      },
+      "classified_at": "2026-12-26T07:14:42.123186+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
