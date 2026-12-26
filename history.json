@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/lakshya-sen-crashes-out-in-bwf-world-tour-finals-semifinals-as-india-s-campaign-ends-without-a-title-2026-12-12-143153",
-      "title": "Lakshya Sen Crashes Out in BWF World Tour Finals Semifinals as India's Campaign Ends Without a Title",
-      "headline": "Lakshya Sen Crashes Out in BWF Semis, India's Campaign Ends Without a Title",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18111918506574624",
-      "timestamp": "2026-12-12T19:26:22.449015+00:00"
-    },
-    {
       "url": "https://www.news18.com/auto/mercedes-halted-this-suv-in-india-last-year-now-it-returns-with-631-km-electric-range-320-kw-charging-at-a-price-of-ws-lrt-10464471.html?comscorekw=jionews",
       "title": "Mercedes GLB EV Returns To India With 631 Km Range And Fast Charging",
       "headline": "Mercedes GLB EV Returns To India With 631 Km Range",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18144883930651882",
       "timestamp": "2026-12-26T09:32:28.571502+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/haryana-milan-dhaba-firing-case-accused-lovepreet-killed-in-rohtak-encounter-2026-12-26-144140",
+      "title": "Haryana: Milan Dhaba Firing Case Accused Lovepreet Killed in Rohtak Encounter",
+      "headline": "Haryana: Milan Dhaba Firing Case Accused Lovepreet Killed in Rohtak Encounter",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17917694499568070",
+      "timestamp": "2026-12-26T09:58:42.363333+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Haryana: Milan Dhaba Firing Case Accused Lovepreet Killed in Rohtak Encounter",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/haryana-milan-dhaba-firing-case-accused-lovepreet-killed-in-rohtak-encounter-2026-12-26-144140",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Local criminal case involving a shooting and an encounter."
-      },
-      "classified_at": "2026-12-26T07:14:42.123167+00:00"
-    },
     {
       "title": "J&K Weather Alert: 40 Flights Cancelled As Heavy Snowfall Disrupts Srinagar Airport Operations",
       "domain": "republicworld.com",
