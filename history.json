@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/alice-huang-ran-megaspeed-after-quitting-executive-role-operated-from-shanghai-amid-power-struggle-report-ws-l-10464528.html?comscorekw=jionews",
-      "title": "Ousted Executive Alice Huang Maintained Megaspeed Control Amid US Probe",
-      "headline": "Ousted Executive Alice Huang Maintained Megaspeed Control Amid US Probe",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18144345229550503",
-      "timestamp": "2026-12-13T03:54:57.176879+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/fog-disrupts-flight-schedules-delhi-airport-issues-low-visibility-alert-dehradun-reports-delays-2026-12-13-143179",
       "title": "Fog Disrupts Flight Schedules? Delhi Airport Issues Low Visibility Alert, Dehradun Reports Delays",
       "headline": "Fog Disrupts Flight Schedules: Delhi Airport Issues Low Visibility Alert",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18002035965067653",
       "timestamp": "2026-12-26T15:32:05.808544+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/bhumi-pednekar-on-her-exit-from-the-royals-season-2-just-the-right-thing-for-me-to-do-ws-l-10484194.html?comscorekw=jionews",
+      "title": "Bhumi Pednekar On Her Exit From The Royals Season 2: 'Just The Right Thing For Me To Do'",
+      "headline": "Bhumi Pednekar Announces Exit From The Royals Season 2",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18022750703748422",
+      "timestamp": "2026-12-26T15:58:27.637081+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "King Controversy: Makers To Remove 7 More Scenes Along With Durga Puja Sequence From SRK-Starrer? Deets",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/king-controversy-makers-to-remove-7-more-scenes-along-with-durga-puja-sequence-from-srk-starrer-deets-ws-lr-10484238.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This article concerns behind-the-scenes developments in the film industry, specifically editing decisions for a movie, which is a regional/national industry matter rather than a major global event."
+      },
+      "classified_at": "2026-12-26T15:58:04.558242+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
