@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-riots-after-6-years-in-jail-umar-khalid-sharjeel-imam-return-to-sc-for-bail-hearing-by-three-judge-bench-ws-lrt-10464475.html?comscorekw=jionews",
-      "title": "Umar Khalid And Sharjeel Imam Return To Supreme Court For Bail Hearing",
-      "headline": "Umar Khalid, Sharjeel Imam Return To SC For Bail Hearing",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17936180127167197",
-      "timestamp": "2026-12-12T20:49:12.774596+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/cepa-concluded-in-ottawa-india-canada-seal-mega-trade-deal-tariffs-on-95-of-goods-to-go-2026-12-12-143154",
       "title": "CEPA Concluded In Ottawa: India-Canada Seal Mega Trade Deal, Tariffs On 95% Of Goods To Go",
       "headline": "India, Canada Conclude CEPA Negotiations In Ottawa",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18133878289804292",
       "timestamp": "2026-12-26T10:25:25.576191+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/10-injured-in-fireworks-accident-during-temple-festival-in-keralam-s-kozhikode-2026-12-26-144131",
+      "title": "10 Injured in Fireworks Accident During Temple Festival in Keralam's Kozhikode",
+      "headline": "10 Injured in Fireworks Accident During Temple Festival in Kozhikode",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18157427857557992",
+      "timestamp": "2026-12-26T10:53:36.966855+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "10 Injured in Fireworks Accident During Temple Festival in Keralam's Kozhikode",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/10-injured-in-fireworks-accident-during-temple-festival-in-keralam-s-kozhikode-2026-12-26-144131",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "Local accident causing injuries during a festival."
-      },
-      "classified_at": "2026-12-26T07:14:42.123179+00:00"
-    },
     {
       "title": "'Serious Escalation': Al Jazeera Urges Pakistan To Lift Restrictions After Islamabad Bureau Closure",
       "domain": "republicworld.com",
