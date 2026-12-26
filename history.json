@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-says-india-trade-deal-going-fine-hints-at-progress-ahead-of-pm-modi-s-miami-g20-visit-2026-12-12-143152",
-      "title": "Trump Says India Trade Deal 'Going Fine', Hints at Progress Ahead of PM Modi's Miami G20 Visit",
-      "headline": "Trump Says India Trade Deal 'Going Fine' Ahead of G20 Summit",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17985255303134879",
-      "timestamp": "2026-12-13T02:11:06.994642+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/done-deal-as-cepa-gets-inked-mark-carney-says-canada-and-india-are-moving-with-speed-and-ambition-2026-12-13-143176",
       "title": "'Done Deal', as CEPA Gets Inked Mark Carney Says 'Canada and India Are Moving with Speed and Ambition'",
       "headline": "CEPA Inked: Mark Carney Calls Canada-India Deal 'Done Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18142181170810616",
       "timestamp": "2026-12-26T13:46:38.463435+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/nia-recovers-large-cache-of-explosive-materials-in-2021-lanjhi-ied-blast-case-of-jharkhand-2026-12-26-144154",
+      "title": "NIA Recovers Large Cache of Explosive Materials in 2021 Lanjhi IED Blast Case of Jharkhand",
+      "headline": "NIA, CRPF Recover Large Cache of Explosives in Jharkhand",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18004205177823446",
+      "timestamp": "2026-12-26T14:12:51.957841+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Maldives Govt Backtracks On Christmas Ban After Massive Outrage, Says Resort Festivities To Go On",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/maldives-govt-backtracks-on-christmas-ban-after-massive-outrage-says-resort-festivities-to-go-onc-2026-12-26-144157",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A policy reversal regarding public holidays and tourism in the Maldives, though notable for the backlash, is a regional administrative issue rather than a global geopolitical crisis."
+      },
+      "classified_at": "2026-12-26T14:12:22.350760+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
