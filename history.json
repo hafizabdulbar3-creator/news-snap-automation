@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/why-nitish-kumar-picked-sanjay-jha-as-jdus-new-chief-4-reasons-explained-ws-klrt-10465011.html?comscorekw=jionews",
-      "title": "Why Nitish Kumar Picked Sanjay Jha As JDU's New Chief: 4 Reasons Explained",
-      "headline": "Why Nitish Kumar Picked Sanjay Jha As JDU's New Chief",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18123820192758266",
-      "timestamp": "2026-12-13T11:27:25.689233+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/dia-mirza-recalls-pregnancy-complications-son-avyaans-premature-birth-we-were-both-fighting-for-our-lives-ws-kl-10465058.html?comscorekw=jionews",
       "title": "Dia Mirza Recalls Terrifying Pregnancy Complications And Son's Premature Birth",
       "headline": "Dia Mirza Recalls Terrifying Pregnancy Complications And Son's Premature Birth",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18424802362081193",
       "timestamp": "2026-12-27T06:29:29.013329+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/cameroon-horror-9-women-crushed-to-death-in-stadium-stampede-ahead-of-french-rapper-tiakola-s-concert-2026-12-27-144193",
+      "title": "Cameroon Horror: 9 Women Crushed To Death In Stadium Stampede Ahead Of French Rapper Tiakola's Concert",
+      "headline": "9 Women Crushed To Death In Cameroon Stadium Stampede",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18134234755648085",
+      "timestamp": "2026-12-27T06:55:54.257256+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Nepal Helicopter Crash: 4 Dead After Chopper Carrying Construction Materials Crashes in Dolakha",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/nepal-helicopter-crash-4-bodies-recovered-after-chopper-carrying-construction-materials-crashes-in-dolakha-2026-12-27-144196",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "A tragic aviation accident involving a helicopter carrying construction materials resulted in fatalities, which is a significant local news event but lacks broad international geopolitical consequence."
+      },
+      "classified_at": "2026-12-27T06:55:31.400582+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
