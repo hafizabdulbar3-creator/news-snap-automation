@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/five-killed-two-injured-as-rtc-bus-rams-car-on-nh-16-in-andhra-pradesh-s-anakapalli-2026-12-13-143178",
-      "title": "Five Killed, Two Injured as RTC Bus Rams Car on NH-16 in Andhra Pradesh's Anakapalli",
-      "headline": "Five Killed, Two Injured as RTC Bus Rams Car on NH-16 in Andhra Pradesh",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18085168967399770",
-      "timestamp": "2026-12-13T05:12:58.927908+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/will-paralyse-country-israeli-firebrand-leader-ben-gvir-warns-eisenkot-calls-right-wing-protests-opening-shot-ws-lrt-10464644.html?comscorekw=jionews",
       "title": "Israeli Leader Ben-Gvir Warns Country Will Be Paralyzed Amid Protests",
       "headline": "Israeli Leader Ben-Gvir Warns Country Will Be Paralyzed Amid Protests",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18432740143159183",
       "timestamp": "2026-12-27T00:15:07.927142+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/coimbatore-murder-it-professional-swathi-s-severed-head-recovered-near-trichy-road-days-later-2026-12-27-144167",
+      "title": "Coimbatore Murder: IT Professional Swathi's Severed Head Recovered Near Trichy Road Days Later",
+      "headline": "IT Professional Swathi's Severed Head Recovered Near Trichy Road",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18121629056149890",
+      "timestamp": "2026-12-27T00:41:39.283056+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,19 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Samay Raina Follows MC Stan's Trophy-Flushing Stunt With YouTube Play Button? Find Out'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "J&K Weather Fury: Srinagar Airport Shuts Morning Flights, Evening Services On Hold",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jk-weather-fury-srinagar-airport-shuts-morning-flights-evening-services-on-hold-2026-12-27-144168",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "Disruption of airport operations due to weather is a regional logistical issue of moderate public interest."
+      },
+      "classified_at": "2026-12-27T00:41:15.319173+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
