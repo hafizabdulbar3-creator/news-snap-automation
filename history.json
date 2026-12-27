@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/not-thinking-about-that-trump-downplays-us-plot-to-oust-cuban-govt-hints-something-will-happen-ws-lrt-10464758.html?comscorekw=jionews",
-      "title": "'Not Thinking About That': Trump Downplays US Plot To Oust Cuban Govt, Hints 'Something Will Happen'",
-      "headline": "Trump Downplays US Plot To Oust Cuban Govt, Hints 'Something Will Happen",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18195763015405850",
-      "timestamp": "2026-12-13T07:48:53.948905+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations-2026-12-13-143188",
       "title": "Trump and XI Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
       "headline": "Trump and Xi Prepare for Intimate Dinner Amid Nvidia Fallout",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126597466996508",
       "timestamp": "2026-12-27T02:58:19.295797+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-military-action-2026-12-27-144178",
+      "title": "US Expands Military Presence Near Cuba As Trump Weighs Possible Military Action",
+      "headline": "US Bolsters Military Presence Near Cuba Amid Trump's Pressure",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18000881133059530",
+      "timestamp": "2026-12-27T03:24:49.236616+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,52 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "9 Pilgrims, Including 2 Children, Killed As Vehicle Returning From Tirupati Crashes in Karnataka",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/9-pilgrims-including-2-children-killed-as-vehicle-returning-from-tirupati-crashes-in-karnataka-2026-12-27-144182",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Regional News",
+        "reason": "A tragic road accident resulting in fatalities, which is a significant local news event but lacks broad international geopolitical consequence."
+      },
+      "classified_at": "2026-12-27T03:24:26.486696+00:00"
+    },
+    {
+      "title": "Over Half Of Cooking Gas Depended On Hormuz. Here's What India Is Doing Now",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/over-half-of-india-s-cooking-gas-depended-on-hormuz-here-s-what-india-is-doing-now-2026-12-27-144171",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Economy",
+        "reason": "A significant economic and energy security issue regarding oil imports, which is a matter of national public interest."
+      },
+      "classified_at": "2026-12-27T03:24:26.486701+00:00"
+    },
+    {
+      "title": "Jaipur Shocker: US Couple Arrested For Allegedly Luring Children With Money To Make P**n Videos",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jaipur-shocker-us-couple-arrested-for-allegedly-luring-children-with-money-to-make-pn-videos-2026-12-27-144179",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A serious crime involving the safety of children, which is a matter of public interest and safety, though localized to a specific city."
+      },
+      "classified_at": "2026-12-27T03:24:26.486704+00:00"
+    },
+    {
+      "title": "'Will Not Renounce Sovereignty, Revolution, Socialism': Cuba Open To Dialogue With US",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/will-not-renounce-sovereignty-revolution-socialism-cuba-open-to-dialogue-with-us-2026-12-27-144175",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A diplomatic statement regarding a specific nation's stance, representing standard geopolitical communication rather than a major crisis."
+      },
+      "classified_at": "2026-12-27T03:24:26.486707+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
