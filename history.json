@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/india-canada-cepa-doesnt-touch-dairy-products-protects-farmers-interests-says-piyush-goyal-ws-klrt-10464737.html?comscorekw=jionews",
-      "title": "India-Canada Trade Deal Protects Farmers, Doesn't Touch Dairy Products, Says Piyush Goyal",
-      "headline": "India-Canada Trade Deal Protects Farmers, Dairy Products Remain Safe, Says Piyush Goyal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17939416545141581",
-      "timestamp": "2026-12-13T08:40:48.231086+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/young-americans-first-why-jd-vance-is-praising-indian-american-ibm-ceo-arvind-krishna-over-h-1b-visa-move-2026-12-13-143187",
       "title": "Why JD Vance Praised IBM CEO Arvind Krishna Over H-1B Visa Restrictions",
       "headline": "JD Vance Praises IBM CEO Arvind Krishna Over H-1B Visa Move",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18102511913143440",
       "timestamp": "2026-12-27T03:51:23.810519+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/over-half-of-india-s-cooking-gas-depended-on-hormuz-here-s-what-india-is-doing-now-2026-12-27-144171",
+      "title": "Over Half Of Cooking Gas Depended On Hormuz. Here's What India Is Doing Now",
+      "headline": "Over Half Of India's Cooking Gas Depended On Hormuz",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18135382633891385",
+      "timestamp": "2026-12-27T04:18:03.304895+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Over Half Of Cooking Gas Depended On Hormuz. Here's What India Is Doing Now",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/over-half-of-india-s-cooking-gas-depended-on-hormuz-here-s-what-india-is-doing-now-2026-12-27-144171",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Economy",
-        "reason": "A significant economic and energy security issue regarding oil imports, which is a matter of national public interest."
-      },
-      "classified_at": "2026-12-27T03:24:26.486701+00:00"
-    },
     {
       "title": "Jaipur Shocker: US Couple Arrested For Allegedly Luring Children With Money To Make P**n Videos",
       "domain": "republicworld.com",
