@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations-2026-12-13-143188",
-      "title": "Trump and XI Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
-      "headline": "Trump and Xi Prepare for Intimate Dinner Amid Nvidia Fallout",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18006809285808308",
-      "timestamp": "2026-12-13T08:14:44.035945+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/india-canada-cepa-doesnt-touch-dairy-products-protects-farmers-interests-says-piyush-goyal-ws-klrt-10464737.html?comscorekw=jionews",
       "title": "India-Canada Trade Deal Protects Farmers, Doesn't Touch Dairy Products, Says Piyush Goyal",
       "headline": "India-Canada Trade Deal Protects Farmers, Dairy Products Remain Safe, Says Piyush Goyal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18000881133059530",
       "timestamp": "2026-12-27T03:24:49.236616+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/9-pilgrims-including-2-children-killed-as-vehicle-returning-from-tirupati-crashes-in-karnataka-2026-12-27-144182",
+      "title": "9 Pilgrims, Including 2 Children, Killed As Vehicle Returning From Tirupati Crashes in Karnataka",
+      "headline": "9 Pilgrims, Including 2 Children, Killed in Karnataka Crash",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18102511913143440",
+      "timestamp": "2026-12-27T03:51:23.810519+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "9 Pilgrims, Including 2 Children, Killed As Vehicle Returning From Tirupati Crashes in Karnataka",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/9-pilgrims-including-2-children-killed-as-vehicle-returning-from-tirupati-crashes-in-karnataka-2026-12-27-144182",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Regional News",
-        "reason": "A tragic road accident resulting in fatalities, which is a significant local news event but lacks broad international geopolitical consequence."
-      },
-      "classified_at": "2026-12-27T03:24:26.486696+00:00"
-    },
     {
       "title": "Over Half Of Cooking Gas Depended On Hormuz. Here's What India Is Doing Now",
       "domain": "republicworld.com",
