@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/young-americans-first-why-jd-vance-is-praising-indian-american-ibm-ceo-arvind-krishna-over-h-1b-visa-move-2026-12-13-143187",
-      "title": "Why JD Vance Praised IBM CEO Arvind Krishna Over H-1B Visa Restrictions",
-      "headline": "JD Vance Praises IBM CEO Arvind Krishna Over H-1B Visa Move",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18121318760026054",
-      "timestamp": "2026-12-13T09:06:55.497816+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/gujarat-gurdwara-demolition-row-punjab-cm-mann-targets-centre-meets-governor-ws-klrt-10464911.html?comscorekw=jionews",
       "title": "Gujarat Gurdwara Demolition Row: Punjab CM Mann Targets Centre, Meets Governor",
       "headline": "Punjab CM Mann Targets Centre Over Gurdwara Demolition Row",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18135382633891385",
       "timestamp": "2026-12-27T04:18:03.304895+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/jaipur-shocker-us-couple-arrested-for-allegedly-luring-children-with-money-to-make-pn-videos-2026-12-27-144179",
+      "title": "Jaipur Shocker: US Couple Arrested For Allegedly Luring Children With Money To Make P**n Videos",
+      "headline": "US Couple Arrested in Jaipur for Alleged Child Luring",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17983054676932933",
+      "timestamp": "2026-12-27T04:44:13.616786+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Jaipur Shocker: US Couple Arrested For Allegedly Luring Children With Money To Make P**n Videos",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/jaipur-shocker-us-couple-arrested-for-allegedly-luring-children-with-money-to-make-pn-videos-2026-12-27-144179",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A serious crime involving the safety of children, which is a matter of public interest and safety, though localized to a specific city."
-      },
-      "classified_at": "2026-12-27T03:24:26.486704+00:00"
-    },
     {
       "title": "'Will Not Renounce Sovereignty, Revolution, Socialism': Cuba Open To Dialogue With US",
       "domain": "republicworld.com",
