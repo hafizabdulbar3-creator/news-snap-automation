@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/gujarat-gurdwara-demolition-row-punjab-cm-mann-targets-centre-meets-governor-ws-klrt-10464911.html?comscorekw=jionews",
-      "title": "Gujarat Gurdwara Demolition Row: Punjab CM Mann Targets Centre, Meets Governor",
-      "headline": "Punjab CM Mann Targets Centre Over Gurdwara Demolition Row",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17916973962574562",
-      "timestamp": "2026-12-13T09:38:24.999985+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/up-assembly-polls-2027-sp-s-imran-masood-takes-dig-at-congress-warns-party-may-not-win-even-2-seats-if-it-goes-solo-2026-12-13-143191",
       "title": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
       "headline": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17983054676932933",
       "timestamp": "2026-12-27T04:44:13.616786+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/will-not-renounce-sovereignty-revolution-socialism-cuba-open-to-dialogue-with-us-2026-12-27-144175",
+      "title": "'Will Not Renounce Sovereignty, Revolution, Socialism': Cuba Open To Dialogue With US",
+      "headline": "Cuba Rejects US Demands, Vows to Defend Revolution",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17921371278307835",
+      "timestamp": "2026-12-27T05:10:26.366082+00:00"
     }
   ],
   "processed": [
@@ -4593,19 +4593,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "'Will Not Renounce Sovereignty, Revolution, Socialism': Cuba Open To Dialogue With US",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/will-not-renounce-sovereignty-revolution-socialism-cuba-open-to-dialogue-with-us-2026-12-27-144175",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A diplomatic statement regarding a specific nation's stance, representing standard geopolitical communication rather than a major crisis."
-      },
-      "classified_at": "2026-12-27T03:24:26.486707+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
