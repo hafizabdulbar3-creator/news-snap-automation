@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/movies/bollywood/top-ent-news-dec-24-aryan-khans-cameo-confirms-king-2-mc-stan-to-give-away-his-bigg-boss-16-trophy-ws-kl-10482408.html?comscorekw=jionews",
-      "title": "Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy?",
-      "domain": "news18.com",
-      "timestamp": "2026-12-24T18:43:49.029909+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Top Ent News, Dec 24: Aryan Khan's Cameo Confirms King 2; MC Stan To Give Away His Bigg Boss 16 Trophy?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/sports/batters-not-taking-responsibility-sri-lanka-captain-kusal-mendis-after-30-run-defeat-against-india-2026-12-25-144059",
-      "title": "'Batters Not Taking Responsibility': Sri Lanka Captain Kusal Mendis After 30-Run Defeat Against India",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-25T00:53:51.865812+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/two-men-open-fire-outside-delhis-greater-kailash-gym-flee-police-launch-probe-ws-l-10482633.html?comscorekw=jionews",
       "title": "Two Men Open Fire Outside Delhi's Greater Kailash Gym, Flee; Police Launch Probe",
       "domain": "news18.com",
@@ -4600,20 +4582,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Samay Raina Follows MC Stan's Trophy-Flushing Stunt With YouTube Play Button? Find Out'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.republicworld.com/sports/boxing-day-test-england-bowl-south-africa-out-for-247-in-centurion-on-day-1-2026-12-27-144172",
+      "title": "Boxing Day Test: England Bowl South Africa Out For 247 In Centurion On Day 1",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-27T02:26:27.740773+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
-    {
-      "title": "Boxing Day Test: England Bowl South Africa Out For 247 In Centurion On Day 1",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/boxing-day-test-england-bowl-south-africa-out-for-247-in-centurion-on-day-1-2026-12-27-144172",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "This is a standard sports report covering a specific match day in a major international tournament, which falls under the category of notable public interest but not geopolitical consequence."
-      },
-      "classified_at": "2026-12-27T01:33:49.190420+00:00"
-    },
     {
       "title": "'Chandigarh Is Just A Trailer': BJP Projects Massive Civic Win As Punjab Poll Signal",
       "domain": "republicworld.com",
