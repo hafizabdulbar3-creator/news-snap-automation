@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/jinnah-was-not-an-outsider-his-ancestral-home-is-in-gujarat-congresss-vijay-wadettiwar-amid-rajendra-pal-gautams-naman-remark-row-ws-klrt-10464695.html?comscorekw=jionews",
-      "title": "Congress Leader Defends Jinnah Amid Rally Remark Controversy",
-      "headline": "Congress Leader Defends Jinnah Amid Rally Remark Controversy",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18117981146129583",
-      "timestamp": "2026-12-13T06:30:52.555973+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/jetpack-stunt-ends-in-dramatic-fall-guru-randhawa-s-delhi-concert-takes-unexpected-turn-here-s-what-happened-2026-12-13-143185",
       "title": "Concert Jetpack Fall Stunt Turns Out To Be Body Double",
       "headline": "Guru Randhawa's Jetpack Fall Stunt Revealed As Body Double",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18071460938796150",
       "timestamp": "2026-12-27T01:34:15.536674+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-s-dcd-2026-12-27-144176",
+      "title": "Two Killed, 24 Injured in Riyadh After Houthi Missile Attack, Says Saudi's DCD",
+      "headline": "Two Killed, 24 Injured in Riyadh After Houthi Missile Attack",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17900118417616420",
+      "timestamp": "2026-12-27T02:00:20.122618+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Two Killed, 24 Injured in Riyadh After Houthi Missile Attack, Says Saudi's DCD",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-s-dcd-2026-12-27-144176",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A missile attack resulting in civilian casualties and injuries is a significant event with international implications, particularly involving regional powers and conflict zones."
-      },
-      "classified_at": "2026-12-27T01:33:49.190416+00:00"
-    },
     {
       "title": "Boxing Day Test: England Bowl South Africa Out For 247 In Centurion On Day 1",
       "domain": "republicworld.com",
