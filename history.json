@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/jetpack-stunt-ends-in-dramatic-fall-guru-randhawa-s-delhi-concert-takes-unexpected-turn-here-s-what-happened-2026-12-13-143185",
-      "title": "Concert Jetpack Fall Stunt Turns Out To Be Body Double",
-      "headline": "Guru Randhawa's Jetpack Fall Stunt Revealed As Body Double",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18055177703818098",
-      "timestamp": "2026-12-13T06:56:58.646167+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/from-kananaskis-to-ottawa-how-pm-modi-and-carney-rebuilt-india-canada-ties-in-18-months-2026-12-13-143168",
       "title": "From Kananaskis To Ottawa: How PM Modi And Carney Rebuilt India-Canada Ties In 18 Months",
       "headline": "Modi And Carney Rebuild India-Canada Ties In 18 Months",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17900118417616420",
       "timestamp": "2026-12-27T02:00:20.122618+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/chandigarh-is-just-a-trailer-bjp-projects-massive-civic-win-as-punjab-poll-signal-2026-12-27-144170",
+      "title": "'Chandigarh Is Just A Trailer': BJP Projects Massive Civic Win As Punjab Poll Signal",
+      "headline": "BJP Calls Chandigarh Win 'Just A Trailer' For Punjab Polls",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18190414093422053",
+      "timestamp": "2026-12-27T02:31:53.379819+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Chandigarh Is Just A Trailer': BJP Projects Massive Civic Win As Punjab Poll Signal",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/chandigarh-is-just-a-trailer-bjp-projects-massive-civic-win-as-punjab-poll-signal-2026-12-27-144170",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This is a political analysis regarding a regional election signal, which is a significant national/regional story but does not rise to the level of a major global event."
-      },
-      "classified_at": "2026-12-27T01:33:49.190423+00:00"
-    },
     {
       "title": "Record Capex, Safety Kavach, Bullet Train: How Indian Railways Transformed In 2026",
       "domain": "republicworld.com",
