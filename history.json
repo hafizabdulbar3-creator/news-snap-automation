@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/up-assembly-polls-2027-sp-s-imran-masood-takes-dig-at-congress-warns-party-may-not-win-even-2-seats-if-it-goes-solo-2026-12-13-143191",
-      "title": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
-      "headline": "SP Warns Congress May Fail to Win Two Seats If It Contests Solo",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17901336399416096",
-      "timestamp": "2026-12-13T10:04:07.904837+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/shouldnt-talk-about-interest-rates-how-pm-modi-made-officials-laugh-at-dinner-after-india-canada-pact-ws-l-10464862.html?comscorekw=jionews",
       "title": "'Shouldn't Talk About Interest Rates': How PM Modi Made Officials Laugh At Dinner After India-Canada Pact",
       "headline": "PM Modi Jokes About Interest Rates After India-Canada Pact",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17921371278307835",
       "timestamp": "2026-12-27T05:10:26.366082+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/weather-alert-imd-issues-red-warning-for-dense-fog-in-up-rain-alert-for-j-k-and-punjab-2026-12-27-144185",
+      "title": "Weather Alert: IMD Issues Red Warning For Dense Fog In UP, Rain Alert For J-K And Punjab",
+      "headline": "IMD Issues Red Warning For Dense Fog In UP, Rain Alert For J-K",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18186984073436458",
+      "timestamp": "2026-12-27T05:36:48.253178+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Pune Pub Firing Accused Traced Within Four Hours, Injured in Encounter with Police in Maharashtra",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/pune-pub-firing-accused-traced-within-four-hours-injured-in-encounter-with-police-in-maharashtra-2026-12-27-144188",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A significant local law enforcement event involving a shooting and subsequent police encounter, but confined to a specific city and state."
+      },
+      "classified_at": "2026-12-27T05:36:22.044013+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
