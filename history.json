@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/pm-modi-in-miami-inside-his-packed-schedule-for-the-g20-summit-2026-12-13-143213",
-      "title": "PM Modi In Miami: Inside His Packed Schedule For The G20 Summit",
-      "headline": "PM Modi Arrives In Miami For G20 Summit Amid Packed Schedule",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18224544463347286",
-      "timestamp": "2026-12-13T23:35:31.114183+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/pm-modi-meets-tim-cook-after-bilateral-talks-with-german-chancellor-merz-2026-12-13-143214",
       "title": "PM Modi Meets Tim Cook After Bilateral Talks With German Chancellor Merz",
       "headline": "PM Modi Meets Apple's Tim Cook in Miami",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18105470318550456",
       "timestamp": "2026-12-27T16:37:58.104048+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/co-pilot-attacked-him-mid-air-he-saved-172-lives-gujarat-honours-captain-smit-machhar-with-25-lakh-2026-12-27-144217",
+      "title": "Co-Pilot Attacked Him Mid-Air, He Saved 172 Lives: Gujarat Honours Captain Smit Machhar With ₹25 Lakh",
+      "headline": "Captain Saves 172 Lives After Co-Pilot Hijack Attempt",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17972116050229145",
+      "timestamp": "2026-12-27T17:09:33.015112+00:00"
     }
   ],
   "processed": [
@@ -4593,19 +4593,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Co-Pilot Attacked Him Mid-Air, He Saved 172 Lives: Gujarat Honours Captain Smit Machhar With ₹25 Lakh",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/co-pilot-attacked-him-mid-air-he-saved-172-lives-gujarat-honours-captain-smit-machhar-with-25-lakh-2026-12-27-144217",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "This is a regional news story about a civilian hero in Gujarat receiving a financial award for a life-saving aviation incident. It is a notable public interest story but does not rise to the level of a major geopolitical event."
-      },
-      "classified_at": "2026-12-27T16:37:34.220977+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
