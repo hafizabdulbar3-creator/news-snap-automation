@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/bollywood/dia-mirza-recalls-pregnancy-complications-son-avyaans-premature-birth-we-were-both-fighting-for-our-lives-ws-kl-10465058.html?comscorekw=jionews",
-      "title": "Dia Mirza Recalls Terrifying Pregnancy Complications And Son's Premature Birth",
-      "headline": "Dia Mirza Recalls Terrifying Pregnancy Complications And Son's Premature Birth",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18192442162414085",
-      "timestamp": "2026-12-13T11:58:43.326354+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/from-losing-father-at-2-to-khelo-india-gold-at-15-how-titli-maji-is-lifting-her-family-s-dreams-2026-12-13-143195",
       "title": "From Losing Father at 2 to Khelo India Gold at 15: How Titli Maji Is Lifting Her Family's Dreams",
       "headline": "Titli Maji Wins Gold at Khelo India Youth Games at Age 15",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18134234755648085",
       "timestamp": "2026-12-27T06:55:54.257256+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nepal-helicopter-crash-4-bodies-recovered-after-chopper-carrying-construction-materials-crashes-in-dolakha-2026-12-27-144196",
+      "title": "Nepal Helicopter Crash: 4 Dead After Chopper Carrying Construction Materials Crashes in Dolakha",
+      "headline": "4 Dead After Helicopter Crashes in Nepal",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18016925147770969",
+      "timestamp": "2026-12-27T07:22:11.108624+00:00"
     }
   ],
   "processed": [
@@ -4593,19 +4593,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Nepal Helicopter Crash: 4 Dead After Chopper Carrying Construction Materials Crashes in Dolakha",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/nepal-helicopter-crash-4-bodies-recovered-after-chopper-carrying-construction-materials-crashes-in-dolakha-2026-12-27-144196",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "A tragic aviation accident involving a helicopter carrying construction materials resulted in fatalities, which is a significant local news event but lacks broad international geopolitical consequence."
-      },
-      "classified_at": "2026-12-27T06:55:31.400582+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
