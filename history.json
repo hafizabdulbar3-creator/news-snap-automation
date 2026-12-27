@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/electric-taxi-runs-over-people-at-weekly-market-in-delhi-s-jaitpur-driver-detained-2026-12-13-143211",
-      "title": "Electric Taxi Runs Over People At Weekly Market In Delhi's Jaitpur; Driver Detained",
-      "headline": "Electric Taxi Crashes Into Shoppers at Delhi Market, Driver Detained",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18107505455562317",
-      "timestamp": "2026-12-13T19:00:19.966333+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/pm-modi-in-miami-inside-his-packed-schedule-for-the-g20-summit-2026-12-13-143213",
       "title": "PM Modi In Miami: Inside His Packed Schedule For The G20 Summit",
       "headline": "PM Modi Arrives In Miami For G20 Summit Amid Packed Schedule",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18125788601082767",
       "timestamp": "2026-12-27T16:11:37.518002+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/sheikh-hasina-s-6-am-petrapole-march-800-supporters-200-journalists-to-join-convoy-from-kolkata-2026-12-27-144216",
+      "title": "'Crores Will Hit Streets': Ex-Bangladesh FM Claims Hasina To Reach Border With 800 Supporters",
+      "headline": "Ex-Bangladesh FM Claims Hasina To Reach Border With 800 Supporters",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18105470318550456",
+      "timestamp": "2026-12-27T16:37:58.104048+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Co-Pilot Attacked Him Mid-Air, He Saved 172 Lives: Gujarat Honours Captain Smit Machhar With ₹25 Lakh",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/co-pilot-attacked-him-mid-air-he-saved-172-lives-gujarat-honours-captain-smit-machhar-with-25-lakh-2026-12-27-144217",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "This is a regional news story about a civilian hero in Gujarat receiving a financial award for a life-saving aviation incident. It is a notable public interest story but does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-27T16:37:34.220977+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
