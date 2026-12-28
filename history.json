@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/meta-down-whatsapp-instagram-and-facebook-users-report-outages-hilarious-memes-take-over-x-ws-l-10465784.html?comscorekw=jionews",
-      "title": "Meta Down: WhatsApp, Instagram And Facebook Users Report Outages; Hilarious Memes Take Over X",
-      "headline": "Meta Down: WhatsApp, Instagram And Facebook Users Report Outages",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18129486436911688",
-      "timestamp": "2026-12-14T06:26:51.216442+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/pot-will-ever-get-on-stove-bjp-takes-dig-at-akhilesh-yadav-over-sp-congress-differences-questions-alliance-2026-12-14-143246",
       "title": "BJP Questions SP Congress Alliance Amid Tension",
       "headline": "BJP Questions SP Congress Alliance Amid Rising Tension",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18218918455371751",
       "timestamp": "2026-12-28T02:40:44.956787+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/up-horror-10-year-old-boy-found-dead-under-quilt-stepmother-arrested-for-allegedly-strangling-him-2026-12-28-144242",
+      "title": "UP Shocker: 10-Year-Old Boy Found Dead Under Quilt; Stepmother Arrested For Allegedly Strangling Him",
+      "headline": "10-Year-Old Boy Found Dead Under Quilt in UP",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18025431515955687",
+      "timestamp": "2026-12-28T03:07:13.299505+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,52 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Like to Take Bulls by the Horn': Shreyas Iyer Backs Himself Amid Questions Over Batting Form",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/cricket/like-to-take-bulls-by-the-horn-shreyas-iyer-backs-himself-amid-questions-over-batting-form-2026-12-28-144240",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A sports player commenting on their own form is a standard news item within the sports category."
+      },
+      "classified_at": "2026-12-28T03:06:46.705681+00:00"
+    },
+    {
+      "title": "Six Young Cricketers Killed in Horrific Accident on Ballari-Kurnool National Highway",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/six-young-cricketers-killed-in-horrific-accident-on-ballari-kurnool-national-highway-2026-12-28-144237",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "The death of six young cricketers in a mass accident is a tragic event with significant public and international attention."
+      },
+      "classified_at": "2026-12-28T03:06:46.705685+00:00"
+    },
+    {
+      "title": "Bangladesh Border Tensions: 5 Explosions Rock Benapole In 10 Minutes; BSF Tightens Security At Petrapole",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/bangladesh-border-tensions-5-explosions-rock-benapole-in-10-minutes-bsf-tightens-security-at-petrapole-2026-12-28-144235",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Border tensions involving explosions and security escalations are significant geopolitical events."
+      },
+      "classified_at": "2026-12-28T03:06:46.705688+00:00"
+    },
+    {
+      "title": "Travancore Devaswom Board Chief K Jayakumar Dies After Sudden Collapse in Sabrimala",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/travancore-devaswom-board-chief-k-jayakumar-dies-after-sudden-collapse-in-sabrimala-2026-12-28-144230",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "The death of a high-ranking official is a notable event, though typically classified as NORMAL unless it involves a sudden political transition or crisis."
+      },
+      "classified_at": "2026-12-28T03:06:46.705690+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
