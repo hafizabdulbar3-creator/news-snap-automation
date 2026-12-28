@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/more-money-less-commitment-psls-direct-signing-push-could-trigger-more-ipl-withdrawals-ws-klrt-10465484.html?comscorekw=jionews",
-      "title": "More Money, Less Commitment: PSL Asks Teams To Target IPL Auction Pool, More Stars Could Pull Out",
-      "headline": "PSL Teams Instructed to Target IPL Auction Pool",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18131454061925379",
-      "timestamp": "2026-12-14T03:19:06.731696+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/iran-will-never-yield-to-us-economic-pressure-sanctions-or-blockade-fm-araghchi-2026-12-14-143233",
       "title": "Iran Will Never Yield to US Economic Pressure, Sanctions or Blockade: FM Araghchi",
       "headline": "Iran Will Never Yield to US Economic Pressure, Sanctions or Blockade",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18053772959827957",
       "timestamp": "2026-12-28T01:15:44.467600+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/lifestyle/new-study-opens-path-to-repairing-damaged-hearts-after-heart-attack-2026-12-28-144231",
+      "title": "New Study Opens Path To Repairing Damaged Hearts After Heart Attack",
+      "headline": "New Study Reveals Path To Repairing Damaged Hearts After Heart Attack",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18358558477271358",
+      "timestamp": "2026-12-28T02:14:38.524922+00:00"
     }
   ],
   "processed": [
@@ -4593,7 +4593,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Announces Ban on 'Remittances' from US to Somalia",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-announces-ban-on-remittances-from-us-to-somalia-2026-12-28-144233",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major geopolitical policy announcement involving a US ban on remittances to a specific nation carries significant economic and diplomatic consequences."
+      },
+      "classified_at": "2026-12-28T02:13:59.832218+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
