@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/pot-will-ever-get-on-stove-bjp-takes-dig-at-akhilesh-yadav-over-sp-congress-differences-questions-alliance-2026-12-14-143246",
-      "title": "BJP Questions SP Congress Alliance Amid Tension",
-      "headline": "BJP Questions SP Congress Alliance Amid Rising Tension",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18195086554415414",
-      "timestamp": "2026-12-14T06:53:03.513766+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/chameleon-rahul-stalin-in-rss-shorts-dmk-congress-feud-turns-into-ai-war-ws-l-10465879.html?comscorekw=jionews",
       "title": "'Chameleon' Rahul Gandhi, Stalin In RSS Shorts: DMK-Congress Feud Turns Into AI War",
       "headline": "DMK-Congress Feud Escalates Into AI War Over 'Chameleon' Rahul Gandhi",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18025431515955687",
       "timestamp": "2026-12-28T03:07:13.299505+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/six-young-cricketers-killed-in-horrific-accident-on-ballari-kurnool-national-highway-2026-12-28-144237",
+      "title": "Six Young Cricketers Killed in Horrific Accident on Ballari-Kurnool National Highway",
+      "headline": "Six Young Cricketers Killed in Accident on Ballari-Kurnool Highway",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18128146834942787",
+      "timestamp": "2026-12-28T03:33:45.752414+00:00"
     }
   ],
   "processed": [
@@ -4604,17 +4604,6 @@
         "reason": "A sports player commenting on their own form is a standard news item within the sports category."
       },
       "classified_at": "2026-12-28T03:06:46.705681+00:00"
-    },
-    {
-      "title": "Six Young Cricketers Killed in Horrific Accident on Ballari-Kurnool National Highway",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/six-young-cricketers-killed-in-horrific-accident-on-ballari-kurnool-national-highway-2026-12-28-144237",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "The death of six young cricketers in a mass accident is a tragic event with significant public and international attention."
-      },
-      "classified_at": "2026-12-28T03:06:46.705685+00:00"
     },
     {
       "title": "Bangladesh Border Tensions: 5 Explosions Rock Benapole In 10 Minutes; BSF Tightens Security At Petrapole",
