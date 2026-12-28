@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/rishi-sunak-eyes-next-uk-general-election-says-north-yorkshire-support-made-decision-easy-ws-kl-10466084.html?comscorekw=jionews",
-      "title": "Rishi Sunak Eyes Next UK General Election, Says North Yorkshire Support Made Decision Easy",
-      "headline": "Rishi Sunak Eyes Next UK General Election",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18362939914173811",
-      "timestamp": "2026-12-14T09:40:06.582250+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/12-of-indigo-flights-cancelled-due-to-worldwide-microsoft-azure-outage-systems-back-online-civil-aviation-ministry-2026-12-14-143255",
       "title": "IndiGo Cancels Flights After Global Azure Outage",
       "headline": "Indigo Cancels Flights After Global Azure Outage",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18096232433701998",
       "timestamp": "2026-12-28T05:45:45.190496+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/jharkhand-horror-man-stages-accident-to-kill-wife-after-she-survives-hires-hitmen-for-rs-10-lakh-2026-12-28-144244",
+      "title": "Jharkhand Horror: Man Stages Accident to Kill Wife; After She Survives, Hires Hitmen for Rs 10 Lakh",
+      "headline": "Jharkhand Man Stages Accident to Kill Wife, Then Hires Hitmen for Rs 10 Lakh",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18141037190504649",
+      "timestamp": "2026-12-28T06:12:08.986194+00:00"
     }
   ],
   "processed": [
@@ -4626,17 +4626,6 @@
         "reason": "Weather alerts and rain in a major region (Delhi-NCR) are standard public interest news items."
       },
       "classified_at": "2026-12-28T05:19:06.138291+00:00"
-    },
-    {
-      "title": "Jharkhand Horror: Man Stages Accident to Kill Wife; After She Survives, Hires Hitmen for Rs 10 Lakh",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/jharkhand-horror-man-stages-accident-to-kill-wife-after-she-survives-hires-hitmen-for-rs-10-lakh-2026-12-28-144244",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A plot to kill a spouse involving hitmen is a serious crime and a matter of public safety."
-      },
-      "classified_at": "2026-12-28T05:19:06.138296+00:00"
     }
   ],
   "quota_cooldown": {
