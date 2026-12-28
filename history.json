@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/iran-claims-strike-on-us-military-communications-centre-at-kuwaits-ali-al-salem-air-base-2026-12-14-143253",
-      "title": "Iran Claims Strike on US Military Communications Centre at Kuwait's Ali Al Salem Air Base",
-      "headline": "Iran Claims Strike on US Military Communications Centre at Kuwait Base",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18152329222579489",
-      "timestamp": "2026-12-14T07:45:11.118714+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/vaccine-makers-could-start-production-before-final-licence-as-regulators-back-covid-era-model-ws-l-10466004.html?comscorekw=jionews",
       "title": "Vaccine Makers Could Start Production Before Final Licence As Regulators Back Covid-Era Model",
       "headline": "Regulators Back Covid-Era Model For Vaccine Production",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18408339181167436",
       "timestamp": "2026-12-28T03:59:38.836575+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/cricket/like-to-take-bulls-by-the-horn-shreyas-iyer-backs-himself-amid-questions-over-batting-form-2026-12-28-144240",
+      "title": "'Like to Take Bulls by the Horn': Shreyas Iyer Backs Himself Amid Questions Over Batting Form",
+      "headline": "Shreyas Iyer Backs Himself Amid Questions Over Batting Form",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17978595093207111",
+      "timestamp": "2026-12-28T04:25:59.805249+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Like to Take Bulls by the Horn': Shreyas Iyer Backs Himself Amid Questions Over Batting Form",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/cricket/like-to-take-bulls-by-the-horn-shreyas-iyer-backs-himself-amid-questions-over-batting-form-2026-12-28-144240",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A sports player commenting on their own form is a standard news item within the sports category."
-      },
-      "classified_at": "2026-12-28T03:06:46.705681+00:00"
-    },
     {
       "title": "Travancore Devaswom Board Chief K Jayakumar Dies After Sudden Collapse in Sabrimala",
       "domain": "republicworld.com",
