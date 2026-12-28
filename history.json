@@ -4503,69 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/two-men-open-fire-outside-delhis-greater-kailash-gym-flee-police-launch-probe-ws-l-10482633.html?comscorekw=jionews",
-      "title": "Two Men Open Fire Outside Delhi's Greater Kailash Gym, Flee; Police Launch Probe",
-      "domain": "news18.com",
-      "timestamp": "2026-12-25T03:26:45.190928+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/cities/ghaziabad/ghaziabad-hit-and-run-one-killed-after-speeding-car-runs-over-bikers-on-nh-24-driver-flees-ws-l-10482708.html?comscorekw=jionews",
-      "title": "Ghaziabad Hit-And-Run: One Killed After Speeding Car Runs Over Bikers On NH-24; Driver Flees",
-      "domain": "news18.com",
-      "timestamp": "2026-12-25T04:13:56.903866+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/movies/television/qazi-touqeer-reacts-to-bigg-boss-20-vote-rigging-allegations-mujhe-lag-raha-hai-main-amar-ho-gaya-ws-l-10482858.html?comscorekw=jionews",
-      "title": "Qazi Touqeer Reacts To Bigg Boss 20 Vote Rigging Allegations: 'Mujhe Lag Raha Hai Main Amar Ho Gaya'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-25T07:29:29.200892+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains unverified allegation ('Qazi Touqeer Reacts To Bigg Boss 20 Vote Rigging Allegations: 'Mujhe Lag Raha Hai Main Amar Ho Gaya''), but generated post converts it to an established fact without attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/atal-bihari-vajpayee-statue-unveiled-in-kolkata-sukanta-majumdar-seeks-renaming-of-square-as-atal-chowk-2026-12-25-144086",
-      "title": "Atal Bihari Vajpayee Statue Unveiled in Kolkata, Sukanta Majumdar Seeks Renaming of Square as Atal Chowk",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-25T13:07:03.904308+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/unknown-characters-ram-gopal-varma-takes-a-veiled-dig-at-siddharth-anands-king-praises-aditya-dhar-ws-klt-10483378.html?comscorekw=jionews",
-      "title": "'Unknown Characters': Ram Gopal Varma Takes A Veiled Dig At Siddharth Anand's King, Praises Aditya Dhar?",
-      "domain": "news18.com",
-      "timestamp": "2026-12-25T14:05:04.778092+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.republicworld.com/india/heavy-snowfall-stops-flights-in-srinagar-what-should-passengers-do-2026-12-26-144106",
-      "title": "Heavy Snowfall Stops Flights In Srinagar: What Should Passengers Do?",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-26T01:26:03.938838+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Heavy Snowfall Stops Flights In Srinagar: What Should Passengers Do?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.republicworld.com/india/2020-delhi-riots-case-umar-khalid-surrenders-before-tihar-jail-after-interim-bail-2026-12-26-144139",
-      "title": "2020 Delhi Riots Case: Umar Khalid Surrenders Before Tihar Jail After Interim Bail",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-26T07:14:47.895728+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/king-controversy-makers-to-remove-7-more-scenes-along-with-durga-puja-sequence-from-srk-starrer-deets-ws-lr-10484238.html?comscorekw=jionews",
       "title": "King Controversy: Makers To Remove 7 More Scenes Along With Durga Puja Sequence From SRK-Starrer? Deets",
       "domain": "news18.com",
@@ -4591,6 +4528,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/baawri-trailer-taapsee-pannu-sakshi-tanwar-are-saas-bahu-cops-who-solve-murders-watch-ws-l-10486045.html?comscorekw=jionews",
+      "title": "Baawri Trailer: Taapsee Pannu, Sakshi Tanwar Are 'Saas-Bahu' Cops Who Solve Murders | Watch",
+      "domain": "news18.com",
+      "timestamp": "2026-12-28T11:05:34.391685+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
