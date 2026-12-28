@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/why-accenture-revoked-80-job-offers-across-10-iits-the-designations-pay-packages-and-suspected-malpractices-ws-klrt-10466022.html?comscorekw=jionews",
-      "title": "Accenture Revokes 80 Job Offers Across 10 IITs: The Designations, Pay Packages And Suspected Malpractices",
-      "headline": "Accenture Revokes 80 Job Offers Across 10 IITs",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17973121248077621",
-      "timestamp": "2026-12-14T10:32:12.865117+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/after-ipl-retirement-mitchell-marsh-signs-lucrative-4-4-million-deal-with-psl-franchise-ws-klrt-10466031.html?comscorekw=jionews",
       "title": "After IPL Retirement, Mitchell Marsh Signs Lucrative $4.4 Million Deal With PSL Franchise",
       "headline": "Mitchell Marsh Signs $4.4 Million Deal With PSL Franchise",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18505487593109214",
       "timestamp": "2026-12-28T06:38:29.078836+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/axis-bank-reports-cyber-incident-says-services-running-normally-should-customers-worry-2026-12-28-144247",
+      "title": "Axis Bank Reports Cyber Incident, Says Services Running Normally: Should Customers Worry?",
+      "headline": "Axis Bank Reports Cyber Incident, Services Running Normally",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18140760691707588",
+      "timestamp": "2026-12-28T07:05:26.271186+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Axis Bank Reports Cyber Incident, Says Services Running Normally: Should Customers Worry?",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/axis-bank-reports-cyber-incident-says-services-running-normally-should-customers-worry-2026-12-28-144247",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A cyber incident at a major bank is a notable economic and security event, though the outcome is reported as stable."
-      },
-      "classified_at": "2026-12-28T05:19:06.138288+00:00"
-    },
     {
       "title": "Delhi-NCR Weather: Rain Lashes Parts Of Region As IMD Issues Yellow Alert; Temperatures Likely To Drop",
       "domain": "republicworld.com",
