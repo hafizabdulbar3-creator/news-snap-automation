@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/kfc-us-president-who-runs-3400-restaurants-reveals-how-she-escapes-corporate-life-letting-my-mind-roam-free-ws-l-10466407.html?comscorekw=jionews",
-      "title": "KFC US President Shares Unique Ways She Escapes Demanding Corporate Life",
-      "headline": "KFC US President Reveals Unique Ways to Escape Demanding Corporate Life",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18095512184221993",
-      "timestamp": "2026-12-14T13:18:45.380731+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/air-india-unveils-india-s-first-airbus-a350-1000-358-seats-luxury-suites-delhi-san-francisco-flights-2026-12-14-143286",
       "title": "Air India Unveils India's First Airbus A350-1000: 358 Seats, Luxury Suites, Delhi-San Francisco Flights",
       "headline": "Air India Unveils India's First Airbus A350-1000",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18103033307165324",
       "timestamp": "2026-12-28T12:03:45.462264+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/from-para-sports-to-social-impact-madhvi-hans-journey-of-resilience-and-rediscovery-2026-12-28-144264",
+      "title": "From Para-Sports to Social Impact: Madhvi Hans' Journey of Resilience and Rediscovery",
+      "headline": "Madhvi Hans: From Para-Sports to Social Impact",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18111539363371809",
+      "timestamp": "2026-12-28T12:35:36.862716+00:00"
     }
   ],
   "processed": [
@@ -4548,19 +4548,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "From Para-Sports to Social Impact: Madhvi Hans' Journey of Resilience and Rediscovery",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/from-para-sports-to-social-impact-madhvi-hans-journey-of-resilience-and-rediscovery-2026-12-28-144264",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Human Interest",
-        "reason": "A profile piece about an individual's personal journey and resilience, which is a notable public interest story but does not rise to the level of a major geopolitical event."
-      },
-      "classified_at": "2026-12-28T12:29:54.176094+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
