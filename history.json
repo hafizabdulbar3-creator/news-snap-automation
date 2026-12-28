@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/russia-announces-christmas-ceasefire-with-ukraine-from-december-24-26-report-2026-12-14-143296",
-      "title": "Russia Announces Three-Day Christmas Ceasefire With Ukraine From Dec 24-26 Amid US-Led Peace Efforts",
-      "headline": "Russia Announces Three-Day Christmas Ceasefire With Ukraine",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17910130857601338",
-      "timestamp": "2026-12-14T15:30:23.934093+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/legal-scrubbing-of-india-us-trade-deal-may-take-2-3-months-after-announcement-says-commerce-secretary-2026-12-14-143298",
       "title": "Legal Scrubbing of India-US Trade Deal May Take 2-3 Months After Announcement, Says Commerce Secretary",
       "headline": "Legal Scrubbing of India-US Trade Deal May Take 2-3 Months",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18595373401072128",
       "timestamp": "2026-12-28T14:32:08.114545+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/bangladesh-party-plans-indian-high-commission-siege-december-31-ws-l-10486590.html?comscorekw=jionews",
+      "title": "Islamist outfit announces siege of Indian High Commission in Dhaka on December 31",
+      "headline": "Islamist outfit announces siege of Indian High Commission in Dhaka",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18125548927949836",
+      "timestamp": "2026-12-28T14:58:39.031811+00:00"
     }
   ],
   "processed": [
@@ -4566,7 +4566,19 @@
       "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Comicstaan All Set To Arrive With A Special Edition As Prime Video India Turns 10 | Watch",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/web-series/comicstaan-all-set-to-arrive-with-a-special-edition-as-prime-video-india-turns-10-watch-ws-l-10486621.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "Announcement of a special edition for a streaming service's anniversary is a standard industry news item."
+      },
+      "classified_at": "2026-12-28T14:58:14.341500+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
