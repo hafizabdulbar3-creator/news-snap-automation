@@ -4537,9 +4537,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/world/refused-to-take-her-delhi-counters-bangladeshs-sinister-drama-narrative-after-hasina-denied-entry-ws-lrt-10486459.html?comscorekw=jionews",
+      "title": "'Refused To Take Her': Delhi Counters Bangladesh's 'Sinister Drama' Narrative After Hasina Denied Entry",
+      "domain": "news18.com",
+      "timestamp": "2026-12-28T12:29:58.028552+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "From Para-Sports to Social Impact: Madhvi Hans' Journey of Resilience and Rediscovery",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/from-para-sports-to-social-impact-madhvi-hans-journey-of-resilience-and-rediscovery-2026-12-28-144264",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Human Interest",
+        "reason": "A profile piece about an individual's personal journey and resilience, which is a notable public interest story but does not rise to the level of a major geopolitical event."
+      },
+      "classified_at": "2026-12-28T12:29:54.176094+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
