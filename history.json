@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/12-of-indigo-flights-cancelled-due-to-worldwide-microsoft-azure-outage-systems-back-online-civil-aviation-ministry-2026-12-14-143255",
-      "title": "IndiGo Cancels Flights After Global Azure Outage",
-      "headline": "Indigo Cancels Flights After Global Azure Outage",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18098635463284347",
-      "timestamp": "2026-12-14T10:06:27.891891+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/why-accenture-revoked-80-job-offers-across-10-iits-the-designations-pay-packages-and-suspected-malpractices-ws-klrt-10466022.html?comscorekw=jionews",
       "title": "Accenture Revokes 80 Job Offers Across 10 IITs: The Designations, Pay Packages And Suspected Malpractices",
       "headline": "Accenture Revokes 80 Job Offers Across 10 IITs",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18141037190504649",
       "timestamp": "2026-12-28T06:12:08.986194+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/india-s-lpg-imports-may-rise-to-263-million-tonnes-by-fy30-report-2026-12-28-144251",
+      "title": "India's LPG Imports May Rise To 26.3 Million Tonnes By FY30: Report",
+      "headline": "India's LPG Imports May Rise To 26.3 Million Tonnes By FY30",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18505487593109214",
+      "timestamp": "2026-12-28T06:38:29.078836+00:00"
     }
   ],
   "processed": [
@@ -4594,17 +4594,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "India's LPG Imports May Rise To 26.3 Million Tonnes By FY30: Report",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/india-s-lpg-imports-may-rise-to-263-million-tonnes-by-fy30-report-2026-12-28-144251",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business",
-        "reason": "A report on projected LPG import trends is a standard economic and industrial forecast."
-      },
-      "classified_at": "2026-12-28T05:19:06.138284+00:00"
-    },
     {
       "title": "Axis Bank Reports Cyber Incident, Says Services Running Normally: Should Customers Worry?",
       "domain": "republicworld.com",
