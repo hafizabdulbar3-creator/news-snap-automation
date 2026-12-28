@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/india-s-7-gdp-growth-leaves-g20-peers-behind-china-at-45-us-at-23-govt-data-2026-12-14-143294",
-      "title": "India Projected To Lead G20 With 7% GDP Growth, Outpacing China And US",
-      "headline": "India Projected To Lead G20 With 7% GDP Growth",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18117971732144970",
-      "timestamp": "2026-12-14T16:21:57.362516+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/another-russian-worker-dies-at-bangladesh-nuclear-plant-project-death-toll-rises-to-9-ws-klrt-10466865.html?comscorekw=jionews",
       "title": "Another Russian Worker Dies At Bangladesh Nuclear Plant Project, Death Toll Rises To 9",
       "headline": "Another Russian Worker Dies At Bangladesh Nuclear Plant, Death Toll Rises To 9",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18183843961450417",
       "timestamp": "2026-12-28T15:25:08.270022+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/after-shah-rukh-khans-king-anil-kapoor-to-play-villain-in-salman-khans-monster-heres-what-we-know-ws-l-10486610.html?comscorekw=jionews",
+      "title": "After Shah Rukh Khan's King, Anil Kapoor to Play Villain In Salman Khan's Monster? Here's What We Know",
+      "headline": "Anil Kapoor to Play Villain in Salman Khan's 'Monster",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18202701718396185",
+      "timestamp": "2026-12-28T15:51:23.075419+00:00"
     }
   ],
   "processed": [
