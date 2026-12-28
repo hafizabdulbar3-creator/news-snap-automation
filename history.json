@@ -4546,9 +4546,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/bulldozer-action-against-awami-league-office-after-hasina-s-failed-bangladesh-return-what-happened-2026-12-28-144268",
+      "title": "Bulldozer Action Against Awami League Office After Hasina's Failed Bangladesh Return; What Happened?",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-28T13:54:39.927384+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Bulldozer Action Against Awami League Office After Hasina's Failed Bangladesh Return; What Happened?'), but generated post converts it to a definitive established outcome without inquiry or attribution."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "5 Chinese Dramas To Watch This Week In India: From Pursuit Of Jade To Shine On Me",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/chinese/5-chinese-dramas-to-watch-this-week-in-india-from-pursuit-of-jade-to-shine-on-me-ws-l-10486543.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This is a regional entertainment recommendation list regarding TV dramas, which falls under general public interest rather than major news."
+      },
+      "classified_at": "2026-12-28T13:54:35.031764+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
