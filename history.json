@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/chameleon-rahul-stalin-in-rss-shorts-dmk-congress-feud-turns-into-ai-war-ws-l-10465879.html?comscorekw=jionews",
-      "title": "'Chameleon' Rahul Gandhi, Stalin In RSS Shorts: DMK-Congress Feud Turns Into AI War",
-      "headline": "DMK-Congress Feud Escalates Into AI War Over 'Chameleon' Rahul Gandhi",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18124534999968134",
-      "timestamp": "2026-12-14T07:19:13.201149+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/iran-claims-strike-on-us-military-communications-centre-at-kuwaits-ali-al-salem-air-base-2026-12-14-143253",
       "title": "Iran Claims Strike on US Military Communications Centre at Kuwait's Ali Al Salem Air Base",
       "headline": "Iran Claims Strike on US Military Communications Centre at Kuwait Base",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18128146834942787",
       "timestamp": "2026-12-28T03:33:45.752414+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/bangladesh-border-tensions-5-explosions-rock-benapole-in-10-minutes-bsf-tightens-security-at-petrapole-2026-12-28-144235",
+      "title": "Bangladesh Border Tensions: 5 Explosions Rock Benapole In 10 Minutes; BSF Tightens Security At Petrapole",
+      "headline": "5 Explosions Rock Benapole Border In 10 Minutes",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18408339181167436",
+      "timestamp": "2026-12-28T03:59:38.836575+00:00"
     }
   ],
   "processed": [
@@ -4604,17 +4604,6 @@
         "reason": "A sports player commenting on their own form is a standard news item within the sports category."
       },
       "classified_at": "2026-12-28T03:06:46.705681+00:00"
-    },
-    {
-      "title": "Bangladesh Border Tensions: 5 Explosions Rock Benapole In 10 Minutes; BSF Tightens Security At Petrapole",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/bangladesh-border-tensions-5-explosions-rock-benapole-in-10-minutes-bsf-tightens-security-at-petrapole-2026-12-28-144235",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Border tensions involving explosions and security escalations are significant geopolitical events."
-      },
-      "classified_at": "2026-12-28T03:06:46.705688+00:00"
     },
     {
       "title": "Travancore Devaswom Board Chief K Jayakumar Dies After Sudden Collapse in Sabrimala",
