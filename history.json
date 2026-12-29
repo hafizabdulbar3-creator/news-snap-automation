@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/economy/india-us-trade-deal-is-about-jobs-exports-investment-innovation-says-commerce-minister-piyush-goyal-ws-l-10467234.html?comscorekw=jionews",
-      "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
-      "headline": "India-US Trade Deal Focus: Jobs, Exports, Investment, Innovation",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18123521047778093",
-      "timestamp": "2026-12-15T03:29:05.949448+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/iemuem-installs-scanning-electron-microscope-opens-facility-to-research-collaboration-2026-12-15-143316",
       "title": "IEM–UEM Installs Scanning Electron Microscope, Opens Facility To Research Collaboration",
       "headline": "IEM–UEM Installs Scanning Electron Microscope",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18118083863622465",
       "timestamp": "2026-12-29T05:44:36.635552+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/indian-seafarer-killed-after-drone-attack-on-antigua-and-barbuda-flagged-vessel-carrying-17-indians-2026-12-29-144315",
+      "title": "Indian Seafarer Killed After Drone Attack on Antigua and Barbuda-Flagged Vessel Carrying 17 Indians",
+      "headline": "Indian Seafarer Killed in Drone Attack on Antigua and Barbuda-Flagged Vessel",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18110943497203145",
+      "timestamp": "2026-12-29T06:11:13.303407+00:00"
     }
   ],
   "processed": [
@@ -4579,17 +4579,6 @@
         "reason": "Standard financial market report on index performance and investor sentiment."
       },
       "classified_at": "2026-12-29T05:44:14.015121+00:00"
-    },
-    {
-      "title": "Indian Seafarer Killed After Drone Attack on Antigua and Barbuda-Flagged Vessel Carrying 17 Indians",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/indian-seafarer-killed-after-drone-attack-on-antigua-and-barbuda-flagged-vessel-carrying-17-indians-2026-12-29-144315",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Report of a fatal attack on an Indian seafarer, involving international maritime security and casualties."
-      },
-      "classified_at": "2026-12-29T05:44:14.015123+00:00"
     },
     {
       "title": "Jammu-Srinagar Highway Reopens After 4 Days: Cars Allowed From Both Sides, 3 Key Roads Still Shut",
