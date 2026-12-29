@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/india-us-trade-deal-to-boost-trade-investment-tech-ties-says-mea-spokesperson-randhir-jaiswal-2026-12-15-143313",
-      "title": "India-US Trade Deal To Boost Trade, Investment, Tech Ties, Says MEA Spokesperson Randhir Jaiswal",
-      "headline": "India-US Trade Deal To Boost Trade, Investment, Tech Ties",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17970102303228975",
-      "timestamp": "2026-12-15T01:13:54.666179+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/will-almonds-american-wine-get-cheaper-what-india-us-trade-deal-means-for-your-pocket-ws-lt-10467186.html?comscorekw=jionews",
       "title": "Will Almonds, American Wine Get Cheaper? What India-US Trade Deal Means For Your Pocket",
       "headline": "Will Almonds, American Wine Get Cheaper Under New Trade Deal?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18001945623023134",
       "timestamp": "2026-12-29T03:32:05.268462+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/7-naga-men-killed-one-injured-as-suspected-militants-open-fire-on-vehicles-in-manipurs-kamjong-ws-l-10486894.html?comscorekw=jionews",
+      "title": "7 Naga Men Killed, One Injured As Suspected Militants Open Fire On Vehicles In Manipur's Kamjong",
+      "headline": "7 Naga Men Killed, One Injured In Kamjong Ambush",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17971223957982073",
+      "timestamp": "2026-12-29T03:58:24.922244+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BNP, Jamaat-E-Islami, NCP Hold Rallies in Dhaka, Celebrate Sheikh Hasina's Failed Return to Bangladesh",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/bnp-jamaat-e-islami-ncp-hold-rallies-in-dhaka-celebrate-sheikh-hasina-s-failed-return-to-bangladesh-2026-12-29-144312",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "Political rallies and reactions to a political figure's return are standard political news."
+      },
+      "classified_at": "2026-12-29T03:58:13.953034+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
