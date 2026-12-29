@@ -4573,6 +4573,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Caption must contain 20–80 words, got 15."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/rani-mukerji-to-return-as-shivani-shivaji-roy-for-mardaani-4-film-to-go-on-floors-in-may-2027-ws-kl-10488057.html?comscorekw=jionews",
+      "title": "Rani Mukerji To Return As Shivani Shivaji Roy For Mardaani 4, Film To Go On Floors In May 2027",
+      "domain": "news18.com",
+      "timestamp": "2026-12-29T12:35:10.269924+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
