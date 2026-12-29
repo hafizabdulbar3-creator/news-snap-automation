@@ -4555,9 +4555,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/sports/badminton/will-not-be-continuing-our-journey-together-pv-sindhu-confirms-end-of-two-year-partnership-with-coach-ws-klt-10487412.html?comscorekw=jionews",
+      "title": "'Will Not Be Continuing Our Journey Together': PV Sindhu Confirms End Of Two-Year Partnership With Coach",
+      "domain": "news18.com",
+      "timestamp": "2026-12-29T08:42:38.385235+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Caption must contain 20–80 words, got 13."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Jaipur Child Abuse Case: US Couple Arrested As Police Uncover 8,117 Files, Probe 500 GB Of Data",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jaipur-child-abuse-case-us-couple-arrested-as-police-uncover-8117-files-probe-500-gb-of-data-2026-12-29-144333",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The arrest of a couple in a child abuse case is a significant crime story, but it is a specific regional incident rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-29T08:42:34.948010+00:00"
+    },
+    {
+      "title": "Vaishno Devi Yatra Resumes After 3 Days: Long Queues In Katra As Thousands Head To Shrine",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/jammu/vaishno-devi-yatra-resumes-after-3-days-long-queues-in-katra-as-thousands-head-to-shrine-ws-l-10487292.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Religion",
+        "reason": "The resumption of a pilgrimage is a notable event for the region and devotees, but it does not rise to the level of a major geopolitical or economic event."
+      },
+      "classified_at": "2026-12-29T08:42:34.948014+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
