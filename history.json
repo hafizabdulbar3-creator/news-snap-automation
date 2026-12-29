@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/if-he-runs-again-i-endorse-him-trump-singles-out-pm-modi-for-praise-after-historic-trade-deal-2026-12-15-143319",
-      "title": "'If He Runs Again, I Endorse Him': Trump Singles Out PM Modi for Praise After Historic Trade Deal",
-      "headline": "Trump Endorses PM Modi for 2028 Run After Historic Trade Deal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18137118302504034",
-      "timestamp": "2026-12-15T04:52:30.881892+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/they-left-for-a-shift-and-never-returned-families-agonising-wait-after-asansol-blast-ws-kl-10467427.html?comscorekw=jionews",
       "title": "They Left For A Shift And Never Returned: Families' Agonising Wait After Asansol Mine Blast",
       "headline": "They Left For A Shift And Never Returned: Families' Agonising Wait After Asansol Mine",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17979867996157072",
       "timestamp": "2026-12-29T07:04:15.966240+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/more-vande-bharat-sleeper-trains-coming-in-2027-what-passengers-can-expect-ws-l-10487204.html?comscorekw=jionews",
+      "title": "More Vande Bharat Sleeper Trains Coming In 2027: What Passengers Can Expect",
+      "headline": "More Vande Bharat Sleeper Trains Coming In 2027",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18124589393091512",
+      "timestamp": "2026-12-29T07:35:49.146794+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Cold Winds, Fresh Snow Sweep Across Manali; Indigo Issues Travel Advisory for Dharamshala, Leh",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/cold-winds-fresh-snow-sweep-across-manali-indigo-issues-travel-advisory-for-dharamshala-leh-2026-12-29-144327",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "A weather advisory for travelers is a standard regional news item of public interest."
+      },
+      "classified_at": "2026-12-29T07:35:27.772144+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
