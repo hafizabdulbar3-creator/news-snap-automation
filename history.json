@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/naysayers-had-their-doubts-piyush-goyal-takes-dig-at-opposition-after-india-us-trade-deal-calls-it-moment-to-remember-2026-12-15-143323",
-      "title": "Piyush Goyal Slams Opposition After Landmark India US Trade Deal",
-      "headline": "Piyush Goyal Slams Opposition After Landmark India US Trade Deal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17924486715536587",
-      "timestamp": "2026-12-15T03:03:25.240490+00:00"
-    },
-    {
       "url": "https://www.news18.com/business/economy/india-us-trade-deal-is-about-jobs-exports-investment-innovation-says-commerce-minister-piyush-goyal-ws-l-10467234.html?comscorekw=jionews",
       "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
       "headline": "India-US Trade Deal Focus: Jobs, Exports, Investment, Innovation",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17956624101057213",
       "timestamp": "2026-12-29T05:18:04.050915+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/cuban-prez-diaz-canel-calls-us-strikes-on-cuba-genocide-says-armed-forces-on-full-combat-readiness-2026-12-29-144321",
+      "title": "Cuban Prez Díaz-Canel Calls US Strikes on Cuba 'Genocide', Says Armed Forces on Full Combat Readiness",
+      "headline": "Cuban President Calls US Strikes 'Genocide', Armed Forces on Full Combat Readiness",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18118083863622465",
+      "timestamp": "2026-12-29T05:44:36.635552+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,52 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BJP MP Nishikant Dubey Targets Congress Over Sonia Gandhi's 1997 Political Entry",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/bjp-mp-nishikant-dubey-targets-congress-over-sonia-gandhis-1997-political-entry-2026-12-29-144322",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Domestic political controversy involving a specific MP and opposition leader; lacks broad international consequence."
+      },
+      "classified_at": "2026-12-29T05:44:14.015102+00:00"
+    },
+    {
+      "title": "Sensex, Nifty Open Flat Amid Geopolitical Crisis; FII Buying Supports Market Sentiment",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment-2026-12-29-144314",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Standard financial market report on index performance and investor sentiment."
+      },
+      "classified_at": "2026-12-29T05:44:14.015121+00:00"
+    },
+    {
+      "title": "Indian Seafarer Killed After Drone Attack on Antigua and Barbuda-Flagged Vessel Carrying 17 Indians",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/indian-seafarer-killed-after-drone-attack-on-antigua-and-barbuda-flagged-vessel-carrying-17-indians-2026-12-29-144315",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Report of a fatal attack on an Indian seafarer, involving international maritime security and casualties."
+      },
+      "classified_at": "2026-12-29T05:44:14.015123+00:00"
+    },
+    {
+      "title": "Jammu-Srinagar Highway Reopens After 4 Days: Cars Allowed From Both Sides, 3 Key Roads Still Shut",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/srinagar/jammu-srinagar-highway-reopens-after-4-days-cars-allowed-from-both-sides-3-key-roads-still-shut-ws-l-10487070.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "Update on a regional infrastructure issue (road closure) affecting local travel."
+      },
+      "classified_at": "2026-12-29T05:44:14.015124+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
