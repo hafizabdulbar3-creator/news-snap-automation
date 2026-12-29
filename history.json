@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/will-almonds-american-wine-get-cheaper-what-india-us-trade-deal-means-for-your-pocket-ws-lt-10467186.html?comscorekw=jionews",
-      "title": "Will Almonds, American Wine Get Cheaper? What India-US Trade Deal Means For Your Pocket",
-      "headline": "Will Almonds, American Wine Get Cheaper Under New Trade Deal?",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18130081891930201",
-      "timestamp": "2026-12-15T01:44:44.334567+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/india-us-interim-trade-agreement-what-does-india-gain-key-sectors-tariff-relief-and-export-opportunities-explained-2026-12-14-143308",
       "title": "India US Interim Trade Agreement Brings Major Tariff Relief And Export Boost",
       "headline": "India US Interim Trade Agreement Brings Major Tariff Relief And Export Boost",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17971223957982073",
       "timestamp": "2026-12-29T03:58:24.922244+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/bnp-jamaat-e-islami-ncp-hold-rallies-in-dhaka-celebrate-sheikh-hasina-s-failed-return-to-bangladesh-2026-12-29-144312",
+      "title": "BNP, Jamaat-E-Islami, NCP Hold Rallies in Dhaka, Celebrate Sheikh Hasina's Failed Return to Bangladesh",
+      "headline": "BNP, Jamaat-E-Islami, NCP Rally in Dhaka After Hasina's Failed Return",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18102892691109452",
+      "timestamp": "2026-12-29T04:25:14.348327+00:00"
     }
   ],
   "processed": [
@@ -4557,19 +4557,7 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "BNP, Jamaat-E-Islami, NCP Hold Rallies in Dhaka, Celebrate Sheikh Hasina's Failed Return to Bangladesh",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/bnp-jamaat-e-islami-ncp-hold-rallies-in-dhaka-celebrate-sheikh-hasina-s-failed-return-to-bangladesh-2026-12-29-144312",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "Political rallies and reactions to a political figure's return are standard political news."
-      },
-      "classified_at": "2026-12-29T03:58:13.953034+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
