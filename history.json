@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/sergio-gor-the-enthusiastic-champion-of-india-us-interim-bilateral-trade-agreement-ws-klrt-10467559.html?comscorekw=jionews",
-      "title": "'Best Chapters Ahead': How Sergio Gor Emerged As Enthusiastic Champion Of India-US Interim Trade Deal",
-      "headline": "Sergio Gor Emerges As Champion Of India-US Interim Trade Deal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18436764937145300",
-      "timestamp": "2026-12-15T07:54:55.538312+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/gurmeet-ram-rahim-to-remain-in-jail-as-high-court-rejects-sentence-suspension-plea-2026-12-15-143354",
       "title": "Gurmeet Ram Rahim to Remain in Jail as High Court Rejects Sentence Suspension Plea",
       "headline": "Gurmeet Ram Rahim to Remain in Jail as High Court Rejects Sentence Suspension Plea",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17929914144459700",
       "timestamp": "2026-12-29T10:34:07.544070+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/visakhapatnam/andhra-pradesh-plans-5000-new-temples-by-2028-chandrababu-naidu-announces-rs-1500-crore-push-ws-l-10487732.html?comscorekw=jionews",
+      "title": "Andhra Pradesh Plans 5,000 New Temples By 2028: Chandrababu Naidu Announces Rs 1,500-Crore Push",
+      "headline": "Andhra Pradesh Plans 5,000 New Temples By 2028",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18038469344881834",
+      "timestamp": "2026-12-29T11:00:33.043850+00:00"
     }
   ],
   "processed": [
@@ -4567,17 +4567,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Andhra Pradesh Plans 5,000 New Temples By 2028: Chandrababu Naidu Announces Rs 1,500-Crore Push",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/visakhapatnam/andhra-pradesh-plans-5000-new-temples-by-2028-chandrababu-naidu-announces-rs-1500-crore-push-ws-l-10487732.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A state government's cultural policy initiative falls under regional governance and public interest."
-      },
-      "classified_at": "2026-12-29T10:33:46.943866+00:00"
-    },
     {
       "title": "'A New Milestone For Indian Sports': PM Modi Lauds Pranav V For Historic World Rapid Championship Win",
       "domain": "news18.com",
