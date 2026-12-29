@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/arnabs-take-indo-us-trade-deal-in-sight-as-modi-trump-meet-on-sidelines-of-g20-2026-12-15-143337",
-      "title": "Arnab's Take: Indo-US Trade Deal In Sight As Modi-Trump Meet On Sidelines Of G20",
-      "headline": "Modi-Trump Meet On G20 Sidelines Sparks Trade Deal Speculation",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17938277403422857",
-      "timestamp": "2026-12-15T07:28:41.936660+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/sergio-gor-the-enthusiastic-champion-of-india-us-interim-bilateral-trade-agreement-ws-klrt-10467559.html?comscorekw=jionews",
       "title": "'Best Chapters Ahead': How Sergio Gor Emerged As Enthusiastic Champion Of India-US Interim Trade Deal",
       "headline": "Sergio Gor Emerges As Champion Of India-US Interim Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18008294454021177",
       "timestamp": "2026-12-29T10:08:02.597048+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/561-km-india-bangladesh-border-in-west-bengal-remains-unfenced-mha-in-parliament-2026-12-29-144339",
+      "title": "561 Km India-Bangladesh Border in West Bengal Remains Unfenced: MHA in Parliament",
+      "headline": "561 Km India-Bangladesh Border in West Bengal Remains Unfenced",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17929914144459700",
+      "timestamp": "2026-12-29T10:34:07.544070+00:00"
     }
   ],
   "processed": [
@@ -4566,7 +4566,30 @@
       "rejection_reason": "Caption must contain 20–80 words, got 13."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Andhra Pradesh Plans 5,000 New Temples By 2028: Chandrababu Naidu Announces Rs 1,500-Crore Push",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/visakhapatnam/andhra-pradesh-plans-5000-new-temples-by-2028-chandrababu-naidu-announces-rs-1500-crore-push-ws-l-10487732.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A state government's cultural policy initiative falls under regional governance and public interest."
+      },
+      "classified_at": "2026-12-29T10:33:46.943866+00:00"
+    },
+    {
+      "title": "'A New Milestone For Indian Sports': PM Modi Lauds Pranav V For Historic World Rapid Championship Win",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/chess/a-new-milestone-for-indian-sports-pm-modi-lauds-pranav-v-for-historic-world-rapid-championship-win-ws-klnt-10487769.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A national leader congratulating a sports victory is a standard ceremonial or public interest update."
+      },
+      "classified_at": "2026-12-29T10:33:46.943870+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
