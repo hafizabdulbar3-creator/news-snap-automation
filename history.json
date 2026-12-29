@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/biggest-win-for-farmers-piyush-goyal-says-all-agri-dairy-sector-goods-protected-under-india-us-trade-agreement-10467236.html?comscorekw=jionews",
-      "title": "Piyush Goyal Affirms Agricultural And Dairy Goods Protected Under India-US Agreement",
-      "headline": "Goyal Affirms Agri & Dairy Goods Protected Under India-US Trade Deal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18140618086595682",
-      "timestamp": "2026-12-15T04:26:24.943706+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/if-he-runs-again-i-endorse-him-trump-singles-out-pm-modi-for-praise-after-historic-trade-deal-2026-12-15-143319",
       "title": "'If He Runs Again, I Endorse Him': Trump Singles Out PM Modi for Praise After Historic Trade Deal",
       "headline": "Trump Endorses PM Modi for 2028 Run After Historic Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18106062134077421",
       "timestamp": "2026-12-29T06:38:03.782732+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bjp-mp-nishikant-dubey-targets-congress-over-sonia-gandhis-1997-political-entry-2026-12-29-144322",
+      "title": "BJP MP Nishikant Dubey Targets Congress Over Sonia Gandhi's 1997 Political Entry",
+      "headline": "BJP MP Targets Congress Over Sonia Gandhi's 1997 Political Entry",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17979867996157072",
+      "timestamp": "2026-12-29T07:04:15.966240+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "BJP MP Nishikant Dubey Targets Congress Over Sonia Gandhi's 1997 Political Entry",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/bjp-mp-nishikant-dubey-targets-congress-over-sonia-gandhis-1997-political-entry-2026-12-29-144322",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Domestic political controversy involving a specific MP and opposition leader; lacks broad international consequence."
-      },
-      "classified_at": "2026-12-29T05:44:14.015102+00:00"
-    },
     {
       "title": "Sensex, Nifty Open Flat Amid Geopolitical Crisis; FII Buying Supports Market Sentiment",
       "domain": "republicworld.com",
