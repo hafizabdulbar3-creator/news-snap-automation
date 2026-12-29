@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/we-do-not-take-action-by-looking-at-anyone-s-name-status-or-brand-maharashtra-fda-chief-tukaram-mundhe-2026-12-14-143300",
-      "title": "Food Safety Actions Are Independent of Status, Says FDA Chief",
-      "headline": "FDA Chief: Food Safety Actions Are Independent of Status",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17910706353672725",
-      "timestamp": "2026-12-14T18:32:35.819930+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-returns-as-gollum-film-gets-release-date-2026-12-14-143307",
       "title": "Andy Serkis Returns in The Hunt for Gollum Teaser with 2027 Release Date",
       "headline": "Andy Serkis Returns as Gollum in The Hunt for Gollum",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17971223957982073",
       "timestamp": "2026-12-29T01:11:22.952866+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/putin-admits-russian-missile-entered-finland-calls-it-unintentional-technical-malfunction-2026-12-29-144290",
+      "title": "Putin Admits Russian Missile Entered Finland, Calls It Unintentional Technical Malfunction",
+      "headline": "Putin Admits Russian Missile Entered Finland",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18088064870348623",
+      "timestamp": "2026-12-29T01:42:30.383808+00:00"
     }
   ],
   "processed": [
@@ -4566,7 +4566,19 @@
       "rejection_reason": "Caption must contain 20–80 words, got 18."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "New Zealand Bowled Out For 374, Take 146-Run Lead Over Australia In Melbourne Test",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/new-zealand-bowled-out-for-374-take-146-run-lead-over-australia-in-melbourne-test-2026-12-29-144292",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A standard cricket match update concerning a national team's performance, which is of interest to sports fans but lacks broad international geopolitical consequence."
+      },
+      "classified_at": "2026-12-29T01:42:07.212030+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
