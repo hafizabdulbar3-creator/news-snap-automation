@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/sports/other-sports/wfi-accused-of-deliberately-torturing-wrestler-vinesh-phogat-ws-klrt-10467487.html?comscorekw=jionews",
-      "title": "WFI Accused Of 'Deliberately Torturing' Wrestler Vinesh Phogat",
-      "headline": "WFI Accused Of 'Deliberately Torturing' Vinesh Phogat",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18150529012609318",
-      "timestamp": "2026-12-15T06:36:43.817266+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/sonia-gandhi-citizenship-row-police-say-false-documents-may-have-secured-voter-roll-entry-ws-kl-10467501.html?comscorekw=jionews",
       "title": "Sonia Gandhi Citizenship Row: Police Say False Documents May Have Secured Voter Roll Entry",
       "headline": "Sonia Gandhi Citizenship Row: False Documents May Have Secured Voter Roll Entry",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18144417316721410",
       "timestamp": "2026-12-29T09:14:48.316381+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/kolkata-news/bengal-mine-blast-rescue-enters-day-16-around-20-workers-feared-trapped-flooded-tunnels-hamper-search-ws-l-10487557.html?comscorekw=jionews",
+      "title": "Bengal Mine Blast Rescue Enters Day 16: Around 20 Workers Feared Trapped, Flooded Tunnels Hamper Search",
+      "headline": "Bengal Mine Blast Rescue Enters Day 16, 20 Workers Feared Trapped",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18163649503516660",
+      "timestamp": "2026-12-29T09:41:34.756320+00:00"
     }
   ],
   "processed": [
@@ -4566,7 +4566,19 @@
       "rejection_reason": "Caption must contain 20–80 words, got 13."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Mumbai Police Reorganised After 23 Years: Check Which Division Covers Your Neighbourhood",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/mumbai-police-reorganised-after-23-years-check-which-division-covers-your-neighbourhood-ws-l-10487442.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A standard administrative update regarding police restructuring in a major metropolitan area."
+      },
+      "classified_at": "2026-12-29T09:41:13.961137+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
