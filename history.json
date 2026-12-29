@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/iemuem-installs-scanning-electron-microscope-opens-facility-to-research-collaboration-2026-12-15-143316",
-      "title": "IEM–UEM Installs Scanning Electron Microscope, Opens Facility To Research Collaboration",
-      "headline": "IEM–UEM Installs Scanning Electron Microscope",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18033297566919496",
-      "timestamp": "2026-12-15T03:55:03.937698+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/biggest-win-for-farmers-piyush-goyal-says-all-agri-dairy-sector-goods-protected-under-india-us-trade-agreement-10467236.html?comscorekw=jionews",
       "title": "Piyush Goyal Affirms Agricultural And Dairy Goods Protected Under India-US Agreement",
       "headline": "Goyal Affirms Agri & Dairy Goods Protected Under India-US Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18110943497203145",
       "timestamp": "2026-12-29T06:11:13.303407+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/srinagar/jammu-srinagar-highway-reopens-after-4-days-cars-allowed-from-both-sides-3-key-roads-still-shut-ws-l-10487070.html?comscorekw=jionews",
+      "title": "Jammu-Srinagar Highway Reopens After 4 Days: Cars Allowed From Both Sides, 3 Key Roads Still Shut",
+      "headline": "Jammu-Srinagar Highway Reopens After 4 Days, But 3 Key Roads Remain Shut",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18106062134077421",
+      "timestamp": "2026-12-29T06:38:03.782732+00:00"
     }
   ],
   "processed": [
@@ -4579,17 +4579,6 @@
         "reason": "Standard financial market report on index performance and investor sentiment."
       },
       "classified_at": "2026-12-29T05:44:14.015121+00:00"
-    },
-    {
-      "title": "Jammu-Srinagar Highway Reopens After 4 Days: Cars Allowed From Both Sides, 3 Key Roads Still Shut",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/srinagar/jammu-srinagar-highway-reopens-after-4-days-cars-allowed-from-both-sides-3-key-roads-still-shut-ws-l-10487070.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local News",
-        "reason": "Update on a regional infrastructure issue (road closure) affecting local travel."
-      },
-      "classified_at": "2026-12-29T05:44:14.015124+00:00"
     }
   ],
   "quota_cooldown": {
