@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/tech/microsoft-365-reports-fresh-outage-hours-after-azure-disruption-hits-airline-check-in-systems-ws-l-10466939.html?comscorekw=jionews",
-      "title": "Microsoft hit by 2nd outage in less than 24 hours",
-      "headline": "Microsoft hit by 2nd outage in less than 24 hours",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18406351327202168",
-      "timestamp": "2026-12-14T18:06:28.605409+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/we-do-not-take-action-by-looking-at-anyone-s-name-status-or-brand-maharashtra-fda-chief-tukaram-mundhe-2026-12-14-143300",
       "title": "Food Safety Actions Are Independent of Status, Says FDA Chief",
       "headline": "FDA Chief: Food Safety Actions Are Independent of Status",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17918136189668536",
       "timestamp": "2026-12-29T00:44:05.848758+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/7-naga-members-killed-in-kamjong-ambush-4-cso-leaders-among-dead-2026-12-28-144279",
+      "title": "7 Naga Members Killed In Kamjong Ambush, 4 CSO Leaders Among Dead",
+      "headline": "7 Naga Members Killed In Kamjong Ambush, 4 CSO Leaders Among Dead",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17971223957982073",
+      "timestamp": "2026-12-29T01:11:22.952866+00:00"
     }
   ],
   "processed": [
