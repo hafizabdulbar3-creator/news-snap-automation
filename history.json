@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/dairy-poultry-maize-out-how-india-protected-its-farmers-in-us-trade-deal-ws-l-10467132.html?comscorekw=jionews",
-      "title": "Dairy, Poultry, Maize Out: How India Protected Its Farmers In US Trade Deal",
-      "headline": "Dairy, Poultry, Maize Out: India Safeguards Farmers in US Trade Deal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18224645842344812",
-      "timestamp": "2026-12-14T22:21:51.068677+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/us-envoy-sergio-gor-hails-india-us-trade-deal-as-historic-win-win-2026-12-14-143310",
       "title": "US Envoy Sergio Gor Hails India-US Trade Deal As Historic, Win-Win",
       "headline": "US Envoy Hails India-US Trade Deal as Historic, Win-Win",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18147281683755855",
       "timestamp": "2026-12-29T02:39:45.092060+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/congress-failed-to-work-for-welfare-of-tribal-community-union-minister-arjun-ram-meghwal-2026-12-29-144306",
+      "title": "Congress Failed to Work for Welfare of Tribal Community: Union Minister Arjun Ram Meghwal",
+      "headline": "Congress Failed to Work for Welfare of Tribal Community: Union Minister",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17957409057345975",
+      "timestamp": "2026-12-29T03:06:09.515918+00:00"
     }
   ],
   "processed": [
@@ -4558,17 +4558,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Congress Failed to Work for Welfare of Tribal Community: Union Minister Arjun Ram Meghwal",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/congress-failed-to-work-for-welfare-of-tribal-community-union-minister-arjun-ram-meghwal-2026-12-29-144306",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A political statement regarding tribal welfare, which is a matter of public policy and governance, but not a major geopolitical event."
-      },
-      "classified_at": "2026-12-29T02:39:20.025346+00:00"
-    },
     {
       "title": "DFS Secretary Urges Public Sector Banks To Step Up Cybersecurity Measures Amid Rising Threats",
       "domain": "republicworld.com",
