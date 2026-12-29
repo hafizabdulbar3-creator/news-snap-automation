@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/india-us-interim-trade-agreement-what-does-india-gain-key-sectors-tariff-relief-and-export-opportunities-explained-2026-12-14-143308",
-      "title": "India US Interim Trade Agreement Brings Major Tariff Relief And Export Boost",
-      "headline": "India US Interim Trade Agreement Brings Major Tariff Relief And Export Boost",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18119175356143010",
-      "timestamp": "2026-12-15T02:10:50.330659+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/donald-trump-says-signing-trade-deal-with-india-g20-summit-india-us-trade-deal-10467089.html?comscorekw=jionews",
       "title": "'Signing A Deal With PM Modi, A Good Man': Trump Confirms India-US Trade Agreement At G20 Summit",
       "headline": "Trump Confirms India-US Trade Deal At G20 Summit",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18102892691109452",
       "timestamp": "2026-12-29T04:25:14.348327+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/srinagar/four-soldiers-killed-after-avalanche-hits-army-post-along-loc-in-jammu-kashmirs-kupwara-ws-l-10486942.html?comscorekw=jionews",
+      "title": "Four Soldiers Killed After Avalanche Hits Army Post Along LoC In Jammu & Kashmir's Kupwara",
+      "headline": "4 Soldiers Killed After Avalanche Hits Army Post Along LoC",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17938375092263261",
+      "timestamp": "2026-12-29T04:51:25.090675+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Little Bit Anxious': Cristiano Ronaldo Admits Pressure Of Chasing 1,000 Goals",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/sports/football/little-bit-anxious-cristiano-ronaldo-admits-pressure-of-chasing-1000-goals-ws-lrt-10486925.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "This is a notable public interest story regarding a high-profile athlete, but it falls under sports rather than major geopolitical or economic news."
+      },
+      "classified_at": "2026-12-29T04:50:59.455706+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
