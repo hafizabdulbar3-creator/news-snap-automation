@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/television/roadies-rebirth-vyomesh-koul-slams-baseer-ali-after-gang-leaders-middle-finger-post-video-ws-kl-10466952.html?comscorekw=jionews",
-      "title": "Roadies Rebirth: Vyomesh Koul Slams Baseer Ali After Gang Leader's Middle-Finger Post | VIDEO",
-      "headline": "Roadies Rebirth: Vyomesh Koul Slams Baseer Ali Over Middle-Finger Post",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18656875009026077",
-      "timestamp": "2026-12-14T19:24:39.576093+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/dairy-poultry-maize-out-how-india-protected-its-farmers-in-us-trade-deal-ws-l-10467132.html?comscorekw=jionews",
       "title": "Dairy, Poultry, Maize Out: How India Protected Its Farmers In US Trade Deal",
       "headline": "Dairy, Poultry, Maize Out: India Safeguards Farmers in US Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18026555198955568",
       "timestamp": "2026-12-29T02:13:31.162252+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/unlike-emmanuel-i-take-care-of-business-trump-targets-macron-over-condemnation-of-us-strike-on-cuba-2026-12-29-144305",
+      "title": "'Unlike Emmanuel, I Take Care of Business': Trump Targets Macron Over Condemnation of US Strike on Cuba",
+      "headline": "Trump Targets Macron Over Condemnation of US Strike on Cuba",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18147281683755855",
+      "timestamp": "2026-12-29T02:39:45.092060+00:00"
     }
   ],
   "processed": [
@@ -4557,7 +4557,30 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Congress Failed to Work for Welfare of Tribal Community: Union Minister Arjun Ram Meghwal",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/congress-failed-to-work-for-welfare-of-tribal-community-union-minister-arjun-ram-meghwal-2026-12-29-144306",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A political statement regarding tribal welfare, which is a matter of public policy and governance, but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-29T02:39:20.025346+00:00"
+    },
+    {
+      "title": "DFS Secretary Urges Public Sector Banks To Step Up Cybersecurity Measures Amid Rising Threats",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/dfs-secretary-urges-public-sector-banks-to-step-up-cybersecurity-measures-amid-rising-threats-2026-12-29-144307",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A directive regarding cybersecurity measures for public sector banks, which is a significant economic and safety issue but falls under standard operational policy."
+      },
+      "classified_at": "2026-12-29T02:39:20.025363+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
