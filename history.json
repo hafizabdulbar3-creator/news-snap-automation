@@ -4591,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/amitabh-bachchan-recalls-meeting-virat-kohli-in-rishikesh-says-he-has-a-spiritual-personality-ws-l-10488491.html?comscorekw=jionews",
+      "title": "Amitabh Bachchan Recalls Meeting Virat Kohli In Rishikesh, Says 'He Has A Spiritual Personality'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-30T02:31:27.547079+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
   "classified_pool": [],
