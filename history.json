@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/top-court-warns-kerala-congress-of-iron-fist-over-post-against-chief-justice-ws-kl-10468002.html?comscorekw=jionews",
-      "title": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post Against Chief Justice",
-      "headline": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17873406753659942",
-      "timestamp": "2026-12-15T10:57:38.425585+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/akhilesh-listen-carefully-jungle-raj-will-return-if-jinnah-devotees-win-hm-amit-shah-s-2027-up-polls-warning-2026-12-15-143360",
       "title": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP Elections",
       "headline": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18113091824194427",
       "timestamp": "2026-12-30T04:27:18.948802+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/pune/inside-the-rs-92-54-crore-bank-of-maharashtra-cyber-fraud-25-layers-57-banks-and-4-arrests-ws-l-10488482.html?comscorekw=jionews",
+      "title": "Inside The Rs 92.54-Crore Bank Of Maharashtra Cyber Fraud: 25 Layers, 57 Banks And 4 Arrests",
+      "headline": "Rs 92.54 Crore Bank Of Maharashtra Cyber Fraud: 25 Layers, 57 Banks, 4 Arrests",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17934315021183014",
+      "timestamp": "2026-12-30T04:53:24.678977+00:00"
     }
   ],
   "processed": [
@@ -4624,17 +4624,6 @@
         "reason": "Regional weather conditions and their impact on transport are standard public interest updates."
       },
       "classified_at": "2026-12-30T04:26:56.269202+00:00"
-    },
-    {
-      "title": "Inside The Rs 92.54-Crore Bank Of Maharashtra Cyber Fraud: 25 Layers, 57 Banks And 4 Arrests",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/pune/inside-the-rs-92-54-crore-bank-of-maharashtra-cyber-fraud-25-layers-57-banks-and-4-arrests-ws-l-10488482.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A significant financial crime involving multiple banks is a notable public interest story, though it lacks the broad geopolitical scope of a MAJOR classification."
-      },
-      "classified_at": "2026-12-30T04:26:56.269204+00:00"
     }
   ],
   "quota_cooldown": {
