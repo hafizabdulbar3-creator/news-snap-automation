@@ -4600,6 +4600,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/cities/bengaluru-news/no-evms-in-bengaluru-civic-polls-karnataka-sec-orders-ballot-papers-for-5-municipal-corporations-ws-el-10488671.html?comscorekw=jionews",
+      "title": "No EVMs In Bengaluru Civic Polls: Karnataka SEC Orders Ballot Papers For 5 Municipal Corporations",
+      "domain": "news18.com",
+      "timestamp": "2026-12-30T06:38:34.502639+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4613,17 +4622,6 @@
         "reason": "A specific child exploitation case involving a US couple in Jaipur. While serious, it is a localized criminal investigation rather than a major geopolitical event."
       },
       "classified_at": "2026-12-30T06:12:32.351057+00:00"
-    },
-    {
-      "title": "No EVMs In Bengaluru Civic Polls: Karnataka SEC Orders Ballot Papers For 5 Municipal Corporations",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/bengaluru-news/no-evms-in-bengaluru-civic-polls-karnataka-sec-orders-ballot-papers-for-5-municipal-corporations-ws-el-10488671.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional administrative decision regarding election logistics in Karnataka. This is a standard policy update for local governance."
-      },
-      "classified_at": "2026-12-30T06:12:32.351077+00:00"
     },
     {
       "title": "Indore Police Launch Suraag Portal: Here's How To Report Drug Trafficking Without Revealing Your Identity",
