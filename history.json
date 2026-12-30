@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-57757-crore-drought-relief-cm-fadnavis-announces-2000-monthly-aid-for-farmers-from-january-ws-klrt-10468514.html?comscorekw=jionews",
-      "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
-      "headline": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17998332998862276",
-      "timestamp": "2026-12-15T15:18:29.534366+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/melodi-moment-at-g20-meloni-shares-selfie-with-pm-modi-describes-india-italy-ties-as-strong-bond-2026-12-15-143378",
       "title": "'Melodi' Moment at G20: Meloni Shares Selfie With PM Modi, Describes India-Italy Ties as 'Strong Bond'",
       "headline": "Meloni Shares Selfie With PM Modi at Miami G20 Summit",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18357522610248834",
       "timestamp": "2026-12-30T08:30:05.448585+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-to-set-up-csr-authority-how-rs-8630-crore-in-corporate-funds-will-be-coordinated-ws-l-10488721.html?comscorekw=jionews",
+      "title": "Maharashtra To Set Up CSR Authority: How Rs 8,630 Crore In Corporate Funds Will Be Coordinated",
+      "headline": "Maharashtra To Set Up CSR Authority To Coordinate Rs 8,630 Crore In Corporate Funds",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18126745274583159",
+      "timestamp": "2026-12-30T08:56:26.527431+00:00"
     }
   ],
   "processed": [
@@ -4611,19 +4611,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Maharashtra To Set Up CSR Authority: How Rs 8,630 Crore In Corporate Funds Will Be Coordinated",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-to-set-up-csr-authority-how-rs-8630-crore-in-corporate-funds-will-be-coordinated-ws-l-10488721.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Business & Economy",
-        "reason": "A policy announcement regarding the coordination of corporate social responsibility funds, which is a matter of national/regional economic policy."
-      },
-      "classified_at": "2026-12-30T08:03:18.322023+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
