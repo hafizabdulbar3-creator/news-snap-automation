@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/bangladesh-army-chief-sparks-buzz-with-12-day-singapore-trip-as-hasinas-december-31-return-deadline-nears-ws-lrt-10468665.html?comscorekw=jionews",
-      "title": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip Amid Hasina Return Deadline",
-      "headline": "Bangladesh Army Chief Sparks Buzz With 12-Day Singapore Trip",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18222582493362038",
-      "timestamp": "2026-12-15T17:44:38.657559+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/railway-tte-father-s-unfulfilled-cycling-dream-finds-new-hope-as-son-lokesh-wins-3-gold-at-khelo-india-games-2026-12-15-143384",
       "title": "Railway TTE Son Wins Three Gold Medals",
       "headline": "Railway TTE's Son Wins Three Gold Medals at Khelo India Games",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17885820375631894",
       "timestamp": "2026-12-30T10:42:49.067111+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/uae-orders-criminal-trial-of-flydubai-co-pilot-accused-of-hijacking-al-qaeda-linked-plot-2026-12-30-144403",
+      "title": "UAE Orders Criminal Trial of Flydubai Co-Pilot Accused of Hijacking, Al-Qaeda-Linked Plot",
+      "headline": "UAE Orders Criminal Trial of Flydubai Co-Pilot",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122741419821094",
+      "timestamp": "2026-12-30T11:14:11.984071+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,19 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Fact Check: Did Saumya Tandon Call Naseeruddin Shah's Dhurandhar Remarks 'Cheap'? Actress Clears The Air",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/fact-check-did-saumya-tandon-call-naseeruddin-shahs-dhurandhar-remarks-cheap-actress-clears-the-air-fact-check-did-ws-kl-10489212.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "This is a celebrity gossip and fact-checking story regarding remarks made by actors, which falls under public interest but lacks the geopolitical or economic weight of a major news event."
+      },
+      "classified_at": "2026-12-30T11:13:48.902360+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
