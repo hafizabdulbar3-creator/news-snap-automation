@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/videos/india/union-minister-piyush-goyal-s-response-to-rahul-gandhi-s-criticism-on-india-us-trade-deal-2026-12-15-143356",
-      "title": "Union Minister Piyush Goyal's Response To Rahul Gandhi's Criticism On India-US Trade Deal",
-      "headline": "Goyal Hits Back At Rahul Gandhi Over India-US Trade Deal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18108237272562506",
-      "timestamp": "2026-12-15T12:41:37.516950+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/with-five-state-polls-ahead-how-india-us-trade-deal-could-aid-bjps-campaign-narrative-ws-lt-10468019.html?comscorekw=jionews",
       "title": "With Five State Polls Ahead, How India-US Trade Deal Could Aid BJP's Campaign Narrative",
       "headline": "India-US Trade Deal: How It Could Aid BJP's Campaign Narrative",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18177958582461922",
       "timestamp": "2026-12-30T06:12:53.616979+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/indore/indore-police-launch-suraag-portal-heres-how-to-report-drug-trafficking-without-revealing-your-identity-ws-l-10488593.html?comscorekw=jionews",
+      "title": "Indore Police Launch Suraag Portal: Here's How To Report Drug Trafficking Without Revealing Your Identity",
+      "headline": "Indore Police Launch Suraag Portal To Report Drug Trafficking Anonymously",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18672082015057914",
+      "timestamp": "2026-12-30T06:44:31.961462+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "A specific child exploitation case involving a US couple in Jaipur. While serious, it is a localized criminal investigation rather than a major geopolitical event."
       },
       "classified_at": "2026-12-30T06:12:32.351057+00:00"
-    },
-    {
-      "title": "Indore Police Launch Suraag Portal: Here's How To Report Drug Trafficking Without Revealing Your Identity",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/indore/indore-police-launch-suraag-portal-heres-how-to-report-drug-trafficking-without-revealing-your-identity-ws-l-10488593.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "The launch of a local police portal for reporting drug trafficking is a standard law enforcement initiative and does not rise to the level of a major international event."
-      },
-      "classified_at": "2026-12-30T06:12:32.351080+00:00"
     },
     {
       "title": "J&K: Evacuation Of All Tourists Stranded In Sonamarg Completed, Over 1,000 People Moved To Srinagar",
