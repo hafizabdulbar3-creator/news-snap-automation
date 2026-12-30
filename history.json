@@ -4582,6 +4582,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/us-intelligence-chiefs-to-face-senate-questions-over-trumps-cuba-strikes-briefing-to-examine-claims-of-imminent-threat-from-havana-2026-12-30-144372",
+      "title": "Trump's Cuba Strikes Under Scanner As US Congress Seeks Answers On Intelligence Behind Military Action",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-30T01:43:52.613348+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
