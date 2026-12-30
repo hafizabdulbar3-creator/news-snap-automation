@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/akhilesh-listen-carefully-jungle-raj-will-return-if-jinnah-devotees-win-hm-amit-shah-s-2027-up-polls-warning-2026-12-15-143360",
-      "title": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP Elections",
-      "headline": "Amit Shah Warns Jungle Raj Will Return If Opposition Wins UP",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18085571075768785",
-      "timestamp": "2026-12-15T11:23:38.682223+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/who-is-monica-crowley-us-official-who-welcomed-macron-xi-jinping-and-other-g20-leaders-ws-kl-10467827.html?comscorekw=jionews",
       "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
       "headline": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17934315021183014",
       "timestamp": "2026-12-30T04:53:24.678977+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/lok-sabha-to-take-up-tobacco-board-amendment-bill-2026-on-final-day-of-parliament-winter-session-2026-12-30-144376",
+      "title": "Lok Sabha To Take Up Tobacco Board Amendment Bill 2026 On Final Day Of Parliament Winter Session",
+      "headline": "Lok Sabha To Take Up Tobacco Board Amendment Bill 2026",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18069731423637499",
+      "timestamp": "2026-12-30T05:19:49.307518+00:00"
     }
   ],
   "processed": [
@@ -4603,17 +4603,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Lok Sabha To Take Up Tobacco Board Amendment Bill 2026 On Final Day Of Parliament Winter Session",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/lok-sabha-to-take-up-tobacco-board-amendment-bill-2026-on-final-day-of-parliament-winter-session-2026-12-30-144376",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Legitimate legislative activity regarding a specific policy bill in the national parliament."
-      },
-      "classified_at": "2026-12-30T04:26:56.269198+00:00"
-    },
     {
       "title": "Delhi Weather: Minimum Temperature Around 7°C, Flights Face Fog Delays; AQI 'Poor' At 203",
       "domain": "republicworld.com",
