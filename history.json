@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/eu-parliament-likely-to-vote-on-india-eu-fta-in-april-may-2027-eu-official-says-agreement-may-come-into-force-on-june-1-2026-12-15-143362",
-      "title": "EU Parliament Likely to Vote on India FTA Soon",
-      "headline": "EU Parliament Likely to Vote on India FTA Soon",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18220948555360949",
-      "timestamp": "2026-12-15T10:04:57.726756+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/air-india-ai171-crash-probe-report-to-be-submitted-in-sealed-cover-supreme-court-seeks-centre-s-response-2026-12-15-143363",
       "title": "Air India AI171 Crash Probe Report To Be Submitted In Sealed Cover, Supreme Court Seeks Centre's Response",
       "headline": "Supreme Court Orders Air India Crash Report In Sealed Cover",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18042005123885039",
       "timestamp": "2026-12-30T03:34:56.110515+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/srinagar/snow-cuts-off-jammu-and-kashmirs-sonamarg-army-police-complete-tourist-evacuation-over-1000-moved-to-srinagar-ws-l-10488537.html?comscorekw=jionews",
+      "title": "Snow Cuts Off J&K's Sonamarg: Army, Police Complete Tourist Evacuation, Over 1,000 Moved To Srinagar",
+      "headline": "Army, Police Evacuate Over 1,000 Tourists From Snow-Stranded Sonamarg",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18145453528713417",
+      "timestamp": "2026-12-30T04:01:09.855756+00:00"
     }
   ],
   "processed": [
