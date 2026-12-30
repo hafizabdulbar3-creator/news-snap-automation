@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/air-india-ai171-crash-probe-report-to-be-submitted-in-sealed-cover-supreme-court-seeks-centre-s-response-2026-12-15-143363",
-      "title": "Air India AI171 Crash Probe Report To Be Submitted In Sealed Cover, Supreme Court Seeks Centre's Response",
-      "headline": "Supreme Court Orders Air India Crash Report In Sealed Cover",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18138934165672796",
-      "timestamp": "2026-12-15T10:31:28.921189+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/top-court-warns-kerala-congress-of-iron-fist-over-post-against-chief-justice-ws-kl-10468002.html?comscorekw=jionews",
       "title": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post Against Chief Justice",
       "headline": "Top Court Warns Kerala Congress Of 'Iron Fist' Over Post",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18145453528713417",
       "timestamp": "2026-12-30T04:01:09.855756+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/we-reserve-all-options-trump-defends-us-strikes-on-cuba-warns-of-whatever-means-necessary-action-2026-12-30-144377",
+      "title": "'We Reserve All Options': Trump Defends US Strikes On Cuba, Warns Of 'Whatever Means Necessary' Action",
+      "headline": "Trump Warns Cuba Of 'Whatever Means Necessary' Action",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18113091824194427",
+      "timestamp": "2026-12-30T04:27:18.948802+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,41 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Lok Sabha To Take Up Tobacco Board Amendment Bill 2026 On Final Day Of Parliament Winter Session",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/lok-sabha-to-take-up-tobacco-board-amendment-bill-2026-on-final-day-of-parliament-winter-session-2026-12-30-144376",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Legitimate legislative activity regarding a specific policy bill in the national parliament."
+      },
+      "classified_at": "2026-12-30T04:26:56.269198+00:00"
+    },
+    {
+      "title": "Delhi Weather: Minimum Temperature Around 7°C, Flights Face Fog Delays; AQI 'Poor' At 203",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delhi-weather-minimum-temperature-around-7c-flights-face-fog-delays-aqi-poor-at-203-2026-12-30-144380",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "Regional weather conditions and their impact on transport are standard public interest updates."
+      },
+      "classified_at": "2026-12-30T04:26:56.269202+00:00"
+    },
+    {
+      "title": "Inside The Rs 92.54-Crore Bank Of Maharashtra Cyber Fraud: 25 Layers, 57 Banks And 4 Arrests",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/pune/inside-the-rs-92-54-crore-bank-of-maharashtra-cyber-fraud-25-layers-57-banks-and-4-arrests-ws-l-10488482.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A significant financial crime involving multiple banks is a notable public interest story, though it lacks the broad geopolitical scope of a MAJOR classification."
+      },
+      "classified_at": "2026-12-30T04:26:56.269204+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
