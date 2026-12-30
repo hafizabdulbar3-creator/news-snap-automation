@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/as-metros-lose-tree-cover-india-s-homes-are-turning-into-green-infrastructure-2026-12-15-143405",
-      "title": "As Metros Lose Tree Cover, India's Homes Are Turning Into Green Infrastructure",
-      "headline": "India's Metros Losing Tree Cover As Homes Turn Into Green Infrastructure",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18027112091951466",
-      "timestamp": "2026-12-15T20:31:19.089677+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/2-billion-people-25-of-global-gdp-india-and-eu-to-sign-mother-of-all-deals-today-even-as-investment-treaty-stalls-ws-lrt-10468891.html?comscorekw=jionews",
       "title": "India and EU Set to Sign Massive Free Trade Deal in Brussels Today",
       "headline": "India and EU Set to Sign Massive Free Trade Deal in Brussels Today",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18356336695285153",
       "timestamp": "2026-12-30T16:25:52.249062+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/india-and-oman-hold-army-to-army-staff-talks-discuss-expanding-joint-exercise-al-najah-2026-12-30-144411",
+      "title": "India and Oman Hold Army-to-Army Staff Talks, Discuss Expanding Joint Exercise Al Najah",
+      "headline": "India and Oman Discuss Expanding Joint Exercise Al Najah",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18434846167155734",
+      "timestamp": "2026-12-30T17:08:03.278151+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "India and Oman Hold Army-to-Army Staff Talks, Discuss Expanding Joint Exercise Al Najah",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/india-and-oman-hold-army-to-army-staff-talks-discuss-expanding-joint-exercise-al-najah-2026-12-30-144411",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "This is a routine diplomatic and military engagement between two nations, focusing on joint exercises and staff talks. While it indicates ongoing defense cooperation, it does not rise to the level of a major geopolitical event, war, or summit."
-      },
-      "classified_at": "2026-12-30T16:51:44.160501+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
