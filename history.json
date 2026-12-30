@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/india-keeps-dairy-poultry-gm-foods-out-of-us-trade-deal-limits-auto-sector-concessions-through-quotas-2026-12-15-143380",
-      "title": "India Keeps Dairy, Poultry, GM Foods Out Of US Trade Deal; Limits Auto Sector Concessions Through Quotas",
-      "headline": "India Excludes Dairy, Poultry, GM Foods From US Trade Deal",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18079182224784529",
-      "timestamp": "2026-12-15T14:47:07.513819+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/maharashtras-57757-crore-drought-relief-cm-fadnavis-announces-2000-monthly-aid-for-farmers-from-january-ws-klrt-10468514.html?comscorekw=jionews",
       "title": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
       "headline": "Maharashtra CM Fadnavis Announces Rs 2,000 Monthly Aid For Farmers",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122435956817335",
       "timestamp": "2026-12-30T08:03:44.316945+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/travel/manali-reels-under-intense-cold-as-black-ice-forms-on-roads-after-fresh-snowfall-2026-12-30-144387",
+      "title": "Manali Reels Under Intense Cold As Black Ice Forms On Roads After Fresh Snowfall",
+      "headline": "Manali Reels Under Intense Cold As Black Ice Forms On Roads",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18357522610248834",
+      "timestamp": "2026-12-30T08:30:05.448585+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "A policy announcement regarding the coordination of corporate social responsibility funds, which is a matter of national/regional economic policy."
       },
       "classified_at": "2026-12-30T08:03:18.322023+00:00"
-    },
-    {
-      "title": "Manali Reels Under Intense Cold As Black Ice Forms On Roads After Fresh Snowfall",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/travel/manali-reels-under-intense-cold-as-black-ice-forms-on-roads-after-fresh-snowfall-2026-12-30-144387",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "A report on severe weather conditions affecting a specific region, which is a matter of public safety and regional interest."
-      },
-      "classified_at": "2026-12-30T08:03:18.322026+00:00"
     }
   ],
   "quota_cooldown": {
