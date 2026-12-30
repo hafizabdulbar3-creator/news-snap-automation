@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/terror-strikes-pakistans-sindh-kills-at-least-1-third-attack-this-month-after-balochistan-khyber-pakhtunkhwa-exclusive-ws-klrt-10468258.html?comscorekw=jionews",
-      "title": "Pakistan Hit By Fresh Terror Attack As Blast Destroys Sindh Police Station",
-      "headline": "Pakistan Hit By Fresh Terror Attack As Blast Destroys Sindh Police Station",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18388005553240595",
-      "timestamp": "2026-12-15T12:15:45.879451+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/videos/india/union-minister-piyush-goyal-s-response-to-rahul-gandhi-s-criticism-on-india-us-trade-deal-2026-12-15-143356",
       "title": "Union Minister Piyush Goyal's Response To Rahul Gandhi's Criticism On India-US Trade Deal",
       "headline": "Goyal Hits Back At Rahul Gandhi Over India-US Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17934642585180234",
       "timestamp": "2026-12-30T05:46:09.678848+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/horror-in-mozambique-34-christians-beheaded-after-jihadists-storm-church-16-others-feared-missing-2026-12-30-144382",
+      "title": "Horror In Mozambique: 34 Christians Beheaded After Jihadists Storm Church, 16 Others Feared Missing",
+      "headline": "34 Christians Beheaded in Mozambique Church Attack",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18177958582461922",
+      "timestamp": "2026-12-30T06:12:53.616979+00:00"
     }
   ],
   "processed": [
@@ -4602,7 +4602,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Jaipur Child Exploitation Case: NCW Seeks 7-Day Report From Rajasthan DGP After US Couple's Arrest",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jaipur-child-exploitation-case-ncw-seeks-7-day-report-from-rajasthan-dgp-after-us-couple-s-arrest-2026-12-30-144384",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A specific child exploitation case involving a US couple in Jaipur. While serious, it is a localized criminal investigation rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-30T06:12:32.351057+00:00"
+    },
+    {
+      "title": "No EVMs In Bengaluru Civic Polls: Karnataka SEC Orders Ballot Papers For 5 Municipal Corporations",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/bengaluru-news/no-evms-in-bengaluru-civic-polls-karnataka-sec-orders-ballot-papers-for-5-municipal-corporations-ws-el-10488671.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional administrative decision regarding election logistics in Karnataka. This is a standard policy update for local governance."
+      },
+      "classified_at": "2026-12-30T06:12:32.351077+00:00"
+    },
+    {
+      "title": "Indore Police Launch Suraag Portal: Here's How To Report Drug Trafficking Without Revealing Your Identity",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/indore/indore-police-launch-suraag-portal-heres-how-to-report-drug-trafficking-without-revealing-your-identity-ws-l-10488593.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "The launch of a local police portal for reporting drug trafficking is a standard law enforcement initiative and does not rise to the level of a major international event."
+      },
+      "classified_at": "2026-12-30T06:12:32.351080+00:00"
+    },
+    {
+      "title": "J&K: Evacuation Of All Tourists Stranded In Sonamarg Completed, Over 1,000 People Moved To Srinagar",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jk-evacuation-of-all-tourists-stranded-in-sonamarg-completed-over-1000-people-moved-to-srinagar-2026-12-30-144381",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Local News",
+        "reason": "The evacuation of tourists from a specific region (Sonamarg) is a significant logistical and safety operation, but it is a localized event rather than a story of broad international consequence."
+      },
+      "classified_at": "2026-12-30T06:12:32.351084+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
