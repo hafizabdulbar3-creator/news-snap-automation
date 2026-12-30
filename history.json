@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/who-is-monica-crowley-us-official-who-welcomed-macron-xi-jinping-and-other-g20-leaders-ws-kl-10467827.html?comscorekw=jionews",
-      "title": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20 Leaders",
-      "headline": "Who Is Monica Crowley? US Official Who Welcomed Macron, Xi Jinping And Other G20",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18140993851629189",
-      "timestamp": "2026-12-15T11:49:41.380324+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/terror-strikes-pakistans-sindh-kills-at-least-1-third-attack-this-month-after-balochistan-khyber-pakhtunkhwa-exclusive-ws-klrt-10468258.html?comscorekw=jionews",
       "title": "Pakistan Hit By Fresh Terror Attack As Blast Destroys Sindh Police Station",
       "headline": "Pakistan Hit By Fresh Terror Attack As Blast Destroys Sindh Police Station",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18069731423637499",
       "timestamp": "2026-12-30T05:19:49.307518+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/delhi-weather-minimum-temperature-around-7c-flights-face-fog-delays-aqi-poor-at-203-2026-12-30-144380",
+      "title": "Delhi Weather: Minimum Temperature Around 7°C, Flights Face Fog Delays; AQI 'Poor' At 203",
+      "headline": "Delhi Weather: 7°C Minimum, Fog Delays Flights, AQI Remains Poor",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17934642585180234",
+      "timestamp": "2026-12-30T05:46:09.678848+00:00"
     }
   ],
   "processed": [
@@ -4602,19 +4602,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Delhi Weather: Minimum Temperature Around 7°C, Flights Face Fog Delays; AQI 'Poor' At 203",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/delhi-weather-minimum-temperature-around-7c-flights-face-fog-delays-aqi-poor-at-203-2026-12-30-144380",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Weather",
-        "reason": "Regional weather conditions and their impact on transport are standard public interest updates."
-      },
-      "classified_at": "2026-12-30T04:26:56.269202+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
