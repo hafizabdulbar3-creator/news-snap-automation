@@ -4591,6 +4591,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Shah Rukh Khan To Grace Koffee With Karan 9 Grand Finale? Karan Johar's Hints Leave Fans Guessing'), but generated post converts it to a definitive established outcome without inquiry or attribution."
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/karan-johar-reveals-why-he-didnt-edit-out-kangana-ranauts-nepotism-jibe-on-koffee-with-karan-i-am-proud-of-my-decision-ws-kl-10489682.html?comscorekw=jionews",
+      "title": "Karan Johar Reveals Why He Didn't Edit Out Kangana Ranaut's Nepotism Jibe: 'I Am Proud Of My Decision'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-30T15:58:55.955982+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
