@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/6-pakistan-coast-guard-personnel-killed-as-blf-launches-phase-ii-of-operation-almas-in-pasni-exclusive-details-ws-lrt-10468546.html?comscorekw=jionews",
-      "title": "Six Pakistan Coast Guard Personnel Killed In BLF Operation Almas Assault",
-      "headline": "BLF Launches Phase II of Operation Almas in Pasni",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18082423952447766",
-      "timestamp": "2026-12-15T14:21:17.027335+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/india-keeps-dairy-poultry-gm-foods-out-of-us-trade-deal-limits-auto-sector-concessions-through-quotas-2026-12-15-143380",
       "title": "India Keeps Dairy, Poultry, GM Foods Out Of US Trade Deal; Limits Auto Sector Concessions Through Quotas",
       "headline": "India Excludes Dairy, Poultry, GM Foods From US Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18133320137294559",
       "timestamp": "2026-12-30T07:37:13.645272+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/delhi-polices-48-hour-drug-crackdown-263-arrested-heroin-cocaine-and-cannabis-seized-ws-l-10488896.html?comscorekw=jionews",
+      "title": "Delhi Police's 48-Hour Drug Crackdown: 263 Arrested, Heroin, Cocaine And Cannabis Seized",
+      "headline": "Delhi Police Conduct 48-Hour Drug Crackdown, Seize 81kg Cannabis",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18122435956817335",
+      "timestamp": "2026-12-30T08:03:44.316945+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,30 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Maharashtra To Set Up CSR Authority: How Rs 8,630 Crore In Corporate Funds Will Be Coordinated",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-to-set-up-csr-authority-how-rs-8630-crore-in-corporate-funds-will-be-coordinated-ws-l-10488721.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business & Economy",
+        "reason": "A policy announcement regarding the coordination of corporate social responsibility funds, which is a matter of national/regional economic policy."
+      },
+      "classified_at": "2026-12-30T08:03:18.322023+00:00"
+    },
+    {
+      "title": "Manali Reels Under Intense Cold As Black Ice Forms On Roads After Fresh Snowfall",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/travel/manali-reels-under-intense-cold-as-black-ice-forms-on-roads-after-fresh-snowfall-2026-12-30-144387",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "A report on severe weather conditions affecting a specific region, which is a matter of public safety and regional interest."
+      },
+      "classified_at": "2026-12-30T08:03:18.322026+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
