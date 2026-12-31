@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/sports/chess/a-new-milestone-for-indian-sports-pm-modi-lauds-pranav-v-for-historic-world-rapid-championship-win-ws-klnt-10487769.html?comscorekw=jionews",
-      "title": "'A New Milestone For Indian Sports': PM Modi Lauds Pranav V For Historic World Rapid Championship Win",
-      "domain": "news18.com",
-      "timestamp": "2026-12-29T11:26:36.828832+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 15."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/rani-mukerji-to-return-as-shivani-shivaji-roy-for-mardaani-4-film-to-go-on-floors-in-may-2027-ws-kl-10488057.html?comscorekw=jionews",
-      "title": "Rani Mukerji To Return As Shivani Shivaji Roy For Mardaani 4, Film To Go On Floors In May 2027",
-      "domain": "news18.com",
-      "timestamp": "2026-12-29T12:35:10.269924+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/us-intelligence-chiefs-to-face-senate-questions-over-trumps-cuba-strikes-briefing-to-examine-claims-of-imminent-threat-from-havana-2026-12-30-144372",
       "title": "Trump's Cuba Strikes Under Scanner As US Congress Seeks Answers On Intelligence Behind Military Action",
       "domain": "republicworld.com",
@@ -4624,6 +4606,15 @@
       "title": "At least 11 killed as massive avalanche strikes Gurez of J&K's Bandipora",
       "domain": "news18.com",
       "timestamp": "2026-12-31T09:18:09.313584+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/dar-e-nijaat-finale-release-date-and-time-revealed-will-sheheryar-munawars-film-release-in-india-ws-klt-10490850.html?comscorekw=jionews",
+      "title": "Dar-e-Nijaat Finale Release Date And Time Revealed, Will Sheheryar Munawar's Film Release In India?",
+      "domain": "news18.com",
+      "timestamp": "2026-12-31T12:55:01.258449+00:00",
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
