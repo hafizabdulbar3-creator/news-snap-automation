@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/from-ai-skills-to-clean-energy-pm-modi-unveils-10-point-g20-agenda-for-global-south-2026-12-16-143416",
-      "title": "From AI Skills to Clean Energy: PM Modi Unveils 10-Point G20 Agenda for Global South",
-      "headline": "PM Modi Unveils 10-Point G20 Agenda for Global South",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18655008619007737",
-      "timestamp": "2026-12-16T02:46:23.388815+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/trump-says-he-is-proud-of-iran-war-at-g20-calls-rising-oil-prices-a-small-price-to-pay-2026-12-16-143419",
       "title": "Trump Says He Is 'Proud' of Iran War at G20, Calls Rising Oil Prices a 'Small Price to Pay'",
       "headline": "Trump Says He Is 'Proud' of Iran War at G20, Calls Rising Oil Prices",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18180986641457453",
       "timestamp": "2026-12-31T04:28:58.108190+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-steps-up-prison-safety-checks-8-jails-to-be-audited-rs-3-83-lakh-approved-ws-l-10489998.html?comscorekw=jionews",
+      "title": "Maharashtra Steps Up Prison Safety Checks: 8 Jails To Be Audited, Rs 3.83 Lakh Approved",
+      "headline": "Maharashtra To Audit 8 Prisons For Safety, Rs 3.83 Lakh Approved",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17960796390039707",
+      "timestamp": "2026-12-31T04:55:18.635077+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "Standard market performance report regarding stock indices and investor sentiment."
       },
       "classified_at": "2026-12-31T04:28:23.839424+00:00"
-    },
-    {
-      "title": "Maharashtra Steps Up Prison Safety Checks: 8 Jails To Be Audited, Rs 3.83 Lakh Approved",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-steps-up-prison-safety-checks-8-jails-to-be-audited-rs-3-83-lakh-approved-ws-l-10489998.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Local Government",
-        "reason": "Regional administrative action regarding prison safety audits and budget allocation."
-      },
-      "classified_at": "2026-12-31T04:28:23.839451+00:00"
     }
   ],
   "quota_cooldown": {
