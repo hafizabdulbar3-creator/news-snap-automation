@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/india-women-vs-south-africa-women-live-cricket-score-1st-wodi-ind-w-vs-sa-w-latest-scorecard-paarl-match-updates-liveblog-ws-l-10469523.html?comscorekw=jionews",
-      "title": "IND-W Vs SA-W 1st ODI: Follow Scorecard And Match Action From Paarl",
-      "headline": "IND-W vs SA-W: Live Scorecard and Match Updates from Paarl",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18165094180512179",
-      "timestamp": "2026-12-16T07:58:26.585637+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/he-should-do-it-trump-pushes-zelenskyy-on-elections-and-resignation-calls-himself-a-deal-person-2026-12-16-143426",
       "title": "'He Should Do It': Trump Pushes Zelenskyy On Elections And Resignation, Calls Himself A Deal Person",
       "headline": "Trump Urges Zelenskyy To Hold Elections, Calls Himself A Deal Person",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18128272192733218",
       "timestamp": "2026-12-31T10:16:52.044006+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/7-feared-dead-several-injured-as-car-meets-with-accident-in-arunachals-west-kameng-ws-l-10490345.html?comscorekw=jionews",
+      "title": "7 Feared Dead, Several Injured As Car Meets With Accident In Arunachal's West Kameng",
+      "headline": "7 Feared Dead, Several Injured in Arunachal Car Accident",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17931663219201015",
+      "timestamp": "2026-12-31T10:43:01.108242+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "7 Feared Dead, Several Injured As Car Meets With Accident In Arunachal's West Kameng",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/guwahati/7-feared-dead-several-injured-as-car-meets-with-accident-in-arunachals-west-kameng-ws-l-10490345.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A regional traffic accident resulting in fatalities, which is a tragic event but falls under standard local news reporting rather than a major geopolitical event."
-      },
-      "classified_at": "2026-12-31T08:46:57.607168+00:00"
-    },
     {
       "title": "Two Siblings Die After Eating Cake At Their Home In Pune's Daund; Probe Underway",
       "domain": "news18.com",
