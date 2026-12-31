@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/job-interview-turns-nightmare-jk-woman-allegedly-raped-at-delhi-s-5-star-hotel-accused-arrested-2026-12-16-143448",
-      "title": "Job Interview Turns Nightmare: J&K Woman Allegedly Raped at Delhi's 5-Star Hotel, Accused Arrested",
-      "headline": "Job Interview Turns Nightmare: Woman Allegedly Raped at Delhi 5-Star Hotel",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18066292535800010",
-      "timestamp": "2026-12-16T07:32:15.008835+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/india-women-vs-south-africa-women-live-cricket-score-1st-wodi-ind-w-vs-sa-w-latest-scorecard-paarl-match-updates-liveblog-ws-l-10469523.html?comscorekw=jionews",
       "title": "IND-W Vs SA-W 1st ODI: Follow Scorecard And Match Action From Paarl",
       "headline": "IND-W vs SA-W: Live Scorecard and Match Updates from Paarl",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18422987704082568",
       "timestamp": "2026-12-31T09:50:25.075379+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/bollywood/udaipur-files-producer-amit-jani-alleges-death-threats-from-pakistan-gangster-seeks-protection-2026-12-31-144457",
+      "title": "Udaipur Files Producer Amit Jani Alleges Death Threats From Pakistan Gangster, Seeks Protection",
+      "headline": "Udaipur Files Producer Amit Jani Alleges Death Threats From Pakistan",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18128272192733218",
+      "timestamp": "2026-12-31T10:16:52.044006+00:00"
     }
   ],
   "processed": [
@@ -4640,17 +4640,6 @@
         "reason": "A regional traffic accident resulting in fatalities, which is a tragic event but falls under standard local news reporting rather than a major geopolitical event."
       },
       "classified_at": "2026-12-31T08:46:57.607168+00:00"
-    },
-    {
-      "title": "Udaipur Files Producer Amit Jani Alleges Death Threats From Pakistan Gangster, Seeks Protection",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/bollywood/udaipur-files-producer-amit-jani-alleges-death-threats-from-pakistan-gangster-seeks-protection-2026-12-31-144457",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A regional legal and security matter involving alleged threats, which is a serious issue for the individuals involved but does not rise to the level of a major international conflict or summit."
-      },
-      "classified_at": "2026-12-31T08:46:57.607176+00:00"
     },
     {
       "title": "Two Siblings Die After Eating Cake At Their Home In Pune's Daund; Probe Underway",
