@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/pm-modi-heads-to-brussels-for-final-leg-of-four-nation-visit-india-eu-fta-on-agenda-2026-12-16-143414",
-      "title": "PM Modi Heads to Brussels for Final Leg of Four-Nation Visit; India-EU FTA on Agenda",
-      "headline": "PM Modi Heads to Brussels for Final Leg of Four-Nation Visit",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18406141795206567",
-      "timestamp": "2026-12-16T01:54:26.196739+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/asansol-mine-explosion-death-toll-rises-to-8-as-rescue-operations-enter-day-4-2026-12-16-143415",
       "title": "Asansol Mine Explosion: Death Toll Rises to 8 as Rescue Operations Enter Day 4",
       "headline": "Asansol Mine Explosion: Death Toll Rises to 8 as Rescue Operations Enter Day 4",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18124556332777510",
       "timestamp": "2026-12-31T03:31:29.926765+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/jaipur-child-abuse-case-court-extends-three-more-days-of-custody-of-us-nationals-accused-2026-12-31-144440",
+      "title": "Jaipur Child Abuse Case: Court Extends Three More Days Of Custody Of US Nationals Accused",
+      "headline": "Jaipur Child Abuse Case: Court Extends Custody Of US Nationals",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18100691162164821",
+      "timestamp": "2026-12-31T03:57:16.941716+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,19 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "JNU Murder Case: 20-Year-Old Roommate Confesses To Killing Engineering Student, Cites Frequent Disputes",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/jnu-student-murder-case-delhi-police-arrest-20-year-old-roommate-accused-alleges-harassment-2026-12-31-144441",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime & Justice",
+        "reason": "A specific criminal case involving a confession to murder. While tragic, it is a localized incident rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-31T03:56:52.346273+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
