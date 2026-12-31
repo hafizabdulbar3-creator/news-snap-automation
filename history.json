@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/winter-session-govt-may-push-bills-on-removal-of-jailed-pms-and-chief-minister-fcra-ws-l-10469319.html?comscorekw=jionews",
-      "title": "Winter Session: Govt May Push Bills On Removal Of Jailed PMs And Chief Minister, FCRA",
-      "headline": "Govt May Push Bills On Removal Of Jailed PMs And CMs, FCRA In Winter",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18083221028725727",
-      "timestamp": "2026-12-16T07:01:45.275937+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/job-interview-turns-nightmare-jk-woman-allegedly-raped-at-delhi-s-5-star-hotel-accused-arrested-2026-12-16-143448",
       "title": "Job Interview Turns Nightmare: J&K Woman Allegedly Raped at Delhi's 5-Star Hotel, Accused Arrested",
       "headline": "Job Interview Turns Nightmare: Woman Allegedly Raped at Delhi 5-Star Hotel",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18235231150329548",
       "timestamp": "2026-12-31T09:23:56.458871+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/visakhapatnam/tirumala-records-highest-ever-vaikuntha-dwara-rush-temple-donations-touch-rs-45-90-crore-ws-l-10490409.html?comscorekw=jionews",
+      "title": "Tirumala Records Highest-Ever Vaikuntha Dwara Rush; Temple Donations Touch Rs 45.90 Crore",
+      "headline": "Tirumala Records Highest-Ever Vaikuntha Dwara Rush",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18422987704082568",
+      "timestamp": "2026-12-31T09:50:25.075379+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Tirumala Records Highest-Ever Vaikuntha Dwara Rush; Temple Donations Touch Rs 45.90 Crore",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/visakhapatnam/tirumala-records-highest-ever-vaikuntha-dwara-rush-temple-donations-touch-rs-45-90-crore-ws-l-10490409.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Religion",
-        "reason": "A significant religious event regarding temple attendance and donations, which is of interest to the local community and religious followers but lacks broad international geopolitical significance."
-      },
-      "classified_at": "2026-12-31T08:46:57.607139+00:00"
-    },
     {
       "title": "7 Feared Dead, Several Injured As Car Meets With Accident In Arunachal's West Kameng",
       "domain": "news18.com",
