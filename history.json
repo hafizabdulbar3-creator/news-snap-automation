@@ -4609,6 +4609,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/anup-jalota-defends-neetu-kapoor-for-partying-with-pakistani-artists-simply-a-pure-soul-enjoying-music-ws-l-10490004.html?comscorekw=jionews",
+      "title": "Anup Jalota Defends Neetu Kapoor For Partying With Pakistani Artists: 'Simply A Pure Soul Enjoying Music'",
+      "domain": "news18.com",
+      "timestamp": "2026-12-31T05:47:39.860388+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [],
