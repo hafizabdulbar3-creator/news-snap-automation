@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/business/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment-2026-12-29-144314",
-      "title": "Sensex, Nifty Open Flat Amid Geopolitical Crisis; FII Buying Supports Market Sentiment",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-29T07:30:26.060314+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
-      "url": "https://www.news18.com/sports/badminton/will-not-be-continuing-our-journey-together-pv-sindhu-confirms-end-of-two-year-partnership-with-coach-ws-klt-10487412.html?comscorekw=jionews",
-      "title": "'Will Not Be Continuing Our Journey Together': PV Sindhu Confirms End Of Two-Year Partnership With Coach",
-      "domain": "news18.com",
-      "timestamp": "2026-12-29T08:42:38.385235+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Caption must contain 20–80 words, got 13."
-    },
-    {
       "url": "https://www.news18.com/sports/chess/a-new-milestone-for-indian-sports-pm-modi-lauds-pranav-v-for-historic-world-rapid-championship-win-ws-klnt-10487769.html?comscorekw=jionews",
       "title": "'A New Milestone For Indian Sports': PM Modi Lauds Pranav V For Historic World Rapid Championship Win",
       "domain": "news18.com",
@@ -4627,9 +4609,96 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['2'] not substantiated in source headline or retrieved evidence."
+    },
+    {
+      "url": "https://www.republicworld.com/india/jk-avalanche-tragedy-28-killed-over-60-feared-trapped-under-snow-in-gurez-area-2026-12-31-144459",
+      "title": "J&K Avalanche Tragedy: 28 Killed, Over 60 Feared Trapped Under Snow in Gurez Area",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-31T08:47:24.776727+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Tirumala Records Highest-Ever Vaikuntha Dwara Rush; Temple Donations Touch Rs 45.90 Crore",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/visakhapatnam/tirumala-records-highest-ever-vaikuntha-dwara-rush-temple-donations-touch-rs-45-90-crore-ws-l-10490409.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Religion",
+        "reason": "A significant religious event regarding temple attendance and donations, which is of interest to the local community and religious followers but lacks broad international geopolitical significance."
+      },
+      "classified_at": "2026-12-31T08:46:57.607139+00:00"
+    },
+    {
+      "title": "Zardari Draws Red Line Against Asim Munir's Plan To Split Sindh: 'Will Sever My Hand But Won't Sign'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/zardari-draws-red-line-against-asim-munirs-plan-to-divide-pakistan-says-karachi-is-sindhs-jugular-vein-ws-l-10490414.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major political development involving high-profile figures and a potential constitutional crisis regarding the division of a province, which has significant regional and national implications."
+      },
+      "classified_at": "2026-12-31T08:46:57.607165+00:00"
+    },
+    {
+      "title": "7 Feared Dead, Several Injured As Car Meets With Accident In Arunachal's West Kameng",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/guwahati/7-feared-dead-several-injured-as-car-meets-with-accident-in-arunachals-west-kameng-ws-l-10490345.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A regional traffic accident resulting in fatalities, which is a tragic event but falls under standard local news reporting rather than a major geopolitical event."
+      },
+      "classified_at": "2026-12-31T08:46:57.607168+00:00"
+    },
+    {
+      "title": "At least 11 killed as massive avalanche strikes Gurez of J&K's Bandipora",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/at-least-11-killed-as-massive-avalanche-strikes-gurez-area-of-jks-bandipora-10490370.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major natural disaster resulting in a high death toll, representing a significant humanitarian crisis."
+      },
+      "classified_at": "2026-12-31T08:46:57.607171+00:00"
+    },
+    {
+      "title": "Dune Part Three Crosses $400 Million Globally In 13 Days, Beats Dune Part Two Milestone Pace",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/hollywood/dune-part-three-crosses-400-million-globally-in-13-days-beats-dune-part-two-milestone-pace-2026-12-31-144458",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A box office milestone for a film, which is a notable commercial success but does not constitute a major geopolitical event or scientific breakthrough."
+      },
+      "classified_at": "2026-12-31T08:46:57.607174+00:00"
+    },
+    {
+      "title": "Udaipur Files Producer Amit Jani Alleges Death Threats From Pakistan Gangster, Seeks Protection",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/entertainment/bollywood/udaipur-files-producer-amit-jani-alleges-death-threats-from-pakistan-gangster-seeks-protection-2026-12-31-144457",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A regional legal and security matter involving alleged threats, which is a serious issue for the individuals involved but does not rise to the level of a major international conflict or summit."
+      },
+      "classified_at": "2026-12-31T08:46:57.607176+00:00"
+    },
+    {
+      "title": "Two Siblings Die After Eating Cake At Their Home In Pune's Daund; Probe Underway",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/pune/two-siblings-die-after-eating-cake-at-their-home-in-punes-daund-probe-underway-ws-el-10490073.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A tragic accident resulting in fatalities, which is a local news story of public interest but not a major geopolitical event."
+      },
+      "classified_at": "2026-12-31T08:46:57.607179+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
