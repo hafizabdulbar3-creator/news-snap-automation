@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/delhi-hc-declines-to-grant-z-category-security-to-pappu-yadav-asks-him-to-submit-fresh-representation-to-centre-2026-12-16-143453",
-      "title": "Pappu Yadav Denied Z-Category Security By High Court, Centre Directed To Reconsider",
-      "headline": "Delhi HC Denies Z-Category Security To Pappu Yadav",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18112587197319955",
-      "timestamp": "2026-12-16T11:11:47.600417+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/ed-searches-subhash-chandra-in-lic-loan-case-how-a-rs-980-cr-exposure-became-money-laundering-probe-ws-l-10470017.html?comscorekw=jionews",
       "title": "ED Searches Subhash Chandra In LIC Loan Case: How A Rs 980-Cr Exposure Became Money-Laundering Probe",
       "headline": "ED Searches Subhash Chandra In LIC Loan Case",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126848260986890",
       "timestamp": "2026-12-31T13:27:05.893867+00:00"
+    },
+    {
+      "url": "https://www.news18.com/movies/bollywood/golmaal-5-gets-u-a-certificate-without-a-single-cut-becomes-longest-film-in-rohit-shettys-franchise-ws-klt-10490857.html?comscorekw=jionews",
+      "title": "Golmaal 5 Gets U/A Certificate Without A Single Cut, Becomes Longest Film In Rohit Shetty's Franchise",
+      "headline": "Golmaal 5 Gets U/A Certificate Without A Single Cut",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18043749494895645",
+      "timestamp": "2026-12-31T13:52:54.572122+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Golmaal 5 Gets U/A Certificate Without A Single Cut, Becomes Longest Film In Rohit Shetty's Franchise",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/movies/bollywood/golmaal-5-gets-u-a-certificate-without-a-single-cut-becomes-longest-film-in-rohit-shettys-franchise-ws-klt-10490857.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "A news item regarding the certification of a film, which falls under entertainment industry milestones and public interest."
-      },
-      "classified_at": "2026-12-31T13:26:36.982025+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
