@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/trump-claims-greenland-is-ours-forever-in-bold-statement-during-g20-closing-remarks-2026-12-16-143417",
-      "title": "Trump Claims Greenland Is 'Ours Forever' In Bold Statement During G20 Closing Remarks",
-      "headline": "Trump Claims Greenland Is 'Ours Forever' During G20 Closing Remarks",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18136062901764717",
-      "timestamp": "2026-12-16T04:30:26.036949+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/crpf-withdraws-caste-column-in-rd-medal-nomination-form-after-criticism-exclusive-ws-lt-10469139.html?comscorekw=jionews",
       "title": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism | Exclusive",
       "headline": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18083932415433880",
       "timestamp": "2026-12-31T07:02:00.019254+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/bangladesh-youths-allegedly-lured-to-pakistan-with-job-offers-kidneys-removed-at-gunpoint-report-2026-12-31-144455",
+      "title": "Bangladesh Youths Allegedly Lured To Pakistan With Job Offers, Kidneys Removed At Gunpoint: Report",
+      "headline": "Bangladesh Youths Allegedly Lured To Pakistan For Kidney Harvesting",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18425012785081894",
+      "timestamp": "2026-12-31T07:28:11.485394+00:00"
     }
   ],
   "processed": [
@@ -4629,7 +4629,30 @@
       "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['2'] not substantiated in source headline or retrieved evidence."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "The 2027 Election Calendar: From UP To Gujarat, Seven Battles That Could Shape India's Politics",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/the-2027-election-calendar-from-up-to-gujarat-seven-battles-that-could-shape-indias-politics-ws-kl-10490307.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A detailed look at upcoming state elections in India, which is a significant regional political event."
+      },
+      "classified_at": "2026-12-31T07:27:49.421600+00:00"
+    },
+    {
+      "title": "3 Killed As Speeding SUV Rams Into Motorcycle On Haryana Highway, CCTV Footage Emerges",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/gurgaon/3-killed-as-speeding-suv-rams-into-motorcycle-on-haryana-highway-cctv-footage-emerges-ws-l-10490237.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A traffic accident resulting in fatalities is a standard local/regional crime and accident report."
+      },
+      "classified_at": "2026-12-31T07:27:49.421624+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
