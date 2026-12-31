@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/bengaluru-news/bengaluru-road-rage-tcs-techie-attacked-with-iron-rod-stone-after-asking-drivers-to-clear-road-ws-l-10469565.html?comscorekw=jionews",
-      "title": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod, Stone After Asking Drivers To Clear Road",
-      "headline": "Bengaluru Road Rage: TCS Techie Attacked With Iron Rod After Asking Drivers To Clear",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17880679953676721",
-      "timestamp": "2026-12-16T10:45:42.863892+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-hc-declines-to-grant-z-category-security-to-pappu-yadav-asks-him-to-submit-fresh-representation-to-centre-2026-12-16-143453",
       "title": "Pappu Yadav Denied Z-Category Security By High Court, Centre Directed To Reconsider",
       "headline": "Delhi HC Denies Z-Category Security To Pappu Yadav",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18668392870002719",
       "timestamp": "2026-12-31T13:00:35.893807+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/initiatives/this-christmas-santa-had-a-question-for-india-what-would-you-wish-for-an-animal-2026-12-31-144470",
+      "title": "This Christmas, Santa Had a Question for India: What Would You Wish for an Animal?",
+      "headline": "Santa Asks India: What Would You Wish for an Animal?",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18126848260986890",
+      "timestamp": "2026-12-31T13:27:05.893867+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Golmaal 5 Gets U/A Certificate Without A Single Cut, Becomes Longest Film In Rohit Shetty's Franchise",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/movies/bollywood/golmaal-5-gets-u-a-certificate-without-a-single-cut-becomes-longest-film-in-rohit-shettys-franchise-ws-klt-10490857.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Entertainment",
+        "reason": "A news item regarding the certification of a film, which falls under entertainment industry milestones and public interest."
+      },
+      "classified_at": "2026-12-31T13:26:36.982025+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
