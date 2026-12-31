@@ -4618,6 +4618,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/india/snowfall-in-himachal-pradesh-267-roads-two-national-highways-remain-blocked-2026-12-31-144453",
+      "title": "Snowfall in Himachal Pradesh: 267 Roads, Two National Highways Remain Blocked",
+      "domain": "republicworld.com",
+      "timestamp": "2026-12-31T06:50:56.541028+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['2'] not substantiated in source headline or retrieved evidence."
     }
   ],
   "classified_pool": [],
