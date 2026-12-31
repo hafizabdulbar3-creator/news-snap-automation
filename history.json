@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/three-students-killed-four-injured-as-autorickshaw-overturns-in-telangana-s-sangareddy-2026-12-16-143424",
-      "title": "Three Students Killed, Four Injured as Autorickshaw Overturns in Telangana's Sangareddy",
-      "headline": "Three Students Killed, Four Injured in Sangareddy Accident",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17896304124452957",
-      "timestamp": "2026-12-16T06:29:54.427184+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/winter-session-govt-may-push-bills-on-removal-of-jailed-pms-and-chief-minister-fcra-ws-l-10469319.html?comscorekw=jionews",
       "title": "Winter Session: Govt May Push Bills On Removal Of Jailed PMs And Chief Minister, FCRA",
       "headline": "Govt May Push Bills On Removal Of Jailed PMs And CMs, FCRA In Winter",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17915153739669066",
       "timestamp": "2026-12-31T08:52:07.560722+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/entertainment/hollywood/dune-part-three-crosses-400-million-globally-in-13-days-beats-dune-part-two-milestone-pace-2026-12-31-144458",
+      "title": "Dune Part Three Crosses $400 Million Globally In 13 Days, Beats Dune Part Two Milestone Pace",
+      "headline": "Dune Part Three Beats Part Two Milestone Pace",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18235231150329548",
+      "timestamp": "2026-12-31T09:23:56.458871+00:00"
     }
   ],
   "processed": [
@@ -4651,17 +4651,6 @@
         "reason": "A regional traffic accident resulting in fatalities, which is a tragic event but falls under standard local news reporting rather than a major geopolitical event."
       },
       "classified_at": "2026-12-31T08:46:57.607168+00:00"
-    },
-    {
-      "title": "Dune Part Three Crosses $400 Million Globally In 13 Days, Beats Dune Part Two Milestone Pace",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/entertainment/hollywood/dune-part-three-crosses-400-million-globally-in-13-days-beats-dune-part-two-milestone-pace-2026-12-31-144458",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Entertainment",
-        "reason": "A box office milestone for a film, which is a notable commercial success but does not constitute a major geopolitical event or scientific breakthrough."
-      },
-      "classified_at": "2026-12-31T08:46:57.607174+00:00"
     },
     {
       "title": "Udaipur Files Producer Amit Jani Alleges Death Threats From Pakistan Gangster, Seeks Protection",
