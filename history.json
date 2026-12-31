@@ -4618,6 +4618,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/india/at-least-11-killed-as-massive-avalanche-strikes-gurez-area-of-jks-bandipora-10490370.html?comscorekw=jionews",
+      "title": "At least 11 killed as massive avalanche strikes Gurez of J&K's Bandipora",
+      "domain": "news18.com",
+      "timestamp": "2026-12-31T09:18:09.313584+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4642,17 +4651,6 @@
         "reason": "A regional traffic accident resulting in fatalities, which is a tragic event but falls under standard local news reporting rather than a major geopolitical event."
       },
       "classified_at": "2026-12-31T08:46:57.607168+00:00"
-    },
-    {
-      "title": "At least 11 killed as massive avalanche strikes Gurez of J&K's Bandipora",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/at-least-11-killed-as-massive-avalanche-strikes-gurez-area-of-jks-bandipora-10490370.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major natural disaster resulting in a high death toll, representing a significant humanitarian crisis."
-      },
-      "classified_at": "2026-12-31T08:46:57.607171+00:00"
     },
     {
       "title": "Dune Part Three Crosses $400 Million Globally In 13 Days, Beats Dune Part Two Milestone Pace",
