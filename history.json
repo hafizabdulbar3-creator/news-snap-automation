@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/crpf-withdraws-caste-column-in-rd-medal-nomination-form-after-criticism-exclusive-ws-lt-10469139.html?comscorekw=jionews",
-      "title": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism | Exclusive",
-      "headline": "CRPF Withdraws Caste Column In RD Medal Nomination Form After Criticism",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18022289543957988",
-      "timestamp": "2026-12-16T05:01:36.919089+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/indigo-back-to-normal-after-microsoft-azure-outage-grounds-280-flights-what-caused-the-disruption-2026-12-16-143425",
       "title": "IndiGo Back To Normal After Microsoft Azure Outage Grounds 280 Flights; What Caused The Disruption?",
       "headline": "IndiGo Back To Normal After Azure Outage Grounds 280 Flights",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18425012785081894",
       "timestamp": "2026-12-31T07:28:11.485394+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/the-2027-election-calendar-from-up-to-gujarat-seven-battles-that-could-shape-indias-politics-ws-kl-10490307.html?comscorekw=jionews",
+      "title": "The 2027 Election Calendar: From UP To Gujarat, Seven Battles That Could Shape India's Politics",
+      "headline": "Seven Key State Elections To Shape India's Political Future",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18133958128871468",
+      "timestamp": "2026-12-31T07:54:31.531630+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "The 2027 Election Calendar: From UP To Gujarat, Seven Battles That Could Shape India's Politics",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/the-2027-election-calendar-from-up-to-gujarat-seven-battles-that-could-shape-indias-politics-ws-kl-10490307.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A detailed look at upcoming state elections in India, which is a significant regional political event."
-      },
-      "classified_at": "2026-12-31T07:27:49.421600+00:00"
-    },
     {
       "title": "3 Killed As Speeding SUV Rams Into Motorcycle On Haryana Highway, CCTV Footage Emerges",
       "domain": "news18.com",
