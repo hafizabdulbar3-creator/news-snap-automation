@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/celebrities/reality-can-be-every-bit-as-riveting-as-fiction-anand-mahindra-welcomes-docubay-pvr-s-initiative-to-bring-documentaries-to-cinemas-2026-12-16-143459",
-      "title": "Anand Mahindra Welcomes DocuBay Screening Room With PVR Cinemas, Says Real-Life Stories Can Rival Fiction",
-      "headline": "Mahindra Welcomes DocuBay & PVR Initiative to Bring Documentaries to Cinemas",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18080546396772308",
-      "timestamp": "2026-12-16T09:22:14.611224+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/girls-grit-surgeons-skill-ayushman-bharat-how-a-teenager-who-drank-acid-is-learning-to-eat-again-ws-klrt-10469506.html?comscorekw=jionews",
       "title": "Girl's Grit, Surgeons' Skill & Ayushman Bharat: How A Teenager Who Drank Acid Is Learning To Eat Again",
       "headline": "Teenager Builds New Food Pipe From Colon After Acid Ingestion",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18089395283375079",
       "timestamp": "2026-12-31T11:35:40.690952+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/why-give-congress-the-seats-bjp-won-in-2022-sp-explains-how-arithmetic-has-changed-ws-l-10490546.html?comscorekw=jionews",
+      "title": "Why Give Congress The Seats BJP Won In 2022? SP Explains How Arithmetic Has Changed",
+      "headline": "SP Explains Why Congress Needs Seats BJP Won In 2022",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17919573681577288",
+      "timestamp": "2026-12-31T12:02:11.102137+00:00"
     }
   ],
   "processed": [
@@ -4630,17 +4630,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Why Give Congress The Seats BJP Won In 2022? SP Explains How Arithmetic Has Changed",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/why-give-congress-the-seats-bjp-won-in-2022-sp-explains-how-arithmetic-has-changed-ws-l-10490546.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This article discusses political arithmetic and seat allocation in India, which is a matter of national political interest and policy debate."
-      },
-      "classified_at": "2026-12-31T11:35:14.196866+00:00"
-    },
     {
       "title": "Madhya Pradesh UCC Buzz: Nikah Applications Jump 10-Fold Amid Rumours Of Ban On Cousin Marriages",
       "domain": "news18.com",
