@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/rasmale-the-20-billion-waterfront-project-changing-the-maldives-2026-12-16-143505",
-      "title": "Rasmalé: The $20 Billion Waterfront Project Changing the Maldives",
-      "headline": "Eagle Hills Unveils $20 Billion Rasmalé Project in Maldives",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18127170316992289",
-      "timestamp": "2026-12-16T19:59:20.128101+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/five-years-to-the-big-league-smartworld-developers-remarkable-rise-in-ncr-s-real-estate-market-2026-12-16-143503",
       "title": "Five Years to the Big League: Smartworld Developers Remarkable Rise in NCR's Real Estate Market",
       "headline": "Smartworld Developers Marks Five Years with ₹24,000 Crore in Sales",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17997504557865484",
       "timestamp": "2027-01-01T08:08:54.201045+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-new-school-plan-rs-6000-travel-aid-for-students-in-schools-with-low-enrolment-ws-l-10491504.html?comscorekw=jionews",
+      "title": "Maharashtra's New School Plan: Rs 6,000 Travel Aid For Students In Schools With Low Enrolment",
+      "headline": "Maharashtra Offers Rs 6,000 Travel Aid For Students In Low-Enrolment Schools",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18407404957166330",
+      "timestamp": "2027-01-01T08:34:42.966825+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "Suspension of a national sports federation due to governance issues is a significant administrative event for the sport but lacks broad geopolitical consequence."
       },
       "classified_at": "2027-01-01T08:08:30.045175+00:00"
-    },
-    {
-      "title": "Maharashtra's New School Plan: Rs 6,000 Travel Aid For Students In Schools With Low Enrolment",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-new-school-plan-rs-6000-travel-aid-for-students-in-schools-with-low-enrolment-ws-l-10491504.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Education",
-        "reason": "A state-level education policy regarding travel aid for students is a regional administrative matter."
-      },
-      "classified_at": "2027-01-01T08:08:30.045191+00:00"
     },
     {
       "title": "2026 Settled Karnataka's Leadership Question, But 2027 Could Test The Siddaramaiah-Shivakumar Truce",
