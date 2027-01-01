@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/we-moved-from-words-to-delivery-eu-chief-ursula-von-der-leyen-hails-historic-india-eu-trade-pact-signing-2026-12-16-143496",
-      "title": "Ursula Von Der Leyen Hails Historic India-EU Trade Pact",
-      "headline": "Ursula Von Der Leyen Hails Historic India-EU Trade Pact",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18099082403182975",
-      "timestamp": "2026-12-16T17:01:17.184544+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/india-belgium-elevate-ties-to-strategic-partnership-after-pm-modi-bart-de-wever-talks-in-brussels-2026-12-16-143495",
       "title": "India, Belgium Elevate Ties To Strategic Partnership After PM Modi-Bart De Wever Talks In Brussels",
       "headline": "India, Belgium Elevate Ties To Strategic Partnership",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18206858278384562",
       "timestamp": "2027-01-01T05:32:16.332350+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/from-temples-to-churches-devotees-seek-divine-blessings-on-first-day-of-2027-2027-01-01-144493",
+      "title": "From Temples To Churches: Devotees Seek Divine Blessings On First Day Of 2027",
+      "headline": "Devotees Seek Divine Blessings At Temples And Churches On New Year's Day",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17927071137460774",
+      "timestamp": "2027-01-01T05:58:16.390787+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "From Temples To Churches: Devotees Seek Divine Blessings On First Day Of 2027",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/from-temples-to-churches-devotees-seek-divine-blessings-on-first-day-of-2027-2027-01-01-144493",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "Cultural coverage of religious observances on New Year's Day."
-      },
-      "classified_at": "2027-01-01T03:47:26.178125+00:00"
-    },
     {
       "title": "Himachal Pradesh: First Sunrise Of 2027 Bathes Shimla Hills In Golden Glow As New Year Begins",
       "domain": "republicworld.com",
