@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/explainers/indias-china-moment-the-indian-industries-positioned-to-capture-billions-from-the-eu-trade-deal-ws-lrt-10470687.html?comscorekw=jionews",
-      "title": "India's China Moment? The Indian Industries Positioned To Capture Billions From The EU Trade Deal",
-      "headline": "India's China Moment? Industries Positioned To Capture Billions From EU Trade Deal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18089451506706232",
-      "timestamp": "2026-12-16T17:58:52.150810+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/trumps-tripp-get-longer-will-asia-europe-trade-corridor-help-india-ws-klr-10469705.html?comscorekw=jionews",
       "title": "Trump's TRIPP Gets Longer: Will Asia-Europe Trade Corridor Help India?",
       "headline": "Trump's TRIPP Gets Longer: Will Asia-Europe Trade Corridor Help India?",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18125879005995399",
       "timestamp": "2027-01-01T06:24:39.284452+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/happiness-success-and-good-health-pm-modi-extends-new-year-2027-wishes-2027-01-01-144490",
+      "title": "'Happiness, Success and Good Health': PM Modi Extends New Year 2027 Wishes",
+      "headline": "PM Modi Extends New Year 2027 Wishes on X",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18064799441590308",
+      "timestamp": "2027-01-01T06:50:50.352469+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Happiness, Success and Good Health': PM Modi Extends New Year 2027 Wishes",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/happiness-success-and-good-health-pm-modi-extends-new-year-2027-wishes-2027-01-01-144490",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "Standard political messaging and well wishes."
-      },
-      "classified_at": "2027-01-01T03:47:26.178132+00:00"
-    },
     {
       "title": "Delhi Horror: 26-Year-Old Man Dies After Jumping In Front Of Metro At Mandi House Station",
       "domain": "republicworld.com",
