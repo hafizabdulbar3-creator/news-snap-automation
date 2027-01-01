@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/business/ipo/atomberg-technologies-ipo-allotment-finalised-gmp-at-45-a-step-by-step-guide-to-check-allotment-status-ws-l-10470840.html?comscorekw=jionews",
-      "title": "Atomberg Technologies IPO Allotment Finalised: GMP At 45%; A Step-By-Step Guide To Check Allotment Status",
-      "headline": "Atomberg Technologies IPO Allotment Finalised: GMP At 45%",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120501499839915",
-      "timestamp": "2026-12-17T03:08:47.889329+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/mohali-congress-leader-murder-social-viral-posts-claim-responsibility-threaten-punjabi-singer-arjan-dhillon-and-others-2026-12-17-143511",
       "title": "Viral Posts Claim Responsibility For Congress Leader Murder And Threaten Punjabi Singer",
       "headline": "Viral Posts Claim Responsibility For Congress Leader Murder",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920838820503091",
       "timestamp": "2027-01-01T11:16:13.092149+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/pahalgam-terror-attack-trial-in-absentia-begins-against-hafiz-saeed-nia-records-over-90-conviction-rate-in-2026-2027-01-01-144523",
+      "title": "Pahalgam Attack Trial Begins Against Hafiz Saeed As NIA Records High Conviction Rate",
+      "headline": "NIA Begins Trial Against Hafiz Saeed in Pahalgam Attack Case",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18591538216072316",
+      "timestamp": "2027-01-01T11:42:49.189189+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,63 @@
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Trump Signs $26 Billion NASA Authorisation Law, Extends International Space Station Operations to 2032",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-signs-26-billion-nasa-authorisation-law-extends-international-space-station-operations-to-2032-2027-01-01-144522",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Significant legislation regarding NASA and international space cooperation."
+      },
+      "classified_at": "2027-01-01T11:42:25.606789+00:00"
+    },
+    {
+      "title": "Chef Asma Khan Serves Indian Cuisine At Yale Global Table, Highlights Self-Reliance And Authenticity",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/lifestyle/food/chef-asma-khan-serves-indian-cuisine-at-yale-global-table-highlights-self-reliance-and-authenticity-2027-01-01-144526",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Lifestyle",
+        "reason": "A feature story about a chef and culinary event with limited public significance."
+      },
+      "classified_at": "2027-01-01T11:42:25.606814+00:00"
+    },
+    {
+      "title": "Bangladesh PM Seeks 'New Horizon' in Ties With India in New Year Wish to PM Modi",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-wishes-modi-new-year-seeks-new-horizon-in-india-bangladesh-relations-2027-01-01-144527",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A diplomatic message between national leaders with regional relevance."
+      },
+      "classified_at": "2027-01-01T11:42:25.606818+00:00"
+    },
+    {
+      "title": "UCC Rollout, Semiconductor Packaging, Defence Park: Himanta Biswa Sarma's Big Roadmap For Assam In 2027",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/guwahati/ucc-rollout-semiconductor-packaging-defence-park-himanta-biswa-sarmas-big-roadmap-for-assam-in-2027-ws-l-10491747.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "National News",
+        "reason": "A policy roadmap for a specific state government."
+      },
+      "classified_at": "2027-01-01T11:42:25.606824+00:00"
+    },
+    {
+      "title": "India Exchanges Prisoners and Nuclear Installation Lists With Pakistan; Presses for Early Repatriation",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/india-exchanges-prisoners-and-nuclear-installation-lists-with-pakistan-presses-for-early-repatriation-2027-01-01-144517",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A significant diplomatic exchange regarding nuclear safety and prisoner release."
+      },
+      "classified_at": "2027-01-01T11:42:25.606827+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
