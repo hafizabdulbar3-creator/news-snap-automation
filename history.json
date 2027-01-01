@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/mohali-congress-leader-murder-social-viral-posts-claim-responsibility-threaten-punjabi-singer-arjan-dhillon-and-others-2026-12-17-143511",
-      "title": "Viral Posts Claim Responsibility For Congress Leader Murder And Threaten Punjabi Singer",
-      "headline": "Viral Posts Claim Responsibility For Congress Leader Murder",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17923289640539696",
-      "timestamp": "2026-12-17T03:35:05.375904+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/hollywood/angelina-jolie-brad-pitts-daughter-shiloh-makes-first-public-statement-in-plea-for-privacy-fame-is-not-something-i-want-2026-12-17-143512",
       "title": "Shiloh Demands Privacy: Fame Is Not Something I Want",
       "headline": "Shiloh Jolie-Pitt Demands Privacy: Fame Is Not What I Want",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18591538216072316",
       "timestamp": "2027-01-01T11:42:49.189189+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/global-news/india-exchanges-prisoners-and-nuclear-installation-lists-with-pakistan-presses-for-early-repatriation-2027-01-01-144517",
+      "title": "India Exchanges Prisoners and Nuclear Installation Lists With Pakistan; Presses for Early Repatriation",
+      "headline": "India, Pakistan Exchange Prisoner and Nuclear Lists",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17879104173640493",
+      "timestamp": "2027-01-01T12:09:13.209238+00:00"
     }
   ],
   "processed": [
@@ -4655,17 +4655,6 @@
         "reason": "A policy roadmap for a specific state government."
       },
       "classified_at": "2027-01-01T11:42:25.606824+00:00"
-    },
-    {
-      "title": "India Exchanges Prisoners and Nuclear Installation Lists With Pakistan; Presses for Early Repatriation",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/global-news/india-exchanges-prisoners-and-nuclear-installation-lists-with-pakistan-presses-for-early-repatriation-2027-01-01-144517",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A significant diplomatic exchange regarding nuclear safety and prisoner release."
-      },
-      "classified_at": "2027-01-01T11:42:25.606827+00:00"
     }
   ],
   "quota_cooldown": {
