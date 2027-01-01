@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cities/new-delhi-news/delhi-police-amps-up-security-ahead-of-new-year-45-flying-squads-double-barricades-around-connaught-place-ws-l-10489159.html?comscorekw=jionews",
-      "title": "Delhi Police Amps Up Security Ahead Of New Year: 45 Flying Squads, Double Barricades Around CP",
-      "domain": "news18.com",
-      "timestamp": "2026-12-30T11:08:40.464451+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-to-grace-koffee-with-karan-9-grand-finale-karan-johars-hints-leave-fans-guessing-ws-kl-10489654.html?comscorekw=jionews",
       "title": "Shah Rukh Khan To Grace Koffee With Karan 9 Grand Finale? Karan Johar's Hints Leave Fans Guessing",
       "domain": "news18.com",
@@ -4609,6 +4600,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/ucc-rollout-semiconductor-packaging-defence-park-himanta-biswa-sarmas-big-roadmap-for-assam-in-2027-ws-l-10491747.html?comscorekw=jionews",
+      "title": "UCC Rollout, Semiconductor Packaging, Defence Park: Himanta Biswa Sarma's Big Roadmap For Assam In 2027",
+      "domain": "news18.com",
+      "timestamp": "2027-01-01T13:01:59.817610+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
   "classified_pool": [
@@ -4633,17 +4633,6 @@
         "reason": "A diplomatic message between national leaders with regional relevance."
       },
       "classified_at": "2027-01-01T11:42:25.606818+00:00"
-    },
-    {
-      "title": "UCC Rollout, Semiconductor Packaging, Defence Park: Himanta Biswa Sarma's Big Roadmap For Assam In 2027",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/guwahati/ucc-rollout-semiconductor-packaging-defence-park-himanta-biswa-sarmas-big-roadmap-for-assam-in-2027-ws-l-10491747.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "A policy roadmap for a specific state government."
-      },
-      "classified_at": "2027-01-01T11:42:25.606824+00:00"
     }
   ],
   "quota_cooldown": {
