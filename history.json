@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/proud-to-be-dimagi-naxal-rahul-gandhi-slams-bjp-over-chhattisgarh-adivasi-vanvasi-row-levels-vote-chori-charge-ws-lrt-10470352.html?comscorekw=jionews",
-      "title": "Rahul Gandhi Defiantly Embraces Dimagi Naxal Tag Amid Chhattisgarh Tribal Row",
-      "headline": "Rahul Gandhi Embraces 'Dimagi Naxal' Label in Chhattisgarh Row",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17895505542468438",
-      "timestamp": "2026-12-16T13:47:51.609518+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/science/space/former-drdo-chief-g-satheesh-reddy-elected-fellow-of-us-aerospace-body-aiaa-for-defence-contributions-2026-12-16-143484",
       "title": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body AIAA for Defence Contributions",
       "headline": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18127093583063123",
       "timestamp": "2027-01-01T02:23:55.274490+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-hikes-tariffs-on-canadian-cars-auto-parts-to-35-pm-carney-slams-trump-s-move-2027-01-01-144479",
+      "title": "US Hikes Tariffs On Canadian Cars, Auto Parts To 35%; PM Carney Slams Trump's Move",
+      "headline": "US Hikes Tariffs On Canadian Cars, Auto Parts To 35%",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18677797912019621",
+      "timestamp": "2027-01-01T02:49:57.450318+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,30 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "23 Pakistani Soldiers Killed in Clashes in Balochistan, Khyber Pakhtunkhwa",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/23-pakistani-soldiers-killed-in-clashes-in-balochistan-khyber-pakhtunkhwa-2027-01-01-144480",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "High casualty count in military clashes within Pakistan, a significant security and geopolitical event."
+      },
+      "classified_at": "2027-01-01T02:49:34.278825+00:00"
+    },
+    {
+      "title": "Ben Stokes' Stunning Bazball Revelation: 'I Was Fearful Of Losing The Dressing Room'",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cricket/ben-stokes-stunning-bazball-revelation-i-was-fearful-of-losing-the-dressing-room-ws-klrt-10491205.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "A sports-related revelation regarding a player's mindset, falling under the category of sports news rather than major geopolitical events."
+      },
+      "classified_at": "2027-01-01T02:49:34.278828+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
