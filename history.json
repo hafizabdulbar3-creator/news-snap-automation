@@ -4609,9 +4609,41 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "headline failed English validation."
+    },
+    {
+      "url": "https://www.republicworld.com/india/gurez-avalanche-36-bodies-retrieved-20-25-people-still-missing-says-cm-omar-abdullah-2027-01-01-144533",
+      "title": "Gurez Avalanche: 36 Bodies Retrieved, 20-25 People Still Missing, Says CM Omar Abdullah",
+      "domain": "republicworld.com",
+      "timestamp": "2027-01-01T14:00:28.881588+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Fresh Avalanche Strikes Kashmir Valley Leaving Thirteen Bodies Recovered and Twenty Five Missing",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/another-avalanche-hits-jk-s-gurez-13-bodies-recovered-in-abdulahan-25-still-missing-after-earlier-tragedy-2027-01-01-144529",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "A major natural disaster involving significant loss of life and ongoing rescue operations in a populated region."
+      },
+      "classified_at": "2027-01-01T14:00:24.711181+00:00"
+    },
+    {
+      "title": "India Reaffirms Strong Ties With Maldives Amid Political Tensions",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/india-maldives-ties-mea-reaffirms-commitment-after-muizzu-s-remarks-says-neighbourhood-first-policy-remains-unchanged-2027-01-01-144530",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "World News",
+        "reason": "A diplomatic update regarding national relations, which is a standard topic of national/regional policy interest."
+      },
+      "classified_at": "2027-01-01T14:00:24.711185+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
