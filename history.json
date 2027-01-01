@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/india-belgium-elevate-ties-to-strategic-partnership-after-pm-modi-bart-de-wever-talks-in-brussels-2026-12-16-143495",
-      "title": "India, Belgium Elevate Ties To Strategic Partnership After PM Modi-Bart De Wever Talks In Brussels",
-      "headline": "India, Belgium Elevate Ties To Strategic Partnership",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18131149945910420",
-      "timestamp": "2026-12-16T17:32:24.321580+00:00"
-    },
-    {
       "url": "https://www.news18.com/explainers/indias-china-moment-the-indian-industries-positioned-to-capture-billions-from-the-eu-trade-deal-ws-lrt-10470687.html?comscorekw=jionews",
       "title": "India's China Moment? The Indian Industries Positioned To Capture Billions From The EU Trade Deal",
       "headline": "India's China Moment? Industries Positioned To Capture Billions From EU Trade Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17927071137460774",
       "timestamp": "2027-01-01T05:58:16.390787+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/himachal-pradesh-first-sunrise-of-2027-bathes-shimla-hills-in-golden-glow-as-new-year-begins-2027-01-01-144489",
+      "title": "Himachal Pradesh: First Sunrise Of 2027 Bathes Shimla Hills In Golden Glow As New Year Begins",
+      "headline": "First Sunrise Of 2027 Bathes Shimla Hills In Golden Glow",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18125879005995399",
+      "timestamp": "2027-01-01T06:24:39.284452+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Himachal Pradesh: First Sunrise Of 2027 Bathes Shimla Hills In Golden Glow As New Year Begins",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/himachal-pradesh-first-sunrise-of-2027-bathes-shimla-hills-in-golden-glow-as-new-year-begins-2027-01-01-144489",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "Regional coverage of local weather and tourism."
-      },
-      "classified_at": "2027-01-01T03:47:26.178129+00:00"
-    },
     {
       "title": "'Happiness, Success and Good Health': PM Modi Extends New Year 2027 Wishes",
       "domain": "republicworld.com",
