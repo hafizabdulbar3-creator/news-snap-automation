@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/google-to-pay-record-1-billion-fine-let-us-schools-turn-off-ai-mode-in-search-after-landmark-ftc-deal-ws-lrt-10470787.html?comscorekw=jionews",
-      "title": "Google To Pay Record $1 Billion Fine, Let US Schools Turn Off AI Mode In Search After Landmark FTC Deal",
-      "headline": "Google To Pay Record $1 Billion Fine After Landmark FTC Deal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18706284682025774",
-      "timestamp": "2026-12-16T23:39:01.677098+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/entertainment/television/harry-potter-series-world-premiere-meets-with-trans-rights-protesters-in-london-2026-12-17-143507",
       "title": "Harry Potter Series World Premiere Meets With Trans Rights Protesters In London",
       "headline": "Harry Potter Series World Premiere Meets With Trans Rights Protesters In London",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18017659454768533",
       "timestamp": "2027-01-01T09:58:01.506255+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/gurez-avalanche-horror-women-were-wailing-and-crying-recalls-eyewitness-as-rescue-operations-continue-2027-01-01-144504",
+      "title": "Gurez Avalanche Horror: 'Women Were Wailing And Crying,' Recalls Eyewitness As Rescue Operations Continue",
+      "headline": "Gurez Avalanche: 'Women Were Wailing And Crying,' Recalls Eyewitness",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18001629795115283",
+      "timestamp": "2027-01-01T10:23:43.831890+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Gurez Avalanche Horror: 'Women Were Wailing And Crying,' Recalls Eyewitness As Rescue Operations Continue",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/gurez-avalanche-horror-women-were-wailing-and-crying-recalls-eyewitness-as-rescue-operations-continue-2027-01-01-144504",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "A natural disaster in a remote region (Gurez) is a significant event for the local community but lacks broad international consequence."
-      },
-      "classified_at": "2027-01-01T08:08:30.045196+00:00"
-    },
     {
       "title": "Indian Markets Open 2027 on Weak Note, US-Iran Tensions Push Crude Above USD 90, Drag Sensex, Nifty Lower",
       "domain": "republicworld.com",
