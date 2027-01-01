@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/info/bsp-fields-prince-yukesh-singh-from-rasra-the-quiet-son-shaped-by-late-father-umashankar-singh-s-values-2026-12-16-143506",
-      "title": "BSP Fields Prince Yukesh Singh From Rasra: The Quiet Son Shaped By Late Father Umashankar Singh's Values",
-      "headline": "BSP Fields Prince Yukesh Singh From Rasra",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18124410254087838",
-      "timestamp": "2026-12-16T23:13:14.019879+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/google-to-pay-record-1-billion-fine-let-us-schools-turn-off-ai-mode-in-search-after-landmark-ftc-deal-ws-lrt-10470787.html?comscorekw=jionews",
       "title": "Google To Pay Record $1 Billion Fine, Let US Schools Turn Off AI Mode In Search After Landmark FTC Deal",
       "headline": "Google To Pay Record $1 Billion Fine After Landmark FTC Deal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18070437662799456",
       "timestamp": "2027-01-01T09:26:52.933638+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/shimla/himachal-minister-flags-tourist-safety-drug-menace-sets-out-big-development-goals-for-2027-ws-l-10491365.html?comscorekw=jionews",
+      "title": "Himachal Minister Flags Tourist Safety, Drug Menace; Sets Out Big Development Goals For 2027",
+      "headline": "Himachal Minister Targets Tourist Safety, Drugs, And Development By 2027",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18017659454768533",
+      "timestamp": "2027-01-01T09:58:01.506255+00:00"
     }
   ],
   "processed": [
@@ -4633,17 +4633,6 @@
         "reason": "Market fluctuations driven by geopolitical tensions are standard business/economic news."
       },
       "classified_at": "2027-01-01T08:08:30.045201+00:00"
-    },
-    {
-      "title": "Himachal Minister Flags Tourist Safety, Drug Menace; Sets Out Big Development Goals For 2027",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/shimla/himachal-minister-flags-tourist-safety-drug-menace-sets-out-big-development-goals-for-2027-ws-l-10491365.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A minister's statements regarding local safety and development goals are regional political news."
-      },
-      "classified_at": "2027-01-01T08:08:30.045203+00:00"
     },
     {
       "title": "In 2026, BJP Got Its Youngest Chief. Can Nitin Nabin Deliver On Its 2027 Electoral Ambitions?",
