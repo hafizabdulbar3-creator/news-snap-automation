@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/movies/reviews/call-me-bae-season-2-review-ananya-panday-prime-video-web-series-cast-story-rating-verdict-ws-l-10470697.html?comscorekw=jionews",
-      "title": "Call Me Bae Season 2 Review: Ananya Panday's 'Behencode' Is Tested In This Fun Show",
-      "headline": "Call Me Bae Season 2 Review: Ananya Panday's 'Behencode' Is Tested",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17983194174157618",
-      "timestamp": "2026-12-16T20:51:46.890477+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/info/bsp-fields-prince-yukesh-singh-from-rasra-the-quiet-son-shaped-by-late-father-umashankar-singh-s-values-2026-12-16-143506",
       "title": "BSP Fields Prince Yukesh Singh From Rasra: The Quiet Son Shaped By Late Father Umashankar Singh's Values",
       "headline": "BSP Fields Prince Yukesh Singh From Rasra",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18149829034593546",
       "timestamp": "2027-01-01T09:00:32.631244+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-says-all-options-are-open-regarding-cuba-after-claiming-ongoing-backchannel-talks-2027-01-01-144501",
+      "title": "Trump Says 'All Options Are Open' Regarding Cuba After Claiming Ongoing Backchannel Talks",
+      "headline": "Trump Says 'All Options Are Open' Regarding Cuba",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18070437662799456",
+      "timestamp": "2027-01-01T09:26:52.933638+00:00"
     }
   ],
   "processed": [
@@ -4633,17 +4633,6 @@
         "reason": "A natural disaster in a remote region (Gurez) is a significant event for the local community but lacks broad international consequence."
       },
       "classified_at": "2027-01-01T08:08:30.045196+00:00"
-    },
-    {
-      "title": "Trump Says 'All Options Are Open' Regarding Cuba After Claiming Ongoing Backchannel Talks",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-says-all-options-are-open-regarding-cuba-after-claiming-ongoing-backchannel-talks-2027-01-01-144501",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Statements from a former US President regarding a major geopolitical rival (Cuba) and potential military options constitute a major international development."
-      },
-      "classified_at": "2027-01-01T08:08:30.045197+00:00"
     },
     {
       "title": "Indian Markets Open 2027 on Weak Note, US-Iran Tensions Push Crude Above USD 90, Drag Sensex, Nifty Lower",
