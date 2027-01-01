@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/sports/despite-lack-of-water-sports-infrastructure-how-haryana-manipur-rowers-dominated-kiyg-2026-2026-12-16-143487",
-      "title": "Despite Lack of Water Sports Infrastructure How Haryana, Manipur Rowers Dominated KIYG 2026",
-      "headline": "Haryana, Manipur Rowers Dominate KIYG 2026 Despite Lack of Water Sports Infrastructure",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18133797307928345",
-      "timestamp": "2026-12-16T16:03:31.198240+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/supreme-court-asks-centre-to-examine-need-for-gender-neutral-laws-on-sexual-assault-against-men-2026-12-16-143485",
       "title": "Supreme Court Asks Centre to Examine Need for Gender-Neutral Laws on Sexual Assault Against Men",
       "headline": "Supreme Court Asks Centre to Examine Gender-Neutral Sexual Assault Laws",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18129293959943728",
       "timestamp": "2027-01-01T04:39:47.410526+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/akhilesh-yadavs-2027-trilemma-keep-congress-close-hold-pda-together-and-defeat-bjp-ws-kl-10491272.html?comscorekw=jionews",
+      "title": "Akhilesh Yadav's 2027 Trilemma: Keep Congress Close, Hold PDA Together And Defeat BJP",
+      "headline": "Akhilesh Yadav Faces 2027 Trilemma: Keep Congress Close, Hold PDA Together",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17920704810489430",
+      "timestamp": "2027-01-01T05:06:12.350035+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Akhilesh Yadav's 2027 Trilemma: Keep Congress Close, Hold PDA Together And Defeat BJP",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/akhilesh-yadavs-2027-trilemma-keep-congress-close-hold-pda-together-and-defeat-bjp-ws-kl-10491272.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Analysis of political strategy and coalition dynamics in India."
-      },
-      "classified_at": "2027-01-01T03:47:26.178104+00:00"
-    },
     {
       "title": "New Year 2027: From Delhi To Mumbai, India Rings In The Year With Grand Celebrations",
       "domain": "republicworld.com",
