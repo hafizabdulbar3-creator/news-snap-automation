@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/historic-trade-deals-why-pacts-with-india-are-a-big-win-for-us-and-europe-ws-l-10471302.html?comscorekw=jionews",
-      "title": "Historic Trade Deals: Why Pacts With India Are A Big Win For US And Europe",
-      "headline": "India's Historic Trade Deals: A Win for US and Europe",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17926222911462784",
-      "timestamp": "2026-12-17T08:13:13.065770+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/us-senate-passes-bill-to-keep-chinese-cars-out-of-american-market-until-2042-house-vote-next-2026-12-17-143533",
       "title": "US Senate Passes Bill To Keep Chinese Cars Out Of American Market Until 2042, House Vote Next",
       "headline": "US Senate Passes Bill To Keep Chinese Cars Out Of US Market Until 2042",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18039983135909548",
       "timestamp": "2027-01-01T16:16:55.902783+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/uk-s-smoke-free-generation-law-comes-into-force-bans-tobacco-sales-to-those-born-after-2008-2027-01-01-144547",
+      "title": "UK's 'Smoke-Free Generation' Law Comes Into Force, Bans Tobacco Sales to Those Born After 2008",
+      "headline": "UK Bans Tobacco Sales to Those Born After 2008",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18084786524567315",
+      "timestamp": "2027-01-01T16:43:00.577623+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "UK's 'Smoke-Free Generation' Law Comes Into Force, Bans Tobacco Sales to Those Born After 2008",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/uk-s-smoke-free-generation-law-comes-into-force-bans-tobacco-sales-to-those-born-after-2008-2027-01-01-144547",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Health",
-        "reason": "Implementation of a significant national public health policy regarding tobacco regulation."
-      },
-      "classified_at": "2027-01-01T16:16:34.869407+00:00"
-    },
     {
       "title": "Indian Railways to Replace 40-Year-Old PRS by May 15, New System to Handle 1.5 Lakh Bookings Per Minute",
       "domain": "republicworld.com",
