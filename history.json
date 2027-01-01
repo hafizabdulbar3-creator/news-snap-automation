@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/hospitals-buy-medicines-cheap-but-patients-pay-up-to-3092-more-maharashtra-fda-finds-ws-l-10470862.html?comscorekw=jionews",
-      "title": "Hospitals Buy Medicines Cheap, But Patients Pay Up To 3,092% More, Maharashtra FDA Finds",
-      "headline": "Maharashtra FDA Finds Patients Pay Up To 3,092% More For Medicines",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18147464296614439",
-      "timestamp": "2026-12-17T05:19:31.218592+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/3-killed-as-rogue-elephant-goes-on-rampage-in-arunachal-journalists-vehicle-crushed-ws-kl-10470936.html?comscorekw=jionews",
       "title": "3 Killed As Rogue Elephant Goes On Rampage In Arunachal; Journalist's Vehicle Crushed",
       "headline": "3 Killed As Rogue Elephant Rampages In Arunachal",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18120367124162834",
       "timestamp": "2027-01-01T13:33:41.292492+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/another-avalanche-hits-jk-s-gurez-13-bodies-recovered-in-abdulahan-25-still-missing-after-earlier-tragedy-2027-01-01-144529",
+      "title": "Fresh Avalanche Strikes Kashmir Valley Leaving Thirteen Bodies Recovered and Twenty Five Missing",
+      "headline": "Fresh Avalanche Hits Kashmir Valley, 13 Bodies Recovered",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18046898612902704",
+      "timestamp": "2027-01-01T14:05:31.890587+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Fresh Avalanche Strikes Kashmir Valley Leaving Thirteen Bodies Recovered and Twenty Five Missing",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/another-avalanche-hits-jk-s-gurez-13-bodies-recovered-in-abdulahan-25-still-missing-after-earlier-tragedy-2027-01-01-144529",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "A major natural disaster involving significant loss of life and ongoing rescue operations in a populated region."
-      },
-      "classified_at": "2027-01-01T14:00:24.711181+00:00"
-    },
     {
       "title": "India Reaffirms Strong Ties With Maldives Amid Political Tensions",
       "domain": "republicworld.com",
