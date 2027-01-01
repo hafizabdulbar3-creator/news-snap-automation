@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/asansol-coal-mine-blast-15-more-bodies-found-death-toll-reaches-33-10470965.html?comscorekw=jionews",
-      "title": "Asansol Coal Mine Blast: 15 More Bodies Found, Death Toll Reaches 33",
-      "headline": "Asansol Coal Mine Blast: Death Toll Reaches 33",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18136976494776419",
-      "timestamp": "2026-12-17T04:53:29.196534+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/hospitals-buy-medicines-cheap-but-patients-pay-up-to-3092-more-maharashtra-fda-finds-ws-l-10470862.html?comscorekw=jionews",
       "title": "Hospitals Buy Medicines Cheap, But Patients Pay Up To 3,092% More, Maharashtra FDA Finds",
       "headline": "Maharashtra FDA Finds Patients Pay Up To 3,092% More For Medicines",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18360172090270305",
       "timestamp": "2027-01-01T13:07:26.438543+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-wishes-modi-new-year-seeks-new-horizon-in-india-bangladesh-relations-2027-01-01-144527",
+      "title": "Bangladesh PM Seeks 'New Horizon' in Ties With India in New Year Wish to PM Modi",
+      "headline": "Bangladesh PM Tarique Rahman Calls for Reset in India Ties",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18120367124162834",
+      "timestamp": "2027-01-01T13:33:41.292492+00:00"
     }
   ],
   "processed": [
@@ -4611,19 +4611,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Bangladesh PM Seeks 'New Horizon' in Ties With India in New Year Wish to PM Modi",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-wishes-modi-new-year-seeks-new-horizon-in-india-bangladesh-relations-2027-01-01-144527",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "World News",
-        "reason": "A diplomatic message between national leaders with regional relevance."
-      },
-      "classified_at": "2027-01-01T11:42:25.606818+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
