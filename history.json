@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/up-election-2027-mayawati-s-bsp-releases-second-list-of-25-candidates-announces-50-names-so-far-2026-12-17-143515",
-      "title": "UP Election 2027: Mayawati's BSP Releases Second List Of 25 Candidates, Announces 50 Names So Far",
-      "headline": "BSP Announces 25 More Candidates For UP Assembly Elections 2027",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18048146705831884",
-      "timestamp": "2026-12-17T07:35:39.934802+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/historic-trade-deals-why-pacts-with-india-are-a-big-win-for-us-and-europe-ws-l-10471302.html?comscorekw=jionews",
       "title": "Historic Trade Deals: Why Pacts With India Are A Big Win For US And Europe",
       "headline": "India's Historic Trade Deals: A Win for US and Europe",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18591538216072316",
       "timestamp": "2027-01-01T15:49:57.768032+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/jamdani-diplomacy-tarique-rahman-borrows-from-sheikh-hasina-playbook-pm-modi-responds-warmly-ws-l-10492117.html?comscorekw=jionews",
+      "title": "'Jamdani Diplomacy'? Tarique Rahman Borrows From Sheikh Hasina Playbook, PM Modi Responds Warmly",
+      "headline": "Jamdani Diplomacy'? Tarique Rahman Borrows From Sheikh Hasina Playbook",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18039983135909548",
+      "timestamp": "2027-01-01T16:16:55.902783+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,52 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "UK's 'Smoke-Free Generation' Law Comes Into Force, Bans Tobacco Sales to Those Born After 2008",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/uk-s-smoke-free-generation-law-comes-into-force-bans-tobacco-sales-to-those-born-after-2008-2027-01-01-144547",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Health",
+        "reason": "Implementation of a significant national public health policy regarding tobacco regulation."
+      },
+      "classified_at": "2027-01-01T16:16:34.869407+00:00"
+    },
+    {
+      "title": "Indian Railways to Replace 40-Year-Old PRS by May 15, New System to Handle 1.5 Lakh Bookings Per Minute",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/indian-railways-to-replace-40-year-old-prs-by-may-15-new-system-to-handle-15-lakh-bookings-per-minute-2027-01-01-144545",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Technology",
+        "reason": "A major infrastructure upgrade for national transportation services."
+      },
+      "classified_at": "2027-01-01T16:16:34.869411+00:00"
+    },
+    {
+      "title": "Five Cheetah Cubs Born at Kuno National Park on New Year's Day, India's Cheetah Population Rises to 68",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/five-cheetah-cubs-born-at-kuno-national-park-on-new-year-s-day-india-s-cheetah-population-rises-to-68-2027-01-01-144544",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Science & Nature",
+        "reason": "A notable conservation success story regarding wildlife reintroduction."
+      },
+      "classified_at": "2027-01-01T16:16:34.869413+00:00"
+    },
+    {
+      "title": "Delimitation Commission Seeks Nomination of 10 Associate Members From Lok Sabha, State and UT Assemblies",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/delimitation-commission-seeks-nomination-of-10-associate-members-from-lok-sabha-state-and-ut-assemblies-2027-01-01-144542",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A procedural update regarding the legislative process."
+      },
+      "classified_at": "2027-01-01T16:16:34.869416+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
