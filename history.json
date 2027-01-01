@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/gulf-of-aden-shipwreck-2-indians-among-4-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti-2026-12-17-143518",
-      "title": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti",
-      "headline": "Chinese Cargo Ship Sinks in Gulf of Aden, 2 Indians Missing",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18017196029767058",
-      "timestamp": "2026-12-17T06:38:02.152217+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/hyderabad-news/drugs-hidden-in-toys-pickle-bottles-telangana-eagle-force-busts-multi-state-syndicate-ws-l-10471004.html?comscorekw=jionews",
       "title": "Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate",
       "headline": "Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18115948433247639",
       "timestamp": "2027-01-01T14:57:42.244980+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/reject-refute-and-condemn-india-junks-pakistan-s-baseless-allegations-of-turmoil-in-bangladesh-2027-01-01-144540",
+      "title": "Reject, Refute and Condemn: India Junks Pakistan's 'Baseless' Allegations of Turmoil in Bangladesh",
+      "headline": "India Rejects Pakistan's Allegations of Turmoil in Bangladesh",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17923485270491319",
+      "timestamp": "2027-01-01T15:23:37.841719+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Reject, Refute and Condemn: India Junks Pakistan's 'Baseless' Allegations of Turmoil in Bangladesh",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/reject-refute-and-condemn-india-junks-pakistan-s-baseless-allegations-of-turmoil-in-bangladesh-2027-01-01-144540",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "International Relations",
-        "reason": "A diplomatic exchange between India and Pakistan regarding allegations of turmoil in Bangladesh, which is a regional political statement rather than a major global event."
-      },
-      "classified_at": "2027-01-01T14:57:18.644276+00:00"
-    },
     {
       "title": "Trial in Absentia Begins against Pak-Based Handlers in Pahalgam Terror Attack Case",
       "domain": "republicworld.com",
