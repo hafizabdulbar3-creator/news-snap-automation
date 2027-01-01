@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/science/space/former-drdo-chief-g-satheesh-reddy-elected-fellow-of-us-aerospace-body-aiaa-for-defence-contributions-2026-12-16-143484",
-      "title": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body AIAA for Defence Contributions",
-      "headline": "Former DRDO Chief G Satheesh Reddy Elected Fellow of US Aerospace Body",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18147856372718891",
-      "timestamp": "2026-12-16T14:13:59.886305+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/india-vs-sri-lanka-live-cricket-score-2nd-odi-ind-vs-sl-latest-scorecard-bengaluru-match-updates-liveblog-ws-l-10469495.html?comscorekw=jionews",
       "title": "Rohit Sharma Scores Magnificent 179 to Post Massive Total Against Sri Lanka",
       "headline": "Rohit Sharma Scores Magnificent 179 to Post Massive Total Against Sri Lanka",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18677797912019621",
       "timestamp": "2027-01-01T02:49:57.450318+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cricket/ben-stokes-stunning-bazball-revelation-i-was-fearful-of-losing-the-dressing-room-ws-klrt-10491205.html?comscorekw=jionews",
+      "title": "Ben Stokes' Stunning Bazball Revelation: 'I Was Fearful Of Losing The Dressing Room'",
+      "headline": "Ben Stokes Admits Fear Of Losing Dressing Room",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18121107686112156",
+      "timestamp": "2027-01-01T03:21:46.686383+00:00"
     }
   ],
   "processed": [
@@ -4611,19 +4611,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Ben Stokes' Stunning Bazball Revelation: 'I Was Fearful Of Losing The Dressing Room'",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cricket/ben-stokes-stunning-bazball-revelation-i-was-fearful-of-losing-the-dressing-room-ws-klrt-10491205.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "A sports-related revelation regarding a player's mindset, falling under the category of sports news rather than major geopolitical events."
-      },
-      "classified_at": "2027-01-01T02:49:34.278828+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
