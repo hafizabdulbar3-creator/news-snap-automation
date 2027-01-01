@@ -4503,24 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/global-news/us-intelligence-chiefs-to-face-senate-questions-over-trumps-cuba-strikes-briefing-to-examine-claims-of-imminent-threat-from-havana-2026-12-30-144372",
-      "title": "Trump's Cuba Strikes Under Scanner As US Congress Seeks Answers On Intelligence Behind Military Action",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-30T01:43:52.613348+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/amitabh-bachchan-recalls-meeting-virat-kohli-in-rishikesh-says-he-has-a-spiritual-personality-ws-l-10488491.html?comscorekw=jionews",
-      "title": "Amitabh Bachchan Recalls Meeting Virat Kohli In Rishikesh, Says 'He Has A Spiritual Personality'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-30T02:31:27.547079+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/cities/bengaluru-news/no-evms-in-bengaluru-civic-polls-karnataka-sec-orders-ballot-papers-for-5-municipal-corporations-ws-el-10488671.html?comscorekw=jionews",
       "title": "No EVMs In Bengaluru Civic Polls: Karnataka SEC Orders Ballot Papers For 5 Municipal Corporations",
       "domain": "news18.com",
@@ -4618,20 +4600,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/23-pakistani-soldiers-killed-in-clashes-in-balochistan-khyber-pakhtunkhwa-2027-01-01-144480",
+      "title": "23 Pakistani Soldiers Killed in Clashes in Balochistan, Khyber Pakhtunkhwa",
+      "domain": "republicworld.com",
+      "timestamp": "2027-01-01T03:16:02.304318+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
-    {
-      "title": "23 Pakistani Soldiers Killed in Clashes in Balochistan, Khyber Pakhtunkhwa",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/23-pakistani-soldiers-killed-in-clashes-in-balochistan-khyber-pakhtunkhwa-2027-01-01-144480",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "High casualty count in military clashes within Pakistan, a significant security and geopolitical event."
-      },
-      "classified_at": "2027-01-01T02:49:34.278825+00:00"
-    },
     {
       "title": "Ben Stokes' Stunning Bazball Revelation: 'I Was Fearful Of Losing The Dressing Room'",
       "domain": "news18.com",
