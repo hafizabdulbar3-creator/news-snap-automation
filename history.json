@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/five-years-to-the-big-league-smartworld-developers-remarkable-rise-in-ncr-s-real-estate-market-2026-12-16-143503",
-      "title": "Five Years to the Big League: Smartworld Developers Remarkable Rise in NCR's Real Estate Market",
-      "headline": "Smartworld Developers Marks Five Years with ₹24,000 Crore in Sales",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17962846929018093",
-      "timestamp": "2026-12-16T20:25:29.486034+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/reviews/call-me-bae-season-2-review-ananya-panday-prime-video-web-series-cast-story-rating-verdict-ws-l-10470697.html?comscorekw=jionews",
       "title": "Call Me Bae Season 2 Review: Ananya Panday's 'Behencode' Is Tested In This Fun Show",
       "headline": "Call Me Bae Season 2 Review: Ananya Panday's 'Behencode' Is Tested",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18407404957166330",
       "timestamp": "2027-01-01T08:34:42.966825+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/sports/centre-suspends-boxing-federation-of-india-over-governance-crisis-orders-fresh-elections-within-6-months-2027-01-01-144496",
+      "title": "Centre Suspends Boxing Federation Of India Over Governance Crisis, Orders Fresh Elections Within 6 Months",
+      "headline": "Centre Suspends Boxing Federation Of India Over Governance Crisis",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18149829034593546",
+      "timestamp": "2027-01-01T09:00:32.631244+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Centre Suspends Boxing Federation Of India Over Governance Crisis, Orders Fresh Elections Within 6 Months",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/sports/centre-suspends-boxing-federation-of-india-over-governance-crisis-orders-fresh-elections-within-6-months-2027-01-01-144496",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Sports",
-        "reason": "Suspension of a national sports federation due to governance issues is a significant administrative event for the sport but lacks broad geopolitical consequence."
-      },
-      "classified_at": "2027-01-01T08:08:30.045175+00:00"
-    },
     {
       "title": "2026 Settled Karnataka's Leadership Question, But 2027 Could Test The Siddaramaiah-Shivakumar Truce",
       "domain": "news18.com",
