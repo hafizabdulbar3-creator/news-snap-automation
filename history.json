@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/initiatives/winter-nutrition-naturally-the-plant-based-omega-3-goodness-of-chilean-walnuts-2026-12-16-143504",
-      "title": "Winter Nutrition, Naturally: The Plant-Based Omega-3 Goodness of Chilean Walnuts",
-      "headline": "Winter Nutrition: Chilean Walnuts Pack Plant-Based Omega-3",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18033219614701112",
-      "timestamp": "2026-12-16T19:28:05.822845+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/initiatives/rasmale-the-20-billion-waterfront-project-changing-the-maldives-2026-12-16-143505",
       "title": "Rasmalé: The $20 Billion Waterfront Project Changing the Maldives",
       "headline": "Eagle Hills Unveils $20 Billion Rasmalé Project in Maldives",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18669287566046358",
       "timestamp": "2027-01-01T07:42:59.634385+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-embassy-issues-advisory-for-americans-in-cuba-to-consider-leaving-after-strikes-2027-01-01-144503",
+      "title": "US Embassy Issues Advisory For Americans in Cuba To Consider Leaving After Strikes",
+      "headline": "US Embassy Advises Americans in Cuba to Consider Leaving",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17997504557865484",
+      "timestamp": "2027-01-01T08:08:54.201045+00:00"
     }
   ],
   "processed": [
@@ -4611,7 +4611,96 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Centre Suspends Boxing Federation Of India Over Governance Crisis, Orders Fresh Elections Within 6 Months",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/sports/centre-suspends-boxing-federation-of-india-over-governance-crisis-orders-fresh-elections-within-6-months-2027-01-01-144496",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Sports",
+        "reason": "Suspension of a national sports federation due to governance issues is a significant administrative event for the sport but lacks broad geopolitical consequence."
+      },
+      "classified_at": "2027-01-01T08:08:30.045175+00:00"
+    },
+    {
+      "title": "Maharashtra's New School Plan: Rs 6,000 Travel Aid For Students In Schools With Low Enrolment",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/mumbai-news/maharashtras-new-school-plan-rs-6000-travel-aid-for-students-in-schools-with-low-enrolment-ws-l-10491504.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Education",
+        "reason": "A state-level education policy regarding travel aid for students is a regional administrative matter."
+      },
+      "classified_at": "2027-01-01T08:08:30.045191+00:00"
+    },
+    {
+      "title": "2026 Settled Karnataka's Leadership Question, But 2027 Could Test The Siddaramaiah-Shivakumar Truce",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/2026-settled-karnatakas-leadership-question-but-2027-could-test-the-siddaramaiah-shivakumar-truce-ws-kl-10491471.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Analysis of state-level political dynamics and leadership transitions falls under regional political news."
+      },
+      "classified_at": "2027-01-01T08:08:30.045194+00:00"
+    },
+    {
+      "title": "Gurez Avalanche Horror: 'Women Were Wailing And Crying,' Recalls Eyewitness As Rescue Operations Continue",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/gurez-avalanche-horror-women-were-wailing-and-crying-recalls-eyewitness-as-rescue-operations-continue-2027-01-01-144504",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "A natural disaster in a remote region (Gurez) is a significant event for the local community but lacks broad international consequence."
+      },
+      "classified_at": "2027-01-01T08:08:30.045196+00:00"
+    },
+    {
+      "title": "Trump Says 'All Options Are Open' Regarding Cuba After Claiming Ongoing Backchannel Talks",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-says-all-options-are-open-regarding-cuba-after-claiming-ongoing-backchannel-talks-2027-01-01-144501",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Statements from a former US President regarding a major geopolitical rival (Cuba) and potential military options constitute a major international development."
+      },
+      "classified_at": "2027-01-01T08:08:30.045197+00:00"
+    },
+    {
+      "title": "Indian Markets Open 2027 on Weak Note, US-Iran Tensions Push Crude Above USD 90, Drag Sensex, Nifty Lower",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/business/indian-markets-open-2027-on-weak-note-us-iran-tensions-push-crude-above-usd-90-drag-sensex-nifty-lower-2027-01-01-144498",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Business",
+        "reason": "Market fluctuations driven by geopolitical tensions are standard business/economic news."
+      },
+      "classified_at": "2027-01-01T08:08:30.045201+00:00"
+    },
+    {
+      "title": "Himachal Minister Flags Tourist Safety, Drug Menace; Sets Out Big Development Goals For 2027",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/shimla/himachal-minister-flags-tourist-safety-drug-menace-sets-out-big-development-goals-for-2027-ws-l-10491365.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A minister's statements regarding local safety and development goals are regional political news."
+      },
+      "classified_at": "2027-01-01T08:08:30.045203+00:00"
+    },
+    {
+      "title": "In 2026, BJP Got Its Youngest Chief. Can Nitin Nabin Deliver On Its 2027 Electoral Ambitions?",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/in-2026-bjp-got-its-youngest-chief-can-nitin-nabin-deliver-on-its-2027-electoral-ambitions-ws-l-10491385.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "Analysis of state-level political ambitions and electoral prospects falls under regional political news."
+      },
+      "classified_at": "2027-01-01T08:08:30.045205+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
