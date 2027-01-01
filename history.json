@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/television/harry-potter-series-world-premiere-meets-with-trans-rights-protesters-in-london-2026-12-17-143507",
-      "title": "Harry Potter Series World Premiere Meets With Trans Rights Protesters In London",
-      "headline": "Harry Potter Series World Premiere Meets With Trans Rights Protesters In London",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18352229941277265",
-      "timestamp": "2026-12-17T01:55:15.994526+00:00"
-    },
-    {
       "url": "https://www.news18.com/cricket/a-last-hurdle-to-cross-rohit-sharma-opens-up-on-his-future-and-world-cup-hope-ws-klrt-10470831.html?comscorekw=jionews",
       "title": "'A Last Hurdle To Cross': Rohit Sharma Opens Up On His Future And World Cup Hope",
       "headline": "Rohit Sharma Opens Up On Future And World Cup Hopes",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18001629795115283",
       "timestamp": "2027-01-01T10:23:43.831890+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/in-2026-bjp-got-its-youngest-chief-can-nitin-nabin-deliver-on-its-2027-electoral-ambitions-ws-l-10491385.html?comscorekw=jionews",
+      "title": "In 2026, BJP Got Its Youngest Chief. Can Nitin Nabin Deliver On Its 2027 Electoral Ambitions?",
+      "headline": "BJP's Youngest Chief: Can Nitin Nabin Deliver On 2027 Ambitions?",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18133380067894590",
+      "timestamp": "2027-01-01T10:49:53.761280+00:00"
     }
   ],
   "processed": [
@@ -4622,17 +4622,6 @@
         "reason": "Market fluctuations driven by geopolitical tensions are standard business/economic news."
       },
       "classified_at": "2027-01-01T08:08:30.045201+00:00"
-    },
-    {
-      "title": "In 2026, BJP Got Its Youngest Chief. Can Nitin Nabin Deliver On Its 2027 Electoral Ambitions?",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/in-2026-bjp-got-its-youngest-chief-can-nitin-nabin-deliver-on-its-2027-electoral-ambitions-ws-l-10491385.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Analysis of state-level political ambitions and electoral prospects falls under regional political news."
-      },
-      "classified_at": "2027-01-01T08:08:30.045205+00:00"
     }
   ],
   "quota_cooldown": {
