@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/cities/bengaluru-news/no-evms-in-bengaluru-civic-polls-karnataka-sec-orders-ballot-papers-for-5-municipal-corporations-ws-el-10488671.html?comscorekw=jionews",
-      "title": "No EVMs In Bengaluru Civic Polls: Karnataka SEC Orders Ballot Papers For 5 Municipal Corporations",
-      "domain": "news18.com",
-      "timestamp": "2026-12-30T06:38:34.502639+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
       "url": "https://www.news18.com/cities/new-delhi-news/delhi-police-amps-up-security-ahead-of-new-year-45-flying-squads-double-barricades-around-connaught-place-ws-l-10489159.html?comscorekw=jionews",
       "title": "Delhi Police Amps Up Security Ahead Of New Year: 45 Flying Squads, Double Barricades Around CP",
       "domain": "news18.com",
@@ -4609,20 +4600,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/india/2026-settled-karnatakas-leadership-question-but-2027-could-test-the-siddaramaiah-shivakumar-truce-ws-kl-10491471.html?comscorekw=jionews",
+      "title": "2026 Settled Karnataka's Leadership Question, But 2027 Could Test The Siddaramaiah-Shivakumar Truce",
+      "domain": "news18.com",
+      "timestamp": "2027-01-01T09:52:22.540610+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
     }
   ],
   "classified_pool": [
-    {
-      "title": "2026 Settled Karnataka's Leadership Question, But 2027 Could Test The Siddaramaiah-Shivakumar Truce",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/2026-settled-karnatakas-leadership-question-but-2027-could-test-the-siddaramaiah-shivakumar-truce-ws-kl-10491471.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "Analysis of state-level political dynamics and leadership transitions falls under regional political news."
-      },
-      "classified_at": "2027-01-01T08:08:30.045194+00:00"
-    },
     {
       "title": "Gurez Avalanche Horror: 'Women Were Wailing And Crying,' Recalls Eyewitness As Rescue Operations Continue",
       "domain": "republicworld.com",
