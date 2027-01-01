@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/supreme-court-asks-centre-to-examine-need-for-gender-neutral-laws-on-sexual-assault-against-men-2026-12-16-143485",
-      "title": "Supreme Court Asks Centre to Examine Need for Gender-Neutral Laws on Sexual Assault Against Men",
-      "headline": "Supreme Court Asks Centre to Examine Gender-Neutral Sexual Assault Laws",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18119407508141632",
-      "timestamp": "2026-12-16T16:34:57.099523+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/we-moved-from-words-to-delivery-eu-chief-ursula-von-der-leyen-hails-historic-india-eu-trade-pact-signing-2026-12-16-143496",
       "title": "Ursula Von Der Leyen Hails Historic India-EU Trade Pact",
       "headline": "Ursula Von Der Leyen Hails Historic India-EU Trade Pact",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17920704810489430",
       "timestamp": "2027-01-01T05:06:12.350035+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/new-year-2027-from-delhi-to-mumbai-india-rings-in-the-year-with-grand-celebrations-2027-01-01-144492",
+      "title": "New Year 2027: From Delhi To Mumbai, India Rings In The Year With Grand Celebrations",
+      "headline": "India Rings In 2027 With Grand Celebrations Across Major Cities",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18206858278384562",
+      "timestamp": "2027-01-01T05:32:16.332350+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "New Year 2027: From Delhi To Mumbai, India Rings In The Year With Grand Celebrations",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/new-year-2027-from-delhi-to-mumbai-india-rings-in-the-year-with-grand-celebrations-2027-01-01-144492",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "National News",
-        "reason": "General coverage of New Year celebrations across India."
-      },
-      "classified_at": "2027-01-01T03:47:26.178121+00:00"
-    },
     {
       "title": "From Temples To Churches: Devotees Seek Divine Blessings On First Day Of 2027",
       "domain": "republicworld.com",
