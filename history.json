@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/hollywood/angelina-jolie-brad-pitts-daughter-shiloh-makes-first-public-statement-in-plea-for-privacy-fame-is-not-something-i-want-2026-12-17-143512",
-      "title": "Shiloh Demands Privacy: Fame Is Not Something I Want",
-      "headline": "Shiloh Jolie-Pitt Demands Privacy: Fame Is Not What I Want",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18142019338641418",
-      "timestamp": "2026-12-17T04:00:58.364253+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/india-eu-sign-naval-pact-to-boost-maritime-surveillance-counter-piracy-in-indian-ocean-ws-kl-10470907.html?comscorekw=jionews",
       "title": "India, EU Sign Naval Pact To Boost Maritime Surveillance, Counter Piracy In Indian Ocean",
       "headline": "India, EU Sign Naval Pact To Boost Maritime Surveillance",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17879104173640493",
       "timestamp": "2027-01-01T12:09:13.209238+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-signs-26-billion-nasa-authorisation-law-extends-international-space-station-operations-to-2032-2027-01-01-144522",
+      "title": "Trump Signs $26 Billion NASA Authorisation Law, Extends International Space Station Operations to 2032",
+      "headline": "Trump Signs $26 Billion NASA Law Extending ISS to 2032",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17975292597210188",
+      "timestamp": "2027-01-01T12:35:17.431837+00:00"
     }
   ],
   "processed": [
@@ -4612,17 +4612,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Trump Signs $26 Billion NASA Authorisation Law, Extends International Space Station Operations to 2032",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-signs-26-billion-nasa-authorisation-law-extends-international-space-station-operations-to-2032-2027-01-01-144522",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Significant legislation regarding NASA and international space cooperation."
-      },
-      "classified_at": "2027-01-01T11:42:25.606789+00:00"
-    },
     {
       "title": "Chef Asma Khan Serves Indian Cuisine At Yale Global Table, Highlights Self-Reliance And Authenticity",
       "domain": "republicworld.com",
