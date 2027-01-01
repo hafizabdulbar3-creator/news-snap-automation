@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/business/us-senate-passes-bill-to-keep-chinese-cars-out-of-american-market-until-2042-house-vote-next-2026-12-17-143533",
-      "title": "US Senate Passes Bill To Keep Chinese Cars Out Of American Market Until 2042, House Vote Next",
-      "headline": "US Senate Passes Bill To Keep Chinese Cars Out Of US Market Until 2042",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17969233194018639",
-      "timestamp": "2026-12-17T08:39:14.604913+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/indore/video-of-5-women-made-to-do-sit-ups-for-collecting-wood-goes-viral-madhya-pradesh-cm-orders-probe-ws-l-10471164.html?comscorekw=jionews",
       "title": "Video Of 5 Women Made To Do Sit-Ups For Collecting Wood Goes Viral, Madhya Pradesh CM Orders Probe",
       "headline": "MP CM Orders Probe After Viral Video Shows Women Doing Sit-Ups For Wood",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18084786524567315",
       "timestamp": "2027-01-01T16:43:00.577623+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/indian-railways-to-replace-40-year-old-prs-by-may-15-new-system-to-handle-15-lakh-bookings-per-minute-2027-01-01-144545",
+      "title": "Indian Railways to Replace 40-Year-Old PRS by May 15, New System to Handle 1.5 Lakh Bookings Per Minute",
+      "headline": "Indian Railways to Replace 40-Year-Old PRS by May 15",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17955421086358636",
+      "timestamp": "2027-01-01T17:08:56.938725+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Indian Railways to Replace 40-Year-Old PRS by May 15, New System to Handle 1.5 Lakh Bookings Per Minute",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/indian-railways-to-replace-40-year-old-prs-by-may-15-new-system-to-handle-15-lakh-bookings-per-minute-2027-01-01-144545",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Technology",
-        "reason": "A major infrastructure upgrade for national transportation services."
-      },
-      "classified_at": "2027-01-01T16:16:34.869411+00:00"
-    },
     {
       "title": "Five Cheetah Cubs Born at Kuno National Park on New Year's Day, India's Cheetah Population Rises to 68",
       "domain": "republicworld.com",
