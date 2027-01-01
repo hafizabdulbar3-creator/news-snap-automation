@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/sunjay-kapur-will-row-delhi-hc-directs-airtel-to-preserve-cdrs-of-sunjay-priya-sachdev-2026-12-16-143486",
-      "title": "Sunjay Kapur Will Row: Delhi HC Directs Airtel To Preserve CDRs Of Sunjay, Priya Sachdev",
-      "headline": "Delhi HC Orders Airtel To Preserve Sunjay Kapur's Call Records",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18025939319731278",
-      "timestamp": "2026-12-16T15:37:25.849079+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/sports/despite-lack-of-water-sports-infrastructure-how-haryana-manipur-rowers-dominated-kiyg-2026-2026-12-16-143487",
       "title": "Despite Lack of Water Sports Infrastructure How Haryana, Manipur Rowers Dominated KIYG 2026",
       "headline": "Haryana, Manipur Rowers Dominate KIYG 2026 Despite Lack of Water Sports Infrastructure",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17953966824067365",
       "timestamp": "2027-01-01T04:14:00.152762+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/nothing-imminent-but-iran-is-misbehaving-trump-keeps-option-open-on-fresh-strikes-on-tehran-2027-01-01-144486",
+      "title": "'Nothing Imminent, but Iran Is Misbehaving': Trump Keeps Option Open on Fresh Strikes on Tehran",
+      "headline": "Trump Keeps Option Open on Fresh Strikes on Tehran",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18129293959943728",
+      "timestamp": "2027-01-01T04:39:47.410526+00:00"
     }
   ],
   "processed": [
@@ -4666,17 +4666,6 @@
         "reason": "Standard political messaging and well wishes."
       },
       "classified_at": "2027-01-01T03:47:26.178132+00:00"
-    },
-    {
-      "title": "'Nothing Imminent, but Iran Is Misbehaving': Trump Keeps Option Open on Fresh Strikes on Tehran",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/nothing-imminent-but-iran-is-misbehaving-trump-keeps-option-open-on-fresh-strikes-on-tehran-2027-01-01-144486",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Geopolitical tension involving a major power and a potential military strike."
-      },
-      "classified_at": "2027-01-01T03:47:26.178136+00:00"
     },
     {
       "title": "Delhi Horror: 26-Year-Old Man Dies After Jumping In Front Of Metro At Mandi House Station",
