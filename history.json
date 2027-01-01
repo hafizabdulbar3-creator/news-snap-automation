@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/trump-vetoes-epstein-files-transparency-act-ii-bill-in-us-despite-overwhelming-support-in-congress-2026-12-17-143521",
-      "title": "Trump Vetoes Epstein Files Transparency Act II Bill In US Despite Overwhelming Support In Congress",
-      "headline": "Trump Vetoes Epstein Files Transparency Act II Despite Overwhelming Congressional Support",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18141086539740391",
-      "timestamp": "2026-12-17T06:11:48.928686+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/gulf-of-aden-shipwreck-2-indians-among-4-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti-2026-12-17-143518",
       "title": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti",
       "headline": "Chinese Cargo Ship Sinks in Gulf of Aden, 2 Indians Missing",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17964895530012258",
       "timestamp": "2027-01-01T14:31:45.696880+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/bank-of-maharashtra-rs-9254-crore-fraud-pune-police-find-possible-chinese-link-woman-accused-of-crypto-deal-2027-01-01-144541",
+      "title": "Bank Fraud Uncovers Chinese Crypto Links In Multi Crore Case",
+      "headline": "Pune Police Suspect Chinese Link in Rs 92.54 Crore Bank Fraud",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18115948433247639",
+      "timestamp": "2027-01-01T14:57:42.244980+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,30 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Reject, Refute and Condemn: India Junks Pakistan's 'Baseless' Allegations of Turmoil in Bangladesh",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/reject-refute-and-condemn-india-junks-pakistan-s-baseless-allegations-of-turmoil-in-bangladesh-2027-01-01-144540",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "International Relations",
+        "reason": "A diplomatic exchange between India and Pakistan regarding allegations of turmoil in Bangladesh, which is a regional political statement rather than a major global event."
+      },
+      "classified_at": "2027-01-01T14:57:18.644276+00:00"
+    },
+    {
+      "title": "Trial in Absentia Begins against Pak-Based Handlers in Pahalgam Terror Attack Case",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/trial-in-absentia-begins-against-pak-based-handlers-in-pahalgam-terror-attack-case-2027-01-01-144539",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "A legal proceeding regarding a specific terror attack case, which is a significant local/national security matter but classified as a specific legal action rather than a broad geopolitical crisis."
+      },
+      "classified_at": "2027-01-01T14:57:18.644281+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
