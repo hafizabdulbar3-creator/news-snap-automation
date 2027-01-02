@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/india/back-from-four-country-visit-pm-modi-chairs-meeting-on-asansol-coal-mine-accident-10472509.html?comscorekw=jionews",
-      "title": "Back From Four-Country Visit, PM Modi Chairs Meeting On Asansol Coal Mine Accident",
-      "headline": "PM Modi Chairs Meeting On Asansol Coal Mine Accident",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18117252013887272",
-      "timestamp": "2026-12-18T03:43:13.973553+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/earthquake-in-ladakh-43-magnitude-quake-jolts-leh-epicentre-228-km-from-gulmarg-here-s-what-we-know-2026-12-18-143572",
       "title": "Earthquake in Ladakh: 4.3-Magnitude Quake Strikes Leh, Epicentre 228 KM From Gulmarg; Here's What We Know",
       "headline": "4.3-Magnitude Quake Jolts Leh, Epicentre 228 KM From Gulmarg",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17963452383280315",
       "timestamp": "2027-01-02T07:30:38.017171+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/death-toll-13-as-search-and-rescue-operation-called-off-at-meghalaya-coal-mine-blast-site-2027-01-02-144592",
+      "title": "Death Toll 13 as Search and Rescue Operation Called Off at Meghalaya Coal Mine Blast Site",
+      "headline": "Death Toll Reaches 13 as Rescue Operation Ends at Meghalaya Coal Mine",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "17963154576290358",
+      "timestamp": "2027-01-02T07:56:38.273155+00:00"
     }
   ],
   "processed": [
@@ -4576,17 +4576,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Death Toll 13 as Search and Rescue Operation Called Off at Meghalaya Coal Mine Blast Site",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/india/death-toll-13-as-search-and-rescue-operation-called-off-at-meghalaya-coal-mine-blast-site-2027-01-02-144592",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Disaster",
-        "reason": "A major industrial disaster with a confirmed death toll, representing a significant public safety and humanitarian issue."
-      },
-      "classified_at": "2027-01-02T06:32:37.285017+00:00"
-    },
     {
       "title": "Manipur Violence Accused, ZUF-K Chief Sinthuingaam Kamei Arrested By NIA In Odisha",
       "domain": "news18.com",
