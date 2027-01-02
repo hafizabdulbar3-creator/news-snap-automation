@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/isi-under-scrutiny-as-khyber-pakhtunkhwa-probes-misconduct-by-peace-committees-exclusive-details-ws-lr-10472176.html?comscorekw=jionews",
-      "title": "ISI Under Scrutiny As Khyber Pakhtunkhwa Probes 'Misconduct' By Peace Committees | Exclusive Details",
-      "headline": "ISI Under Scrutiny As KP Probes 'Misconduct' By Peace Committees",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18350819323280663",
-      "timestamp": "2026-12-17T19:09:34.580900+00:00"
-    },
-    {
       "url": "https://www.news18.com/movies/web-series/harry-potter-first-reviews-hbo-series-wins-praise-for-book-accurate-adaptation-paapa-essiedus-snape-ws-klt-10472344.html?comscorekw=jionews",
       "title": "Harry Potter First Reviews: HBO Series Wins Praise For Book-Accurate Adaptation, Paapa Essiedu's Snape",
       "headline": "Harry Potter HBO Series Wins Praise For Book-Accurate Adaptation",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18054814022830431",
       "timestamp": "2027-01-02T05:14:51.555589+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/vadodara/asarams-wife-dies-at-83-court-to-decide-if-jailed-godman-can-attend-her-last-rites-ws-l-10492278.html?comscorekw=jionews",
+      "title": "Asaram's Wife Dies At 83; Court To Decide If Jailed Godman Can Attend Her Last Rites",
+      "headline": "Asaram's Wife Dies At 83; Court To Decide If Jailed Godman Can Attend Her",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18083802266444311",
+      "timestamp": "2027-01-02T05:40:40.244345+00:00"
     }
   ],
   "processed": [
@@ -4621,17 +4621,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "Asaram's Wife Dies At 83; Court To Decide If Jailed Godman Can Attend Her Last Rites",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/vadodara/asarams-wife-dies-at-83-court-to-decide-if-jailed-godman-can-attend-her-last-rites-ws-l-10492278.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Obituary of a public figure's spouse with a minor legal update regarding a jailed individual."
-      },
-      "classified_at": "2027-01-02T03:30:46.283488+00:00"
-    },
     {
       "title": "Snowfall Disrupts Himachal: 172 Roads Shut, Vehicles Stranded Near Manali, 94 Power Transformers Hit",
       "domain": "news18.com",
