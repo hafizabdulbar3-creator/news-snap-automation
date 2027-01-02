@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/massive-explosion-rocks-amritsar-s-tarn-taran-road-shops-and-buildings-damaged-several-injured-2026-12-18-143569",
-      "title": "Two Injured as Massive Explosion Rocks Amritsar's Tarn Taran; Road, Shops Roofs Collapse; Probe On",
-      "headline": "Massive Explosion Rocks Amritsar's Tarn Taran, Two Injured",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18187172539448778",
-      "timestamp": "2026-12-18T06:53:48.143947+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-likely-to-visit-india-in-early-2027-sources-2026-12-18-143583",
       "title": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027: Sources",
       "headline": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18126449296766015",
       "timestamp": "2027-01-02T10:43:15.682288+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/business/qatarenergy-suspends-port-operations-at-ras-laffan-mesaieed-amid-rising-regional-security-threats-2027-01-02-144611",
+      "title": "QatarEnergy Suspends Port Operations at Ras Laffan, Mesaieed Amid Rising Regional Security Threats",
+      "headline": "QatarEnergy Halts Port Operations at Ras Laffan, Mesaieed",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123160421020550",
+      "timestamp": "2027-01-02T11:15:02.799004+00:00"
     }
   ],
   "processed": [
@@ -4586,17 +4586,6 @@
         "reason": "A crackdown on synthetic drug factories is a significant law enforcement and public health issue, though it is a domestic regulatory matter rather than a major geopolitical event."
       },
       "classified_at": "2027-01-02T10:42:54.165633+00:00"
-    },
-    {
-      "title": "QatarEnergy Suspends Port Operations at Ras Laffan, Mesaieed Amid Rising Regional Security Threats",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/business/qatarenergy-suspends-port-operations-at-ras-laffan-mesaieed-amid-rising-regional-security-threats-2027-01-02-144611",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "QatarEnergy is a major global energy player; suspending operations due to regional security threats has broad economic and geopolitical implications."
-      },
-      "classified_at": "2027-01-02T10:42:54.165637+00:00"
     },
     {
       "title": "Former Foreign Secretary Vikram Misri Appointed Additional National Security Advisor for Two Years",
