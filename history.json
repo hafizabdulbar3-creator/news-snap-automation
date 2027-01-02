@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cricket/from-poultry-farmers-son-to-ipl-crorepati-bailapudi-yeshwanths-incredible-journey-ws-l-10472362.html?comscorekw=jionews",
-      "title": "From Poultry Farmer's Son To IPL Crorepati: Bailapudi Yeshwanth's Incredible Journey",
-      "headline": "Poultry Farmer's Son Bags Rs 15.25 Crore SRH Deal",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18120230570331049",
-      "timestamp": "2026-12-17T20:07:19.463220+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/if-the-two-of-them-ran-it-would-be-great-trump-on-prospect-of-future-vance-rubio-presidential-bid-2026-12-18-143563",
       "title": "'If the Two of Them Ran, It Would Be Great': Trump on Prospect of Future Vance-Rubio Presidential Bid",
       "headline": "Trump Praises Potential Future Presidential Bid by Vance and Rubio",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18108396929546586",
       "timestamp": "2027-01-02T06:06:44.480788+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/iran-suspends-all-flights-amid-renewed-strikes-indigo-air-india-emirates-issue-travel-advisories-ws-kl-10492293.html?comscorekw=jionews",
+      "title": "Iran Halts Air Travel As War Escalates: IndiGo, Air India Cancel Flights; Emirates Stops Dubai Check-In",
+      "headline": "Iran Halts All Air Travel Amid Escalating War",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18145801597677979",
+      "timestamp": "2027-01-02T06:32:58.089436+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,63 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Legitimate Targets': Iran Bans Oil Tanker Docking In Persian Gulf, Sea Of Oman, Warns Of Attacks",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/legitimate-targets-iran-bans-oil-tanker-docking-in-persian-gulf-sea-of-oman-warns-of-attacks-ws-klt-10492468.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Significant geopolitical action as Iran bans oil tankers in strategic waterways, escalating tensions in the Persian Gulf."
+      },
+      "classified_at": "2027-01-02T06:32:37.285013+00:00"
+    },
+    {
+      "title": "Death Toll 13 as Search and Rescue Operation Called Off at Meghalaya Coal Mine Blast Site",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/india/death-toll-13-as-search-and-rescue-operation-called-off-at-meghalaya-coal-mine-blast-site-2027-01-02-144592",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Disaster",
+        "reason": "A major industrial disaster with a confirmed death toll, representing a significant public safety and humanitarian issue."
+      },
+      "classified_at": "2027-01-02T06:32:37.285017+00:00"
+    },
+    {
+      "title": "Manipur Violence Accused, ZUF-K Chief Sinthuingaam Kamei Arrested By NIA In Odisha",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/guwahati/manipur-violence-accused-zuf-k-chief-sinthuingaam-kamei-arrested-by-nia-in-odisha-ws-l-10492492.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Arrest of a militant leader involved in regional violence, a standard law enforcement and political development."
+      },
+      "classified_at": "2027-01-02T06:32:37.285020+00:00"
+    },
+    {
+      "title": "Iran Appeals to UN Over US Strikes While Trump Faces Backlash",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/iran-appeals-to-un-after-us-strikes-trump-faces-condemnation-from-mamdani-jeffries-for-resumption-of-war-2027-01-02-144591",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Continued escalation of conflict as Iran appeals to the UN regarding US strikes, highlighting international diplomatic tensions."
+      },
+      "classified_at": "2027-01-02T06:32:37.285023+00:00"
+    },
+    {
+      "title": "Moment US Drops 'Mother Of All Bombs' On Iranian Targets, Launches 'Operation Epic Fury 2.0' | Video",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/moment-us-drops-mother-of-all-bombs-on-iranian-targets-launches-operation-epic-fury-2-0-video-ws-kl-10492514.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Report on a major military operation ('Mother Of All Bombs') against Iranian targets, a significant escalation in warfare."
+      },
+      "classified_at": "2027-01-02T06:32:37.285025+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
