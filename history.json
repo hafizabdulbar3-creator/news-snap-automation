@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/viral/founder-rejects-2-candidates-as-they-werent-willing-to-relocate-to-chennai-everyone-wants-to-work-in-bangalore-ws-l-10472015.html?comscorekw=jionews",
-      "title": "Startup Founder Rejects Candidates Over Relocation Debate",
-      "headline": "Startup Founder Rejects Candidates Over Relocation Debate",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18359558455268125",
-      "timestamp": "2026-12-17T14:14:03.297996+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/global-news/disagree-but-don-t-harass-embassy-official-gowri-shaivas-online-harassment-for-praising-pm-modi-exposes-free-speech-hypocrisy-2026-12-14-143228",
       "title": "Online harassment of embassy official over praising PM Modi exposes free speech hypocrisy.",
       "headline": "Online harassment of embassy official exposes free speech hypocrisy",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17943540504125268",
       "timestamp": "2027-01-02T03:05:02.687788+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/india/gurez-avalanche-iaf-steps-up-rescue-efforts-evacuates-1160-and-airlifts-over-11-tonnes-of-relief-2027-01-02-144571",
+      "title": "Gurez Avalanche: IAF Steps Up Rescue Efforts, Evacuates 1,160 And Airlifts Over 11 Tonnes Of Relief",
+      "headline": "IAF Evacuates 1,160 After Gurez Avalanche",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18122937074089272",
+      "timestamp": "2027-01-02T03:31:09.332964+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,74 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "Asaram's Wife Dies At 83; Court To Decide If Jailed Godman Can Attend Her Last Rites",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/vadodara/asarams-wife-dies-at-83-court-to-decide-if-jailed-godman-can-attend-her-last-rites-ws-l-10492278.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Crime",
+        "reason": "Obituary of a public figure's spouse with a minor legal update regarding a jailed individual."
+      },
+      "classified_at": "2027-01-02T03:30:46.283488+00:00"
+    },
+    {
+      "title": "Senior Iranian Leader Saeed Jalili Killed in US-Israel Strike, IDF Assessing Status of Mojtaba Khamenei",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei-2027-01-02-144568",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Major geopolitical escalation involving the death of a senior Iranian leader and potential succession crisis."
+      },
+      "classified_at": "2027-01-02T03:30:46.283492+00:00"
+    },
+    {
+      "title": "US Drops 'Mother of All Bombs' Amid Fresh Strikes Over Iran: Report",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report-2027-01-02-144569",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Use of the 'Mother of All Bombs' by the US indicates a significant escalation in military conflict."
+      },
+      "classified_at": "2027-01-02T03:30:46.283494+00:00"
+    },
+    {
+      "title": "Israel Attempted to Assassinate Iranian Supreme Leader Mojtaba Khamenei in Fresh Strikes in Masshad",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/israel-attempted-to-assassinate-iranian-supreme-leader-mojtaba-khamenei-in-fresh-strikes-in-masshad-2027-01-02-144567",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "Attempted assassination of a high-ranking political leader (Supreme Leader's son) constitutes a major geopolitical event."
+      },
+      "classified_at": "2027-01-02T03:30:46.283497+00:00"
+    },
+    {
+      "title": "Snowfall Disrupts Himachal: 172 Roads Shut, Vehicles Stranded Near Manali, 94 Power Transformers Hit",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/cities/shimla/snowfall-disrupts-himachal-172-roads-shut-vehicles-stranded-near-manali-94-power-transformers-hit-ws-l-10492242.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Weather",
+        "reason": "Regional weather disruption affecting infrastructure and transport in Himachal Pradesh."
+      },
+      "classified_at": "2027-01-02T03:30:46.283499+00:00"
+    },
+    {
+      "title": "Trump Calls Iran's IRGC 'Cancer' That Must Be 'Eradicated' as US-Israel Launch Fresh Strikes in Iran",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/trump-calls-iran-s-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-2027-01-02-144566",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "High-level political rhetoric and military strikes involving the US, Israel, and Iran."
+      },
+      "classified_at": "2027-01-02T03:30:46.283502+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
