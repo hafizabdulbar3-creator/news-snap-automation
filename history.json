@@ -4503,15 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.republicworld.com/india/jk-avalanche-tragedy-28-killed-over-60-feared-trapped-under-snow-in-gurez-area-2026-12-31-144459",
-      "title": "J&K Avalanche Tragedy: 28 Killed, Over 60 Feared Trapped Under Snow in Gurez Area",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-31T08:47:24.776727+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "curiosity_line failed English validation."
-    },
-    {
       "url": "https://www.news18.com/india/at-least-11-killed-as-massive-avalanche-strikes-gurez-area-of-jks-bandipora-10490370.html?comscorekw=jionews",
       "title": "At least 11 killed as massive avalanche strikes Gurez of J&K's Bandipora",
       "domain": "news18.com",
@@ -4573,9 +4564,30 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.news18.com/cities/jammu/jammu-and-kashmir-declares-baglihar-hydroelectric-project-prohibited-zone-bans-drones-and-photography-ws-l-10492623.html?comscorekw=jionews",
+      "title": "J&K Declares Baglihar Hydroelectric Project Prohibited Zone; Bans Drones And Photography",
+      "domain": "news18.com",
+      "timestamp": "2027-01-02T08:48:13.520798+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "UP Polls: BJP Alliance In Seat-Sharing Trouble? Sanjay Nishad Demands 37 To Last Time's 16",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/sanjay-nishad-nishad-party-bjp-alliance-trouble-seat-sharing-nda-tussle-uttar-pradesh-assembly-election-ws-l-10492604.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A regional political development regarding seat-sharing negotiations for an upcoming election."
+      },
+      "classified_at": "2027-01-02T08:47:59.589401+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
