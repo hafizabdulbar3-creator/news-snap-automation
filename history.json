@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/patna-news/nia-raids-11-locations-over-bihar-ammunition-smuggling-racket-probes-up-haryana-links-ws-l-10472558.html?comscorekw=jionews",
-      "title": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket, Probes UP, Haryana Links",
-      "headline": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18107773373536390",
-      "timestamp": "2026-12-18T05:29:05.123789+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/ed-searches-aap-leaders-residences-in-money-laundering-case-in-punjab-party-alleges-political-vendetta-2026-12-18-143575",
       "title": "ED Searches AAP Leaders' Residences in Money Laundering Case in Punjab; Party Alleges Political Vendetta",
       "headline": "ED raids AAP leaders' homes in Punjab money laundering case",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18064905581590366",
       "timestamp": "2027-01-02T09:20:17.639263+00:00"
+    },
+    {
+      "url": "https://www.news18.com/viral/japans-108-bell-new-year-tradition-rings-in-2027-at-bihars-bodh-gaya-temple-ambassador-shares-message-of-peace-ws-l-10492735.html?comscorekw=jionews",
+      "title": "Japan Rings In New Year With 108 Temple Bells Tradition At Bodh Gaya",
+      "headline": "Japan Rings In New Year With 108 Temple Bells At Bodh Gaya",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18166642246501892",
+      "timestamp": "2027-01-02T09:51:29.973280+00:00"
     }
   ],
   "processed": [
@@ -4575,7 +4575,19 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "US President Donald Trump And Israeli PM Secretly Pact To Strike Iran At Mar-a-Lago",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/world/donald-trump-gadi-eisenkot-us-iran-conflict-israel-strikes-mar-a-lago-secret-meeting-ws-l-10492721.html?comscorekw=jionews",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "This involves a potential secret pact between the US President and the Israeli Prime Minister regarding a strike on Iran, constituting a major geopolitical event."
+      },
+      "classified_at": "2027-01-02T09:51:06.232319+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
