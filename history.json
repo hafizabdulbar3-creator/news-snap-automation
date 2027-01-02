@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/earthquake-in-ladakh-43-magnitude-quake-jolts-leh-epicentre-228-km-from-gulmarg-here-s-what-we-know-2026-12-18-143572",
-      "title": "Earthquake in Ladakh: 4.3-Magnitude Quake Strikes Leh, Epicentre 228 KM From Gulmarg; Here's What We Know",
-      "headline": "4.3-Magnitude Quake Jolts Leh, Epicentre 228 KM From Gulmarg",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17992940717880606",
-      "timestamp": "2026-12-18T04:10:10.545317+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/mumbai-news/maharashtra-plans-more-water-for-drought-hit-regions-new-river-links-irrigation-survey-for-140-villages-ws-l-10472490.html?comscorekw=jionews",
       "title": "Maharashtra Plans More Water For Drought-Hit Regions: New River Links, Irrigation Survey For 140 Villages",
       "headline": "Maharashtra Plans More Water For Drought-Hit Regions",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "17963154576290358",
       "timestamp": "2027-01-02T07:56:38.273155+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/guwahati/manipur-violence-accused-zuf-k-chief-sinthuingaam-kamei-arrested-by-nia-in-odisha-ws-l-10492492.html?comscorekw=jionews",
+      "title": "Manipur Violence Accused, ZUF-K Chief Sinthuingaam Kamei Arrested By NIA In Odisha",
+      "headline": "Manipur Violence Accused ZUF-K Chief Arrested In Odisha",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18173375245486829",
+      "timestamp": "2027-01-02T08:22:39.066607+00:00"
     }
   ],
   "processed": [
@@ -4575,19 +4575,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "Manipur Violence Accused, ZUF-K Chief Sinthuingaam Kamei Arrested By NIA In Odisha",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/guwahati/manipur-violence-accused-zuf-k-chief-sinthuingaam-kamei-arrested-by-nia-in-odisha-ws-l-10492492.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "Arrest of a militant leader involved in regional violence, a standard law enforcement and political development."
-      },
-      "classified_at": "2027-01-02T06:32:37.285020+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
