@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/eu-fines-tiktok-eur-191-billion-over-addictive-design-cites-risks-to-minors-2026-12-17-143550",
-      "title": "EU Fines TikTok EUR 1.91 Billion over Addictive Design, Cites Risks to Minors",
-      "headline": "EU Fines TikTok EUR 1.91 Billion over Addictive Design",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18382440514208137",
-      "timestamp": "2026-12-17T18:43:06.951736+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/isi-under-scrutiny-as-khyber-pakhtunkhwa-probes-misconduct-by-peace-committees-exclusive-details-ws-lr-10472176.html?comscorekw=jionews",
       "title": "ISI Under Scrutiny As Khyber Pakhtunkhwa Probes 'Misconduct' By Peace Committees | Exclusive Details",
       "headline": "ISI Under Scrutiny As KP Probes 'Misconduct' By Peace Committees",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18517772602109271",
       "timestamp": "2027-01-02T04:48:34.602413+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/trump-calls-iran-s-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-2027-01-02-144566",
+      "title": "Trump Calls Iran's IRGC 'Cancer' That Must Be 'Eradicated' as US-Israel Launch Fresh Strikes in Iran",
+      "headline": "Trump Calls Iran's IRGC 'Cancer' That Must Be 'Eradicated",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18054814022830431",
+      "timestamp": "2027-01-02T05:14:51.555589+00:00"
     }
   ],
   "processed": [
@@ -4642,17 +4642,6 @@
         "reason": "Regional weather disruption affecting infrastructure and transport in Himachal Pradesh."
       },
       "classified_at": "2027-01-02T03:30:46.283499+00:00"
-    },
-    {
-      "title": "Trump Calls Iran's IRGC 'Cancer' That Must Be 'Eradicated' as US-Israel Launch Fresh Strikes in Iran",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/trump-calls-iran-s-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-2027-01-02-144566",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "High-level political rhetoric and military strikes involving the US, Israel, and Iran."
-      },
-      "classified_at": "2027-01-02T03:30:46.283502+00:00"
     }
   ],
   "quota_cooldown": {
