@@ -4503,60 +4503,6 @@
   ],
   "processed": [
     {
-      "url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-to-grace-koffee-with-karan-9-grand-finale-karan-johars-hints-leave-fans-guessing-ws-kl-10489654.html?comscorekw=jionews",
-      "title": "Shah Rukh Khan To Grace Koffee With Karan 9 Grand Finale? Karan Johar's Hints Leave Fans Guessing",
-      "domain": "news18.com",
-      "timestamp": "2026-12-30T15:01:01.306619+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Source title contains a question/inquiry ('Shah Rukh Khan To Grace Koffee With Karan 9 Grand Finale? Karan Johar's Hints Leave Fans Guessing'), but generated post converts it to a definitive established outcome without inquiry or attribution."
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/karan-johar-reveals-why-he-didnt-edit-out-kangana-ranauts-nepotism-jibe-on-koffee-with-karan-i-am-proud-of-my-decision-ws-kl-10489682.html?comscorekw=jionews",
-      "title": "Karan Johar Reveals Why He Didn't Edit Out Kangana Ranaut's Nepotism Jibe: 'I Am Proud Of My Decision'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-30T15:58:55.955982+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/lifestyle/festivals/times-square-confetti-test-to-india-security-push-how-the-world-is-gearing-up-for-new-year-2027-2026-12-31-144434",
-      "title": "Times Square Confetti Test To India Security Push, How The World Is Gearing Up For New Year 2027",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-31T01:45:08.089263+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Safeguard refusal: Generated post is marked synthetic."
-    },
-    {
-      "url": "https://www.republicworld.com/india/jnu-student-murder-case-delhi-police-arrest-20-year-old-roommate-accused-alleges-harassment-2026-12-31-144441",
-      "title": "JNU Murder Case: 20-Year-Old Roommate Confesses To Killing Engineering Student, Cites Frequent Disputes",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-31T04:23:09.906725+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.news18.com/movies/bollywood/anup-jalota-defends-neetu-kapoor-for-partying-with-pakistani-artists-simply-a-pure-soul-enjoying-music-ws-l-10490004.html?comscorekw=jionews",
-      "title": "Anup Jalota Defends Neetu Kapoor For Partying With Pakistani Artists: 'Simply A Pure Soul Enjoying Music'",
-      "domain": "news18.com",
-      "timestamp": "2026-12-31T05:47:39.860388+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "Rejected headline: not confidently English"
-    },
-    {
-      "url": "https://www.republicworld.com/india/snowfall-in-himachal-pradesh-267-roads-two-national-highways-remain-blocked-2026-12-31-144453",
-      "title": "Snowfall in Himachal Pradesh: 267 Roads, Two National Highways Remain Blocked",
-      "domain": "republicworld.com",
-      "timestamp": "2026-12-31T06:50:56.541028+00:00",
-      "published": false,
-      "rejected": true,
-      "rejection_reason": "FACTUAL GROUNDING REFUSAL: Headline contains unsupported number(s) ['2'] not substantiated in source headline or retrieved evidence."
-    },
-    {
       "url": "https://www.republicworld.com/india/jk-avalanche-tragedy-28-killed-over-60-feared-trapped-under-snow-in-gurez-area-2026-12-31-144459",
       "title": "J&K Avalanche Tragedy: 28 Killed, Over 60 Feared Trapped Under Snow in Gurez Area",
       "domain": "republicworld.com",
@@ -4618,20 +4564,18 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "curiosity_line failed English validation."
+    },
+    {
+      "url": "https://www.news18.com/world/legitimate-targets-iran-bans-oil-tanker-docking-in-persian-gulf-sea-of-oman-warns-of-attacks-ws-klt-10492468.html?comscorekw=jionews",
+      "title": "'Legitimate Targets': Iran Bans Oil Tanker Docking In Persian Gulf, Sea Of Oman, Warns Of Attacks",
+      "domain": "news18.com",
+      "timestamp": "2027-01-02T07:25:05.971518+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
-    {
-      "title": "'Legitimate Targets': Iran Bans Oil Tanker Docking In Persian Gulf, Sea Of Oman, Warns Of Attacks",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/legitimate-targets-iran-bans-oil-tanker-docking-in-persian-gulf-sea-of-oman-warns-of-attacks-ws-klt-10492468.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Significant geopolitical action as Iran bans oil tankers in strategic waterways, escalating tensions in the Persian Gulf."
-      },
-      "classified_at": "2027-01-02T06:32:37.285013+00:00"
-    },
     {
       "title": "Death Toll 13 as Search and Rescue Operation Called Off at Meghalaya Coal Mine Blast Site",
       "domain": "republicworld.com",
