@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/ed-searches-aap-leaders-residences-in-money-laundering-case-in-punjab-party-alleges-political-vendetta-2026-12-18-143575",
-      "title": "ED Searches AAP Leaders' Residences in Money Laundering Case in Punjab; Party Alleges Political Vendetta",
-      "headline": "ED raids AAP leaders' homes in Punjab money laundering case",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18003695091050775",
-      "timestamp": "2026-12-18T06:00:30.097937+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/world-news/nato-preparing-large-scale-war-against-moscow-outlining-military-priorities-russian-defence-minister-2026-12-18-143581",
       "title": "NATO Preparing 'Large-Scale War' Against Moscow, Outlining Military Priorities: Russian Defence Minister",
       "headline": "NATO Preparing 'Large-Scale War' Against Moscow, Outlining Military Priorities",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18166642246501892",
       "timestamp": "2027-01-02T09:51:29.973280+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/donald-trump-gadi-eisenkot-us-iran-conflict-israel-strikes-mar-a-lago-secret-meeting-ws-l-10492721.html?comscorekw=jionews",
+      "title": "US President Donald Trump And Israeli PM Secretly Pact To Strike Iran At Mar-a-Lago",
+      "headline": "Trump & Israeli PM Secretly Pact To Strike Iran At Mar-a-Lago",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17933201004442077",
+      "timestamp": "2027-01-02T10:17:17.304895+00:00"
     }
   ],
   "processed": [
@@ -4575,19 +4575,7 @@
       "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
-  "classified_pool": [
-    {
-      "title": "US President Donald Trump And Israeli PM Secretly Pact To Strike Iran At Mar-a-Lago",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/donald-trump-gadi-eisenkot-us-iran-conflict-israel-strikes-mar-a-lago-secret-meeting-ws-l-10492721.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "This involves a potential secret pact between the US President and the Israeli Prime Minister regarding a strike on Iran, constituting a major geopolitical event."
-      },
-      "classified_at": "2027-01-02T09:51:06.232319+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
