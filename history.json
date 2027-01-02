@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/world/microsoft-365-outage-disrupts-sign-ins-to-outlook-teams-and-other-apps-ws-kl-10471831.html?comscorekw=jionews",
-      "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
-      "headline": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "18138961948798989",
-      "timestamp": "2026-12-17T12:44:51.368923+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/delhi-hc-upholds-du-action-barring-two-law-students-accused-of-stalking-woman-from-campus-says-safety-of-female-students-paramount-2026-12-17-143542",
       "title": "Court Upholds DU Student Suspension Over Stalking",
       "headline": "Delhi HC Upholds DU Suspension of Law Students Accused of Stalking",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18106554779543654",
       "timestamp": "2027-01-02T01:47:07.403803+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/operation-true-alliance-us-israel-target-irans-military-assets-commanders-aerial-defence-systems-2027-01-02-144557",
+      "title": "'Operation True Alliance': US, Israel Target Iran's Military Assets, Commanders, Aerial Defence Systems",
+      "headline": "US, Israel Launch 'Operation True Alliance' Against Iran",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18123923339587332",
+      "timestamp": "2027-01-02T02:12:39.676602+00:00"
     }
   ],
   "processed": [
@@ -4620,7 +4620,30 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "'Crushing And Decisive Response': Iran Vows Retaliatory Action Against US, Israel Has Begun",
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/world-news/crushing-and-decisive-response-iran-vows-retaliatory-action-against-us-israel-has-begun-2027-01-02-144562",
+      "classification": {
+        "importance": "MAJOR",
+        "topic": "World News",
+        "reason": "This article covers Iran's vow to retaliate against US and Israeli military actions, confirming the continuation of a major international conflict."
+      },
+      "classified_at": "2027-01-02T02:12:19.189324+00:00"
+    },
+    {
+      "title": "UP's 2026 Recap: Big Roads, Bigger Political Stakes And A State Set For Battle Of 2027",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/ups-2026-recap-big-roads-bigger-political-stakes-and-a-state-set-for-battle-of-2027-ws-kl-10492202.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "This article discusses political developments and policy infrastructure in a specific region (Uttar Pradesh), which is a notable regional story but not a major global event."
+      },
+      "classified_at": "2027-01-02T02:12:19.189328+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
