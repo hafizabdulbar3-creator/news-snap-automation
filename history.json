@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/tea-vendor-beaten-to-death-over-refusal-to-give-gutka-in-west-delhi-accused-arrested-2026-12-17-143548",
-      "title": "Tea Vendor Beaten to Death over Refusal to Give Gutka in West Delhi; Accused Arrested",
-      "headline": "Tea Vendor Beaten to Death over Refusal to Give Gutka in West Delhi",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17879560614593730",
-      "timestamp": "2026-12-17T15:07:01.849913+00:00"
-    },
-    {
       "url": "https://www.news18.com/world/not-soft-on-national-security-howard-lutnick-says-alice-huang-who-had-affair-with-jensen-huang-will-be-indicted-ws-l-10472221.html?comscorekw=jionews",
       "title": "Howard Lutnick Denies National Security Accusations and Announces Imictment",
       "headline": "Howard Lutnick Denies National Security Accusations",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18111732578252644",
       "timestamp": "2027-01-02T03:56:51.101690+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report-2027-01-02-144569",
+      "title": "US Drops 'Mother of All Bombs' Amid Fresh Strikes Over Iran: Report",
+      "headline": "US Drops 'Mother of All Bombs' Amid Fresh Strikes Over Iran: Report",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18144467134642589",
+      "timestamp": "2027-01-02T04:22:53.479956+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "Obituary of a public figure's spouse with a minor legal update regarding a jailed individual."
       },
       "classified_at": "2027-01-02T03:30:46.283488+00:00"
-    },
-    {
-      "title": "US Drops 'Mother of All Bombs' Amid Fresh Strikes Over Iran: Report",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report-2027-01-02-144569",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Use of the 'Mother of All Bombs' by the US indicates a significant escalation in military conflict."
-      },
-      "classified_at": "2027-01-02T03:30:46.283494+00:00"
     },
     {
       "title": "Israel Attempted to Assassinate Iranian Supreme Leader Mojtaba Khamenei in Fresh Strikes in Masshad",
