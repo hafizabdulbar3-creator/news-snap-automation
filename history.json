@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/global-news/disagree-but-don-t-harass-embassy-official-gowri-shaivas-online-harassment-for-praising-pm-modi-exposes-free-speech-hypocrisy-2026-12-14-143228",
-      "title": "Online harassment of embassy official over praising PM Modi exposes free speech hypocrisy.",
-      "headline": "Online harassment of embassy official exposes free speech hypocrisy",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17877306927640965",
-      "timestamp": "2026-12-17T14:40:13.297106+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/tea-vendor-beaten-to-death-over-refusal-to-give-gutka-in-west-delhi-accused-arrested-2026-12-17-143548",
       "title": "Tea Vendor Beaten to Death over Refusal to Give Gutka in West Delhi; Accused Arrested",
       "headline": "Tea Vendor Beaten to Death over Refusal to Give Gutka in West Delhi",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18122937074089272",
       "timestamp": "2027-01-02T03:31:09.332964+00:00"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei-2027-01-02-144568",
+      "title": "Senior Iranian Leader Saeed Jalili Killed in US-Israel Strike, IDF Assessing Status of Mojtaba Khamenei",
+      "headline": "Senior Iranian Leader Saeed Jalili Killed in US-Israel Strike",
+      "domain": "republicworld.com",
+      "published": true,
+      "media_id": "18111732578252644",
+      "timestamp": "2027-01-02T03:56:51.101690+00:00"
     }
   ],
   "processed": [
@@ -4631,17 +4631,6 @@
         "reason": "Obituary of a public figure's spouse with a minor legal update regarding a jailed individual."
       },
       "classified_at": "2027-01-02T03:30:46.283488+00:00"
-    },
-    {
-      "title": "Senior Iranian Leader Saeed Jalili Killed in US-Israel Strike, IDF Assessing Status of Mojtaba Khamenei",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei-2027-01-02-144568",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Major geopolitical escalation involving the death of a senior Iranian leader and potential succession crisis."
-      },
-      "classified_at": "2027-01-02T03:30:46.283492+00:00"
     },
     {
       "title": "US Drops 'Mother of All Bombs' Amid Fresh Strikes Over Iran: Report",
