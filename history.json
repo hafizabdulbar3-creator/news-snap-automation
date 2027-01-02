@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.news18.com/cities/mumbai-news/maharashtra-plans-more-water-for-drought-hit-regions-new-river-links-irrigation-survey-for-140-villages-ws-l-10472490.html?comscorekw=jionews",
-      "title": "Maharashtra Plans More Water For Drought-Hit Regions: New River Links, Irrigation Survey For 140 Villages",
-      "headline": "Maharashtra Plans More Water For Drought-Hit Regions",
-      "domain": "news18.com",
-      "published": true,
-      "media_id": "17956323165050999",
-      "timestamp": "2026-12-18T04:36:44.363653+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/india/asansol-coal-mine-blast-death-toll-rises-to-36-as-rescue-teams-recover-3-more-bodies-2026-12-18-143564",
       "title": "Asansol Mine Blast: PM Modi Chairs High-Level Review Meeting As Death Toll Rises To 36",
       "headline": "PM Modi Chairs High-Level Review Meeting As Asansol Mine Blast Death Toll Rises",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18173375245486829",
       "timestamp": "2027-01-02T08:22:39.066607+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/sanjay-nishad-nishad-party-bjp-alliance-trouble-seat-sharing-nda-tussle-uttar-pradesh-assembly-election-ws-l-10492604.html?comscorekw=jionews",
+      "title": "UP Polls: BJP Alliance In Seat-Sharing Trouble? Sanjay Nishad Demands 37 To Last Time's 16",
+      "headline": "UP Polls: BJP Alliance In Seat-Sharing Trouble? Sanjay Nishad Demands 37 Seats",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18151551010608209",
+      "timestamp": "2027-01-02T08:53:30.875791+00:00"
     }
   ],
   "processed": [
@@ -4575,19 +4575,7 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "UP Polls: BJP Alliance In Seat-Sharing Trouble? Sanjay Nishad Demands 37 To Last Time's 16",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/sanjay-nishad-nishad-party-bjp-alliance-trouble-seat-sharing-nda-tussle-uttar-pradesh-assembly-election-ws-l-10492604.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "A regional political development regarding seat-sharing negotiations for an upcoming election."
-      },
-      "classified_at": "2027-01-02T08:47:59.589401+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
