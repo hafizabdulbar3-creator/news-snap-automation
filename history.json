@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/entertainment/netflix-secures-fifa-world-cup-2030-and-2034-rights-in-nearly-usd-4-billion-deal-2026-12-18-143567",
-      "title": "Netflix Secures FIFA World Cup 2030 and 2034 Rights In Nearly USD 4 Billion Deal",
-      "headline": "Netflix Secures FIFA World Cup Rights for 2030 and 2034",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18378570388245334",
-      "timestamp": "2026-12-18T03:11:28.986838+00:00"
-    },
-    {
       "url": "https://www.news18.com/india/back-from-four-country-visit-pm-modi-chairs-meeting-on-asansol-coal-mine-accident-10472509.html?comscorekw=jionews",
       "title": "Back From Four-Country Visit, PM Modi Chairs Meeting On Asansol Coal Mine Accident",
       "headline": "PM Modi Chairs Meeting On Asansol Coal Mine Accident",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18140182207663711",
       "timestamp": "2027-01-02T06:59:24.510151+00:00"
+    },
+    {
+      "url": "https://www.news18.com/world/moment-us-drops-mother-of-all-bombs-on-iranian-targets-launches-operation-epic-fury-2-0-video-ws-kl-10492514.html?comscorekw=jionews",
+      "title": "Moment US Drops 'Mother Of All Bombs' On Iranian Targets, Launches 'Operation Epic Fury 2.0' | Video",
+      "headline": "US Drops 'Mother Of All Bombs' On Iranian Targets",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17963452383280315",
+      "timestamp": "2027-01-02T07:30:38.017171+00:00"
     }
   ],
   "processed": [
@@ -4597,17 +4597,6 @@
         "reason": "Arrest of a militant leader involved in regional violence, a standard law enforcement and political development."
       },
       "classified_at": "2027-01-02T06:32:37.285020+00:00"
-    },
-    {
-      "title": "Moment US Drops 'Mother Of All Bombs' On Iranian Targets, Launches 'Operation Epic Fury 2.0' | Video",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/world/moment-us-drops-mother-of-all-bombs-on-iranian-targets-launches-operation-epic-fury-2-0-video-ws-kl-10492514.html?comscorekw=jionews",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Report on a major military operation ('Mother Of All Bombs') against Iranian targets, a significant escalation in warfare."
-      },
-      "classified_at": "2027-01-02T06:32:37.285025+00:00"
     }
   ],
   "quota_cooldown": {
