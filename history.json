@@ -4573,6 +4573,15 @@
       "published": false,
       "rejected": true,
       "rejection_reason": "Rejected headline: not confidently English"
+    },
+    {
+      "url": "https://www.republicworld.com/world-news/us-israel-strikes-targeted-irans-supreme-leader-mojtaba-khamenei-idf-spokesperson-confirms-2027-01-02-144608",
+      "title": "US-Israel Strikes Targeted Iran's Supreme Leader Mojtaba Khamenei in Mashhad: IDF Spokesperson Confirms",
+      "domain": "republicworld.com",
+      "timestamp": "2027-01-02T11:40:38.828221+00:00",
+      "published": false,
+      "rejected": true,
+      "rejection_reason": "Rejected headline: not confidently English"
     }
   ],
   "classified_pool": [
@@ -4597,17 +4606,6 @@
         "reason": "The appointment of a Foreign Secretary to a national security advisory role is a standard government personnel change and administrative update."
       },
       "classified_at": "2027-01-02T10:42:54.165640+00:00"
-    },
-    {
-      "title": "US-Israel Strikes Targeted Iran's Supreme Leader Mojtaba Khamenei in Mashhad: IDF Spokesperson Confirms",
-      "domain": "republicworld.com",
-      "url": "https://www.republicworld.com/world-news/us-israel-strikes-targeted-irans-supreme-leader-mojtaba-khamenei-idf-spokesperson-confirms-2027-01-02-144608",
-      "classification": {
-        "importance": "MAJOR",
-        "topic": "World News",
-        "reason": "Reports of strikes targeting a country's Supreme Leader constitute a major escalation in conflict and have significant international consequences."
-      },
-      "classified_at": "2027-01-02T10:42:54.165643+00:00"
     },
     {
       "title": "GG Sheikh Avalanche Toll Rises to 49, Six Missing as J&K Police Continue Search Amid Harsh Weather",
