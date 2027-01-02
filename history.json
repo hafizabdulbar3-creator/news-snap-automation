@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/philippine-vice-president-sara-duterte-impeached-removed-from-office-following-senate-vote-2026-12-17-143546",
-      "title": "Philippine Vice President Sara Duterte Impeached, Removed From Office Following Senate Vote",
-      "headline": "Philippine Vice President Sara Duterte Impeached and Removed From Office",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17992576578105788",
-      "timestamp": "2026-12-17T13:48:10.456691+00:00"
-    },
-    {
       "url": "https://www.news18.com/viral/founder-rejects-2-candidates-as-they-werent-willing-to-relocate-to-chennai-everyone-wants-to-work-in-bangalore-ws-l-10472015.html?comscorekw=jionews",
       "title": "Startup Founder Rejects Candidates Over Relocation Debate",
       "headline": "Startup Founder Rejects Candidates Over Relocation Debate",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18004980057102803",
       "timestamp": "2027-01-02T02:38:50.001107+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/ups-2026-recap-big-roads-bigger-political-stakes-and-a-state-set-for-battle-of-2027-ws-kl-10492202.html?comscorekw=jionews",
+      "title": "UP's 2026 Recap: Big Roads, Bigger Political Stakes And A State Set For Battle Of 2027",
+      "headline": "UP's 2026 Recap: Big Roads, Bigger Political Stakes",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "17943540504125268",
+      "timestamp": "2027-01-02T03:05:02.687788+00:00"
     }
   ],
   "processed": [
@@ -4620,19 +4620,7 @@
       "rejection_reason": "curiosity_line failed English validation."
     }
   ],
-  "classified_pool": [
-    {
-      "title": "UP's 2026 Recap: Big Roads, Bigger Political Stakes And A State Set For Battle Of 2027",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/india/ups-2026-recap-big-roads-bigger-political-stakes-and-a-state-set-for-battle-of-2027-ws-kl-10492202.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Politics",
-        "reason": "This article discusses political developments and policy infrastructure in a specific region (Uttar Pradesh), which is a notable regional story but not a major global event."
-      },
-      "classified_at": "2027-01-02T02:12:19.189328+00:00"
-    }
-  ],
+  "classified_pool": [],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
