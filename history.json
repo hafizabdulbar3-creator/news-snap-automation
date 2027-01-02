@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/india/asansol-coal-mine-blast-death-toll-rises-to-36-as-rescue-teams-recover-3-more-bodies-2026-12-18-143564",
-      "title": "Asansol Mine Blast: PM Modi Chairs High-Level Review Meeting As Death Toll Rises To 36",
-      "headline": "PM Modi Chairs High-Level Review Meeting As Asansol Mine Blast Death Toll Rises",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "17932759689432668",
-      "timestamp": "2026-12-18T05:02:46.777696+00:00"
-    },
-    {
       "url": "https://www.news18.com/cities/patna-news/nia-raids-11-locations-over-bihar-ammunition-smuggling-racket-probes-up-haryana-links-ws-l-10472558.html?comscorekw=jionews",
       "title": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket, Probes UP, Haryana Links",
       "headline": "NIA Raids 11 Locations Over Bihar Ammunition Smuggling Racket",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18151551010608209",
       "timestamp": "2027-01-02T08:53:30.875791+00:00"
+    },
+    {
+      "url": "https://www.news18.com/india/punjabs-ride-or-die-moment-whats-at-stake-in-the-2027-assembly-polls-ws-l-10492686.html?comscorekw=jionews",
+      "title": "Punjab's 'Ride Or Die' Moment: What's At Stake In The 2027 Assembly Polls?",
+      "headline": "Punjab's 'Ride Or Die' Moment: What's At Stake In 2027 Assembly Polls?",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18064905581590366",
+      "timestamp": "2027-01-02T09:20:17.639263+00:00"
     }
   ],
   "processed": [
@@ -4575,7 +4575,19 @@
       "rejection_reason": "headline failed English validation."
     }
   ],
-  "classified_pool": [],
+  "classified_pool": [
+    {
+      "title": "BJP Chief Nitin Nabin To Visit Punjab On Jan 4-5, Hold Key Meetings Ahead Of 2027 Polls",
+      "domain": "news18.com",
+      "url": "https://www.news18.com/india/bjp-chief-nitin-nabin-to-visit-punjab-on-jan-4-5-hold-key-meetings-ahead-of-2027-polls-ws-kl-10492713.html?comscorekw=jionews",
+      "classification": {
+        "importance": "NORMAL",
+        "topic": "Politics",
+        "reason": "A report on a political leader's scheduled visit to a state for campaign preparations."
+      },
+      "classified_at": "2027-01-02T09:19:39.155706+00:00"
+    }
+  ],
   "quota_cooldown": {
     "active": false,
     "resets_at": "2026-12-03T08:00:00.010971+00:00",
