@@ -1,15 +1,6 @@
 {
   "posted": [
     {
-      "url": "https://www.republicworld.com/world-news/bangladesh-pm-tarique-rahman-likely-to-visit-india-in-early-2027-sources-2026-12-18-143583",
-      "title": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027: Sources",
-      "headline": "Bangladesh PM Tarique Rahman Likely to Visit India in Early 2027",
-      "domain": "republicworld.com",
-      "published": true,
-      "media_id": "18118780676616081",
-      "timestamp": "2026-12-18T07:19:48.234488+00:00"
-    },
-    {
       "url": "https://www.republicworld.com/business/sensex-plunges-over-300-points-nifty-slips-below-25600-amid-mixed-global-domestic-cues-2026-12-18-143582",
       "title": "Sensex Plunges Over 300 Points, Nifty Slips Below 25,600 Amid Mixed Global, Domestic Cues",
       "headline": "Sensex Drops Over 300 Points, Nifty Slips Below 25,600",
@@ -4499,6 +4490,15 @@
       "published": true,
       "media_id": "18123160421020550",
       "timestamp": "2027-01-02T11:15:02.799004+00:00"
+    },
+    {
+      "url": "https://www.news18.com/cities/new-delhi-news/india-cracks-down-on-secret-drug-factories-142-synthetic-drug-labs-busted-in-6-years-ws-l-10492736.html?comscorekw=jionews",
+      "title": "India Cracks Down On Secret Drug Factories: 142 Synthetic Drug Labs Busted In 6 Years",
+      "headline": "India Cracks Down On Secret Drug Factories",
+      "domain": "news18.com",
+      "published": true,
+      "media_id": "18030607979930579",
+      "timestamp": "2027-01-02T11:46:14.759924+00:00"
     }
   ],
   "processed": [
@@ -4585,17 +4585,6 @@
     }
   ],
   "classified_pool": [
-    {
-      "title": "India Cracks Down On Secret Drug Factories: 142 Synthetic Drug Labs Busted In 6 Years",
-      "domain": "news18.com",
-      "url": "https://www.news18.com/cities/new-delhi-news/india-cracks-down-on-secret-drug-factories-142-synthetic-drug-labs-busted-in-6-years-ws-l-10492736.html?comscorekw=jionews",
-      "classification": {
-        "importance": "NORMAL",
-        "topic": "Crime",
-        "reason": "A crackdown on synthetic drug factories is a significant law enforcement and public health issue, though it is a domestic regulatory matter rather than a major geopolitical event."
-      },
-      "classified_at": "2027-01-02T10:42:54.165633+00:00"
-    },
     {
       "title": "Former Foreign Secretary Vikram Misri Appointed Additional National Security Advisor for Two Years",
       "domain": "republicworld.com",
